@@ -30,7 +30,7 @@ Current verified codes: HEALTHYLIFE10 — each a flat 10%, cart-tested August 20
 
 ## The legitimacy and review questions
 
-**Is Growth Guys legit?** It's a Canadian research-compound supplier that publishes third-party Janoshik Analytical COAs per batch and ships domestically. What "legit" can and can't be verified: [the full legitimacy check](/articles/is-growth-guys-legit-2026.html).
+**Is Growth Guys legit?** It's a Canadian research-compound supplier that publishes third-party Janoshik Analytical COAs per batch and ships domestically. What "legit" can and can't be verified: [the full legitimacy check](/articles/are-growth-guys-peptides-legit.html).
 
 **Is Growth Guys reliable?** Reliability is checkable three ways: current batch COAs, domestic shipping with tracking, and a contact channel that actually answers. The [vendor-vetting quiz](/vendor-quiz.html) walks the same checks for any vendor.
 

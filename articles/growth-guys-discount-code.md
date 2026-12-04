@@ -62,7 +62,7 @@ A code is just a text string; the only real test is whether it still applies at 
 
 **Can I stack this with another code?** No — checkout accepts one discount code per order.
 
-**Is Growth Guys itself legit, separate from the code?** That's a different question from whether the code works — see our [independent legitimacy breakdown](/articles/is-growth-guys-legit-2026.html) for testing, shipping, and sourcing specifics, sourced and reviewed separately from this page.
+**Is Growth Guys itself legit, separate from the code?** That's a different question from whether the code works — see our [independent legitimacy breakdown](/articles/are-growth-guys-peptides-legit.html) for testing, shipping, and sourcing specifics, sourced and reviewed separately from this page.
 
 **Where does Growth Guys ship from?** Domestically within Canada — see [does Growth Guys ship to Canada](/articles/does-growth-guys-ship-to-canada.html) for details.
 
