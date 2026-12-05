@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A claim without a date cannot be wrong, which is the problem
 
 A coupon page with no date makes a claim that can never be shown false. A date alone is not enough either — the figures have to move with it.

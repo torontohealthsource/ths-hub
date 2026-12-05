@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A mitochondrial-derived peptide from a research area barely a decade old, where almost everything is cell and animal work
 
 Mitochondrial-derived peptides were only described in the last fifteen years. That makes this one of the newest subjects in this index, and newness has a specific consequence: there has not been time for independent replication, long-term observation or human trials at scale.

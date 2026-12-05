@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Not found means below a threshold, and the threshold is rarely stated
 
 Every instrument has a concentration below which it cannot distinguish a substance from background noise.

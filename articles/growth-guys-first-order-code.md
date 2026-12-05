@@ -4,13 +4,15 @@
 
 Home › Guides › Growth Guys First-Order Promo Code: What&#x27;s Real for New Buyers (Canada, 2026)By Toronto Health SourceUpdated December 5, 2026
 
-Canadian research peptides · independently tested
-
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 15:31 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # Growth Guys First-Order Promo Code: What's Real for New Buyers (Canada, 2026)
 
 Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.

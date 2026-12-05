@@ -6,7 +6,7 @@ Home › Guides › What a CBSA Secondary Inspection Means for a Peptide OrderBy
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # What a CBSA Secondary Inspection Means for a Peptide Order
 

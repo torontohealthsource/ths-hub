@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A scatter that reveals what a literature is missing
 
 A funnel plot puts each study's effect estimate on one axis and its precision on the other.

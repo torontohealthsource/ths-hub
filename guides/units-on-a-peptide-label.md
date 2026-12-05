@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Milligrams, micrograms and international units, and why they do not convert
 
 Milligrams and micrograms are mass; an international unit is biological activity defined per substance — so IU does not convert to mg in general, only per compound.

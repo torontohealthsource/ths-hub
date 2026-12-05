@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What makes up the non-target fraction, and why its composition matters
 
 The non-target fraction is mostly synthesis-related: deletion and truncation sequences, plus residual water and counter-ion. What it is made of matters more than the percentage.

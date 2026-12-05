@@ -6,7 +6,7 @@ Home › Guides › Every Growth Guys Code That Actually Works (All Cart-Tested,
 
 Canadian research peptides · independently tested
 
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Every Growth Guys Code That Actually Works (All Cart-Tested, December 2026)
 

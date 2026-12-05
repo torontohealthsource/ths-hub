@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Reports, theses and regulatory documents that never reach a journal
 
 Grey literature covers government reports, regulatory submissions, theses, conference proceedings and technical documents from institutions.

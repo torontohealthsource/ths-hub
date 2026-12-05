@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Cells in isolation answer a narrower question than their results are used for
 
 In vitro means cells or tissue studied outside a living organism. It allows precise control and direct observation of what a substance does to a cell, and removes everything a body would otherwise do to the substance first.

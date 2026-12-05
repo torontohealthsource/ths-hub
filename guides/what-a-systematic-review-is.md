@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Why one well-made review outranks a dozen individual studies
 
 A systematic review sets out its question, its search strategy and its inclusion rules before looking at any results, then applies them to everything it finds.

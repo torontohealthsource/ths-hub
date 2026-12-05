@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What an HPLC purity figure is a measurement of, and what it is not
 
 An HPLC purity figure is the main peak's share of total detected peak AREA — a statement about proportions, not about how much material is in the vial.

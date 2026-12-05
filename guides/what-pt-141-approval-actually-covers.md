@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # An approved product exists — for one indication, one population, one dose and one route
 
 A product containing this molecule holds approval for a single specific indication in a defined population, at a defined dose and route.

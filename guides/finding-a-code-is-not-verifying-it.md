@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Two different activities that look identical on the page
 
 Finding that a string exists somewhere -- a forum post, a social caption, an old listing -- establishes that someone once wrote it down.

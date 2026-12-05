@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Growth hormone is the one item in our set reported by fill rather than purity, and its number looks worse because it is a different number
 
 Across the published set, growth hormone averages a figure several points below every other item we have counted.

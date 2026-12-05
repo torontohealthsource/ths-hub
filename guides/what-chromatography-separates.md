@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The technique behind most purity figures, in terms a buyer can check
 
 Chromatography pushes a mixture through a column that different components travel through at different speeds.

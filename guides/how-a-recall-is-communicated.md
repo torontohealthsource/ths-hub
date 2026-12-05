@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Who announces it, who hears, and where the gaps are
 
 Regulators grade recalls by the likelihood of harm, and the grade determines how urgently and widely it is communicated.

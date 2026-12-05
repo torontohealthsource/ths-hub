@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A finding repeated independently is a different object from a finding reported once
 
 A single study, however well conducted, establishes that a result occurred once under one set of conditions.

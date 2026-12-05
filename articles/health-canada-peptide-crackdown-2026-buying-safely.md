@@ -6,7 +6,7 @@ Home › Guides › Is It Safe to Buy Peptides Online in Canada?By Toronto Healt
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Is It Safe to Buy Peptides Online in Canada? (2026 Health Canada Guide)
 

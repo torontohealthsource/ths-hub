@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Janoshik Reports: All 244, and Where They Resolve
 
@@ -16,7 +16,7 @@ Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.co
 
 ## What we actually observed
 
-People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 244 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs  — the distinction that separates a tested claim from an asserted one.
+People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 244 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs — the distinction that separates a tested claim from an asserted one.
 
 Cart subtotal | Discount | Paid | Rate |
 

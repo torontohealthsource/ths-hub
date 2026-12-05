@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What happens between a batch and a bench, and why it belongs on the report
 
 A laboratory measures what arrives. Everything between the production run and the bench — how the portion was taken, how it travelled, how long it waited and at what temperature — is outside the laboratory's control and inside the result.

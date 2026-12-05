@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Ninety-five per cent of what, exactly
 
 A 95% confidence level means that the method used, applied repeatedly to many samples, would produce intervals containing the true value 95% of the time.

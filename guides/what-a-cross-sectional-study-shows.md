@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A snapshot of a population, and why sequence is missing from it
 
 A cross-sectional study measures exposure and outcome in the same people at the same time.

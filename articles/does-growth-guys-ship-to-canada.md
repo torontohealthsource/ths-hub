@@ -6,7 +6,7 @@ Home › Guides › Does Growth Guys Ship to Canada? What Buyers Actually AskBy 
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Does Growth Guys Ship to Canada? What Buyers Actually Ask
 

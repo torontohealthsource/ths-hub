@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Six things a usable policy answers, and what silence on each implies
 
 A policy offering refunds while requiring the buyer to pay return shipping on a heavy or cold-chain item is offering less than it appears.

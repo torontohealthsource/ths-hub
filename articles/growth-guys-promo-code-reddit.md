@@ -4,13 +4,15 @@
 
 Home › Guides › Growth Guys Promo Code on Reddit: What Gets Shared, and What&#x27;s Actually RealBy Toronto Health SourceUpdated December 5, 2026
 
-Canadian research peptides · independently tested
-
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 15:31 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # Growth Guys Promo Code on Reddit: What Gets Shared, and What's Actually Real
 
 Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working — $5.00 CAD off a $50.00 CAD cart (KPV 10mg), exactly 10% of the subtotal, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 

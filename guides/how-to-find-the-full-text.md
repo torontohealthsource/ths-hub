@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Most paywalled papers have a legal free version, and finding it takes a minute
 
 Funders in many countries require the accepted manuscript to be deposited in a public repository, usually after an embargo.

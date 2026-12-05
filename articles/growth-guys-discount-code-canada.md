@@ -4,13 +4,15 @@
 
 TorontoHealth › Guides
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 15:31 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin
 
 Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, which took a $50.00 CAD cart (KPV 10mg) down by $5.00 CAD — exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Reading a recall for what it establishes
 
 A recall notice records that a specific product, in specific lots, was withdrawn for a stated reason.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The most cited statistic in research is also the most widely misdescribed
 
 A p-value is the probability of observing a result at least this extreme if there were genuinely no effect.

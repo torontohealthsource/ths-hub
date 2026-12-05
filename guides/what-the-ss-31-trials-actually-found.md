@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A compound that reached real human trials and returned mixed results, which is more informative than never having been tested
 
 Under its development name this molecule progressed to registered human studies for mitochondrial conditions.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A fragment of a naturally occurring protein, studied mostly in animals and explicitly prohibited in sport
 
 This item is a synthetic fragment of a larger naturally occurring protein. Much of the literature cited for it concerns the full protein, not the fragment, and the two are routinely discussed as though findings transfer.

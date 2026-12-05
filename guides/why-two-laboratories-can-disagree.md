@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Different results on identical material, without either being wrong
 
 Any measurement repeated produces a distribution rather than a single value. Two laboratories drawing from that distribution will differ, and the size of the expected difference is a property of the method.

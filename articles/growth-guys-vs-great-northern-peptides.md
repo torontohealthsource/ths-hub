@@ -6,7 +6,7 @@ Home › Guides › Growth Guys vs Great Northern Peptides: How Two Canadian-Fac
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 

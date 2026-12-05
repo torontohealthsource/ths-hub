@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What an approval document says, and the questions it was never asked
 
 A regulator authorises a product for a stated purpose, population and dose, on evidence submitted for that purpose.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What happens at a border, and why the outcome is not a judgement on the goods
 
 A parcel crossing a border is assessed against rules on what may enter, in what quantity and with what documentation.

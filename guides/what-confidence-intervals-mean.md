@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The range matters more than the point estimate, and most summaries drop it
 
 A confidence interval gives the range of values compatible with the data collected. A wide interval says the study could not pin the answer down; a narrow one says it could.

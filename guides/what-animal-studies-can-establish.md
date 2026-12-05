@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Why a result in mice is a reason to run a trial, not a conclusion about people
 
 Animal work is where a plausible mechanism is first demonstrated: that a substance reaches a tissue, binds what it was expected to bind, and produces a measurable change.

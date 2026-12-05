@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Where a discount code is actually applied, and why the stage matters
 
 A discount code goes in at the cart review stage, before any address or payment step — which is what makes it testable without buying anything.

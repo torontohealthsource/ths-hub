@@ -6,7 +6,7 @@ Home › Guides › How to Choose the Best Canadian Peptide Vendor in 2026 (A Ve
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 

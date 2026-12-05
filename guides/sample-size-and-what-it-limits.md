@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # How many participants a study had sets a ceiling on what it could possibly show
 
 Sample size governs precision, not correctness. A small study is compatible with a wide range of true effects, which is why its striking headline figure is weaker evidence than it looks.

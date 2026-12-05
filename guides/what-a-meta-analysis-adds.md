@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Combining results statistically, and the conditions under which that is legitimate
 
 A meta-analysis takes the effect sizes from several studies and combines them into one estimate, weighting each by how precisely it was measured.

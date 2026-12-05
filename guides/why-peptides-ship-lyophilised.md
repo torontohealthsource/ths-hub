@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What freeze-drying does, and what it means for handling
 
 Water is what degrades a peptide fastest, so the water is removed before shipping — which is also why a diluent is a separate purchase and why the vial can look empty.

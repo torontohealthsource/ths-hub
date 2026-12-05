@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Measuring a marker instead of an outcome, and when that substitution fails
 
 A surrogate endpoint is a measurement used in place of the outcome that actually matters, usually because the real outcome takes years to appear.

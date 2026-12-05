@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What they disclose, what they do not, and how much weight to give them
 
 A declared interest means a relationship exists that a reader might reasonably want to know about.

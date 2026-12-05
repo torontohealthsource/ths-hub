@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Clinical evidence exists, in a national literature most readers cannot independently verify
 
 Selank was developed in Russia and has clinical status there. This is unusual in this index: the evidence is not absent, it sits in a regulatory and publication system separate from the one most readers can check.

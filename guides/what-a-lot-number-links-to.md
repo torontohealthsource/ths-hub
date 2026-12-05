@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The one field that makes a certificate checkable
 
 A lot number is the only field that connects a document to a physical run. Without it a certificate is a statement about an unnamed sample.

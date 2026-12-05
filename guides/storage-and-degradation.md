@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The four routes a compound breaks down by, and which ones you control
 
 Four separate routes degrade a peptide — hydrolysis, oxidation, aggregation and adsorption — and reconstitution reopens all of them at once, which is why dry-state shelf life says nothing about the period after a diluent is added.

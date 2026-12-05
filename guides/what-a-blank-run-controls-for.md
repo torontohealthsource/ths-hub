@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The test with nothing in it, and what its absence allows
 
 A blank is the full analytical procedure carried out on a sample containing none of the material being measured.

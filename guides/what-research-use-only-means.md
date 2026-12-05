@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A label with a legal meaning that differs from how it is usually read
 
 Research use only designates material supplied for laboratory work rather than for administration to people.

@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Moved to growthguys.com — What Changed and How
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Moved to growthguys.com — What Changed and How to Verify the Real Site
 

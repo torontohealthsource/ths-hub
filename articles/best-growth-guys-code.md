@@ -4,13 +4,15 @@
 
 Home › Guides › The Best Growth Guys Code: Why &#x27;Tested&#x27; Beats &#x27;Biggest Number&#x27; (2026)By Toronto Health SourceUpdated December 5, 2026
 
-Canadian research peptides · independently tested
-
-Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 15:31 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart
 
 Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

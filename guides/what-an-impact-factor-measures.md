@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A journal-level average, routinely used to judge individual papers it says nothing about
 
 A journal's impact factor is roughly the mean number of citations its recent articles received in a given year.

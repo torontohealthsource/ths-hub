@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The bibliography is evidence about the paper, before you read a word of it
 
 A paper citing nothing from the last five years is either reviewing settled history or has not engaged with current work.

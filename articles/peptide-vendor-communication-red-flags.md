@@ -4,7 +4,7 @@ Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerB
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Vendor Communication Red Flags: The Tell Is How They Answer
 

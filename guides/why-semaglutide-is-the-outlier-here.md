@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The most heavily evidenced molecule in this index, which makes it the best illustration of what the others lack
 
 This compound has been through large, long, registered trials with tens of thousands of participants, published in major journals, followed by years of post-market observation across millions of people.

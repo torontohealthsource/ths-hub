@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A record you can recompute, rather than one you must trust
 
 A screenshot proves something appeared on a screen once. A hash-chained record proves it has not been edited since — and a reader can recompute it without trusting anyone.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The conditions that decide whether a code works on your cart
 
 A minimum is the most common condition and the easiest to miss, because a code that fails on a small cart and works on a larger one looks like an expired code to the person testing it.

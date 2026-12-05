@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A procedure for when two credible sources disagree
 
 Most apparent conflicts dissolve here. Different populations, doses, durations or outcome definitions produce different answers to questions that share a summary sentence.

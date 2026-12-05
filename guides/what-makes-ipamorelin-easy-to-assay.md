@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The highest purity figures in our set belong to an old, well-characterised molecule, and that is not a coincidence
 
 This compound returns among the highest average purities in our published set. That is worth explaining rather than presenting as a virtue of the supplier: a short, well-established sequence that has been synthesised for decades is simply easier to make cleanly than a long or heavily modified one.

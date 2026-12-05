@@ -6,7 +6,7 @@ Home › Guides › What Is a Captive Lab? (And Why It Matters for Peptides)By T
 
 Canadian research peptides · independently tested
 
-Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # What Is a Captive Lab?
 

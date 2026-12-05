@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Not a peptide at all, which changes what the laboratory can tell you about it
 
 NAD+ is a nucleotide coenzyme present in every cell, not a synthesised peptide. It sits in this index because it is sold alongside peptides, but almost nothing said about peptide testing applies to it unchanged.

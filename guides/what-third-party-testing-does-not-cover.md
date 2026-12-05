@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The gap between a clean certificate and a safe order
 
 A laboratory reports on what arrived in its hands. It cannot speak to the other units in the batch, to how the material was handled afterwards, or to whether the box you receive was drawn from the lot that was tested.

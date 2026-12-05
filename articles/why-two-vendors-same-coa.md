@@ -6,7 +6,7 @@ Home › Guides › Why Do Two Peptide Vendors Have the Same COA? (2026)By Toron
 
 Canadian research peptides · independently tested
 
-262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Why Do Two Peptide Vendors Have the Same COA?
 

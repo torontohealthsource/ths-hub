@@ -54,7 +54,7 @@ discount applied on a given day at a given subtotal. It is silent on purity, on 
 and on whether the contents match the label. Anyone who runs the two claims together is
 selling you the second on the strength of the first.
 
-## Growth Guys publishes 244 third-party reports across 133 products.
+## Growth Guys publishes 262 third-party reports across 123 products.
 
 They resolve on Janoshik Analytical's own portal rather than as files hosted by the
 seller, and the batch number printed on the packaging is what ties the item in your hand to
@@ -63,7 +63,7 @@ requires the laboratory to cooperate, and a PDF on a seller's domain requires no
 
 ## The weak results are the reason to trust the strong ones.
 
-Of those reports, 181 carry a purity figure. They average 99.03%, and 33 of them come in
+Of those reports, 198 carry a purity figure. They average 99.01%, and 36 of them come in
 below ninety-eight percent, with a floor of 93.844%. A published set containing only
 excellent numbers is equally consistent with consistently good material and with a seller
 showing a filtered subset — nothing inside such a set separates the two. A set that

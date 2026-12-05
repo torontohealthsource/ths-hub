@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A copper peptide whose literature is mostly topical and cosmetic, which is a different field from everything else in this index
 
 This compound is studied largely in skin and wound contexts, with a body of work on topical application.

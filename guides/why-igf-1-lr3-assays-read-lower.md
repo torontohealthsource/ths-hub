@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The lowest purity average among the peptides in our set belongs to the hardest one to make, which is the explanation
 
 Among the peptide items we have counted, this one returns the lowest average purity. That is a real figure and the explanation is structural rather than a verdict on any particular supplier.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Turning a relative effect into how many people must be treated for one to benefit
 
 The number needed to treat is how many must receive an intervention for one additional person to benefit, derived from the absolute difference between groups.

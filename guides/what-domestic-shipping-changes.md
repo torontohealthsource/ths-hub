@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Why the origin of a parcel is a practical question, not a patriotic one
 
 A parcel crossing a border enters a process that can hold, inspect, levy or return it, and none of those outcomes is predictable from the outside.

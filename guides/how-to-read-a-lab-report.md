@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Reading a third-party assay report, field by field
 
 On a third-party assay report, where the report loads matters more than the number on it: one that resolves on the laboratory's own portal cannot be edited by the seller.

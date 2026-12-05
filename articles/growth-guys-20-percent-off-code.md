@@ -6,7 +6,7 @@ Home › Guides › Is There a Growth Guys 20% Off Code? (2026 Checkout Check)By
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Is There a Growth Guys 20% Off Code? (2026 Checkout Check)
 

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What a registry record tells you before any results exist
 
 ClinicalTrials.gov and its international equivalents hold records that trials are required to file before they begin.

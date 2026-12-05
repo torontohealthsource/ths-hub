@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Following groups forward, and where the design is strong and weak
 
 A cohort study identifies groups that differ in some exposure and follows them, recording outcomes as they occur.

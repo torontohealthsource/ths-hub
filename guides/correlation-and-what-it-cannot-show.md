@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Two things moving together, and the three explanations that are not causation
 
 Finding that two things move together is how most causal questions begin. The observation is real and the inference is the hard part, because several quite different situations produce identical correlations.

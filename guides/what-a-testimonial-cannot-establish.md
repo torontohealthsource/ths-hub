@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A first-hand account is real evidence of something, and not of what it is used for
 
 A testimonial is evidence that a person reported an experience. That is a genuine fact and a narrow one, and almost all the weight placed on testimonials rests on inferences well beyond it.

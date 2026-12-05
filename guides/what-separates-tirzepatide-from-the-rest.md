@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # It is the item in this index with a genuine approved-drug evidence base, and the contrast is instructive
 
 Unlike most items in this index, this compound has completed large registered trials and holds regulatory approval in several jurisdictions under brand names.

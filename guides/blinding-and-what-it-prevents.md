@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Who knows which group a participant is in, and what changes when they do
 
 A participant who knows they received the active treatment reports differently from one who knows they did not, particularly on outcomes that depend on how someone feels.

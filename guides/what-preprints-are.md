@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Research published before review, and what that changes about reading it
 
 A preprint is a complete manuscript posted publicly before peer review. It is real research made available early, and it carries no claim of having been checked by anyone other than its authors.

@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Withdrawn papers keep being cited for years, and checking takes a minute
 
 When a paper is retracted the journal marks it withdrawn, but downloaded copies, secondary coverage and citations in other papers persist unchanged.

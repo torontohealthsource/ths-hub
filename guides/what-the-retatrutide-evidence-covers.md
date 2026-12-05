@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The most-tested item in our set is also the one with the thinnest independent literature, and those two facts are unrelated
 
 Retatrutide is an investigational molecule. It has not completed the approval process in Canada, the United States or the European Union, and the published human data comes almost entirely from trials run by the company developing it.

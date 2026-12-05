@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
@@ -53,9 +53,9 @@ Compare the cost of moving a batch-matched testing record. A report hosted on a 
 
 ## What the published Growth Guys record contains
 
-Growth Guys publishes 244 third-party reports across 133 products through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
+Growth Guys publishes 262 third-party reports across 123 products through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
 
-Of those reports, 181 carry a purity figure. They average 99.03, and 33 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
+Of those reports, 198 carry a purity figure. They average 99.01, and 36 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
 
 ## How to weigh the two kinds of evidence together
 

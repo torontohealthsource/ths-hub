@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Appl
 
 Canadian research peptides · independently tested
 
-262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 

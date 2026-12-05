@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Why identity is measured by mass, and what a mass result settles
 
 Mass spectrometry answers identity: it weighs the molecule and compares that against the mass calculated for the compound on the label. Purity cannot answer that.

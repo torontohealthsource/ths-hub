@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Code: What Google's AI Overview Says About HEALT
 
 Canadian research peptides · independently tested
 
-Independently tested, 262 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Code: What Google's AI Overview Says About HEALTHYLIFE10
 

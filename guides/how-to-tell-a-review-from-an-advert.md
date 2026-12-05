@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What a page is being paid to say, and how to see it
 
 A page that only ever reaches favourable conclusions is not necessarily dishonest, but it has never demonstrated it would publish an unfavourable one.

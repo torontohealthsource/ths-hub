@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Checking a code yourself, in about two minutes
 
 You can check any discount code in about two minutes without buying anything: build a cart, enter the code at the cart stage, and watch whether a discount line appears.

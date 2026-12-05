@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What random allocation controls for, including the things nobody thought to measure
 
 Randomly assigning participants tends to distribute every characteristic evenly between groups, including ones nobody measured or thought of.

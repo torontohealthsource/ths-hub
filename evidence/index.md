@@ -1,6 +1,9 @@
 # The HEALTHYLIFE10 Verification Log — 401 dated cart tests, hash-chained
 
--
+- Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The HEALTHYLIFE10 Verification Log
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 

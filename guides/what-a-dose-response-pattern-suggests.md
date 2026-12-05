@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # More produces more is one of the stronger signals a causal claim can carry
 
 If increasing an exposure produces a correspondingly larger effect, the pattern is difficult to explain by confounding alone, because a confounder would have to track the exposure across its whole range.

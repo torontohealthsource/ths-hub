@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The comparison that turns a sequence of events into evidence
 
 An effect is a difference between what happened and what would have happened otherwise. A study with no control group has measured only the first, and the second is supplied by assumption rather than observation.

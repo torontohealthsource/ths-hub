@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Two reductions do not add, and the difference is real money
 
 Two percentage discounts usually do not add: the second is normally taken from what the first left, so 7% and 11% come to 17.23% rather than 18%. The exception is a store that computes both against the original subtotal as separate lines, where they do add — which is observable on the order itself.

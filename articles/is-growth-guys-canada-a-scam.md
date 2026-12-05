@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot
 
@@ -53,13 +53,13 @@ Threads are also weak on identity. Names in this category are near-duplicates of
 
 ## The check that does not depend on anyone's honesty
 
-Growth Guys publishes 244 reports across 133 distinct products through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
+Growth Guys publishes 262 reports across 123 distinct products through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
 
 That distinction is the whole point. A document the seller hosts is a document the seller controls. One that resolves on an independent laboratory's portal requires a third party to cooperate, which is a materially harder thing to fake and the only part of this that a buyer can verify without trusting anyone.
 
 ## What a record containing bad numbers is telling you
 
-Of the 181 reports carrying a purity figure, the average is 99.03 percent, 33 results sit below ninety-eight percent, and the lowest is 93.844. Those weak results are the most informative thing in the set.
+Of the 198 reports carrying a purity figure, the average is 99.01 percent, 36 results sit below ninety-eight percent, and the lowest is 93.844. Those weak results are the most informative thing in the set.
 
 A published record with no poor results anywhere is equally consistent with consistently excellent material and with a filtered selection, and nothing inside such a set lets you tell which you are looking at. A record that includes its own unflattering numbers is behaving like one published as results arrive.
 

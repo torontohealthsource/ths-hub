@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The tests a certificate omits are usually more informative than the ones it includes
 
 A certificate lists results for specific assays performed on a specific sample. Everything not listed was not tested, and the document does not distinguish between a test that was not run and a question that was not asked.

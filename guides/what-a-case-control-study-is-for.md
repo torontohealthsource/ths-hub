@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Working backwards from outcome to exposure, and why that is sometimes the only option
 
 A case-control study identifies people who already have an outcome and people who do not, then looks backwards at what differed.

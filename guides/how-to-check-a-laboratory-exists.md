@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Three minutes that separate a real analysis from a letterhead
 
 A report names an organisation. That organisation either has an independent presence -- its own site, its own published method list, its own contact route -- or it does not.

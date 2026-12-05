@@ -1,5 +1,9 @@
 # Assay reports — 262 published, 36 below 98% | Toronto Health Source
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The assay record
 262 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 

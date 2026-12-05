@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The specific thing 'peer-reviewed' certifies
 
 A reviewer reads a manuscript and advises an editor on whether the work is sound enough to publish: whether the methods support the conclusions, whether the analysis is appropriate, whether the literature is fairly represented.

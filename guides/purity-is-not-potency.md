@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Purity is composition, not effect and not dose
 
 A purity percentage says what proportion of a sample was the named compound. It is not a measure of effect, of dose delivered, or of how much is in the vial.

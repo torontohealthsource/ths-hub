@@ -6,7 +6,7 @@ Home › Guides › What Does ISO 17025 Mean for a Peptide Lab?By Toronto Health
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # What Does ISO 17025 Mean for a Peptide Lab?
 

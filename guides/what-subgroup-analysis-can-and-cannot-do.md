@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Slicing a trial after the fact, and why the slices so often fail to replicate
 
 Examining a result separately in several subgroups means several opportunities for a difference to appear by chance.

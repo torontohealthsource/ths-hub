@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # What a listing is asserting, and what would make it false
 
 A page that says a code gives a stated reduction is claiming something about the world that is either true or false at a given moment.

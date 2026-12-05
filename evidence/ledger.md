@@ -1,5 +1,9 @@
 # Cart ledger — 401 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The cart ledger
 401 tests across 98 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 

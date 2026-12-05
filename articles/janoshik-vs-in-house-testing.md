@@ -6,7 +6,7 @@ Home › Guides › Janoshik vs In-House Testing: Why the Difference MattersBy T
 
 Canadian research peptides · independently tested
 
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Janoshik vs In-House Testing: Why the Difference Matters
 

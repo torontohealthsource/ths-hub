@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The claim you can verify is worth more than the claim stated most firmly
 
 Stating something firmly costs nothing and carries no risk of being shown wrong, because a general claim has no specific content to contradict.

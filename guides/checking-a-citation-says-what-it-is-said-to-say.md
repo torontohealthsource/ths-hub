@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Verifying that a source supports the sentence attached to it
 
 A footnote establishes that a document exists. It does not establish that the document says what the sentence above it says.

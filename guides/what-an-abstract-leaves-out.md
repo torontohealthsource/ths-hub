@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The summary most people read is the part the authors had most freedom over
 
 An abstract is a few hundred words chosen by the people whose result it describes. Reviewers see it, and it is the least constrained part of a paper, because it has room for conclusions and no room for the qualifications that support them.

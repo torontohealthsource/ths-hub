@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Why results differ between production runs of the same product
 
 Each production lot is a separate synthesis, so results differ between lots of the same product — which is why the batch code, not the product name, is the field that connects a report to your vial.

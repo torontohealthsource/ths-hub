@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The word 'verified' does almost no work on its own
 
 The word 'verified' on a coupon page can mean four different things, and the page usually does not say which. When, against what, and what happened on failure are the questions that separate them.

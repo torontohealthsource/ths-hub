@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Counting people in the group they were assigned to, even when they left it
 
 An intention-to-treat analysis counts every participant in the group they were randomised to, regardless of what they actually did.

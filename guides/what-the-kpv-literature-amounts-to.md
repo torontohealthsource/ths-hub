@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # A three-amino-acid fragment with a small literature, where the honest answer is that there is not much to report
 
 KPV is a three-residue fragment of a naturally occurring hormone, studied for anti-inflammatory signalling.

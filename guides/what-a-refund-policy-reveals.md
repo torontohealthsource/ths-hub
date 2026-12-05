@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # The clause that tells you what the seller expects to go wrong
 
 A refund policy is drafted around the problems a seller has actually had. An unusually specific exclusion is therefore informative: it describes a situation that arose often enough to be worth writing down.

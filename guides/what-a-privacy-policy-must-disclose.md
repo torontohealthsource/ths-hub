@@ -2,6 +2,10 @@
 
 -
 
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
 # Reading the document everyone agrees to and nobody opens
 
 A usable policy enumerates categories rather than asserting that information is collected to improve service.

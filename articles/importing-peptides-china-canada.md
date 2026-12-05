@@ -6,7 +6,7 @@ Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Importing Peptides From China to Canada: Why the Math Rarely Works
 
