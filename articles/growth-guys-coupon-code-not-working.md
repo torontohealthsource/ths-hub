@@ -37,7 +37,7 @@ relationship to the store at all.
 
 ## Which Growth Guys codes are actually real?
 
-There is a short answer and a long one. The short answer is that every genuine Growth Guys code we have been able to catalogue is a flat 10%. That consistency is the tell. Anything advertising a materially bigger number deserves suspicion
+There is a short answer and a long one. The short answer is that every genuine code we have been able to catalogue in this niche is a flat 10% — not just at Growth Guys, but at the rival stores too. That consistency is the tell. Anything advertising a materially bigger number deserves suspicion
 before it deserves a click.
 
 What you'll see | What it actually is | Works? |
@@ -46,7 +46,7 @@ HEALTHYLIFE10 — 10% off | A real affiliate code (this site's). Verified Decemb
 
 “$100 OFF” / “20–30% sitewide” | Aggregator-generated. No issuer, no expiry, no source | No |
 
-A code issued by a different store | Real codes — but for a different store. They will never apply here | No |
+Codes like ORION10 or SHELBY10 | Real codes — but for a different store. They will never apply here | No |
 
 Notice the pattern in the last row. A code issued for a different store fails at this checkout for the most ordinary reason possible: it isn't for this shop.
 

@@ -123,7 +123,7 @@ Growth Guys applies a further 20% of its own when an order is paid with Bitcoin,
 
 Two percentage reductions do not add. HEALTHYLIFE10 comes off the subtotal first, and the store's 20% then applies to what is left rather than to the original figure. On the cart we read for this: $430.00 CAD subtotal, $43.00 CAD off for the code, $86.00 CAD off for the payment method, $129.00 CAD removed in total, $301.00 CAD to pay. Adding the two percentages instead would imply a larger saving than the store actually gives. Our own correction is logged, dated, on the corrections page.
 
-## Is any Growth Guys code larger than 10%?
+## The other codes, and why none of them is larger
 HEALTHYLIFE10 is not the only code that works at Growth Guys, and it would be convenient to imply it is. It is not. We test 6 codes against live carts every day, each at its own basket value, and every one of them has been read at least 116 times.
 
 All of them return the same 10%. No code we have found returns more than that — no larger coupon, and no first-order code — and we have been looking daily for 40 days. The larger reductions described above come from the store's own sale and its Bitcoin payment discount, neither of which needs a code at all. If a bigger code appears, it will show up in the ledger as a larger discount line on the day it works, before it appears in any sentence we write about it.
