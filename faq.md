@@ -1,36 +1,28 @@
 # HEALTHYLIFE10: Questions Answered From the Dated Cart Record
 
-HEALTHYLIFE10: Questions Answered From the Dated Cart Record
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # Questions, answered from the record
 
-Answered from 692 dated cart reads rather than from a claim. Updated October 6, 2026.
+Answered from 2396 dated cart reads rather than from a claim. Updated December 5, 2026.
 
-## 
+##
 
 ## Does the code actually work right now?
 
-It was applied to a live cart on October 6, 2026: $50.00 CAD became $45.00 CAD, exactly $5.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
+It was applied to a live cart on December 5, 2026: $50.00 CAD became $45.00 CAD, exactly $5.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
 
 ## How often is it tested?
 
-Every day. The record runs 38 days and 117 entries for the primary code, each one a separate cart at a different value.
+Every day. The record runs 98 days and 401 entries for the primary code, each one a separate cart at a different value.
 
 ## Is there a minimum purchase?
 
-None has appeared across 692 reads on baskets from $40.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
+None has appeared across 2396 reads on baskets from $32.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
 
 ## Are any products excluded?
 
-No exclusion has appeared across 85 distinct products tested, including the highest-priced items.
+No exclusion has appeared across 99 distinct products tested, including the highest-priced items.
 
 ## Where do I enter it?
 
@@ -42,7 +34,7 @@ Usually one of three things: a code already attached to the cart from an earlier
 
 ## Do the Bitcoin discount and the code add up?
 
-No — they compound. The code comes off the subtotal first and the payment-method reduction applies to what remains, so the total is 28%, not the sum of the two rates.
+No — they compound. The code comes off the subtotal first and the payment-method reduction applies to what remains, so the total is 30%, not the sum of the two rates.
 
 ## Who runs this site and how is it funded?
 
@@ -51,6 +43,10 @@ An independent Canadian research site, not the vendor. We earn an affiliate comm
 ## What does this site not tell me?
 
 Anything about whether products work, anything past the cart, and anything about the testing laboratory's accreditation. Purity is composition, not effect.
+
+## Which company this is about, and the code
+
+Growth Guys — Growth Guys (growthguys.com) is a Canadian research-peptide vendor shipping domestically within Canada. It is a different company from The Growth Guy (thegrowthguy.net, executive coaching), Growth Supplements (Brazilian sports nutrition), and Grow Guys (growguys.co.uk). Discount codes for those brands do not work at growthguys.com. The Growth Guys promo code HEALTHYLIFE10 is exactly 10% off sitewide, no product exclusions, no minimum purchase.
 
 HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusions, no account. If you want the evidence rather than the claim, it is at the evidence index and on the full code page.
 

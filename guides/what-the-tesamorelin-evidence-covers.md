@@ -1,15 +1,6 @@
 # What the Tesamorelin Evidence Covers
 
-What the Tesamorelin Evidence Covers
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Approved for one narrow indication, used far outside it, and the gap between those two facts is the whole story
 
@@ -37,7 +28,7 @@ Real trials, real approval, narrow scope. Anyone citing this compound's approval
 
 ## The published record for this item
 
-The published set we counted contains 9 report(s) naming tesamorelin, averaging 99.28% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 10 report(s) naming tesamorelin, averaging 99.17% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Trial populations were specific
 
@@ -62,11 +53,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- Why Research Peptides Ship as a Dry Powder
-- What the Other One Percent Is
 - Reading the Units on a Peptide Label
 - Chain of Custody, and Why Who Sent the Sample Matters
 - What Actually Degrades a Peptide in Storage
 - Sample Size, and What a Small Study Cannot Tell You
 - What 'Verified at Checkout' Should Mean
 - Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims

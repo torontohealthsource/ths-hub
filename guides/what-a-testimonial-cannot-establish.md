@@ -1,15 +1,6 @@
 # What a Testimonial Cannot Establish
 
-What a Testimonial Cannot Establish
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A first-hand account is real evidence of something, and not of what it is used for
 
@@ -70,11 +61,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- How a Recall Is Communicated
-- What a Certificate of Analysis Does Not Cover
-- What a Dose-Response Pattern Suggests
-- Survivorship Bias in Reviews
-- How to Weigh Conflicting Sources
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- Reading a Certificate Header
+- What the HGH Assays Actually Measure
+- What the Retatrutide Evidence Actually Covers
+- What the BPC-157 Literature Actually Says
+- What the GHK-Cu Research Covers
+- What Separates Tirzepatide From the Rest
+- What the TB-500 Evidence Looks Like
+- What the Tesamorelin Evidence Covers

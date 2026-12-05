@@ -1,15 +1,6 @@
 # What the Retatrutide Evidence Actually Covers
 
-What the Retatrutide Evidence Actually Covers
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The most-tested item in our set is also the one with the thinnest independent literature, and those two facts are unrelated
 
@@ -37,7 +28,7 @@ Well-tested material and well-evidenced molecule are different claims. Our recor
 
 ## The published record for this item
 
-The published set we counted contains 23 report(s) naming retatrutide, averaging 99.41% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 26 report(s) naming retatrutide, averaging 99.44% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Where to check this independently
 
@@ -54,11 +45,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- What the Tesamorelin Evidence Covers
-- What the MOTS-c Research Covers
-- Why Semaglutide Is the Outlier Here
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says
+- What an Intention-to-Treat Analysis Is
+- What Number Needed to Treat Means
+- What Subgroup Analysis Can and Cannot Do
+- What a Funnel Plot Shows
+- What a Confidence Level Is Not
+- How a Discount Code Is Applied at the Cart Stage

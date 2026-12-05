@@ -1,13 +1,6 @@
 # A Checklist for Checking a Discount Code Yourself
 
-A Checklist for Checking a Discount Code Yourself
-
-- 
-
- 
- 
-
- 
+-
 
 # Checking a code yourself, in about two minutes
 
@@ -29,14 +22,44 @@ Four things: it is dated to the moment of the test, the basket changes between t
 
 Whether the vendor is one you should buy from. A working code and a trustworthy seller are different questions, and this page only answers the first.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum
-purchase and no product exclusions. Every dated cart test behind that claim is published:
-the evidence index, and the
-full code page.
+## What the check cannot tell you
+
+Everything in the list above stops at the cart. It says nothing about whether the order ships, how long it takes, what happens at the border, or what the seller does if something goes wrong. Those are answered by other people's experience over time, not by a cart test, and a page that implies otherwise is overselling what it measured. Treat a working code as one checkable fact among several, not as a verdict on a vendor.
+
+## What a screenshot does and does not prove
+
+A screenshot of a working cart proves that a cart looked like that when the image was made. It does not carry a date you can trust, it cannot be re-run, and it is trivially editable by anyone with a browser's developer tools. This is not a hypothetical objection: an image is the standard evidence format in this category precisely because it is the easiest to produce. Treat a screenshot as an illustration of a claim rather than the claim's support, and ask what sits behind it.
+
+## The thirty-second version
+
+If you do nothing else: open the store, add any item, enter the code at the cart, and look for a separate discount line equal to the stated percentage of the subtotal. That single check settles whether the code works today, which is the only tense that matters to you. Everything else on this page is about judging someone else's claim when you cannot be bothered to run your own cart — useful, but strictly second best to thirty seconds and your own browser.
+
+## What to keep, if you keep anything
+
+If you want a record of your own, keep the cart total and the date rather than an image. Two numbers and a date are the whole claim, they are trivially comparable against a later check, and they do not invite the false confidence a screenshot carries. If you are reading someone else's record, the same test applies in reverse: a published cart figure with a date can be checked against your own cart today, which is the only way an outside claim becomes useful to you rather than merely reassuring.
+
+## Where to check this independently
+
+The claims on this page about checking a code yourself, in about two minutes can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- the code this site documents, and what it actually does
+- what this record does and does not establish
+- whether two codes can be stacked
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
+HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusions, no account. If you want the evidence rather than the claim, it is at the evidence index and on the full code page.
 
 ## Related
 
-Where a discount code is actually applied, and why the stage matters
-- Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- What a code restriction actually looks like in a cart
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims
+- How to Read the Terms Attached to a Discount
+- How to Find the Paper Behind a Peptide Claim
+- How to Read a Clinical Trial Registry Entry

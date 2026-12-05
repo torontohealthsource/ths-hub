@@ -1,15 +1,6 @@
 # How to Check a Laboratory Exists
 
-How to Check a Laboratory Exists
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Three minutes that separate a real analysis from a letterhead
 
@@ -58,11 +49,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- How to Compare Two Competing Discount Claims
-- How to Read the Terms Attached to a Discount
-- How to Find the Paper Behind a Peptide Claim
-- How to Read a Clinical Trial Registry Entry
-- How to Check a Citation Actually Says What It Is Cited For
-- What a Product Recall Notice Does and Does Not Tell You
-- What Peer Review Checks, and What It Does Not
-- What Third-Party Testing Does Not Cover
+- What Semax Claims Rest On
+- What PT-141 Approval Actually Covers
+- Why IGF-1 LR3 Assays Read Lower
+- What the SS-31 Trials Actually Found
+- What a Systematic Review Is
+- What a Meta-Analysis Adds
+- What a Confidence Interval Means
+- What a P-Value Does Not Say

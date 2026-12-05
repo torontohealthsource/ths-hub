@@ -1,15 +1,6 @@
 # What Subgroup Analysis Can and Cannot Do
 
-What Subgroup Analysis Can and Cannot Do
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Slicing a trial after the fact, and why the slices so often fail to replicate
 

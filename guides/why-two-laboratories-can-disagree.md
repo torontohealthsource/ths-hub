@@ -1,15 +1,6 @@
 # Why Two Laboratories Can Disagree
 
-Why Two Laboratories Can Disagree
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Different results on identical material, without either being wrong
 
@@ -70,11 +61,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- Why IGF-1 LR3 Assays Read Lower
-- What the SS-31 Trials Actually Found
-- What a Systematic Review Is
-- What a Meta-Analysis Adds
-- What a Confidence Interval Means
-- What a P-Value Does Not Say
-- Sample Size and What It Limits
-- Randomisation and Why It Matters
+- What Third-Party Testing Does Not Cover
+- How to Check a Laboratory Exists
+- What a Lot Number Links To
+- How to Tell a Review From an Advert
+- What Domestic Shipping Changes
+- Why Publishing Failures Matters
+- What a Refund Policy Reveals
+- How Long a Discount Code Should Last

@@ -1,15 +1,6 @@
 # Survivorship Bias in Reviews
 
-Survivorship Bias in Reviews
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Reading only from the people still present, and what that systematically omits
 
@@ -68,11 +59,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- Reading a Regulatory Decision
-- What Research Use Only Means
-- How Personal Imports Are Treated
-- What a Refund Policy Should State
-- What a Privacy Policy Must Disclose
-- How a Recall Is Communicated
-- What a Certificate of Analysis Does Not Cover
-- What a Dose-Response Pattern Suggests
+- What Domestic Shipping Changes
+- Why Publishing Failures Matters
+- What a Refund Policy Reveals
+- How Long a Discount Code Should Last
+- What an Anonymous Report Is Worth
+- Reading a Certificate Header
+- What the HGH Assays Actually Measure
+- What the Retatrutide Evidence Actually Covers

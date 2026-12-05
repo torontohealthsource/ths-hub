@@ -1,15 +1,6 @@
 # What an Impact Factor Measures
 
-What an Impact Factor Measures
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A journal-level average, routinely used to judge individual papers it says nothing about
 
@@ -69,11 +60,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- What a Surrogate Endpoint Hides
-- Publication Bias and the Missing Studies
-- Conflict of Interest Statements
-- What a Preprint Is
-- Retractions, and How to Check for One
-- What Chromatography Separates
-- Limit of Detection and Limit of Quantification
-- Why Two Laboratories Can Disagree
+- How to Weigh Conflicting Sources
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You
+- What a Control Group Is For
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows

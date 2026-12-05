@@ -1,15 +1,6 @@
 # Why Checkability Beats Confidence
 
-Why Checkability Beats Confidence
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The claim you can verify is worth more than the claim stated most firmly
 
@@ -70,11 +61,11 @@ The standing code is HEALTHYLIFE10: 10% off at growthguys.com, applied at the ca
 
 ## Related
 
-- What a References List Tells You
-- What an Impact Factor Measures
-- What Grey Literature Is
-- Reading a Regulatory Decision
-- What Research Use Only Means
-- How Personal Imports Are Treated
-- What a Refund Policy Should State
-- What a Privacy Policy Must Disclose
+- What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits
+- Randomisation and Why It Matters
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements

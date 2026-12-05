@@ -1,24 +1,10 @@
 # How to Find the Paper Behind a Peptide Claim
 
-How to Find the Paper Behind a Peptide Claim
-
-- 
-
- 
- 
- 
- 
-
- 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 244 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+-
 
 # Tracing a claim back to the study it came from
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-Updated October 7, 2026.
+A claim worth checking usually arrives with a fragment of its origin attached: a compound name, an outcome, sometimes a year or an author.
 
 ## Start from the claim, not the search box
 
@@ -48,11 +34,26 @@ A systematic review gathers the studies on a question and assesses them against 
 
 Sometimes the search returns no study at all, or returns one that says something materially different from the claim. That is a finding, and it is the finding this exercise exists to produce. A claim with no traceable source is not thereby false; it is unsupported, which is a different and more useful thing to know.
 
+## Where to check this independently
+
+The claims on this page about tracing a claim back to the study it came from can be checked against sources outside this site:
+
+what this record does and does not establish
+- whether vendor reviews can be trusted
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
 HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthguys.com, reusable, no account needed. Each day's result is kept at the evidence index, and the full code page sets out the method.
 
 ## Related
 
-The known material every measurement is compared against
-- Why results differ between production runs of the same product
-- What freeze-drying does, and what it means for handling
-- What makes up the non-target fraction, and why its composition matters
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims
+- How to Read the Terms Attached to a Discount
+- How to Read a Clinical Trial Registry Entry
+- How to Check a Citation Actually Says What It Is Cited For
+- What a Product Recall Notice Does and Does Not Tell You
+- What Peer Review Checks, and What It Does Not
+- What Third-Party Testing Does Not Cover

@@ -1,43 +1,62 @@
-# Growth Guys Coupon for Canada (2026): HEALTHYLIFE10 = 10% Off
+# Growth Guys Coupon for Canada (2026): HEALTHYLIFE10 = 10% Off, 30% With Bitcoin
 
-_The working Growth Guys coupon for Canadian buyers in 2026 is HEALTHYLIFE10 — 10% off, domestic shipping. How to use it and why the vendor's testing matters._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-coupon-canada.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Growth Guys Coupon for Canada (2026): HEALTHYLIFE10 = 10% OffBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **The Canadian coupon:** use **HEALTHYLIFE10** at checkout for **10% off**. Growth Guys ships **domestically within Canada** (no border risk) and uses independent third-party lab testing. Verified August 28, 2026.
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-`Domestic Canada · 10% off · verified on August 28, 2026
-**HEALTHYLIFE10**`
+# Growth Guys Coupon for Canada (2026)
 
-[Use the coupon →](https://growthguys.coupons)
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, cutting a $50.00 CAD cart (KPV 10mg) by $5.00 CAD, the full 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+
+The Canadian coupon: use HEALTHYLIFE10 at checkout for 10% off. Growth Guys ships domestically within Canada (no border risk) and uses independent third-party lab testing. Verified December 5, 2026.
+
+Domestic Canada · 10% off · verified on December 5, 2026
+HEALTHYLIFE10
+
+Use the coupon →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 ## How to use it
 
-- Add items to your cart.
+Add items to your cart.
 
-- At checkout, enter **HEALTHYLIFE10** in the discount/coupon field.
+- At checkout, enter HEALTHYLIFE10 in the discount/coupon field.
 
 - Confirm 10% comes off the subtotal before paying.
 
 ## Why Canadian buyers care about more than the coupon
 
-The discount is nice, but the two things that actually matter for Canadian buyers are **domestic shipping** (so your order doesn't get stuck at customs) and **verifiable independent testing**. Growth Guys covers both, which is why the coupon points there. Want to confirm any vendor yourself? [Here's the safe-sourcing guide](/articles/buy-peptides-canada-safely.html), or run the [free vendor check](/vendor-quiz.html).
+The discount is nice, but the two things that actually matter for Canadian buyers are domestic shipping (so your order doesn't get stuck at customs) and verifiable independent testing. Growth Guys covers both, which is why the coupon points there. Want to confirm any vendor yourself? Here's the safe-sourcing guide, or run the free vendor check.
 
 ## FAQ
 
-**Does the coupon work for Canada?** Yes — HEALTHYLIFE10 applies at checkout regardless, and Growth Guys ships domestically in Canada.
+Does the coupon work for Canada? Yes — HEALTHYLIFE10 applies at checkout regardless, and Growth Guys ships domestically in Canada.
 
-**How much off?** 10% off your order.
+How much off? 10% off your order.
 
-[CANADA code cart-tested August 26, 2026 — view on Instagram →](https://www.instagram.com/p/DchTOqRmubq/)
+Related guides
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Growth Guys Canada coupon code · Does Growth Guys Ship to Canada? What Buyers Actually Ask · Growth Guys coupon code · "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot
 
-## Common questions
+## About the vendor
+Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+### Coupon details
 
----
-_**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
-For research and educational purposes only. Not medical advice. Peptides discussed are not approved for human use in Canada._
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

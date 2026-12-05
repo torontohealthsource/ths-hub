@@ -1,15 +1,6 @@
 # What Semax Claims Rest On
 
-What Semax Claims Rest On
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The gap between what is claimed for it and what has been measured is wider than for almost anything else here
 
@@ -58,11 +49,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
 - What Makes Ipamorelin Easy to Assay
 - What the Selank Evidence Looks Like
 - What PT-141 Approval Actually Covers
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- Why IGF-1 LR3 Assays Read Lower
+- What the SS-31 Trials Actually Found
+- What a Systematic Review Is
+- What a Meta-Analysis Adds
+- What a Confidence Interval Means

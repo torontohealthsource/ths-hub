@@ -1,15 +1,6 @@
 # What a Case Report Establishes
 
-What a Case Report Establishes
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # One person, described in detail, and the narrow claim that supports
 
@@ -71,11 +62,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- Randomisation and Why It Matters
-- Blinding and What It Prevents
-- What a Surrogate Endpoint Hides
 - Publication Bias and the Missing Studies
 - Conflict of Interest Statements
 - What a Preprint Is
 - Retractions, and How to Check for One
 - What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree
+- What a Reference Standard Is

@@ -1,15 +1,6 @@
 # Why IGF-1 LR3 Assays Read Lower
 
-Why IGF-1 LR3 Assays Read Lower
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The lowest purity average among the peptides in our set belongs to the hardest one to make, which is the explanation
 
@@ -63,11 +54,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- How to Check a Laboratory Exists
-- What a Lot Number Links To
-- How to Tell a Review From an Advert
-- What Domestic Shipping Changes
-- Why Publishing Failures Matters
-- What a Refund Policy Reveals
-- How Long a Discount Code Should Last
-- What an Anonymous Report Is Worth
+- Randomisation and Why It Matters
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements
+- What a Preprint Is
+- Retractions, and How to Check for One
+- What Chromatography Separates

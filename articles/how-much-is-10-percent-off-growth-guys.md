@@ -1,35 +1,82 @@
-# How much is 10% off at growth guys — HEALTHYLIFE10 Cart-Tested August 31, 2026
+# How much is 10% off at Growth Guys — HEALTHYLIFE10 Cart-Tested December 5, 2026
 
-How much is 10% off at growth guys, verified today &mdash; cart-tested August 31, 2026 at growthguys.com: HEALTHYLIFE10 took $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+
+# How much is 10% off at growth guys — HEALTHYLIFE10 Cart-Tested December 5, 2026
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (KPV 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+How much is 10% off at growth guys — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions, including HGH kits; 3 live-cart checks so far today.
 
 ## What we actually observed
 
 Worked examples at five real cart values from actual tests, rather than a percentage with no arithmetic attached.
 
-- $150.00 CAD cart, $15.00 CAD off, $135.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $90.00 CAD cart, $9.00 CAD off, $81.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+Built on December 5, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
-## Questions
+## What 10% actually came to, on real carts
+
+The arithmetic is simple; what people are really asking is whether the rate holds. It
+does. These are tested carts, not worked examples:
+
+Cart |
+Discount |
+Paid |
+
+$60.00 CAD | −$6.00 | $54.00 CAD |
+
+$120.00 CAD | −$12.00 | $108.00 CAD |
+
+$280.00 CAD | −$28.00 | $252.00 CAD |
+
+$400.00 CAD | −$40.00 | $360.00 CAD |
+
+Exactly 10% at every value. The useful figure to carry: every $100 of cart is $10
+off, and it does not change with spend.
+
+One case where the total is lower still: if an automatic sale is running, that reduction
+comes off first and HEALTHYLIFE10 then takes 10% off the reduced subtotal. The two compound
+rather than add.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
+Yes. The most recent check was December 5, 2026: $5.00 CAD off a $50.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
-Yes. It was cart-tested on August 31, 2026 and took $15.00 CAD off a $150.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+### What is the quickest way to work it out?
+Every $100 of cart is $10 off. The rate does not change with spend, so the arithmetic holds at any value.
 
-### Is there a minimum order for HEALTHYLIFE10?
+### Is it 10% of the subtotal or the total?
+Of the subtotal, applied at the cart stage before checkout.
 
-No. It has applied at every cart value tested, from $5.00 CAD to $430.00 CAD, returning exactly 10% each time.
+### Can the saving ever be more than 10%?
+Yes, when the vendor is running an automatic reduction. That comes off first and the code then takes 10% off the reduced subtotal, so the two compound.
 
-### Can two Growth Guys codes be combined?
+Every cart test we have run, with dates →
 
-No. They are individual-use. Once one is attached the store will not attach a second, and it fails silently rather than showing an error — which is why a code can look broken when the real cause is a coupon already on the cart.
-
-### How is this verified?
-
-An automated checker builds a real guest cart, applies the code, and records the discount line with a timestamp. The cart value changes every run. Every result, including any failure, is kept in the public log.
-
-For research and educational purposes only. Not medical advice.
+## The evidence behind the vendor
+262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

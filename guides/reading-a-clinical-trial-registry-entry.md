@@ -1,24 +1,10 @@
 # How to Read a Clinical Trial Registry Entry
 
-How to Read a Clinical Trial Registry Entry
-
-- 
-
- 
- 
- 
- 
-
- 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 244 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+-
 
 # What a registry record tells you before any results exist
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-Updated October 7, 2026.
+ClinicalTrials.gov and its international equivalents hold records that trials are required to file before they begin.
 
 ## A registration is a plan, not a result
 
@@ -48,11 +34,25 @@ Many jurisdictions require summary results to be posted to the registry within a
 
 The sponsor and collaborator fields name who ran and funded the work. This is not a reason to discard a result, and treating industry funding as automatic disqualifier is its own error. It is context that belongs in the reading, in the same way the model and the sample size do.
 
+## Where to check this independently
+
+The claims on this page about what a registry record tells you before any results exist can be checked against sources outside this site:
+
+what this record does and does not establish
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
 HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no product carve-outs. The record of every check is public at the evidence index; the full code page explains how the checks are run.
 
 ## Related
 
-What makes up the non-target fraction, and why its composition matters
-- Milligrams, micrograms and international units, and why they do not convert
-- What a certificate assumes about the sample it describes
-- The four routes a compound breaks down by, and which ones you control
+- What a Product Recall Notice Does and Does Not Tell You
+- What Peer Review Checks, and What It Does Not
+- What Third-Party Testing Does Not Cover
+- How to Check a Laboratory Exists
+- What a Lot Number Links To
+- How to Tell a Review From an Advert
+- What Domestic Shipping Changes
+- Why Publishing Failures Matters

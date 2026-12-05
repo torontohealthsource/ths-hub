@@ -1,14 +1,6 @@
 # What Mass Spectrometry Adds That Purity Does Not
 
-What Mass Spectrometry Adds That Purity Does Not
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # Why identity is measured by mass, and what a mass result settles
 
@@ -32,7 +24,7 @@ Mass alone cannot distinguish molecules that share a formula but differ in arran
 
 ## Reading the pair together
 
-The informative combination is an identity confirmation plus a purity figure from the same sample on the same date. Together they say: this is the compound claimed, and this proportion of what was detected was it. In the published set behind this site, 178 reports carry a purity percentage and the remainder are identity or content tests reporting a result without one — which is normal, and not a gap in the record.
+The informative combination is an identity confirmation plus a purity figure from the same sample on the same date. Together they say: this is the compound claimed, and this proportion of what was detected was it. In the published set behind this site, 198 reports carry a purity percentage and the remainder are identity or content tests reporting a result without one — which is normal, and not a gap in the record.
 
 ## Why a close match is still a match
 
@@ -50,11 +42,26 @@ Identity testing is the cheapest insurance against the worst outcome, which is n
 
 Most commercial certificates report a single observed mass against an expected one and stop there. That is a legitimate identity confirmation and it is also the cheapest version of one. What is typically absent is the spectrum itself, any statement of the tolerance applied, and whether fragmentation was used to confirm the sequence rather than only the total mass. None of those omissions makes the result wrong; together they mean the certificate is reporting a conclusion rather than showing the evidence for it, which is worth noticing when the same seller publishes full chromatograms for purity.
 
+## Where to check this independently
+
+The claims on this page about why identity is measured by mass, and what a mass result settles can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- how a certificate's purity and identity figures differ
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
-What a certificate assumes about the sample it describes
-- The four routes a compound breaks down by, and which ones you control
-- Why n matters, and what a result from a small group does and does not support
-- Where a discount code is actually applied, and why the stage matters
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements
+- What a Preprint Is
+- Retractions, and How to Check for One
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree

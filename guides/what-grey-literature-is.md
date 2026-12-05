@@ -1,15 +1,6 @@
 # What Grey Literature Is
 
-What Grey Literature Is
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Reports, theses and regulatory documents that never reach a journal
 
@@ -70,11 +61,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- What Chromatography Separates
-- Limit of Detection and Limit of Quantification
-- Why Two Laboratories Can Disagree
-- What a Reference Standard Is
-- How Sample Handling Changes a Result
-- What a Blank Run Controls For
-- What Animal Studies Can Establish
-- In Vitro, and What a Dish Cannot Show
+- What a Control Group Is For
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says
+- What an Intention-to-Treat Analysis Is
+- What Number Needed to Treat Means
+- What Subgroup Analysis Can and Cannot Do
+- What a Funnel Plot Shows

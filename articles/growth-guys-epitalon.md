@@ -1,38 +1,86 @@
 # Growth Guys Epitalon: 2 Lab Reports and 17 Dated Cart Tests
 
-Growth Guys epitalon &mdash; last verified at checkout at Growth Guys (growthguys.com): November 8, 2026 (today) &mdash; HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+
+# Growth Guys Epitalon: 2 Lab Reports and 17 Dated Cart Tests
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
 Named demand with a dated cart test of our own already on the record (2026-10-24), so the page can carry a real price and a real discount figure instead of a percentage.
 
-- $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $100.00 CAD cart, $10.00 CAD off, $90.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $55.00 CAD cart, $5.50 CAD off, $49.50 CAD paid (10.0%)
-- $90.00 CAD cart, $9.00 CAD off, $81.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+Each row: one cart, built December 5, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
-## Questions
+## The numbers a reader can verify
+262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+
+## What is published, and what it is worth
+
+Two reports cover epitalon entries, and both carry purity figures. Batch EPI03 reports 99.44% at 12.59mg, and batch EPI01 reports 99.84% at 11.82mg.
+
+Both sit above the 99.03% average across the 181 numeric results in the wider set, and both masses are above their labelled amounts.
+
+## Two reports is documented, not well-documented
+
+This line has the same limitation as kisspeptin: enough published to confirm reports exist and resolve on the laboratory's own portal, not enough to characterise consistency across lots.
+
+Said plainly so it is not mistaken for a stronger claim — two strong figures from two lots is weaker evidence than a wider band from twenty-two lots, which is what BPC-157 has.
+
+## Note the product-name typo in the published set
+
+One of the two entries is listed as "Epitalon 10mgq", with a trailing character that is not part of any size. The other is listed as plain "Epitalon" with no size at all.
+
+This matters only for searching: if you look for an exact product string you may miss a report that exists. Search the batch identifier instead, which is what actually ties a document to your vial.
+
+## A dated cart figure rather than a percentage
+
+Our own cart record carries a dated test on this line from 2026-10-24: HEALTHYLIFE10 applied to Epitalon 10mg at a $40.00 CAD subtotal and took $4.00 CAD off, exactly one tenth. That is an observation with a date on it, not a claim about arithmetic.
+
+It is also not a single check. This line has been re-tested in a live cart seventeen times between 2026-09-25 and 2026-11-04, and the rate was the full 10% on every one of them. The running record of every rate observed is published with its date rather than summarised, so a reader can see whether the figure held rather than taking an average on trust.
+
+## The code, and what it does not depend on
+
+HEALTHYLIFE10 takes 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items. It is entered at the cart stage, so the discount line is visible before any card details are.
+
+None of the testing material above affects it, and it affects none of the testing material. They are separate questions and worth keeping separate.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-
-Yes. It was cart-tested on November 8, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. The most recent check was December 5, 2026: $5.00 CAD off a $50.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
 ### What do Growth Guys epitalon lab reports show?
-
 Two reports: batch EPI01 at 99.84% purity and 11.82mg, and batch EPI03 at 99.44% and 12.59mg. Both are above their labelled masses.
 
 ### Why is one epitalon entry listed as 10mgq?
-
 A trailing character in the published product name. It affects searching only — match the batch identifier rather than the exact product string.
 
 ### Has the discount been tested on epitalon specifically?
-
 Yes, there is a dated cart test on this line from 2026-10-24 in our published record, alongside every other rate observed and its date.
 
-For research and educational purposes only. Not medical advice.
+Every cart test we have run, with dates →

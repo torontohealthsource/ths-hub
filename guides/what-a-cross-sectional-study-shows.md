@@ -1,15 +1,6 @@
 # What a Cross-Sectional Study Shows
 
-What a Cross-Sectional Study Shows
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A snapshot of a population, and why sequence is missing from it
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out
+- How to Find the Full Text
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision

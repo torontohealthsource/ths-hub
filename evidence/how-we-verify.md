@@ -1,7 +1,6 @@
 # How we verify — the cart test protocol | Toronto Health Source
 
-How we verify — the cart test protocol | Toronto Health Source
-- 
+-
 # How we verify
 The same test runs unattended every day against the live store. This is what it does, in order, and what it deliberately does not do.
 
@@ -10,14 +9,14 @@ The same test runs unattended every day against the live store. This is what it 
 A guest cart is opened at growthguys.com. No account is used and none is created.
 
 - A product is selected from a rotating pool, so the basket value differs between runs.
- A code that worked only at one price point would be caught rather than hidden.
+A code that worked only at one price point would be caught rather than hidden.
 
 - HEALTHYLIFE10 is entered at the cart stage, before any payment step.
 
 - The subtotal, the discount line and the resulting total are read back from the cart.
 
 - The reading is written to the record with its timestamp, and chained to the previous
- entry.
+entry.
 
 - The cart is cleared. No order is submitted.
 
@@ -39,10 +38,10 @@ evidence that failures are not being published.
 - Nothing about fulfilment, delivery or returns — the test stops before payment.
 
 - Nothing about the products themselves. Composition is covered by the
- assay reports, and composition is not efficacy.
+assay reports, and composition is not efficacy.
 
 - Nothing about prices in other currencies, or taxes, which depend on a delivery address
- the test never supplies.
+the test never supplies.
 
 - Nothing about whether the vendor will honour the code in future. The record is dated
- because it describes the past.
+because it describes the past.

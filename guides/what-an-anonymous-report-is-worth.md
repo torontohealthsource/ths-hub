@@ -1,15 +1,6 @@
 # What an Anonymous Report Is Worth
 
-What an Anonymous Report Is Worth
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Forum accounts as evidence: where they are strong and where they are not
 
@@ -67,11 +58,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- What Third-Party Testing Does Not Cover
-- How to Check a Laboratory Exists
-- What a Lot Number Links To
-- How to Tell a Review From an Advert
-- What Domestic Shipping Changes
-- Why Publishing Failures Matters
-- What a Refund Policy Reveals
-- How Long a Discount Code Should Last
+- How Personal Imports Are Treated
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose
+- How a Recall Is Communicated
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish

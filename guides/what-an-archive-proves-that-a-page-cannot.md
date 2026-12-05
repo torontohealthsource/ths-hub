@@ -1,15 +1,6 @@
 # What an Archive Proves That a Page Cannot
 
-What an Archive Proves That a Page Cannot
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A single page states today; a retained series constrains itself
 
@@ -71,11 +62,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-What a Case Report Establishes
-- What a Cohort Study Can Show
-- Replication, and Why It Matters More Than Novelty
-- What an Abstract Leaves Out
-- How to Find the Full Text
-- What a References List Tells You
-- What an Impact Factor Measures
-- What Grey Literature Is
+What PT-141 Approval Actually Covers
+- Why IGF-1 LR3 Assays Read Lower
+- What the SS-31 Trials Actually Found
+- What a Systematic Review Is
+- What a Meta-Analysis Adds
+- What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits

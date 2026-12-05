@@ -1,11 +1,20 @@
 # Janoshik vs In-House Testing: Why the Difference Matters
 
-_Independent third-party testing versus a vendor's own in-house numbers — what the difference means when you're vetting a peptide source. Educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/janoshik-vs-in-house-testing.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Janoshik vs In-House Testing: Why the Difference MattersBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **The core idea:** An independent lab and a vendor's own in-house testing are not the same thing. Independent testing — for example a widely used third-party lab like Janoshik — means a separate party ran the analysis. In-house means the seller graded its own homework.
+262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+
+# Janoshik vs In-House Testing: Why the Difference Matters
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+The core idea: An independent lab and a vendor's own in-house testing are not the same thing. Independent testing — for example a widely used third-party lab like Janoshik — means a separate party ran the analysis. In-house means the seller graded its own homework.
 
 ## What "independent" actually means
 
@@ -17,20 +26,61 @@ When a seller tests its own product and publishes only the results it likes, you
 
 ## What to ask for
 
-- A COA that **verifies on the testing lab's own portal**.
+A COA that verifies on the testing lab's own portal.
 
-- The vendor **named as the client** on that report.
+- The vendor named as the client on that report.
 
-- Ideally, **independent blind testing** — a buyer purchases off-the-shelf and submits it, so the sample can't be hand-picked.
+- Ideally, independent blind testing — a buyer purchases off-the-shelf and submits it, so the sample can't be hand-picked.
 
-Related: [COA reuse and theft](/articles/coa-reuse-and-theft.html) · [how to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html).
+## What an in-house result is good for
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+In-house testing is not worthless; it is a different instrument answering a different question. A vendor
+that runs its own HPLC on every incoming batch is doing quality control, and quality control catches bad
+material before it ships. That is valuable to the vendor and indirectly to the buyer. What an in-house result
+cannot do is serve as evidence to an outsider, because the outsider has no way to know whether the
+instrument was calibrated, whether the sample was representative, or whether a failing result would have
+been published. The number may be honest; nothing about it lets you check.
 
-## Common questions
+## What an independent result adds
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Three things, and they are the three the in-house result lacks. A party with no stake produced it, so a
+failing result would have been reported to the client rather than deleted. It carries the laboratory's own
+reference and lives on the laboratory's site, so it can be looked up by anyone. And the laboratory's
+methods are its own, calibrated for many clients, so the number is comparable with the same laboratory's
+results for other vendors. Independence is not a claim of superior accuracy; it is a claim that the result
+exists outside the vendor's control, which is the property a buyer needs.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## The middle case: independent lab, vendor-hosted PDF
+
+Many vendors send samples to a genuine independent laboratory and then publish the result only as a
+PDF on their own site. The test was independent; the publication is not. The document may be entirely
+genuine, but a PDF can be edited, and a buyer cannot tell an edited one from an original by looking. The
+remedy is to take the report number to the laboratory's own lookup and see whether the same record comes
+back. If it does, the vendor-hosted copy was a convenience. If the laboratory has no such record, the copy
+is all there is.
+
+## What a widely used laboratory's portal tells you beyond the number
+
+A laboratory that serves many vendors accumulates a record across the category, and its portal lets you
+see a vendor's results next to everyone else's on the same methods. That is where a vendor's archive
+becomes comparable: the same instrument, the same detector, the same reporting format. It is also where a
+vendor's claim to test “every batch” can be checked against the number of reports actually on
+file. An in-house programme, however diligent, offers no such comparison, because there is no one else on
+the same instrument.
+
+## What to ask a vendor that tests in-house
+
+Not “is your testing good” but “would you send a batch to an outside laboratory and
+publish the reference”. The cost is small and the answer is informative either way.
+
+Related: COA reuse and theft · how to spot a fake testing lab.
+
+🧪 Run the free vendor check →
+Related guides
+
+Growth Guys Janoshik Reports: All 244, and Where They Resolve · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
+
+The code behind the daily cart tests on this site is HEALTHYLIFE10: 10% off sitewide at Growth Guys (growthguys.com) regardless of payment method, 30% off in total once Bitcoin payment adds 20% more, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## About the vendor
+Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

@@ -1,15 +1,6 @@
 # How Long a Discount Code Should Last
 
-How Long a Discount Code Should Last
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Why some codes persist for years and others die in a week
 
@@ -63,11 +54,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- How to Find the Paper Behind a Peptide Claim
-- How to Read a Clinical Trial Registry Entry
-- How to Check a Citation Actually Says What It Is Cited For
-- What a Product Recall Notice Does and Does Not Tell You
-- What Peer Review Checks, and What It Does Not
-- What Third-Party Testing Does Not Cover
-- How to Check a Laboratory Exists
-- What a Lot Number Links To
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision
+- What Research Use Only Means
+- How Personal Imports Are Treated
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose

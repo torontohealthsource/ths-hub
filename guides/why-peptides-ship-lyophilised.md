@@ -1,14 +1,6 @@
 # Why Research Peptides Ship as a Dry Powder
 
-Why Research Peptides Ship as a Dry Powder
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # What freeze-drying does, and what it means for handling
 
@@ -46,11 +38,24 @@ Freeze-drying slows hydrolysis; it does not stop oxidation, it does not protect 
 
 An analysis is performed on the material as it was at the laboratory, in whatever state the laboratory received it. It describes that sample at that moment. Everything that happened afterwards — transit, storage, how long the vial sat before you opened it — is outside the document, which is the honest limit of what any certificate can tell you about the thing in your hand.
 
+## Where to check this independently
+
+The claims on this page about what freeze-drying does, and what it means for handling can be checked against sources outside this site:
+
+what changes when an order crosses a border
+- Health Canada, Drugs and Health Products
+- the Canada Border Services Agency, on importing
+- the ICH quality guidelines, which set how stability is tested
+
 Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, on any product and at any cart value. Dated results at the evidence index, full treatment on the full code page.
 
 ## Related
 
-Reading a third-party assay report, field by field
-- A published set with no failures has been filtered
-- Purity is composition, not effect and not dose
-- A record you can recompute, rather than one you must trust
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out
+- How to Find the Full Text
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision

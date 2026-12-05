@@ -1,15 +1,6 @@
 # How to Tell a Review From an Advert
 
-How to Tell a Review From an Advert
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What a page is being paid to say, and how to see it
 
@@ -51,15 +42,22 @@ Paid endorsements must be disclosed in most jurisdictions, and compliance ranges
 
 Content that names a concrete drawback and does not resolve it in the subject's favour is behaving unlike an advertisement. Generic balance that concludes positively is a common format and signals less.
 
+## Where to check this independently
+
+The claims on this page about what a page is being paid to say, and how to see it can be checked against sources outside this site:
+
+whether vendor reviews can be trusted
+- the Competition Bureau of Canada, which regulates price claims
+
 HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthguys.com, reusable, no account needed. Each day's result is kept at the evidence index, and the full code page sets out the method.
 
 ## Related
 
-How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements
+- What a Preprint Is
+- Retractions, and How to Check for One
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification

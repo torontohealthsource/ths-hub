@@ -1,15 +1,6 @@
 # What a Control Group Is For
 
-What a Control Group Is For
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The comparison that turns a sequence of events into evidence
 
@@ -70,11 +61,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What a Dose-Response Pattern Suggests
-- Survivorship Bias in Reviews
-- What a Testimonial Cannot Establish
-- How to Weigh Conflicting Sources
-- What a Seller Can and Cannot Prove About Itself
-- What an Archive Proves That a Page Cannot
-- Why Checkability Beats Confidence
-- What This Kind of Record Cannot Tell You
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree
+- What a Reference Standard Is
+- How Sample Handling Changes a Result
+- What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show

@@ -1,15 +1,6 @@
 # What a Confidence Interval Means
 
-What a Confidence Interval Means
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The range matters more than the point estimate, and most summaries drop it
 
@@ -59,11 +50,11 @@ The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtota
 
 ## Related
 
-What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
-- Why IGF-1 LR3 Assays Read Lower
-- What the SS-31 Trials Actually Found
-- What a Systematic Review Is
-- What a Meta-Analysis Adds
+How to Find the Full Text
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision
+- What Research Use Only Means
+- How Personal Imports Are Treated
+- What a Refund Policy Should State

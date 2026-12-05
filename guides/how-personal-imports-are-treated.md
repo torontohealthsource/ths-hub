@@ -1,15 +1,6 @@
 # How Personal Imports Are Treated
 
-How Personal Imports Are Treated
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What happens at a border, and why the outcome is not a judgement on the goods
 
@@ -67,11 +58,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What an Impact Factor Measures
-- What Grey Literature Is
-- Reading a Regulatory Decision
-- What Research Use Only Means
-- What a Refund Policy Should State
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- How to Read a Third-Party Peptide Lab Report
+- Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure
+- What a Tamper-Evident Record Is, and How to Recompute Ours
+- What 'Verified' Can and Cannot Mean on a Coupon Page
+- What This Site Does Not Establish
+- What HPLC Actually Measures on a Peptide Report
+- What Mass Spectrometry Adds That Purity Does Not

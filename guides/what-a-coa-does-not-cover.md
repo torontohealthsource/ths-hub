@@ -1,15 +1,6 @@
 # What a Certificate of Analysis Does Not Cover
 
-What a Certificate of Analysis Does Not Cover
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The tests a certificate omits are usually more informative than the ones it includes
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- In Vitro, and What a Dish Cannot Show
-- Correlation and What It Cannot Show
-- What a Case Report Establishes
-- What a Cohort Study Can Show
-- Replication, and Why It Matters More Than Novelty
-- What an Abstract Leaves Out
-- How to Find the Full Text
-- What a References List Tells You
+- How to Read the Terms Attached to a Discount
+- How to Find the Paper Behind a Peptide Claim
+- How to Read a Clinical Trial Registry Entry
+- How to Check a Citation Actually Says What It Is Cited For
+- What a Product Recall Notice Does and Does Not Tell You
+- What Peer Review Checks, and What It Does Not
+- What Third-Party Testing Does Not Cover
+- How to Check a Laboratory Exists

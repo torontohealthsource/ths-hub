@@ -1,15 +1,6 @@
 # How to Weigh Conflicting Sources
 
-How to Weigh Conflicting Sources
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A procedure for when two credible sources disagree
 
@@ -75,11 +66,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+What Separates Tirzepatide From the Rest
+- What the TB-500 Evidence Looks Like
+- What the Tesamorelin Evidence Covers
+- What the MOTS-c Research Covers
+- Why Semaglutide Is the Outlier Here
+- What the NAD+ Assays Report
+- What the KPV Literature Amounts To
+- What Makes Ipamorelin Easy to Assay

@@ -1,15 +1,6 @@
 # Randomisation and Why It Matters
 
-Randomisation and Why It Matters
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What random allocation controls for, including the things nobody thought to measure
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- What an Anonymous Report Is Worth
-- Reading a Certificate Header
-- What the HGH Assays Actually Measure
-- What the Retatrutide Evidence Actually Covers
-- What the BPC-157 Literature Actually Says
-- What the GHK-Cu Research Covers
-- What Separates Tirzepatide From the Rest
-- What the TB-500 Evidence Looks Like
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You
+- What a Control Group Is For
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says

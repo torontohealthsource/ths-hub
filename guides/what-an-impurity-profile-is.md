@@ -1,14 +1,6 @@
 # What the Other One Percent Is
 
-What the Other One Percent Is
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # What makes up the non-target fraction, and why its composition matters
 
@@ -46,11 +38,26 @@ Prefer reports that show the trace rather than only the number. Where only numbe
 
 None of the above lets a reader identify what the impurities in a specific vial are. It lets you ask better questions of a document and interpret a number more accurately. Identifying impurities requires analysis you are not in a position to perform, and any page suggesting you can tell from a percentage is overstating what the figure contains.
 
+## Where to check this independently
+
+The claims on this page about what makes up the non-target fraction, and why its composition matters can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- how a certificate's purity and identity figures differ
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no threshold and no excluded products. Everything behind that sentence is at the evidence index, with the longer version on the full code page.
 
 ## Related
 
-A record you can recompute, rather than one you must trust
-- The word 'verified' does almost no work on its own
-- The limits of everything published here, in one place
-- What an HPLC purity figure is a measurement of, and what it is not
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision
+- What Research Use Only Means
+- How Personal Imports Are Treated
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose
+- How a Recall Is Communicated

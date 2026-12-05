@@ -1,15 +1,6 @@
 # What This Kind of Record Cannot Tell You
 
-What This Kind of Record Cannot Tell You
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The limits of a dated testing archive, stated plainly
 
@@ -69,11 +60,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- How Personal Imports Are Treated
-- What a Refund Policy Should State
-- What a Privacy Policy Must Disclose
-- How a Recall Is Communicated
-- What a Certificate of Analysis Does Not Cover
-- What a Dose-Response Pattern Suggests
-- Survivorship Bias in Reviews
-- What a Testimonial Cannot Establish
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements
+- What a Preprint Is
+- Retractions, and How to Check for One
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree

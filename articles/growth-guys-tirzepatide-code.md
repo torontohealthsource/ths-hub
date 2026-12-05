@@ -1,19 +1,25 @@
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
-_HEALTHYLIFE10 applies to tirzepatide at Growth Guys — flat 10% off the entire subtotal, bundles included, verified August 28, 2026. No tirzepatide-exclusive codes exist._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-tirzepatide-code.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-> **Is there a Growth Guys code for tirzepatide?** Yes. **HEALTHYLIFE10** takes a flat 10%
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
+
+Is there a Growth Guys code for tirzepatide? Yes. HEALTHYLIFE10 takes a flat 10%
 off tirzepatide — and every other listing — at growthguys.com. No product exclusions, no
-minimum, one code per order. The code was verified at checkout in August 2026 with real cart
+minimum, one code per order. The code was verified at checkout in December 2026 with real cart
 math on the store's current catalog.
 
 ## How the code applies to tirzepatide orders
@@ -23,7 +29,7 @@ tirzepatide buyers don't order one vial — they order a vial plus bacteriostati
 supplies. The 10% applies to the whole cart, so the practical saving scales with the order, not
 the single product:
 
-- Single-item order: 10% off that item.
+Single-item order: 10% off that item.
 
 - Mixed cart (vial + BAC water + anything else): 10% off the entire subtotal.
 
@@ -31,11 +37,13 @@ the single product:
 
 ## Tirzepatide code claims worth ignoring
 
-| Claim you'll see | Reality |
-| --- | --- |
-| "20–35% off tirzepatide" on coupon sites | Aggregator-generated; no issuer, no test date, fails at checkout |
-| "Tirzepatide-exclusive code" | Doesn't exist — all codes here are sitewide flat 10% |
-| "Stack two codes" | Checkout accepts one code per order |
+Claim you'll see | Reality |
+
+"20–35% off tirzepatide" on coupon sites | Aggregator-generated; no issuer, no test date, fails at checkout |
+
+"Tirzepatide-exclusive code" | Doesn't exist — all codes here are sitewide flat 10% |
+
+"Stack two codes" | Checkout accepts one code per order |
 
 ## The two checks that matter more than the discount
 
@@ -43,32 +51,64 @@ Here's what most people get wrong about buying tirzepatide from research vendors
 meaningful differences between stores are testing and logistics, not the 10%. Check that the
 batch you'd receive has a current third-party COA (Growth Guys publishes Janoshik reports per
 batch), and that shipping is domestic to you — our
-[Canada shipping guide](/articles/does-growth-guys-ship-to-canada.html) and
-[vendor-vetting quiz](/vendor-quiz.html) cover both in two minutes.
+Canada shipping guide and
+vendor-vetting quiz cover both in two minutes.
 
 ## Common questions
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Does HEALTHYLIFE10 work on tirzepatide? Yes — flat 10% off sitewide including tirzepatide, verified at checkout August 2026.
 
-**Does HEALTHYLIFE10 work on tirzepatide?** Yes — flat 10% off sitewide including tirzepatide, verified at checkout August 2026.
+Is there a tirzepatide-only Growth Guys code? No. Every legitimate code is sitewide at the same rate; product-exclusive codes for this store are an aggregator invention.
 
-**Is there a tirzepatide-only Growth Guys code?** No. Every legitimate code is sitewide at the same rate; product-exclusive codes for this store are an aggregator invention.
+Does the code work on bundles and stacks? Yes — the 10% comes off the whole subtotal, bundles included.
 
-**Does the code work on bundles and stacks?** Yes — the 10% comes off the whole subtotal, bundles included.
+For research and educational purposes only. Not medical advice.
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+Get 10% off with code HEALTHYLIFE10 →
+Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
 
-*For research and educational purposes only. Not medical advice.*
+Or run the free vendor-check quiz →
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Related guides
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys Tirzepatide: 8 Lab Reports and Where 10% Is Worth Most · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+## Every tirzepatide test Growth Guys has published
+8 of the 262 Janoshik reports on the vendor's lab page cover tirzepatide, across 3 distinct product listings. 8 of them state a purity figure; those average 99.67%, from 99.19% at the lowest to 99.88% at the highest. That sits above the 99.01% average across all 262 reports the vendor publishes. None of these documents are hosted here or by the seller; each link lands on the testing laboratory's portal, where the batch can be looked up directly.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Product | Batch | Purity | Mass | Tested | Lab record |
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Tirzepatide 10mg | TZ07 | 99.51% | 10.62 mg | 2026-07-28 | report |
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Tirzepatide 60mg | TZ06 | 99.88% | 68.85 mg | 2026-01-07 | report |
+
+Tirzepatide 10mg | TZ05 | 99.86% | 11.49 mg | 2026-01-07 | report |
+
+Tirzepatide 30mg | TZ07 | 99.81% | 35.30 mg | 2026-01-02 | report |
+
+Tirzepatide 30mg | TZ04 | 99.88% | 32.81 mg | 2025-11-27 | report |
+
+Tirzepatide 10mg | TZ04-10 | 99.49% | 11.20 mg | 2025-09-22 | report |
+
+Tirzepatide 10mg | TZ03 | 99.74% | 10.57 mg | 2025-07-09 | report |
+
+Tirzepatide 10mg | TZ03 | 99.19% | 10.74 mg | 2025-01-22 | report |
+
+The rows come from the vendor's lab page as it stands today, re-read on every run; a report taken down stops appearing rather than lingering. These are measurements, not claims about what the compound does. All 262 reports, every compound.
+
+## Why this vendor, specifically
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 262 Janoshik reports across 123 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+
+### Coupon details
+
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -1,15 +1,6 @@
 # What Number Needed to Treat Means
 
-What Number Needed to Treat Means
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Turning a relative effect into how many people must be treated for one to benefit
 

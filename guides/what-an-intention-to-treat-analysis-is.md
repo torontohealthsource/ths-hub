@@ -1,15 +1,6 @@
 # What an Intention-to-Treat Analysis Is
 
-What an Intention-to-Treat Analysis Is
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Counting people in the group they were assigned to, even when they left it
 

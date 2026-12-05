@@ -1,15 +1,6 @@
 # What the HGH Assays Actually Measure
 
-What the HGH Assays Actually Measure
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Growth hormone is the one item in our set reported by fill rather than purity, and its number looks worse because it is a different number
 
@@ -37,7 +28,7 @@ Nothing about biological activity. Content against label establishes that the st
 
 ## The published record for this item
 
-The published set we counted contains 20 report(s) naming HGH, averaging 96.63% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+We hold no published assay for HGH in the set we have counted, which is a gap rather than a finding.
 
 ## Where to check this independently
 
@@ -55,11 +46,11 @@ The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtota
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You
+- What a Control Group Is For
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says
+- What an Intention-to-Treat Analysis Is

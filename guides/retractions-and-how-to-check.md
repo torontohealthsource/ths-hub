@@ -1,15 +1,6 @@
 # Retractions, and How to Check for One
 
-Retractions, and How to Check for One
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Withdrawn papers keep being cited for years, and checking takes a minute
 
@@ -61,11 +52,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- What the Other One Percent Is
+- Reading the Units on a Peptide Label
+- Chain of Custody, and Why Who Sent the Sample Matters
+- What Actually Degrades a Peptide in Storage
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One

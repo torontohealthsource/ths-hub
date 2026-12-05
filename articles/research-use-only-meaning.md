@@ -1,32 +1,83 @@
 # What "Research Use Only" Actually Means on Peptides (Canada)
 
-_Almost every peptide is labelled 'research use only / not for human consumption.' Here's what that label actually means, why vendors use it, and what it implies for buyers in Canada._
+-
 
-Source: https://growthguyscanada.ca/articles/research-use-only-meaning.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › What "Research Use Only" Actually Means on Peptides (Canada)By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **Short answer:** "Research use only" (or "not for human consumption") is a **legal-status label**, not a quality claim. It signals the product is sold as a **laboratory research chemical** — not an approved drug or supplement — which is how vendors operate without Health Canada drug authorization. It tells you about the regulatory category, nothing about purity. This is general information, not legal or medical advice.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
+# What "Research Use Only" Actually Means on Peptides
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Short answer: "Research use only" (or "not for human consumption") is a legal-status label, not a quality claim. It signals the product is sold as a laboratory research chemical — not an approved drug or supplement — which is how vendors operate without Health Canada drug authorization. It tells you about the regulatory category, nothing about purity. This is general information, not legal or medical advice.
 
 ## Why vendors use the label
 
-Most peptides have no Health Canada authorization (no [DIN](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/fact-sheets/drug-identification-number.html)) for human use. Marketing them for human consumption would put them squarely in the regulated-drug system. By labelling them "research use only," vendors sell them in the grey-area "research chemical" category instead. The label is the legal line they operate behind — see [are peptides legal in Canada?](/articles/are-peptides-legal-in-canada.html)
+Most peptides have no Health Canada authorization (no DIN) for human use. Marketing them for human consumption would put them squarely in the regulated-drug system. By labelling them "research use only," vendors sell them in the grey-area "research chemical" category instead. The label is the legal line they operate behind — see are peptides legal in Canada?
 
 ## What the label does and doesn't tell you
 
-- **It does say:** this is unapproved material sold outside the drug/supplement system, with no regulator checking it.
+It does say: this is unapproved material sold outside the drug/supplement system, with no regulator checking it.
 
-- **It does NOT say:** anything about purity, identity, or whether the testing is real. A "research use only" vial can be 99% pure or near-worthless — the label is silent on that.
+- It does NOT say: anything about purity, identity, or whether the testing is real. A "research use only" vial can be 99% pure or near-worthless — the label is silent on that.
 
 ## What it means for you as a buyer
 
-Because no regulator vets these products, the label actually *raises* the importance of your own diligence. The quality signal isn't the label — it's independent, verifiable testing. Does the COA resolve on the [lab's own portal](/articles/how-to-verify-a-coa.html)? Is the lab [independent or captive](/articles/what-is-a-captive-lab.html)?
+Because no regulator vets these products, the label actually raises the importance of your own diligence. The quality signal isn't the label — it's independent, verifiable testing. Does the COA resolve on the lab's own portal? Is the lab independent or captive?
 
-[🧪 Score a vendor's testing in 60 seconds →](/vendor-quiz.html)
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+🧪 Score a vendor's testing in 60 seconds →
+Related guides
 
-## Common questions
+What "Research Use Only" Actually Means on a Peptide · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · Can you stack Growth Guys codes · How to Evaluate a Canadian Peptide Vendor
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## Where the label comes from
 
----
-_General educational information, not legal or medical advice. Peptides discussed are not approved for human use in Canada._
+In Canada a substance sold to treat, prevent or diagnose a condition in people is a drug, and selling a
+drug requires Health Canada authorisation. A substance sold for laboratory research is a chemical, and
+chemicals are regulated differently. The “research use only” label is the vendor's statement
+that it is selling in the second category. It is a legal position, not a description of what is in the
+vial, and it appears on products of every quality from every kind of seller for the same reason: it is the
+category under which the sale is lawful.
+
+## What it obliges the vendor to do, and what it does not
+
+A vendor selling research chemicals is not required to publish purity testing, hold a licence, or meet
+manufacturing standards written for pharmaceuticals; nobody inspects the product before sale. That is the
+practical consequence of the label for a buyer: the regulatory safety net that exists for approved drugs
+does not exist here, and the only quality signal available is whatever testing the vendor chooses to
+publish. The label therefore raises the importance of independent testing rather than lowering it. A
+buyer who reads “research use only” as reassurance has it backwards.
+
+## What it means for claims on the page
+
+A vendor operating in this category cannot lawfully make health claims — what a compound does, what
+it treats, how to take it — and legitimate vendors do not. Product pages that read like a
+pharmacology lecture, with dosing and outcomes, are a signal that the vendor is either ignoring the
+category it sells in or does not understand it. Restraint on the product page is, counter-intuitively, one
+of the better signs.
+
+## What it means for the buyer's own position
+
+The label describes what the vendor is selling; it does not describe what the buyer is doing, and it
+provides no cover for either party if the substance is used otherwise. Import rules apply to the substance,
+not the label; a parcel refused at the border is refused whatever the packaging says. These are matters of
+law that vary and change, and this page is not legal advice. What it can say is narrower: the label tells
+you which regulatory category you are buying in, and that category has no quality floor, which is the
+reason the rest of this site is about testing.
+
+## The phrase's cousins
+
+“Not for human consumption”, “for laboratory use” and “reference material”
+are variants of the same statement. Their presence is neutral; their absence on a product sold in this
+category is unusual and worth noticing, because it usually means the vendor is claiming a status the
+product does not have.
+
+Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## What the testing actually shows
+Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

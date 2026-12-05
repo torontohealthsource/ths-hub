@@ -1,15 +1,6 @@
 # Replication, and Why It Matters More Than Novelty
 
-Replication, and Why It Matters More Than Novelty
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A finding repeated independently is a different object from a finding reported once
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What a Reference Standard Is
-- How Sample Handling Changes a Result
-- What a Blank Run Controls For
 - What Animal Studies Can Establish
 - In Vitro, and What a Dish Cannot Show
 - Correlation and What It Cannot Show
 - What a Case Report Establishes
 - What a Cohort Study Can Show
+- What an Abstract Leaves Out
+- How to Find the Full Text
+- What a References List Tells You

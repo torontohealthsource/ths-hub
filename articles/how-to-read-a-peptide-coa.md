@@ -1,33 +1,42 @@
 # How to Read a Peptide COA (And Spot a Fake One)
 
-_A Certificate of Analysis proves a test happened on some sample — not that it came from your vial. Here's the trust hierarchy and a 6-point checklist before you buy._
+-
 
-Source: https://growthguyscanada.ca/articles/how-to-read-a-peptide-coa.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › How to Read a Peptide COA (And Spot a Fake One)By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **What is a peptide COA?** A Certificate of Analysis is a lab document reporting what a tested sample contained. The key thing to understand: **a COA proves a test was performed on *some* sample — not that it came from the vial you'll receive, nor that the company showing it is the one who paid for the test.**
+Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+
+# How to Read a Peptide COA (And Spot a Fake One)
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+What is a peptide COA? A Certificate of Analysis is a lab document reporting what a tested sample contained. The key thing to understand: a COA proves a test was performed on some sample — not that it came from the vial you'll receive, nor that the company showing it is the one who paid for the test.
 
 ## The core lesson most buyers miss
 
-A "real" COA only defeats *forgery*. It does nothing against the two attacks that actually happen:
+A "real" COA only defeats forgery. It does nothing against the two attacks that actually happen:
 
-- **Reuse** — one good vial gets tested, and thousands of vials are sold against that single COA.
+Reuse — one good vial gets tested, and thousands of vials are sold against that single COA.
 
-- **Theft** — a vendor posts someone else's genuine COA (a competitor's, or their supplier's) as their own.
+- Theft — a vendor posts someone else's genuine COA (a competitor's, or their supplier's) as their own.
 
 Even the founder of one of the most respected testing labs has said publicly that if someone wanted to send a misleading sample, the lab has no way to verify where it came from. The document being authentic is the floor, not the ceiling.
 
 ## The trust hierarchy — weakest to strongest
 
-- **A COA PDF on the vendor's own site** → weakest. Could be reused, stolen, or not your batch.
+- A COA PDF on the vendor's own site → weakest. Could be reused, stolen, or not your batch.
 
-- **The COA resolves on the *lab's own* verification portal** → defeats forgery.
+- The COA resolves on the lab's own verification portal → defeats forgery.
 
-- **Client name on the COA matches the vendor + the lot on your vial matches the COA** → a provenance link.
+- Client name on the COA matches the vendor + the lot on your vial matches the COA → a provenance link.
 
-- **Independent blind / community testing** → the gold standard; the vendor can't pick the sample.
+- Independent blind / community testing → the gold standard; the vendor can't pick the sample.
 
-- **You test your own vial yourself** at an independent lab → ultimate certainty.
+- You test your own vial yourself at an independent lab → ultimate certainty.
 
 ## How to spot a fake or captive "lab"
 
@@ -59,17 +68,17 @@ Some vendors spin up a "lab" that exists to test only for them. Tells to watch f
 
 Want this scored for you automatically?
 
-[🧪 Take the free 60-second vendor check →](/vendor-quiz.html)
+🧪 Take the free 60-second vendor check →
 
 ## The bottom line
 
-Reading a COA isn't about trusting a PDF — it's about asking *whose* sample, verified *where*, by a lab accountable to *whom*. Get those three answers and you've done more diligence than most buyers ever will.
+Reading a COA isn't about trusting a PDF — it's about asking whose sample, verified where, by a lab accountable to whom. Get those three answers and you've done more diligence than most buyers ever will.
 
-Related guides[How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html) · [Free vendor-check quiz](/vendor-quiz.html)
+Related guides
 
-## Common questions
+Does a Peptide COA Expire? What the Date Really Means · COA Batch Numbers: Why They Have to Match Your Vial · How to Verify a Peptide COA on the Lab's Own Portal · Are Peptide Reviews Online Trustworthy?
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Disclosure of the worked example: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and reaches 30% off in total when Bitcoin adds the store's automatic 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
----
-_For research and educational purposes only. Not medical advice._
+## What can be checked about this vendor
+Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

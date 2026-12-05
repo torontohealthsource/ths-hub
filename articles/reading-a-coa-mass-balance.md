@@ -1,17 +1,21 @@
 # Mass Balance on a COA: Does It All Add Up to 100%?
 
-_What mass balance on a peptide COA means, and why a gap below 100% is a red flag. Educational only._
+Home › Guides › Mass Balance on a COA: Does It All Add Up to 100%?By Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/reading-a-coa-mass-balance.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+# Mass Balance on a COA: Does It All Add Up to 100%?
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-> **The core idea:** Mass balance asks a simple question — do all the components reported on the COA add up to roughly one hundred percent? A missing chunk is unexplained material.
+Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
+
+The core idea: Mass balance asks a simple question — do all the components reported on the COA add up to roughly one hundred percent? A missing chunk is unexplained material.
 
 ## What mass balance means
 
@@ -25,21 +29,53 @@ If the numbers stop well short of one hundred percent, something in the vial isn
 
 A full report — identity, purity, and the supporting fractions — not a single isolated purity figure.
 
-Related: [purity vs identity](/articles/coa-purity-vs-identity.html) · [how to read a COA](/articles/how-to-read-a-peptide-coa.html).
+## The components that should add up
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+A lyophilised peptide vial contains the peptide, the counter-ion it was purified with (most often
+acetate or trifluoroacetate, which bind to the peptide and are weighed with it), residual water, and
+whatever impurities survived purification — truncated sequences, oxidised variants, deletion products.
+A complete analysis reports each of these as a percentage of the vial's contents, and the percentages
+should come close to one hundred. That total is the mass balance. It is not a separate test so much as a
+sanity check that the separate tests describe the same vial.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## Why peptide content is lower than purity, and why that is normal
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Purity, from HPLC, is the share of the peptide-related material that is the target peptide. Peptide
+content, from an amino-acid analysis or a UV assay, is the share of the whole vial that is peptide of
+any kind. Because the vial also holds counter-ion and water, peptide content is always lower than purity,
+typically by ten to twenty percent for a well-made lyophilised product. A vial reported at 99% purity and
+82% peptide content is not contradicting itself; it is telling you that 18% of the weight is salt and water,
+which is expected. A vial reported at 99% purity and 60% content is telling you something else: either an
+unusually heavy counter-ion load, a lot of water, or material the analysis did not catch.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+## The gap that means something
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Add up the reported fractions. If the peptide content, the counter-ion, the water and the listed
+impurities reach roughly one hundred percent, the report is describing the whole vial. If they stop at
+seventy, thirty percent of the vial is unexplained — and unexplained material is the category that
+contains both harmless inert filler and things you would not want. The report cannot tell you which; the
+gap only tells you the question was not answered. That is what to ask the vendor about, and a vendor with a
+complete analysis can answer in one line.
 
-## Common questions
+## Why most reports do not include it
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Mass balance requires the quantity assays, which cost extra and are ordered less often than a bare
+identity-and-purity screen. Its absence from a report is therefore usually a matter of what the client
+paid for, not evidence of concealment. The reasonable reading is: a report with identity and purity has
+answered two questions well; a report that also closes the mass balance has answered a third; and a
+buyer who wants the third answer should look for vendors whose reports routinely include it, because those
+vendors have chosen to be measured on the whole vial rather than the flattering fraction of it.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Related: purity vs identity · how to read a COA.
+
+Get 10% off with code HEALTHYLIFE10 →
+Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+How to Verify a Peptide COA on the Lab's Own Portal · COA Reuse and Theft, Explained · Does a Peptide COA Expire? What the Date Really Means · How to Read a Peptide COA (And Spot a Fake One)
+
+## What a buyer can confirm first
+The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.

@@ -1,15 +1,6 @@
 # What a Seller Can and Cannot Prove About Itself
 
-What a Seller Can and Cannot Prove About Itself
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The claims that are checkable, and the ones that are structurally unverifiable
 
@@ -70,11 +61,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- How Sample Handling Changes a Result
-- What a Blank Run Controls For
-- What Animal Studies Can Establish
-- In Vitro, and What a Dish Cannot Show
-- Correlation and What It Cannot Show
-- What a Case Report Establishes
-- What a Cohort Study Can Show
-- Replication, and Why It Matters More Than Novelty
+- What the NAD+ Assays Report
+- What the KPV Literature Amounts To
+- What Makes Ipamorelin Easy to Assay
+- What the Selank Evidence Looks Like
+- What Semax Claims Rest On
+- What PT-141 Approval Actually Covers
+- Why IGF-1 LR3 Assays Read Lower
+- What the SS-31 Trials Actually Found

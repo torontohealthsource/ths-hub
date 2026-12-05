@@ -1,15 +1,6 @@
 # What a Systematic Review Is
 
-What a Systematic Review Is
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Why one well-made review outranks a dozen individual studies
 
@@ -62,11 +53,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- What the Retatrutide Evidence Actually Covers
-- What the BPC-157 Literature Actually Says
-- What the GHK-Cu Research Covers
-- What Separates Tirzepatide From the Rest
-- What the TB-500 Evidence Looks Like
-- What the Tesamorelin Evidence Covers
-- What the MOTS-c Research Covers
-- Why Semaglutide Is the Outlier Here
+- What a Reference Standard Is
+- How Sample Handling Changes a Result
+- What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show
+- Correlation and What It Cannot Show
+- What a Case Report Establishes
+- What a Cohort Study Can Show

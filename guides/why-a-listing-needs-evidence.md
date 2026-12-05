@@ -1,18 +1,10 @@
 # Why a Discount Listing Needs Evidence at All
 
-Why a Discount Listing Needs Evidence at All
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # What a listing is asserting, and what would make it false
 
-Updated October 7, 2026.
+A page that says a code gives a stated reduction is claiming something about the world that is either true or false at a given moment.
 
 ## A listing makes a factual claim
 
@@ -42,11 +34,26 @@ Every party in the chain benefits from a listing that looks generous and current
 
 Whether the page states a date; whether it states what was in the cart; whether the figures are arithmetically consistent with each other. Those three take under a minute together and eliminate most of what is wrong on the internet about discounts.
 
+## Where to check this independently
+
+The claims on this page about what a listing is asserting, and what would make it false can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- what this record does and does not establish
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
 The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtotal at growthguys.com, no minimum, nothing excluded. The dated tests are at the evidence index; the argument in full is on the full code page.
 
 ## Related
 
-What makes up the non-target fraction, and why its composition matters
-- Milligrams, micrograms and international units, and why they do not convert
-- What a certificate assumes about the sample it describes
-- The four routes a compound breaks down by, and which ones you control
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One
+- How to Read a Third-Party Peptide Lab Report
+- Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure
+- What a Tamper-Evident Record Is, and How to Recompute Ours
+- What 'Verified' Can and Cannot Mean on a Coupon Page
+- What This Site Does Not Establish

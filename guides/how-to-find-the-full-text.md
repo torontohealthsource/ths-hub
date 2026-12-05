@@ -1,15 +1,6 @@
 # How to Find the Full Text
 
-How to Find the Full Text
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Most paywalled papers have a legal free version, and finding it takes a minute
 
@@ -70,11 +61,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- Reading a Regulatory Decision
+- What Research Use Only Means
+- How Personal Imports Are Treated
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose
+- How a Recall Is Communicated
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests

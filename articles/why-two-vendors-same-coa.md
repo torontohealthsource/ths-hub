@@ -1,43 +1,94 @@
 # Why Do Two Peptide Vendors Have the Same COA? (2026)
 
-_If two different vendors show the same Certificate of Analysis, here's what's actually going on — COA reuse, theft, and shared suppliers — and what it means for you._
+-
 
-Source: https://growthguyscanada.ca/articles/why-two-vendors-same-coa.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Why Do Two Peptide Vendors Have the Same COA? (2026)By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **Short answer:** usually one of three things — **COA theft** (one vendor posted another's genuine document), **COA reuse** (a shared supplier's single test passed around), or both vendors genuinely buy from the **same source** and show its lab report. Only the third is benign, and you often can't tell which it is from the PDF alone.
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+
+# Why Do Two Peptide Vendors Have the Same COA?
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Short answer: usually one of three things — COA theft (one vendor posted another's genuine document), COA reuse (a shared supplier's single test passed around), or both vendors genuinely buy from the same source and show its lab report. Only the third is benign, and you often can't tell which it is from the PDF alone.
 
 ## The three explanations
 
-- **Theft.** A vendor downloads a competitor's (or their supplier's) real COA and presents it as their own. The document is authentic — it's just not *theirs*. Posting a real PDF only defeats forgery; it does nothing against theft.
+Theft. A vendor downloads a competitor's (or their supplier's) real COA and presents it as their own. The document is authentic — it's just not theirs. Posting a real PDF only defeats forgery; it does nothing against theft.
 
-- **Reuse.** A Chinese supplier tests one batch, and every reseller buying from that supplier shows the same report — even though their individual vials were never tested. One good test, thousands of untested vials sold against it.
+- Reuse. A Chinese supplier tests one batch, and every reseller buying from that supplier shows the same report — even though their individual vials were never tested. One good test, thousands of untested vials sold against it.
 
-- **Same genuine source.** Sometimes it's innocent: both vendors really do resell the same tested product. But you can't assume this.
+- Same genuine source. Sometimes it's innocent: both vendors really do resell the same tested product. But you can't assume this.
 
 ## How to tell the difference
 
 The PDF won't tell you — but these will:
 
-- Does each vendor's COA **verify on the lab's own portal**, tied to *that* vendor as the client?
+- Does each vendor's COA verify on the lab's own portal, tied to that vendor as the client?
 
-- Does the **client name** on the document actually match the vendor showing it?
+- Does the client name on the document actually match the vendor showing it?
 
-- Is there any **independent blind testing** of either vendor's actual product?
+- Is there any independent blind testing of either vendor's actual product?
 
-The full method is in [how to read a peptide COA](/articles/how-to-read-a-peptide-coa.html).
+The full method is in how to read a peptide COA.
 
-[🧪 Check a vendor's testing in 60 seconds →](/vendor-quiz.html)
+🧪 Check a vendor's testing in 60 seconds →
 
 ## The takeaway
 
-Two vendors with the same COA is a yellow flag, not automatically fraud — but it means the document isn't doing the job people think it is. A COA proves a test happened on *some* sample. Whose sample, verified where, is the real question.
+Two vendors with the same COA is a yellow flag, not automatically fraud — but it means the document isn't doing the job people think it is. A COA proves a test happened on some sample. Whose sample, verified where, is the real question.
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Related guides
 
-## Common questions
+How to Verify a Peptide COA on the Lab's Own Portal · How to Evaluate a Canadian Peptide Vendor · COA Reuse and Theft, Explained · Does a Peptide COA Expire? What the Date Really Means
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## Telling the three cases apart
 
----
-_These are general educational patterns, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Go to the laboratory's own portal and look the report up. The record's client field settles most of it.
+If it names a supplier that neither vendor is, both vendors are showing an upstream report, which is reuse:
+common, not dishonest in itself, and not evidence about either vendor's fills. If it names one of the two
+vendors, the other has posted a document that is not its own, which is theft. If the record does not exist
+on the laboratory's site at all, the document may be a fabrication and neither vendor's copy is evidence of
+anything. The PDF looks identical in all three cases; the lookup does not.
+
+## Why reuse is the common case
+
+A small number of synthesis houses supply most of the resellers in this category. A house tests a bulk
+batch once and passes the report to every buyer of that batch. Each reseller fills its own vials and shows
+the same report. So two vendors with the same certificate often do share a source, and the certificate is
+genuine, and it still describes bulk material before either vendor touched it. The buyer's question is not
+“is this report real” but “did this vendor test its own fill”, and the answer is a
+second report, in the vendor's own name, on the batch it actually shipped.
+
+## What to ask each vendor
+
+“Is this report for the batch you are shipping now, and did you commission it?” A vendor
+that tested its own fill answers with its own laboratory reference. A vendor that passes along a
+supplier's report will say so if asked directly, and that answer is fine as far as it goes: it means the
+vendor is honest about the provenance and the product is untested after filling. The vendor to avoid is
+the one that presents an upstream report as its own commission, because that is a small lie about
+documentation from a party you are trusting on everything else.
+
+## Dates and batches as a tie-breaker
+
+When two vendors show one report, compare the report's date with each vendor's batch labelling. A
+report older than a vendor's batch cannot describe it. A report on a batch identifier that one vendor's
+labels carry and the other's do not tells you which vendor's product the sample came from. These checks are
+imperfect — labelling conventions vary — but they are quick, and they often resolve a case the
+portal lookup leaves open.
+
+## The honest version of sharing a source
+
+Some vendors say plainly that they resell a named supplier's material and show that supplier's report
+as the supplier's. That is transparent and it is not the same as testing. A buyer who wants a report on the
+vial they will receive should look for the vendor that adds its own, and should expect to pay a little more
+for the difference, because the difference is a real cost the vendor chose to bear.
+
+Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## About the vendor
+Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

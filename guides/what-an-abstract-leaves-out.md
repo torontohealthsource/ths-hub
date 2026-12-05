@@ -1,15 +1,6 @@
 # What an Abstract Leaves Out
 
-What an Abstract Leaves Out
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The summary most people read is the part the authors had most freedom over
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- Correlation and What It Cannot Show
-- What a Case Report Establishes
-- What a Cohort Study Can Show
 - Replication, and Why It Matters More Than Novelty
 - How to Find the Full Text
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is
+- Reading a Regulatory Decision
+- What Research Use Only Means
+- How Personal Imports Are Treated

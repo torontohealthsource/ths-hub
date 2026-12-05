@@ -1,15 +1,22 @@
 # Purity vs Identity on a COA: Don't Confuse the Two
 
-_A COA reports identity and purity separately, and buyers mix them up. What each means and why a high purity number alone can mislead. Educational only._
+Home › Guides › Purity vs Identity on a COA: Don&#x27;t Confuse the TwoBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/coa-purity-vs-identity.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
-> **Short answer:** A COA reports two separate things people constantly confuse. **Identity** = is it the right compound. **Purity** = what percentage of the sample is that compound. A 99% pure sample of the *wrong* molecule is still useless.
+# Purity vs Identity on a COA: Don't Confuse the Two
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Short answer: A COA reports two separate things people constantly confuse. Identity = is it the right compound. Purity = what percentage of the sample is that compound. A 99% pure sample of the wrong molecule is still useless.
 
 ## Identity, explained
 
-Identity testing confirms the sample is the molecule named on the label. Without it, a purity number is floating free — pure *what*, exactly?
+Identity testing confirms the sample is the molecule named on the label. Without it, a purity number is floating free — pure what, exactly?
 
 ## Purity, explained
 
@@ -19,14 +26,56 @@ Purity is the share of the sample that's the target compound, with the rest bein
 
 Marketing loves a big purity figure because it sounds impressive in isolation. Always pair it with the identity result before you trust it.
 
-Related: [HPLC vs mass spec](/articles/hplc-vs-mass-spec-peptide-testing.html) · [how to read a COA](/articles/how-to-read-a-peptide-coa.html).
+## How identity is actually established
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Identity is not a checkbox; it is a measurement that matches a fingerprint. For a peptide the fingerprint is
+its mass. Mass spectrometry weighs the molecule and reports a molecular weight; that figure is compared with
+the theoretical weight calculated from the peptide's amino-acid sequence. A match within the instrument's
+tolerance (typically well under one dalton on a modern instrument) says the molecule in the vial has the
+composition the label claims. A miss says it does not, whatever the purity column reads.
 
-## Common questions
+The mass alone cannot distinguish two peptides with the same atoms in a different order, which is rare but
+possible. Laboratories that want to close that gap add a fragmentation step (MS/MS), which breaks the peptide
+into pieces and reads the pieces in order, or compare the sample's chromatographic retention time against a
+reference standard of the named compound. When a report lists a reference standard, it is telling you the
+identity check was made against a known-good sample rather than against arithmetic.
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## How purity is actually measured
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Purity almost always comes from HPLC: the sample is pushed through a column that separates components by
+how strongly they interact with it, and a detector draws a peak for each component as it emerges. The area
+under the main peak, divided by the area under all peaks, is the purity percentage. Two things follow. First,
+purity is a ratio of what the detector could see — components that do not absorb at the detector's
+wavelength are invisible to it and are neither counted as impurity nor as product. Second, the number depends
+on the method: a different column, gradient or wavelength can move it by a point or two on the same vial.
+That is why a report states the method next to the figure, and why comparing purity numbers across
+laboratories is less exact than comparing them within one.
+
+## Reading the two together
+
+The order of reading matters. Confirm identity first: is the molecular weight reported, and does it match
+the compound named on the label? Only then does the purity figure mean anything, because it is now a
+percentage of the right thing. A report that gives purity without identity is describing how clean an
+unknown is. A report that gives identity without purity is telling you the right molecule is present in an
+unstated amount. Neither is a complete answer, and a buyer who has read both columns is harder to impress
+with a single large number.
+
+## What is not on the certificate
+
+Identity and purity say nothing about quantity. A vial labelled 5 mg that contains 3 mg of a
+99% pure, correctly identified peptide will pass both checks. Quantity is a separate assay (often a
+UV-absorbance or amino-acid analysis), and it appears on a report only when the client asked for it. The
+same is true of endotoxin and sterility, which are separate tests again. A COA answers the questions that
+were put to the laboratory; the useful habit is to notice which questions were not.
+
+Related: HPLC vs mass spec · how to read a COA.
+
+🧪 Run the free vendor check →
+Related guides
+
+Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · How to Verify a Peptide COA on the Lab's Own Portal · COA Reuse and Theft, Explained · Does a Peptide COA Expire? What the Date Really Means
+
+The code behind the daily cart tests on this site is HEALTHYLIFE10: 10% off sitewide at Growth Guys (growthguys.com) regardless of payment method, 30% off in total once Bitcoin payment adds 20% more, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## The numbers a reader can verify
+262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

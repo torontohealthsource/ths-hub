@@ -1,15 +1,6 @@
 # What a Confidence Level Is Not
 
-What a Confidence Level Is Not
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Ninety-five per cent of what, exactly
 

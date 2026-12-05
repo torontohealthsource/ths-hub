@@ -1,14 +1,6 @@
 # Reading the Units on a Peptide Label
 
-Reading the Units on a Peptide Label
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # Milligrams, micrograms and international units, and why they do not convert
 
@@ -46,11 +38,26 @@ A report quoting a mass is answering 'how much is here'. A report quoting a puri
 
 Confirm whether the figure is mass or activity. Confirm whether it describes a vial or a kit. Confirm whether it is a label claim or a measured result. And when comparing two documents, confirm both are quoting the same one of those three things before concluding anything from the difference between them.
 
+## Where to check this independently
+
+The claims on this page about milligrams, micrograms and international units, and why they do not convert can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- what a testing laboratory's credential actually covers
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusions, no account. If you want the evidence rather than the claim, it is at the evidence index and on the full code page.
 
 ## Related
 
-What an HPLC purity figure is a measurement of, and what it is not
-- Why identity is measured by mass, and what a mass result settles
-- The known material every measurement is compared against
-- Why results differ between production runs of the same product
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose
+- How a Recall Is Communicated
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish
+- How to Weigh Conflicting Sources

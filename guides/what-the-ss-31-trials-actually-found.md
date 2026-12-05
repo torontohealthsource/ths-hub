@@ -1,15 +1,6 @@
 # What the SS-31 Trials Actually Found
 
-What the SS-31 Trials Actually Found
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A compound that reached real human trials and returned mixed results, which is more informative than never having been tested
 
@@ -66,11 +57,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- What a Refund Policy Reveals
-- How Long a Discount Code Should Last
-- What an Anonymous Report Is Worth
-- Reading a Certificate Header
-- What the HGH Assays Actually Measure
-- What the Retatrutide Evidence Actually Covers
-- What the BPC-157 Literature Actually Says
-- What the GHK-Cu Research Covers
+- What a Preprint Is
+- Retractions, and How to Check for One
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree
+- What a Reference Standard Is
+- How Sample Handling Changes a Result
+- What a Blank Run Controls For

@@ -1,60 +1,70 @@
-# Sample Size, and What a Small Study Cannot Tell You
+# Sample Size and What It Limits
 
-Sample Size, and What a Small Study Cannot Tell You
+-
 
-- 
-
- 
- 
- 
-
- 
-
-# Why n matters, and what a result from a small group does and does not support
+# How many participants a study had sets a ceiling on what it could possibly show
 
 Sample size governs precision, not correctness. A small study is compatible with a wide range of true effects, which is why its striking headline figure is weaker evidence than it looks.
 
-## What a sample is standing in for
+## Small studies cannot detect small effects
 
-A study measures some people and draws a conclusion about more people than it measured. The sample is standing in for a population, and sample size governs how well it can do that job. A small sample is not wrong; it is imprecise, and the distinction matters because imprecision is quantifiable while wrongness is not.
+Statistical power is the chance a study would find an effect if one genuinely exists. A study too small for its question will often report no difference, and that result describes the study rather than the world. Reporting it as evidence of absence is one of the most common errors in secondary coverage.
 
-## Precision, in plain terms
+## Small studies also exaggerate
 
-Every estimate from a sample comes with a range it is plausibly compatible with. Smaller samples produce wider ranges. A study of twelve people might be compatible with a large effect, no effect, and a small harm all at once — which means it has not settled the question, whatever its headline figure says.
+When an underpowered study does produce a significant result, the effect it reports is usually larger than the truth, because only the larger random fluctuations clear the threshold. This is the main reason early dramatic findings shrink or vanish when someone attempts to replicate them.
 
-## Why small studies produce dramatic numbers
+## Power calculations should be pre-stated
 
-Counter-intuitively, the eye-catching results often come from the smallest studies. With few participants, chance variation is large relative to any real effect, so the results that happen to look impressive are disproportionately the ones that got published. Reading a striking figure from a tiny study as strong evidence inverts the actual relationship.
+A well-run trial states, before enrolling anyone, how many participants it needs to detect an effect of a stated size. A paper without one may simply have stopped when the numbers looked favourable, and there is no way to tell from the published result alone.
 
-## Underpowered studies and the null result
+## Dropouts change the arithmetic
 
-A study too small to detect an effect that exists will usually report finding nothing. That is a statement about the study, not about the world, and reporting it as 'no effect was found' quietly converts a limitation into a finding. The useful question of any null result is whether the study could have detected the effect had it been there.
+Enrolment is not the number analysed. Participants leave, and if they leave for reasons connected to the treatment, the group remaining is no longer the randomised one. The flow diagram showing how many were lost at each stage is often more informative than the results table.
 
-## Why replication outranks size
+## Intention to treat, and why it looks unfair
 
-Several independent studies agreeing is stronger evidence than one larger study, because replication tests the method and the population as well as the hypothesis. One large trial can be wrong in a way no amount of its own size corrects. This is also why a single study, however impressive, rarely settles anything on its own.
+Analysing participants in the group they were assigned to, even if they stopped or switched, usually dilutes the measured effect. It is still the correct primary analysis, because excluding non-compliers reintroduces exactly the selection randomisation was there to remove.
 
-## What to look for first
+## Stopping early inflates the effect
 
-Before the result, look for how many participants there were, how many were in each group, and how many dropped out. Those three numbers tell you how much weight the conclusion can carry, and they are usually easier to find than the statistics. A paper that makes them hard to locate is worth more suspicion than one with a modest n stated plainly.
+Trials monitored while running can stop when a difference reaches significance. Because random fluctuation is largest early, trials halted early for benefit systematically overstate it. Good trials pre-specify stopping rules and report how many interim looks were taken.
 
-## Applying this outside clinical work
+## Why n matters more than p
 
-The same reasoning governs any claim built on a handful of observations, including product testing. Three excellent results prove very little about a process; thirty across different batches begin to describe one. Sample size is a general property of evidence rather than a feature of medical papers.
+Given the sample size and the effect size, the significance figure adds very little. Given only the significance figure, neither of the other two can be reconstructed, which is why the methods section is worth more than the abstract.
 
-## Where the number is reported, and where it hides
+## A reasonable reading habit
 
-The participant count belongs in the abstract and often is not there. It appears in the methods, in a flow diagram, or only in a table. Where a summary quotes a percentage without the denominator it was computed from, that denominator is the first thing to go and find, because a percentage of a very small number is a different claim from the same percentage of a large one and the two are written identically.
+Find the number actually analysed before reading the conclusion. It bounds every claim that follows, and it usually sits in the methods rather than anywhere a summary would quote.
 
-## The honest summary
+## Cluster and repeated measures change the effective n
 
-Small studies are worth reading and worth discounting. They generate hypotheses efficiently and settle them poorly. Treat a small-n result as a reason to look for replication rather than as a conclusion, and treat the absence of replication as the finding it usually is.
+Observations that are not independent carry less information than their count suggests. Measuring the same person ten times is not ten independent observations, and neither is measuring ten people in one household. Analyses that ignore this report intervals that are too narrow, and the correction is routine but not universal.
+
+## Why post-hoc power calculations are uninformative
+
+Calculating power after a study using its own observed effect adds nothing, because it is a deterministic function of the p-value already reported. A non-significant result will always yield low observed power, which is why the practice persists and why it answers no question the reader had.
+
+## Where to check this independently
+
+The claims on this page about how many participants a study had sets a ceiling on what it could possibly show can be checked against sources outside this site:
+
+what this record does and does not establish
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
 
 The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtotal at growthguys.com, no minimum, nothing excluded. The dated tests are at the evidence index; the argument in full is on the full code page.
 
 ## Related
 
-Where a discount code is actually applied, and why the stage matters
-- Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- What a code restriction actually looks like in a cart
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish
+- How to Weigh Conflicting Sources
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence

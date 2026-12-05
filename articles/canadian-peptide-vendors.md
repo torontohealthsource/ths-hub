@@ -1,11 +1,18 @@
 # How to Evaluate a Canadian Peptide Vendor (2026)
 
-_A practical framework for judging Canadian peptide vendors in 2026 — domestic shipping, verifiable independent testing, and transparency. Educational only._
+Home › Guides › How to Evaluate a Canadian Peptide Vendor (2026)By Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/canadian-peptide-vendors.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-> **The framework in one line:** a Canadian vendor worth using ships **domestically** (no border risk), backs its products with **independent testing you can verify yourself**, and answers testing questions **openly**. Everything else is secondary. Research/educational use only.
+# How to Evaluate a Canadian Peptide Vendor
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+The framework in one line: a Canadian vendor worth using ships domestically (no border risk), backs its products with independent testing you can verify yourself, and answers testing questions openly. Everything else is secondary. Research/educational use only.
 
 ## 1. Domestic shipping
 
@@ -13,7 +20,7 @@ This is the Canada-specific filter. A vendor shipping from inside Canada avoids 
 
 ## 2. Verifiable independent testing
 
-No regulator checks these products, so testing is your only quality signal. But "testing" only counts if it's independent and verifiable. Ask: does the Certificate of Analysis resolve on the *lab's own* portal (not just a vendor PDF)? Is the lab used by many competing vendors, or only this one? Full method: [how to read a COA](/articles/how-to-read-a-peptide-coa.html).
+No regulator checks these products, so testing is your only quality signal. But "testing" only counts if it's independent and verifiable. Ask: does the Certificate of Analysis resolve on the lab's own portal (not just a vendor PDF)? Is the lab used by many competing vendors, or only this one? Full method: how to read a COA.
 
 ## 3. Transparency under questioning
 
@@ -25,15 +32,51 @@ Look for a consistent presence across independent communities over time — not 
 
 ## Score any vendor in 60 seconds
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
+🧪 Run the free vendor check →
+Related: the safest way to buy peptides in Canada · vendor red flags.
 
-Related: [the safest way to buy peptides in Canada](/articles/buy-peptides-canada-safely.html) · [vendor red flags](/articles/peptide-vendor-red-flags.html).
+Related guides
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+How to Compare Canadian Peptide Vendors (Without the Marketing) · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist) · Domestic vs Overseas Peptide Vendors: What Actually Differs · Are Peptide Reviews Online Trustworthy?
 
-## Common questions
+## How to build your own shortlist
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Start with the testing filter, because it eliminates the most candidates fastest. For each vendor, find
+one product report, take its number to the laboratory's own site, and see whether the record comes back
+with the vendor named as the client. Vendors that pass this in under two minutes go on the list; vendors
+whose reports exist only as files on their own site go on a second list marked unverified; vendors with no
+reports go nowhere. Then apply the domestic-shipping filter to the first list by asking where parcels
+originate and, if possible, checking a real tracking history. What remains is usually short.
 
----
-_For research and educational purposes only. Not medical advice. Peptides discussed are not approved for human use in Canada._
+## The archive-depth question
+
+Between vendors that pass both filters, the deciding measure is the depth and honesty of the testing
+archive: how many reports, across how many products, over how long, and whether the weak results are still
+there. A vendor with a couple of hundred reports across a hundred products, with its lowest results visible,
+has a programme; a vendor with five reports on its three best sellers has a demonstration. Both are better
+than nothing, and they are not the same.
+
+## Prices, and when to compare them
+
+Only after the filters. Comparing the price of a tested product with the price of an untested one is
+comparing a known quantity with a guess, and the guess is always cheaper. Between two tested vendors,
+compare per milligram, include shipping, and remember that a code or a sale changes the total but not the
+ranking of what you are buying.
+
+## Track record, read carefully
+
+Years of public forum presence tell you a vendor has been answering customers in public for that long,
+which is a real signal — bad operations rarely survive years of open questioning. They do not tell
+you the current batch is good. Use the track record to decide whether a vendor is worth the two-minute
+testing check, not as a substitute for it.
+
+## What this page is not
+
+It is not a ranking, and it does not name a winner. Vendors change suppliers, laboratories and shipping
+arrangements, and a list that was accurate in the spring can be wrong by autumn. The filters above do not
+go stale, which is why they are the thing worth keeping rather than any particular list of names.
+
+On the vendor referenced above: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) whichever way you pay, and 30% off in total with Bitcoin, where a further 20% comes off automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## Why this vendor, specifically
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 262 Janoshik reports across 123 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.

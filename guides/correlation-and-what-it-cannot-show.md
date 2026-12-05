@@ -1,15 +1,6 @@
 # Correlation and What It Cannot Show
 
-Correlation and What It Cannot Show
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Two things moving together, and the three explanations that are not causation
 
@@ -59,11 +50,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-What a Systematic Review Is
-- What a Meta-Analysis Adds
-- What a Confidence Interval Means
-- What a P-Value Does Not Say
+What a P-Value Does Not Say
 - Sample Size and What It Limits
 - Randomisation and Why It Matters
 - Blinding and What It Prevents
 - What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements
+- What a Preprint Is

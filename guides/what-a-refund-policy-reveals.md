@@ -1,15 +1,6 @@
 # What a Refund Policy Reveals
 
-What a Refund Policy Reveals
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The clause that tells you what the seller expects to go wrong
 
@@ -55,15 +46,22 @@ Policies that exclude something quietly, and apply the exclusion only when a cla
 
 A thirty-day policy running from dispatch rather than delivery is materially shorter than it sounds, and the difference grows with transit time. Which event starts the clock is the single most consequential detail in most policies and is rarely in the headline.
 
+## Where to check this independently
+
+The claims on this page about the clause that tells you what the seller expects to go wrong can be checked against sources outside this site:
+
+Health Canada's recalls and safety alerts database
+- the Office of Consumer Affairs, on consumer rights in Canada
+
 HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum purchase and no product exclusions. Every dated cart test behind that claim is published: the evidence index, and the full code page.
 
 ## Related
 
-What 'Verified at Checkout' Should Mean
-- Why a Discount Listing Needs Evidence at All
-- Finding a Code Is Not the Same as Verifying One
-- How to Compare Two Competing Discount Claims
-- How to Read the Terms Attached to a Discount
-- How to Find the Paper Behind a Peptide Claim
-- How to Read a Clinical Trial Registry Entry
-- How to Check a Citation Actually Says What It Is Cited For
+- What a Case Report Establishes
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out
+- How to Find the Full Text
+- What a References List Tells You
+- What an Impact Factor Measures
+- What Grey Literature Is

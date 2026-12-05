@@ -1,15 +1,6 @@
 # What the MOTS-c Research Covers
 
-What the MOTS-c Research Covers
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A mitochondrial-derived peptide from a research area barely a decade old, where almost everything is cell and animal work
 
@@ -37,7 +28,7 @@ Independent replication outside the original research groups, then a registered 
 
 ## The published record for this item
 
-The published set we counted contains 8 report(s) naming MOTS-c, averaging 99.39% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 12 report(s) naming MOTS-c, averaging 99.09% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Mechanistic plausibility is the weakest support
 
@@ -61,11 +52,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- Sample Size, and What a Small Study Cannot Tell You
-- What 'Verified at Checkout' Should Mean
 - Why a Discount Listing Needs Evidence at All
 - Finding a Code Is Not the Same as Verifying One
 - How to Compare Two Competing Discount Claims
 - How to Read the Terms Attached to a Discount
 - How to Find the Paper Behind a Peptide Claim
 - How to Read a Clinical Trial Registry Entry
+- How to Check a Citation Actually Says What It Is Cited For
+- What a Product Recall Notice Does and Does Not Tell You

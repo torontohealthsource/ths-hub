@@ -1,17 +1,21 @@
 # COA Batch Numbers: Why They Have to Match Your Vial
 
-_Why a peptide COA's batch number must match the number on your vial, where to find it, and what to do if they don't match. Educational only._
+Home › Guides › COA Batch Numbers: Why They Have to Match Your VialBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/peptide-coa-batch-number-matching.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+# COA Batch Numbers: Why They Have to Match Your Vial
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-> **The core idea:** A COA only describes the specific batch it was run on. If the batch number on the certificate doesn't match the number on your vial, the report isn't about your product.
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+
+The core idea: A COA only describes the specific batch it was run on. If the batch number on the certificate doesn't match the number on your vial, the report isn't about your product.
 
 ## Why batch matching matters
 
@@ -25,21 +29,56 @@ It's usually printed on the vial label and stated on the COA. Both should agree,
 
 A mismatch means the certificate describes some other batch. Regard that as an unanswered question, not a pass.
 
-Related: [COA reuse and theft](/articles/coa-reuse-and-theft.html) · [how to verify a COA](/articles/how-to-verify-a-coa.html).
+## Where the batch number lives, and where it does not
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+On the vial label, usually as a short alphanumeric code, sometimes printed, sometimes on a small sticker.
+It is rarely on the outer box, which is why photographing the label before discarding anything is worth the
+ten seconds. On the report it appears in a field called batch, lot, or sample ID, and on a laboratory's own
+verification portal it is often part of the record's address. A vendor's listing page may show a batch
+number too, but a listing can be updated after the fact; the label is the one that travelled with the
+product.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## The four outcomes of a match attempt
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Exact match. The label's batch appears on a report that resolves on the laboratory's domain and
+names the vendor as the client. That is the strongest routine evidence a buyer can get.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Match on the vendor's page but not on the lab's. The report exists as a file the vendor hosts, with
+the right batch, but the laboratory's own portal does not return it. Treat this as unverified: the document
+may be genuine, but nothing outside the vendor's control says so.
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Report exists, batch differs. The vendor has testing for the product but not for your production
+run. This is common and not damning in itself — testing lags production — but it means the report
+is evidence about someone else's vial, and the honest description of your vial is “untested so far”.
 
-## Common questions
+No report at all. Either the product line is untested or the vendor's archive is incomplete. Ask.
+The answer — a batch number and a link, or a reassurance — is itself informative.
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## Why repeat reports on one batch are worth more than one
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+A single report is a snapshot. Two reports on the same batch, months apart, tell you whether the material
+held up in storage, and they are hard to fake convincingly because the second one has to agree with the
+first within the drift you would expect. A vendor that re-tests old batches is spending money on results
+that cannot improve its headline figure, which is precisely why the practice is credible.
+
+## Counting reports the right way
+
+A report count is only meaningful next to a product count. Two hundred reports across a hundred products
+is coverage; two hundred reports across five products is one product line tested forty times. Both are
+legitimate patterns, but they answer different questions, and a vendor quoting the first number without the
+second is inviting you to assume the more flattering shape. Ask how many distinct products the archive
+covers, and check whether the item you are buying is among them.
+
+Related: COA reuse and theft · how to verify a COA.
+
+Get 10% off with code HEALTHYLIFE10 →
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+Does a Peptide COA Expire? What the Date Really Means · Growth Guys batch number check · How to Read a Peptide COA (And Spot a Fake One) · How to Verify a Peptide COA on the Lab's Own Portal
+
+## How this vendor is documented
+Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

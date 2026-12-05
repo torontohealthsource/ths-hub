@@ -1,15 +1,6 @@
 # In Vitro, and What a Dish Cannot Show
 
-In Vitro, and What a Dish Cannot Show
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Cells in isolation answer a narrower question than their results are used for
 
@@ -69,11 +60,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
 - Why IGF-1 LR3 Assays Read Lower
 - What the SS-31 Trials Actually Found
 - What a Systematic Review Is
 - What a Meta-Analysis Adds
 - What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits
+- Randomisation and Why It Matters

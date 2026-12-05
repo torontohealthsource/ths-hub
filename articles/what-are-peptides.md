@@ -1,11 +1,20 @@
 # What Are Peptides? A Beginner's Guide (Canada 2026)
 
-_What peptides are, how they differ from proteins, the difference between research and pharmaceutical peptides, and how they're regulated in Canada — a plain-English starting point._
+-
 
-Source: https://growthguyscanada.ca/articles/what-are-peptides.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **What is a peptide, in one line?** A short chain of amino acids — the same building
+The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+
+# What Are Peptides? A Beginner's Guide (Canada 2026)
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+What is a peptide, in one line? A short chain of amino acids — the same building
 blocks proteins are made of, just fewer of them (typically 2 to 50), linked together by
 peptide bonds. That's a structural definition, not a claim about what any specific peptide
 does.
@@ -27,12 +36,15 @@ compound and how it's sold, not in the category "peptide" itself.
 
 ## How peptides are typically categorized by researchers
 
-| Category | What it generally refers to |
-| --- | --- |
-| Metabolic/GLP-1 class | Compounds like semaglutide, tirzepatide, retatrutide |
-| Growth hormone secretagogues | Compounds like CJC-1295, ipamorelin, sermorelin |
-| Tissue-focused research peptides | Compounds like BPC-157, TB-500 |
-| Bioregulators / signaling peptides | Compounds like epitalon, GHK-Cu |
+Category | What it generally refers to |
+
+Metabolic/GLP-1 class | Compounds like semaglutide, tirzepatide, retatrutide |
+
+Growth hormone secretagogues | Compounds like CJC-1295, ipamorelin, sermorelin |
+
+Tissue-focused research peptides | Compounds like BPC-157, TB-500 |
+
+Bioregulators / signaling peptides | Compounds like epitalon, GHK-Cu |
 
 This is a categorization convention researchers use to organize the field, not an endorsement
 of any claim about what a given compound does — see our compound-specific pages for what's
@@ -42,38 +54,36 @@ actually documented about each.
 
 Canadian regulation of peptides is compound-specific and has shifted meaningfully in 2026 —
 see our dedicated explainers for the current picture rather than relying on any general statement here:
-[are peptides legal in Canada](/articles/are-peptides-legal-in-canada.html) and
-[what "research use only" actually means](/articles/research-use-only-meaning.html).
+are peptides legal in Canada and
+what "research use only" actually means.
 
 ## Where to go next
 
-- [How to read a Certificate of Analysis](/articles/how-to-read-a-peptide-coa.html) — the single most useful skill before buying anything
+How to read a Certificate of Analysis — the single most useful skill before buying anything
 
-- [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) — practical sourcing
+- Buying peptides in Canada — practical sourcing
 
-- [Free vendor-vetting quiz](/vendor-quiz.html)
-
-- [Reconstitution calculator](/reconstitution-calculator.html) — concentration and syringe-unit math
+- Free vendor-vetting quiz
 
 ## FAQ
 
-**What is a peptide?** A short chain of amino acids linked by peptide bonds — typically 2 to 50 amino acids.
+What is a peptide? A short chain of amino acids linked by peptide bonds — typically 2 to 50 amino acids.
 
-**How are peptides different from proteins?** Size and structure — peptides are shorter, proteins longer and often more complex. The line is a convention, not a hard rule.
+How are peptides different from proteins? Size and structure — peptides are shorter, proteins longer and often more complex. The line is a convention, not a hard rule.
 
-**Are peptides drugs?** Some are approved pharmaceuticals (insulin, GLP-1 medications). Others are sold as research chemicals. It depends on the specific compound, not the category.
+Are peptides drugs? Some are approved pharmaceuticals (insulin, GLP-1 medications). Others are sold as research chemicals. It depends on the specific compound, not the category.
 
-**Are peptides legal in Canada?** It depends on the specific compound and how it's sold — see the dedicated legal explainer.
+Are peptides legal in Canada? It depends on the specific compound and how it's sold — see the dedicated legal explainer.
 
-**What does "research use only" mean?** A regulatory label about intended use, not a safety grade — see the dedicated explainer.
+What does "research use only" mean? A regulatory label about intended use, not a safety grade — see the dedicated explainer.
 
-*For research and educational purposes only. Not medical advice.*
+For research and educational purposes only. Not medical advice.
 
-Related guides[Are peptides legal in Canada?](/articles/are-peptides-legal-in-canada.html) · [How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Related guides
 
-## Common questions
+Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide · What an Endotoxin Test Shows (and When It Actually Matters)
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
----
-_General educational information, not claims about any specific company or compound. For research and educational purposes only. Not medical advice._
+## What can be checked about this vendor
+Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

@@ -1,18 +1,10 @@
 # How to Read the Terms Attached to a Discount
 
-How to Read the Terms Attached to a Discount
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # The conditions that decide whether a code works on your cart
 
-Updated October 7, 2026.
+A minimum is the most common condition and the easiest to miss, because a code that fails on a small cart and works on a larger one looks like an expired code to the person testing it.
 
 ## Minimum spend
 
@@ -42,11 +34,23 @@ A store serving several countries may run different codes per region, or honour 
 
 Some codes carry a published end date; many simply stop. An undated listing cannot distinguish the two, which is why the date a claim was checked matters more than any expiry the page quotes.
 
+## Where to check this independently
+
+The claims on this page about the conditions that decide whether a code works on your cart can be checked against sources outside this site:
+
+the code this site documents, and what it actually does
+- whether two codes can be stacked
+- the Competition Bureau of Canada, which regulates price claims
+
 The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
-Where a discount code is actually applied, and why the stage matters
-- Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- What a code restriction actually looks like in a cart
+- Chain of Custody, and Why Who Sent the Sample Matters
+- What Actually Degrades a Peptide in Storage
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims
+- How to Find the Paper Behind a Peptide Claim

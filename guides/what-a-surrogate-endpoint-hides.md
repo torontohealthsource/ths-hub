@@ -1,15 +1,6 @@
 # What a Surrogate Endpoint Hides
 
-What a Surrogate Endpoint Hides
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Measuring a marker instead of an outcome, and when that substitution fails
 
@@ -60,11 +51,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- Why Semaglutide Is the Outlier Here
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
-- Why IGF-1 LR3 Assays Read Lower
+- What Subgroup Analysis Can and Cannot Do
+- What a Funnel Plot Shows
+- What a Confidence Level Is Not
+- How a Discount Code Is Applied at the Cart Stage
+- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself

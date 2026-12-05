@@ -1,15 +1,6 @@
 # What Research Use Only Means
 
-What Research Use Only Means
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A label with a legal meaning that differs from how it is usually read
 
@@ -64,11 +55,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- What a Cohort Study Can Show
-- Replication, and Why It Matters More Than Novelty
-- What an Abstract Leaves Out
-- How to Find the Full Text
-- What a References List Tells You
-- What an Impact Factor Measures
-- What Grey Literature Is
-- Reading a Regulatory Decision
+- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One
+- How to Read a Third-Party Peptide Lab Report
+- Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure

@@ -1,11 +1,18 @@
 # HPLC vs Mass Spec: What Each Peptide Test Actually Tells You
 
-_Mass spectrometry confirms identity; HPLC measures purity. What each peptide test proves, and why one without the other is incomplete. Educational only._
+Home › Guides › HPLC vs Mass Spec: What Each Peptide Test Actually Tells YouBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/hplc-vs-mass-spec-peptide-testing.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+Independently tested, 262 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
-> **The core idea:** HPLC and mass spectrometry answer different questions. Mass spec confirms *identity* — is this the molecule it claims to be? HPLC measures *purity* — how much of the sample is that molecule versus everything else? A complete COA needs both.
+# HPLC vs Mass Spec: What Each Peptide Test Actually Tells You
+
+Growth Guys promo code, verified December 5, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+The core idea: HPLC and mass spectrometry answer different questions. Mass spec confirms identity — is this the molecule it claims to be? HPLC measures purity — how much of the sample is that molecule versus everything else? A complete COA needs both.
 
 ## What mass spec proves
 
@@ -19,14 +26,59 @@ HPLC separates a sample into its components and reports the percentage that is t
 
 A high HPLC purity number on the wrong molecule is meaningless, and a confirmed identity with unknown purity is half a picture. Read both, together.
 
-Related: [purity vs identity on a COA](/articles/coa-purity-vs-identity.html) · [how to read a COA](/articles/how-to-read-a-peptide-coa.html).
+## What HPLC actually does
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+High-performance liquid chromatography separates a mixture into its components. The dissolved sample is
+pumped at high pressure through a column packed with fine particles; different molecules cling to the
+packing with different strength and therefore leave the column at different times. A detector at the end
+— for peptides, usually ultraviolet absorbance at a wavelength the peptide bond absorbs — draws a
+trace of what comes out and when. Each component is a peak; the area under a peak is proportional to how
+much of that component was present. Purity is the main peak's area as a share of the total. What HPLC cannot
+do is tell you what any peak is. It knows that something came out at 12.4 minutes and how much; it does
+not know that the something is the peptide on the label.
 
-## Common questions
+## What mass spectrometry actually does
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Mass spectrometry weighs molecules. The sample is ionised, the ions are pushed through a field that sorts
+them by mass-to-charge ratio, and a detector records which masses arrived. For a peptide the result is a
+molecular weight, which is compared with the weight calculated from the sequence on the label. That is an
+identity test: the right molecule has the right mass, and a different molecule almost always does not.
+What mass spectrometry is poor at is quantity. Ionisation efficiency varies from molecule to molecule, so
+the size of a mass peak is not a reliable measure of how much of it was there; a report that quotes a purity
+figure “by MS” is usually reporting something looser than an HPLC purity.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## Why you need both
+
+Together the two instruments answer two different questions. HPLC says how clean the sample is; MS says
+what it is. A sample can be 99% clean and the wrong molecule, or the right molecule at 80% clean, and either
+instrument alone would miss one of those. This is why a complete peptide COA reads “identity confirmed by
+MS, purity by HPLC” and reports the method for each. The combined instrument, LC-MS, runs the
+chromatography and then weighs each peak as it emerges, so every peak in the purity trace gets an identity
+— which also answers the question HPLC alone leaves open: what were the impurities?
+
+## Reading the method line on a report
+
+The method line tells you what was and was not measured. “HPLC-UV, 220 nm” is a purity
+measurement of everything that absorbs at that wavelength; salts and water do not, and are not counted.
+“MALDI-TOF” or “ESI-MS” is an identity measurement. “LC-MS” is both. A
+report that lists only one of these has answered only one of the two questions, and the missing one is worth
+asking about before treating the certificate as complete.
+
+## What neither instrument tells you
+
+Neither HPLC nor MS reports how many milligrams are in the vial, whether the contents are sterile, or
+whether endotoxin is present. Those are separate assays. A high purity from HPLC and a matching mass from MS
+describe the material's composition, not its amount or its microbiological state, and a vendor's testing
+claim is only as broad as the assays that were actually run.
+
+Related: purity vs identity on a COA · how to read a COA.
+
+🧪 Run the free vendor check →
+Related guides
+
+Janoshik vs In-House Testing: Why the Difference Matters · The 5 Levels of Peptide Testing Proof (And Which One You Actually Have) · Domestic vs Overseas Peptide Vendors: What Actually Differs · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard
+
+Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## Testing, shipping, and time on the record
+Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

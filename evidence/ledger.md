@@ -1,1030 +1,1029 @@
-# Cart ledger — 112 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 401 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
-Cart ledger — 112 hash-chained HEALTHYLIFE10 tests | Toronto Health Source 
 # The cart ledger
-112 tests across 37 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+401 tests across 98 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
 
-### 2026-10-05T15:31:52-04:00
-Product | KPV 10mg | 
+### 2026-12-05T15:31:09-05:00
+Product | CJC-1295 with DAC 5mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "KPV 10mg", "run_at": "2026-10-05T15:31:52-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-12-05T15:31:09-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 7165d6191cfccead7d3d0918a73575af2647e4fa207269971131996ee535c499 | 
+Previous hash | e05c1c2013886ecdb2031ae32f5a6f3866dcbc5f506deb09f8a313bc5b03005a |
 
-This hash | f22d0ad8866b8b72c2d3828981bd666daecc8dcf2141b67b1e8aa91d2bd308e1 | 
+This hash | e95677e607af05b598b24e061122989d748c180761cbd8d175f392c666b0567f |
 
-### 2026-10-05T00:01:31-04:00
-Product | SS-31 50mg | 
+### 2026-12-05T01:00:19-05:00
+Product | KPV 10mg |
 
-Subtotal | $150.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $15.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $135.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "SS-31 50mg", "run_at": "2026-10-05T00:01:31-04:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "KPV 10mg", "run_at": "2026-12-05T01:00:19-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | eed4722a420492f45eeb9ffddd5567a1b8e551069a0ef0c5e2fdea2cb1040d46 | 
+Previous hash | 0f4c0ab26eb4cf9a812dfca50791de31c676b7905fa3f7985245fa6b5a4f60c2 |
 
-This hash | 7165d6191cfccead7d3d0918a73575af2647e4fa207269971131996ee535c499 | 
+This hash | e05c1c2013886ecdb2031ae32f5a6f3866dcbc5f506deb09f8a313bc5b03005a |
 
-### 2026-10-04T22:15:23-04:00
-Product | MOTS-c 10mg | 
+### 2026-12-05T00:39:12-05:00
+Product | Epitalon 10mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $36.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "MOTS-c 10mg", "run_at": "2026-10-04T22:15:23-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-05T00:39:12-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | 0468d3365db9ef68b9dce338de9cdf1e033308918ac1063d052382bd3a792e84 | 
+Previous hash | cc0ec2ac30d189e9e91791c82fb835a3ee9e311419c8f47fa08ee1d789736517 |
 
-This hash | eed4722a420492f45eeb9ffddd5567a1b8e551069a0ef0c5e2fdea2cb1040d46 | 
+This hash | 0f4c0ab26eb4cf9a812dfca50791de31c676b7905fa3f7985245fa6b5a4f60c2 |
 
-### 2026-10-04T15:30:23-04:00
-Product | Tirzepatide 60mg | 
+### 2026-12-04T22:15:41-05:00
+Product | Ipamorelin 10mg |
 
-Subtotal | $1,800.00 CAD | 
+Subtotal | $70.00 CAD |
 
-Discount | $180.00 CAD | 
+Discount | $7.00 CAD |
 
-Total | $1,620.00 CAD | 
+Total | $63.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$180.00 CAD", "product": "Tirzepatide 60mg", "run_at": "2026-10-04T15:30:23-04:00", "status": "PASS", "subtotal": "$1,800.00 CAD", "total": "$1,620.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-12-04T22:15:41-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
 
-Previous hash | e7dbf494ea7c7d4a7b75b15c2d8c88aecde949b972d3a9a2195b466a03a0d0cb | 
+Previous hash | e643750344c2b42327d652f7f6e802743f103f0f3296ff3f886f5e52a58b6d01 |
 
-This hash | 0468d3365db9ef68b9dce338de9cdf1e033308918ac1063d052382bd3a792e84 | 
+This hash | cc0ec2ac30d189e9e91791c82fb835a3ee9e311419c8f47fa08ee1d789736517 |
 
-### 2026-10-04T13:57:36-04:00
-Product | Cartalax 20mg | 
+### 2026-12-04T15:37:06-05:00
+Product | Chonluten 30mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $36.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Cartalax 20mg", "run_at": "2026-10-04T13:57:36-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Chonluten 30mg", "run_at": "2026-12-04T15:37:06-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 4e88e9fe7118f59d61e95a7dca1a2b2c21a7f9fb51f92334b14a79dcdd439672 | 
+Previous hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb |
 
-This hash | e7dbf494ea7c7d4a7b75b15c2d8c88aecde949b972d3a9a2195b466a03a0d0cb | 
+This hash | e643750344c2b42327d652f7f6e802743f103f0f3296ff3f886f5e52a58b6d01 |
 
-### 2026-10-04T00:01:23-04:00
-Product | CJC-1295 with DAC 5mg | 
+### 2026-12-04T00:39:20-05:00
+Product | CJC-1295 no DAC 10mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-10-04T00:01:23-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-12-04T00:39:20-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | f31413a6b6803cab7ad7bec611c7e107bfe835d355dedd4ffb1527902534217a | 
+Previous hash | 353960092875037f1b6e3c6dc6c1b634977c93c07e04753b697b4fa5e4b32b01 |
 
-This hash | 4e88e9fe7118f59d61e95a7dca1a2b2c21a7f9fb51f92334b14a79dcdd439672 | 
+This hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb |
 
-### 2026-10-03T22:15:23-04:00
-Product | Sildenafil 50mg Tablets | 
+### 2026-12-04T00:30:43-05:00
+Product | 5-Amino-1MQ 50mg |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $80.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $8.00 CAD |
 
-Total | $54.00 CAD | 
+Total | $72.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sildenafil 50mg Tablets", "run_at": "2026-10-03T22:15:23-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "5-Amino-1MQ 50mg", "run_at": "2026-12-04T00:30:43-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
 
-Previous hash | a6dd24666c8e4968fc0b48d86f33c61da53a9b861204beae12230326ec60cdc2 | 
+Previous hash | d63d0931153f2aa3b50d12f9641ab918cbe33d751c4694f7f753dc1abe353d65 |
 
-This hash | f31413a6b6803cab7ad7bec611c7e107bfe835d355dedd4ffb1527902534217a | 
+This hash | 353960092875037f1b6e3c6dc6c1b634977c93c07e04753b697b4fa5e4b32b01 |
 
-### 2026-10-03T18:20:45-04:00
-Product | HGH – Batch GGC39 420iu Kit | 
+### 2026-12-04T00:10:36-05:00
+Product | HGH – Batch GGC43 280IU Kit |
 
-Subtotal | $340.00 CAD | 
+Subtotal | $280.00 CAD |
 
-Discount | $34.00 CAD | 
+Discount | $28.00 CAD |
 
-Total | $306.00 CAD | 
+Total | $252.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$34.00 CAD", "product": "HGH – Batch GGC39 420iu Kit", "run_at": "2026-10-03T18:20:45-04:00", "status": "PASS", "subtotal": "$340.00 CAD", "total": "$306.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$28.00 CAD", "product": "HGH – Batch GGC43 280IU Kit", "run_at": "2026-12-04T00:10:36-05:00", "status": "PASS", "subtotal": "$280.00 CAD", "total": "$252.00 CAD"} |
 
-Previous hash | d65c0aa9b825ccd2b826513b02012c64ab595089c4ab6f95d7dba90f831e6cd3 | 
+Previous hash | 363e29baf7bf3168dc19df5f7ef3b7d107044bccbd70c70d0be3fdca567afd81 |
 
-This hash | a6dd24666c8e4968fc0b48d86f33c61da53a9b861204beae12230326ec60cdc2 | 
+This hash | d63d0931153f2aa3b50d12f9641ab918cbe33d751c4694f7f753dc1abe353d65 |
 
-### 2026-10-03T15:30:23-04:00
-Product | Eloralintide 10mg | 
+### 2026-12-04T00:05:42-05:00
+Product | KPV 10mg |
 
-Subtotal | $150.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $15.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $135.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-10-03T15:30:23-04:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "KPV 10mg", "run_at": "2026-12-04T00:05:42-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 02b53521949077730ca5321196f2d4edd1a1b007ce1a15088ad1e9a7c61375e7 | 
+Previous hash | 45846dc38404d242fec6956af3d88ed33bcb93ed25997dbe667befa9cdbfd1c6 |
 
-This hash | d65c0aa9b825ccd2b826513b02012c64ab595089c4ab6f95d7dba90f831e6cd3 | 
+This hash | 363e29baf7bf3168dc19df5f7ef3b7d107044bccbd70c70d0be3fdca567afd81 |
 
-### 2026-10-03T00:01:28-04:00
-Product | MOTS-c 10mg | 
+### 2026-12-03T22:15:37-05:00
+Product | BPC-157 5mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $36.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "MOTS-c 10mg", "run_at": "2026-10-03T00:01:28-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "BPC-157 5mg", "run_at": "2026-12-03T22:15:37-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | ed486f2b83b05749821f359460f487ac69613f5b28fd9c2beb146f1559953c4d | 
+Previous hash | 8ed6d351c28bfdf0069b60548434b8e57ed4d954ff12a1283d3805e61e1386b4 |
 
-This hash | 02b53521949077730ca5321196f2d4edd1a1b007ce1a15088ad1e9a7c61375e7 | 
+This hash | 45846dc38404d242fec6956af3d88ed33bcb93ed25997dbe667befa9cdbfd1c6 |
 
-### 2026-10-02T22:15:23-04:00
-Product | Enclomiphene 12.5mg Tablets | 
+### 2026-12-03T15:30:53-05:00
+Product | Melanotan-2 10mg |
 
-Subtotal | $90.00 CAD | 
+Subtotal | $55.00 CAD |
 
-Discount | $9.00 CAD | 
+Discount | $5.50 CAD |
 
-Total | $81.00 CAD | 
+Total | $49.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Enclomiphene 12.5mg Tablets", "run_at": "2026-10-02T22:15:23-04:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "Melanotan-2 10mg", "run_at": "2026-12-03T15:30:53-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
 
-Previous hash | 7cda716d20d82499ea64e51a5cd95c378e0147072509783756cf1cedeca8d93a | 
+Previous hash | 3a253923c56dce33620239ca97bd699fe25b756db380da471e313c82d194e8a3 |
 
-This hash | ed486f2b83b05749821f359460f487ac69613f5b28fd9c2beb146f1559953c4d | 
+This hash | 8ed6d351c28bfdf0069b60548434b8e57ed4d954ff12a1283d3805e61e1386b4 |
 
-### 2026-10-02T15:30:21-04:00
-Product | SS-31 50mg | 
+### 2026-12-03T00:30:40-05:00
+Product | Cartalax 20mg |
 
-Subtotal | $150.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $15.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $135.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "SS-31 50mg", "run_at": "2026-10-02T15:30:21-04:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Cartalax 20mg", "run_at": "2026-12-03T00:30:40-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | a61f67bc714a969681162ded8b14b3a32578c617e6694a51ceb31bcc2b375316 | 
+Previous hash | 989b3299a82fc8565cf1cbaada38dd2cb34c49a2182bd3197aca7a2e572b2901 |
 
-This hash | 7cda716d20d82499ea64e51a5cd95c378e0147072509783756cf1cedeca8d93a | 
+This hash | 3a253923c56dce33620239ca97bd699fe25b756db380da471e313c82d194e8a3 |
 
-### 2026-10-02T10:42:49-04:00
-Product | Ipamorelin 10mg | 
+### 2026-12-03T00:16:23-05:00
+Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
 
-Subtotal | $70.00 CAD | 
+Subtotal | $75.00 CAD |
 
-Discount | $7.00 CAD | 
+Discount | $7.50 CAD |
 
-Total | $63.00 CAD | 
+Total | $67.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-10-02T10:42:49-04:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-03T00:16:23-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
 
-Previous hash | 6077a5450d085ce2a1561eae04521aaf36d9c4b8b77f93da95a332ffaa6bc23c | 
+Previous hash | 88ea984530a0a8c543d75bee8d512db242267b020c0a9bbad97f41575a8df579 |
 
-This hash | a61f67bc714a969681162ded8b14b3a32578c617e6694a51ceb31bcc2b375316 | 
+This hash | 989b3299a82fc8565cf1cbaada38dd2cb34c49a2182bd3197aca7a2e572b2901 |
 
-### 2026-10-02T00:08:24-04:00
-Product | Retatrutide 10mg | 
+### 2026-12-03T00:10:39-05:00
+Product | VIP 10mg |
 
-Subtotal | $90.00 CAD | 
+Subtotal | $70.00 CAD |
 
-Discount | $9.00 CAD | 
+Discount | $7.00 CAD |
 
-Total | $81.00 CAD | 
+Total | $63.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Retatrutide 10mg", "run_at": "2026-10-02T00:08:24-04:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "VIP 10mg", "run_at": "2026-12-03T00:10:39-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
 
-Previous hash | 5f79f50e7de79da046f0c1f3d90b67130a32dff0c81c290b1252d97344963678 | 
+Previous hash | 6e0ad631b19b5db4f116338992f381050a00e827f9c65b98a39d7f1fbf2c309f |
 
-This hash | 6077a5450d085ce2a1561eae04521aaf36d9c4b8b77f93da95a332ffaa6bc23c | 
+This hash | 88ea984530a0a8c543d75bee8d512db242267b020c0a9bbad97f41575a8df579 |
 
-### 2026-10-01T22:18:06-04:00
-Product | MOTS-c 10mg | 
+### 2026-12-03T00:05:39-05:00
+Product | GHK-Cu 90mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $36.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "MOTS-c 10mg", "run_at": "2026-10-01T22:18:06-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "GHK-Cu 90mg", "run_at": "2026-12-03T00:05:39-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 0b0fd9f4fa0a6bb422b67dad2e727611524b706cd853bc375cde679b9ced4260 | 
+Previous hash | 14a68945bcab3515106271e3631e33fd702286787ee0a1ca14263a6f608e45e7 |
 
-This hash | 5f79f50e7de79da046f0c1f3d90b67130a32dff0c81c290b1252d97344963678 | 
+This hash | 6e0ad631b19b5db4f116338992f381050a00e827f9c65b98a39d7f1fbf2c309f |
 
-### 2026-10-01T15:30:31-04:00
-Product | hCG 18,000iu | 
+### 2026-12-02T15:31:00-05:00
+Product | 5-Amino-1MQ 50mg |
 
-Subtotal | $80.00 CAD | 
+Subtotal | $80.00 CAD |
 
-Discount | $8.00 CAD | 
+Discount | $8.00 CAD |
 
-Total | $72.00 CAD | 
+Total | $72.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "hCG 18,000iu", "run_at": "2026-10-01T15:30:31-04:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "5-Amino-1MQ 50mg", "run_at": "2026-12-02T15:31:00-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
 
-Previous hash | fd904b25a6a948094c32a1a69df26174c57a9182c8a7013c49122daea4170478 | 
+Previous hash | 57ac9d2768b3a1eb9992f9a8b150ad76a740daa0a1858b3e824341ebc80c0f6c |
 
-This hash | 0b0fd9f4fa0a6bb422b67dad2e727611524b706cd853bc375cde679b9ced4260 | 
+This hash | 14a68945bcab3515106271e3631e33fd702286787ee0a1ca14263a6f608e45e7 |
 
-### 2026-10-01T13:51:47-04:00
-Product | GLOW Blend 70mg | 
+### 2026-12-02T00:30:40-05:00
+Product | GHK-Cu 100mg |
 
-Subtotal | $85.00 CAD | 
+Subtotal | $55.00 CAD |
 
-Discount | $8.50 CAD | 
+Discount | $5.50 CAD |
 
-Total | $76.50 CAD | 
+Total | $49.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.50 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-10-01T13:51:47-04:00", "status": "PASS", "subtotal": "$85.00 CAD", "total": "$76.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "GHK-Cu 100mg", "run_at": "2026-12-02T00:30:40-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
 
-Previous hash | cc9036d17d292857b778463e34598e11a1cccef83bf2bcbb4efd1ee54541fcf1 | 
+Previous hash | 735a9065c271a7bffecd5a2ee1d0a86ccd44af4417da5c247c9a3790bccec602 |
 
-This hash | fd904b25a6a948094c32a1a69df26174c57a9182c8a7013c49122daea4170478 | 
+This hash | 57ac9d2768b3a1eb9992f9a8b150ad76a740daa0a1858b3e824341ebc80c0f6c |
 
-### 2026-10-01T00:01:19-04:00
-Product | BPC-157 / TB-500 “Healing Blend” 10mg/10mg | 
+### 2026-12-02T00:12:07-05:00
+Product | Sermorelin 10mg |
 
-Subtotal | $80.00 CAD | 
+Subtotal | $75.00 CAD |
 
-Discount | $8.00 CAD | 
+Discount | $7.50 CAD |
 
-Total | $72.00 CAD | 
+Total | $67.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "BPC-157 / TB-500 “Healing Blend” 10mg/10mg", "run_at": "2026-10-01T00:01:19-04:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-02T00:12:07-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
 
-Previous hash | 59b3430626afc2cce28deb76c28fb6a5233fa61ce3660a2d724832ad792ea897 | 
+Previous hash | f09f20304aff3e05ea8550bc34c1074594b12502517bbb36a328add19cea1bd9 |
 
-This hash | cc9036d17d292857b778463e34598e11a1cccef83bf2bcbb4efd1ee54541fcf1 | 
+This hash | 735a9065c271a7bffecd5a2ee1d0a86ccd44af4417da5c247c9a3790bccec602 |
 
-### 2026-09-30T22:22:34-04:00
-Product | Aromasin (Exemestane) Tablets 12.5mg | 
+### 2026-12-02T00:10:39-05:00
+Product | Tirzepatide 10mg |
 
-Subtotal | $70.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $7.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $63.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-09-30T22:22:34-04:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Tirzepatide 10mg", "run_at": "2026-12-02T00:10:39-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 4c0bf1d244c278553f7e9f57255bb72ee4c910753e39a1ec16f64a977b85f057 | 
+Previous hash | ed395c17184d3e8479a64c4bd7fc68df602d63a03054592758e1748c945ddb7e |
 
-This hash | 59b3430626afc2cce28deb76c28fb6a5233fa61ce3660a2d724832ad792ea897 | 
+This hash | f09f20304aff3e05ea8550bc34c1074594b12502517bbb36a328add19cea1bd9 |
 
-### 2026-09-30T15:30:25-04:00
-Product | Aromasin (Exemestane) Tablets 12.5mg | 
+### 2026-12-02T00:05:37-05:00
+Product | PT-141 10mg |
 
-Subtotal | $70.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $7.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $63.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-09-30T15:30:25-04:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-12-02T00:05:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 4e4c14fefde944c5afc7296faddc4e76bb4738803bc7afecb0d929ac63a66279 | 
+Previous hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d |
 
-This hash | 4c0bf1d244c278553f7e9f57255bb72ee4c910753e39a1ec16f64a977b85f057 | 
+This hash | ed395c17184d3e8479a64c4bd7fc68df602d63a03054592758e1748c945ddb7e |
 
-### 2026-09-30T13:47:32-04:00
-Product | Sildenafil 50mg Tablets | 
+### 2026-12-01T22:15:41-05:00
+Product | Aromasin (Exemestane) Tablets 12.5mg |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $70.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $7.00 CAD |
 
-Total | $54.00 CAD | 
+Total | $63.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sildenafil 50mg Tablets", "run_at": "2026-09-30T13:47:32-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-01T22:15:41-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
 
-Previous hash | ddfbc88b43a66a4e4b3c05287a6050ab48cb7d0f17ec05dd4f2d71fcfe32edc6 | 
+Previous hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7 |
 
-This hash | 4e4c14fefde944c5afc7296faddc4e76bb4738803bc7afecb0d929ac63a66279 | 
+This hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d |
 
-### 2026-09-30T13:37:14-04:00
-Product | Ipamorelin 10mg | 
+### 2026-12-01T15:31:05-05:00
+Product | MOTS-c 40mg |
 
-Subtotal | $70.00 CAD | 
+Subtotal | $120.00 CAD |
 
-Discount | $7.00 CAD | 
+Discount | $12.00 CAD |
 
-Total | $63.00 CAD | 
+Total | $108.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-09-30T13:37:14-04:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-01T15:31:05-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
 
-Previous hash | 962adc458bf2592d8de9c6b189edbc645d37e52cfa78865c90f3d2276d461b28 | 
+Previous hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831 |
 
-This hash | ddfbc88b43a66a4e4b3c05287a6050ab48cb7d0f17ec05dd4f2d71fcfe32edc6 | 
+This hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7 |
 
-### 2026-09-30T09:44:08-04:00
-Product | Mazdutide 10mg | 
+### 2026-12-01T01:00:16-05:00
+Product | Mazdutide 10mg |
 
-Subtotal | $100.00 CAD | 
+Subtotal | $100.00 CAD |
 
-Discount | $10.00 CAD | 
+Discount | $10.00 CAD |
 
-Total | $90.00 CAD | 
+Total | $90.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-09-30T09:44:08-04:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-01T01:00:16-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
 
-Previous hash | 5626ec28db3b318176325d1ff69b6381f7b104ae0666f82ea2f9530e09014fc1 | 
+Previous hash | e0e185dabe20dc1219d7c06f439b06530ee84858bb926e8e6b6f6534b01a0be7 |
 
-This hash | 962adc458bf2592d8de9c6b189edbc645d37e52cfa78865c90f3d2276d461b28 | 
+This hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831 |
 
-### 2026-09-30T09:27:43-04:00
-Product | Cerebrolysin 6 x 60mg (360mg Box) | 
+### 2026-12-01T00:30:52-05:00
+Product | Semaglutide 5mg |
 
-Subtotal | $125.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $12.50 CAD | 
+Discount | $5.00 CAD |
 
-Total | $112.50 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.50 CAD", "product": "Cerebrolysin 6 x 60mg (360mg Box)", "run_at": "2026-09-30T09:27:43-04:00", "status": "PASS", "subtotal": "$125.00 CAD", "total": "$112.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Semaglutide 5mg", "run_at": "2026-12-01T00:30:52-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | cb39bfcb8d6e7076f53547ed76596f3da9fd5b2e036bb2e294857445c61a3130 | 
+Previous hash | 23d53a8cdb5e1f8ff37b7ccd5a18a3ae345e436585d26220e7bfc0502cbc3bc5 |
 
-This hash | 5626ec28db3b318176325d1ff69b6381f7b104ae0666f82ea2f9530e09014fc1 | 
+This hash | e0e185dabe20dc1219d7c06f439b06530ee84858bb926e8e6b6f6534b01a0be7 |
 
-### 2026-09-30T00:24:53-04:00
-Product | CJC-1295 with DAC 5mg | 
+### 2026-12-01T00:10:51-05:00
+Product | Melanotan-1 10mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-09-30T00:24:53-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Melanotan-1 10mg", "run_at": "2026-12-01T00:10:51-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | b774a11e18e6c19397e044cdf41e3d96009893ee32e7bde77d28a5684735f9e4 | 
+Previous hash | 0106eddc34fa18986053056914a5dbbd93125c6809d6eb3d1bd2a568bdc3b38d |
 
-This hash | cb39bfcb8d6e7076f53547ed76596f3da9fd5b2e036bb2e294857445c61a3130 | 
+This hash | 23d53a8cdb5e1f8ff37b7ccd5a18a3ae345e436585d26220e7bfc0502cbc3bc5 |
 
-### 2026-09-29T22:15:23-04:00
-Product | Ovagen 10mg | 
+### 2026-12-01T00:05:51-05:00
+Product | Cardiogen 20mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $36.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Ovagen 10mg", "run_at": "2026-09-29T22:15:23-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-01T00:05:51-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | e06d284e2872bcb232dd512cbae11edc0cd9c632d31e38efc3e6383dbd3b3062 | 
+Previous hash | 731ef2cea89195a1a3dcd8568d1bf39f09c449b2f572b20d925d2e4fbc9df6cc |
 
-This hash | b774a11e18e6c19397e044cdf41e3d96009893ee32e7bde77d28a5684735f9e4 | 
+This hash | 0106eddc34fa18986053056914a5dbbd93125c6809d6eb3d1bd2a568bdc3b38d |
 
-### 2026-09-29T15:30:32-04:00
-Product | Retatrutide 60mg | 
+### 2026-11-30T22:15:55-05:00
+Product | Retatrutide 10mg |
 
-Subtotal | $300.00 CAD | 
+Subtotal | $64.00 CAD |
 
-Discount | $30.00 CAD | 
+Discount | $6.40 CAD |
 
-Total | $270.00 CAD | 
+Total | $57.60 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$30.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-09-29T15:30:32-04:00", "status": "PASS", "subtotal": "$300.00 CAD", "total": "$270.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.40 CAD", "product": "Retatrutide 10mg", "run_at": "2026-11-30T22:15:55-05:00", "status": "PASS", "subtotal": "$64.00 CAD", "total": "$57.60 CAD"} |
 
-Previous hash | d9f152120b581fb33c368f98327a89c03bfa8a6f79893344890c5b8db6b82159 | 
+Previous hash | 8b70d42db0a7bd79206679a1f8399fba6c749ce433dc8c770dd42e8cb4005823 |
 
-This hash | e06d284e2872bcb232dd512cbae11edc0cd9c632d31e38efc3e6383dbd3b3062 | 
+This hash | 731ef2cea89195a1a3dcd8568d1bf39f09c449b2f572b20d925d2e4fbc9df6cc |
 
-### 2026-09-29T10:23:53-04:00
-Product | Orforglipron 6mg Tablets | 
+### 2026-11-30T15:31:30-05:00
+Product | Sermorelin 10mg |
 
-Subtotal | $175.00 CAD | 
+Subtotal | $60.00 CAD |
 
-Discount | $17.50 CAD | 
+Discount | $6.00 CAD |
 
-Total | $157.50 CAD | 
+Total | $54.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-09-29T10:23:53-04:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sermorelin 10mg", "run_at": "2026-11-30T15:31:30-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
 
-Previous hash | 197522ed6e99fe279b4c4e393b0f53d2e9babf407024258d0f0581849481499f | 
+Previous hash | 763a2583be8eb5790109baa39df3fb170ca2cf0ec585ab3f1f2622d2aca26176 |
 
-This hash | d9f152120b581fb33c368f98327a89c03bfa8a6f79893344890c5b8db6b82159 | 
+This hash | 8b70d42db0a7bd79206679a1f8399fba6c749ce433dc8c770dd42e8cb4005823 |
 
-### 2026-09-29T00:01:24-04:00
-Product | Selank 10mg | 
+### 2026-11-30T00:30:47-05:00
+Product | CJC-1295 with DAC 5mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Selank 10mg", "run_at": "2026-09-29T00:01:24-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-11-30T00:30:47-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | bf98033de9440e2b97438dff5afc34e9515139409f2064e205318327e1970832 | 
+Previous hash | 3e5a22d79ced2cb47386bc4e3a98b773bd7af4e83e7e6e1458851317a3aa5168 |
 
-This hash | 197522ed6e99fe279b4c4e393b0f53d2e9babf407024258d0f0581849481499f | 
+This hash | 763a2583be8eb5790109baa39df3fb170ca2cf0ec585ab3f1f2622d2aca26176 |
 
-### 2026-09-28T22:15:22-04:00
-Product | Telmisartan 40mg Tablets | 
+### 2026-11-30T00:12:21-05:00
+Product | Orforglipron 6mg Tablets |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $140.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $14.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $126.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-09-28T22:15:22-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.00 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-11-30T00:12:21-05:00", "status": "PASS", "subtotal": "$140.00 CAD", "total": "$126.00 CAD"} |
 
-Previous hash | 0f2a204a884d9ae66b0b068e3cb2298d9eb042f261407aa453fbc73e61c98fda | 
+Previous hash | cd0685320281d081a2c10d0575089f3d8e6e4bd4bacd30c353a15c0e29cba924 |
 
-This hash | bf98033de9440e2b97438dff5afc34e9515139409f2064e205318327e1970832 | 
+This hash | 3e5a22d79ced2cb47386bc4e3a98b773bd7af4e83e7e6e1458851317a3aa5168 |
 
-### 2026-09-28T08:35:03-04:00
-Product | Tirzepatide 10mg | 
+### 2026-11-30T00:10:46-05:00
+Product | MOTS-c 10mg |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $32.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $3.20 CAD |
 
-Total | $54.00 CAD | 
+Total | $28.80 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Tirzepatide 10mg", "run_at": "2026-09-28T08:35:03-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "MOTS-c 10mg", "run_at": "2026-11-30T00:10:46-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
 
-Previous hash | 480d662a83dc8b1e0c498cee267d90bd58122b563ab4e220ce985f163b6b2e8e | 
+Previous hash | 073220aa4ee319195d68dd1631dd1240368ecf77431983d3484cbe98c96ed30f |
 
-This hash | 0f2a204a884d9ae66b0b068e3cb2298d9eb042f261407aa453fbc73e61c98fda | 
+This hash | cd0685320281d081a2c10d0575089f3d8e6e4bd4bacd30c353a15c0e29cba924 |
 
-### 2026-09-28T00:01:27-04:00
-Product | Melanotan-1 10mg | 
+### 2026-11-30T00:05:49-05:00
+Product | MOTS-c 20mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $56.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $5.60 CAD |
 
-Total | $45.00 CAD | 
+Total | $50.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Melanotan-1 10mg", "run_at": "2026-09-28T00:01:27-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "MOTS-c 20mg", "run_at": "2026-11-30T00:05:49-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
 
-Previous hash | 7281009f8c684b89b5e46cd0d02c30e69b04d24d40d12070d289d404e5fc948d | 
+Previous hash | b7dac0738099b6f9762c2e9a83f4fe9795572284f06d77b421305b1463a5411a |
 
-This hash | 480d662a83dc8b1e0c498cee267d90bd58122b563ab4e220ce985f163b6b2e8e | 
+This hash | 073220aa4ee319195d68dd1631dd1240368ecf77431983d3484cbe98c96ed30f |
 
-### 2026-09-27T22:15:19-04:00
-Product | BPC-157 5mg | 
+### 2026-11-29T22:15:49-05:00
+Product | CJC-1295 no DAC 10mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $32.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $3.20 CAD |
 
-Total | $36.00 CAD | 
+Total | $28.80 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "BPC-157 5mg", "run_at": "2026-09-27T22:15:19-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-11-29T22:15:49-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
 
-Previous hash | 6248ead52a4dec203c25481678f610b63605d8eeb527fbf1e68a1f23e2ba84a2 | 
+Previous hash | 87a6b2bc5a7bf3a590b55fa7343b29c55e4090d80ece4fc290fdd1e0bb9cd345 |
 
-This hash | 7281009f8c684b89b5e46cd0d02c30e69b04d24d40d12070d289d404e5fc948d | 
+This hash | b7dac0738099b6f9762c2e9a83f4fe9795572284f06d77b421305b1463a5411a |
 
-### 2026-09-27T15:28:22-04:00
-Product | Melanotan-2 10mg | 
+### 2026-11-29T15:45:36-05:00
+Product | Sermorelin 10mg |
 
-Subtotal | $55.00 CAD | 
+Subtotal | $60.00 CAD |
 
-Discount | $5.50 CAD | 
+Discount | $6.00 CAD |
 
-Total | $49.50 CAD | 
+Total | $54.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "Melanotan-2 10mg", "run_at": "2026-09-27T15:28:22-04:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sermorelin 10mg", "run_at": "2026-11-29T15:45:36-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
 
-Previous hash | 6e340ba3df3a4ea90696ea637bc942ea4f79075ad111f805096bdf2c9617c21a | 
+Previous hash | 56548bbad99539947831393a9cd5d411801eabdd87f2a392ddb0d546ca2585a9 |
 
-This hash | 6248ead52a4dec203c25481678f610b63605d8eeb527fbf1e68a1f23e2ba84a2 | 
+This hash | 87a6b2bc5a7bf3a590b55fa7343b29c55e4090d80ece4fc290fdd1e0bb9cd345 |
 
-### 2026-09-27T14:39:57-04:00
-Product | FOXO4-DRI 10mg | 
+### 2026-11-29T03:38:50-05:00
+Product | MOTS-c 10mg |
 
-Subtotal | $80.00 CAD | 
+Subtotal | $32.00 CAD |
 
-Discount | $8.00 CAD | 
+Discount | $3.20 CAD |
 
-Total | $72.00 CAD | 
+Total | $28.80 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "FOXO4-DRI 10mg", "run_at": "2026-09-27T14:39:57-04:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "MOTS-c 10mg", "run_at": "2026-11-29T03:38:50-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
 
-Previous hash | da4a79f5df8e8561326748e4517c5bdea15648df1ec3ffb87f1b544726c910b6 | 
+Previous hash | b06fe09b7345511615728363bea5eca9c7664d8c08966498b19b4cf1bd7206e5 |
 
-This hash | 6e340ba3df3a4ea90696ea637bc942ea4f79075ad111f805096bdf2c9617c21a | 
+This hash | 56548bbad99539947831393a9cd5d411801eabdd87f2a392ddb0d546ca2585a9 |
 
-### 2026-09-27T00:01:21-04:00
-Product | Chonluten 30mg | 
+### 2026-11-29T03:01:07-05:00
+Product | Sermorelin 10mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $60.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $6.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $54.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Chonluten 30mg", "run_at": "2026-09-27T00:01:21-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sermorelin 10mg", "run_at": "2026-11-29T03:01:07-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
 
-Previous hash | 9eac339dc3165d7bd542df56f706b09fd80a1a0ab1b2af05aea30c40a936c3b3 | 
+Previous hash | b7c74c6bc91537683cbf57974cc8e4f2ce495afb2690d0b9c092a54c2b4ea0fd |
 
-This hash | da4a79f5df8e8561326748e4517c5bdea15648df1ec3ffb87f1b544726c910b6 | 
+This hash | b06fe09b7345511615728363bea5eca9c7664d8c08966498b19b4cf1bd7206e5 |
 
-### 2026-09-26T22:15:21-04:00
-Product | TB-500 10mg | 
+### 2026-11-29T02:37:12-05:00
+Product | Chonluten 30mg |
 
-Subtotal | $70.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $7.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $63.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "TB-500 10mg", "run_at": "2026-09-26T22:15:21-04:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Chonluten 30mg", "run_at": "2026-11-29T02:37:12-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | d4d5907ffaf36ae414930ac605aa73399123ee6acca05a296282ec365dea2f60 | 
+Previous hash | fc9ef8732927497bbecd672e6ff0524e44c9f614fa8f7a89ece1a1dc49e2f4dd |
 
-This hash | 9eac339dc3165d7bd542df56f706b09fd80a1a0ab1b2af05aea30c40a936c3b3 | 
+This hash | b7c74c6bc91537683cbf57974cc8e4f2ce495afb2690d0b9c092a54c2b4ea0fd |
 
-### 2026-09-26T16:21:11-04:00
-Product | Retatrutide 30mg | 
+### 2026-11-28T00:30:46-05:00
+Product | Retatrutide 60mg |
 
-Subtotal | $200.00 CAD | 
+Subtotal | $240.00 CAD |
 
-Discount | $20.00 CAD | 
+Discount | $24.00 CAD |
 
-Total | $180.00 CAD | 
+Total | $216.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$20.00 CAD", "product": "Retatrutide 30mg", "run_at": "2026-09-26T16:21:11-04:00", "status": "PASS", "subtotal": "$200.00 CAD", "total": "$180.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$24.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-11-28T00:30:46-05:00", "status": "PASS", "subtotal": "$240.00 CAD", "total": "$216.00 CAD"} |
 
-Previous hash | 5ae277af6bd6ac06787573f731d5c5c43cd20bb1581af3889b88496a903d6cc2 | 
+Previous hash | 2357770084317be27423a34ec5f7f593e5d7587e37711f1599c6ca7a50ca4184 |
 
-This hash | d4d5907ffaf36ae414930ac605aa73399123ee6acca05a296282ec365dea2f60 | 
+This hash | fc9ef8732927497bbecd672e6ff0524e44c9f614fa8f7a89ece1a1dc49e2f4dd |
 
-### 2026-09-26T11:09:37-04:00
-Product | Survodutide 10mg | 
+### 2026-11-28T00:24:25-05:00
+Product | Epitalon 10mg |
 
-Subtotal | $100.00 CAD | 
+Subtotal | $32.00 CAD |
 
-Discount | $10.00 CAD | 
+Discount | $3.20 CAD |
 
-Total | $90.00 CAD | 
+Total | $28.80 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-09-26T11:09:37-04:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "Epitalon 10mg", "run_at": "2026-11-28T00:24:25-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
 
-Previous hash | 7695a0276c227be3d64121de465be469cc00806da8c4055a9bb704d7c79468b7 | 
+Previous hash | 925edbe9ac874f51a3ea72a9dcd0be400be27d4f3a996d29701945ea85a8136b |
 
-This hash | 5ae277af6bd6ac06787573f731d5c5c43cd20bb1581af3889b88496a903d6cc2 | 
+This hash | 2357770084317be27423a34ec5f7f593e5d7587e37711f1599c6ca7a50ca4184 |
 
-### 2026-09-26T00:01:23-04:00
-Product | SLU-PP-332 20mg Tablets | 
+### 2026-11-28T00:10:47-05:00
+Product | Survodutide 10mg |
 
-Subtotal | $120.00 CAD | 
+Subtotal | $80.00 CAD |
 
-Discount | $12.00 CAD | 
+Discount | $8.00 CAD |
 
-Total | $108.00 CAD | 
+Total | $72.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "SLU-PP-332 20mg Tablets", "run_at": "2026-09-26T00:01:23-04:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-11-28T00:10:47-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
 
-Previous hash | 04411b499ba8b14c70e79604b762efaf9eb7945848ddc84f6f85d797a6d8eb5a | 
+Previous hash | 730814c55dc114b63659cee61716101037afe61a67a347de270d5f498ce1a815 |
 
-This hash | 7695a0276c227be3d64121de465be469cc00806da8c4055a9bb704d7c79468b7 | 
+This hash | 925edbe9ac874f51a3ea72a9dcd0be400be27d4f3a996d29701945ea85a8136b |
 
-### 2026-09-25T22:15:25-04:00
-Product | Clenbuterol HCl 40mcg Tablets | 
+### 2026-11-28T00:05:46-05:00
+Product | BPC-157 / TB-500 Blend 10mg/10mg |
 
-Subtotal | $80.00 CAD | 
+Subtotal | $64.00 CAD |
 
-Discount | $8.00 CAD | 
+Discount | $6.40 CAD |
 
-Total | $72.00 CAD | 
+Total | $57.60 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Clenbuterol HCl 40mcg Tablets", "run_at": "2026-09-25T22:15:25-04:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.40 CAD", "product": "BPC-157 / TB-500 Blend 10mg/10mg", "run_at": "2026-11-28T00:05:46-05:00", "status": "PASS", "subtotal": "$64.00 CAD", "total": "$57.60 CAD"} |
 
-Previous hash | 5e78e508b370996153a00198785e8b76a39e8a407a57e4a65a04098ee4df4627 | 
+Previous hash | 9f82213a929f53017216a904a9388964b14a0cc7ee7d8642d48d4b884172ebcc |
 
-This hash | 04411b499ba8b14c70e79604b762efaf9eb7945848ddc84f6f85d797a6d8eb5a | 
+This hash | 730814c55dc114b63659cee61716101037afe61a67a347de270d5f498ce1a815 |
 
-### 2026-09-25T15:25:23-04:00
-Product | PT-141 10mg | 
+### 2026-11-27T22:16:20-05:00
+Product | PT-141 10mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-09-25T15:25:23-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "PT-141 10mg", "run_at": "2026-11-27T22:16:20-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | 046e924b913f02e9526f59090cddc3bcd5f7f64321e988ed0ab25539f7f38685 | 
+Previous hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c |
 
-This hash | 5e78e508b370996153a00198785e8b76a39e8a407a57e4a65a04098ee4df4627 | 
+This hash | 9f82213a929f53017216a904a9388964b14a0cc7ee7d8642d48d4b884172ebcc |
 
-### 2026-09-25T00:01:24-04:00
-Product | hCG 7,000iu | 
+### 2026-11-27T15:30:52-05:00
+Product | Ipamorelin 10mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $56.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $5.60 CAD |
 
-Total | $36.00 CAD | 
+Total | $50.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "hCG 7,000iu", "run_at": "2026-09-25T00:01:24-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-11-27T15:30:52-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
 
-Previous hash | 80620958bacd639d3ba8f0155ff9418db633d29d0f9afabffe063edd7a3d0c89 | 
+Previous hash | 19a9dc7b379fddc160588973c89196bd5946deedc682446b763fb07b96ee67af |
 
-This hash | 046e924b913f02e9526f59090cddc3bcd5f7f64321e988ed0ab25539f7f38685 | 
+This hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c |
 
-### 2026-09-24T22:15:23-04:00
-Product | Ovagen 10mg | 
+### 2026-11-27T01:14:34-05:00
+Product | GLOW Blend 70mg |
 
-Subtotal | $40.00 CAD | 
+Subtotal | $68.00 CAD |
 
-Discount | $4.00 CAD | 
+Discount | $6.80 CAD |
 
-Total | $36.00 CAD | 
+Total | $61.20 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Ovagen 10mg", "run_at": "2026-09-24T22:15:23-04:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.80 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-11-27T01:14:34-05:00", "status": "PASS", "subtotal": "$68.00 CAD", "total": "$61.20 CAD"} |
 
-Previous hash | b490c7ebed18c0a8b79a07bf80f2a3d30e88cc2295bb2673ecb37c3b2bbb1d53 | 
+Previous hash | 9bab6f2adecb210bfbbecc0bee9a0bca84d5fb63225ab91848dd91f760f7952d |
 
-This hash | 80620958bacd639d3ba8f0155ff9418db633d29d0f9afabffe063edd7a3d0c89 | 
+This hash | 19a9dc7b379fddc160588973c89196bd5946deedc682446b763fb07b96ee67af |
 
-### 2026-09-24T17:18:11-04:00
-Product | HGH – Batch GGC38 280iu Kit | 
+### 2026-11-27T00:49:59-05:00
+Product | VIP 10mg |
 
-Subtotal | $280.00 CAD | 
+Subtotal | $56.00 CAD |
 
-Discount | $28.00 CAD | 
+Discount | $5.60 CAD |
 
-Total | $252.00 CAD | 
+Total | $50.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$28.00 CAD", "product": "HGH – Batch GGC38 280iu Kit", "run_at": "2026-09-24T17:18:11-04:00", "status": "PASS", "subtotal": "$280.00 CAD", "total": "$252.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "VIP 10mg", "run_at": "2026-11-27T00:49:59-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
 
-Previous hash | f2b2dfadf65bbc44b44daa30389e5e0faf108de14cc3aa167cecc095bbb1e8b0 | 
+Previous hash | df56c29f05d69f880665326f1fee2effd96648396c7dc8590e5dcb8ef2e739de |
 
-This hash | b490c7ebed18c0a8b79a07bf80f2a3d30e88cc2295bb2673ecb37c3b2bbb1d53 | 
+This hash | 9bab6f2adecb210bfbbecc0bee9a0bca84d5fb63225ab91848dd91f760f7952d |
 
-### 2026-09-24T16:36:29-04:00
-Product | BAM15 Tablets | 
+### 2026-11-26T22:15:53-05:00
+Product | Ipamorelin 10mg |
 
-Subtotal | $160.00 CAD | 
+Subtotal | $56.00 CAD |
 
-Discount | $16.00 CAD | 
+Discount | $5.60 CAD |
 
-Total | $144.00 CAD | 
+Total | $50.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$16.00 CAD", "product": "BAM15 Tablets", "run_at": "2026-09-24T16:36:29-04:00", "status": "PASS", "subtotal": "$160.00 CAD", "total": "$144.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-11-26T22:15:53-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
 
-Previous hash | 9c47481780e478827eb3da6eae92f202e049cc8245f7531aa42a82291944e95c | 
+Previous hash | 58c464713687e083e12c7a3b0bb762961621a1203a4f98ff08fd4b23b332bdaa |
 
-This hash | f2b2dfadf65bbc44b44daa30389e5e0faf108de14cc3aa167cecc095bbb1e8b0 | 
+This hash | df56c29f05d69f880665326f1fee2effd96648396c7dc8590e5dcb8ef2e739de |
 
-### 2026-09-24T16:19:22-04:00
-Product | Enclomiphene Tablets | 
+### 2026-11-26T15:30:50-05:00
+Product | PT-141 10mg |
 
-Subtotal | $90.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $9.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $81.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Enclomiphene Tablets", "run_at": "2026-09-24T16:19:22-04:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "PT-141 10mg", "run_at": "2026-11-26T15:30:50-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | 406797f545600167f758ea8be9210fc7757a791d497c11caa1a9eae6ca59cc2a | 
+Previous hash | 6f5aec33c0d647e1c4dc0c518d7e53e1a76e3c799e50de24f5c1740c93e7a8b0 |
 
-This hash | 9c47481780e478827eb3da6eae92f202e049cc8245f7531aa42a82291944e95c | 
+This hash | 58c464713687e083e12c7a3b0bb762961621a1203a4f98ff08fd4b23b332bdaa |
 
-### 2026-09-24T15:57:14-04:00
-Product | Sildenafil 50mg Tablets | 
+### 2026-11-26T00:30:48-05:00
+Product | Thymosin Alpha-1 12.5mg |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $56.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $5.60 CAD |
 
-Total | $54.00 CAD | 
+Total | $50.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sildenafil 50mg Tablets", "run_at": "2026-09-24T15:57:14-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Thymosin Alpha-1 12.5mg", "run_at": "2026-11-26T00:30:48-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
 
-Previous hash | 6501e257c61c87fc95938d236b536dfe25a6a6c87e9ee96852d3da106fa9a83f | 
+Previous hash | 192875a6d48684ffb88e081c53e485e913667af1d3f8a83eff260510b1d972a6 |
 
-This hash | 406797f545600167f758ea8be9210fc7757a791d497c11caa1a9eae6ca59cc2a | 
+This hash | 6f5aec33c0d647e1c4dc0c518d7e53e1a76e3c799e50de24f5c1740c93e7a8b0 |
 
-### 2026-09-24T15:30:36-04:00
-Product | SLU-PP-332 20mg Tablets | 
+### 2026-11-26T00:12:01-05:00
+Product | Retatrutide 30mg |
 
-Subtotal | $120.00 CAD | 
+Subtotal | $144.00 CAD |
 
-Discount | $12.00 CAD | 
+Discount | $14.40 CAD |
 
-Total | $108.00 CAD | 
+Total | $129.60 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "SLU-PP-332 20mg Tablets", "run_at": "2026-09-24T15:30:36-04:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.40 CAD", "product": "Retatrutide 30mg", "run_at": "2026-11-26T00:12:01-05:00", "status": "PASS", "subtotal": "$144.00 CAD", "total": "$129.60 CAD"} |
 
-Previous hash | 1fcfdadc29dd656644ae42bd0d997c4314aece85658f6b6d5ab24f86e2c73476 | 
+Previous hash | f0ea3187aaedb5cc829e6220c84f0d2e751922713a34a4fe29c680ea5c7fa911 |
 
-This hash | 6501e257c61c87fc95938d236b536dfe25a6a6c87e9ee96852d3da106fa9a83f | 
+This hash | 192875a6d48684ffb88e081c53e485e913667af1d3f8a83eff260510b1d972a6 |
 
-### 2026-09-24T11:01:58-04:00
-Product | HGH – Batch GGC39 420iu Kit | 
+### 2026-11-26T00:10:50-05:00
+Product | MOTS-c 40mg |
 
-Subtotal | $400.00 CAD | 
+Subtotal | $96.00 CAD |
 
-Discount | $40.00 CAD | 
+Discount | $9.60 CAD |
 
-Total | $360.00 CAD | 
+Total | $86.40 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$40.00 CAD", "product": "HGH – Batch GGC39 420iu Kit", "run_at": "2026-09-24T11:01:58-04:00", "status": "PASS", "subtotal": "$400.00 CAD", "total": "$360.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.60 CAD", "product": "MOTS-c 40mg", "run_at": "2026-11-26T00:10:50-05:00", "status": "PASS", "subtotal": "$96.00 CAD", "total": "$86.40 CAD"} |
 
-Previous hash | 06a0e664815a24ce4823d10fc1fb1f747f4e4eed529371565f7e528618c76ec3 | 
+Previous hash | 8bb0c3b4e174bcc5dd72ae3e5fee1532652b77068f7d8a71bee6af61ff2e59c6 |
 
-This hash | 1fcfdadc29dd656644ae42bd0d997c4314aece85658f6b6d5ab24f86e2c73476 | 
+This hash | f0ea3187aaedb5cc829e6220c84f0d2e751922713a34a4fe29c680ea5c7fa911 |
 
-### 2026-09-24T02:44:57-04:00
-Product | HGH – Batch GGC40 430iu Kit | 
+### 2026-11-26T00:05:49-05:00
+Product | GLOW Blend 70mg |
 
-Subtotal | $430.00 CAD | 
+Subtotal | $68.00 CAD |
 
-Discount | $43.00 CAD | 
+Discount | $6.80 CAD |
 
-Total | $387.00 CAD | 
+Total | $61.20 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$43.00 CAD", "product": "HGH – Batch GGC40 430iu Kit", "run_at": "2026-09-24T02:44:57-04:00", "status": "PASS", "subtotal": "$430.00 CAD", "total": "$387.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.80 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-11-26T00:05:49-05:00", "status": "PASS", "subtotal": "$68.00 CAD", "total": "$61.20 CAD"} |
 
-Previous hash | 039e07a0dfa131d6dd86e4ad634fd37b0365a420bce51e3243c1f1cfd255b570 | 
+Previous hash | 7a8d0016086d56bb5bbf06a5bda3e07857386e8c3020762034a030441fccf15e |
 
-This hash | 06a0e664815a24ce4823d10fc1fb1f747f4e4eed529371565f7e528618c76ec3 | 
+This hash | 8bb0c3b4e174bcc5dd72ae3e5fee1532652b77068f7d8a71bee6af61ff2e59c6 |
 
-### 2026-09-24T00:01:23-04:00
-Product | Orforglipron 6mg | 
+### 2026-11-25T22:15:44-05:00
+Product | GHK-Cu 100mg |
 
-Subtotal | $175.00 CAD | 
+Subtotal | $55.00 CAD |
 
-Discount | $17.50 CAD | 
+Discount | $5.50 CAD |
 
-Total | $157.50 CAD | 
+Total | $49.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg", "run_at": "2026-09-24T00:01:23-04:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "GHK-Cu 100mg", "run_at": "2026-11-25T22:15:44-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
 
-Previous hash | ef93967366af0521c92ee4476340e8c51ac27596cf440deb1479e70a5b6f89eb | 
+Previous hash | 898ac92e09543850b6605bd6d30b28e06a5970a80052f30d3ba70aa3019c799b |
 
-This hash | 039e07a0dfa131d6dd86e4ad634fd37b0365a420bce51e3243c1f1cfd255b570 | 
+This hash | 7a8d0016086d56bb5bbf06a5bda3e07857386e8c3020762034a030441fccf15e |
 
-### 2026-09-23T22:15:24-04:00
-Product | Telmisartan Tablets | 
+### 2026-11-25T15:30:49-05:00
+Product | CJC-1295 no DAC 10mg |
 
-Subtotal | $50.00 CAD | 
+Subtotal | $40.00 CAD |
 
-Discount | $5.00 CAD | 
+Discount | $4.00 CAD |
 
-Total | $45.00 CAD | 
+Total | $36.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan Tablets", "run_at": "2026-09-23T22:15:24-04:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-11-25T15:30:49-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
 
-Previous hash | 4fbe32545e0674ecca6b79fe648c5112bebe476d2406de96add58e172e1d112f | 
+Previous hash | 4b3b0d280e04ab6efaf3923f0272e26c16b27f0cbe74bccf3bbff55da87bf8d6 |
 
-This hash | ef93967366af0521c92ee4476340e8c51ac27596cf440deb1479e70a5b6f89eb | 
+This hash | 898ac92e09543850b6605bd6d30b28e06a5970a80052f30d3ba70aa3019c799b |
 
-### 2026-09-23T17:43:31-04:00
-Product | Cerebrolysin 6 x 60mg (360mg Box) | 
+### 2026-11-25T00:30:43-05:00
+Product | Selank 10mg |
 
-Subtotal | $125.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $12.50 CAD | 
+Discount | $5.00 CAD |
 
-Total | $112.50 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.50 CAD", "product": "Cerebrolysin 6 x 60mg (360mg Box)", "run_at": "2026-09-23T17:43:31-04:00", "status": "PASS", "subtotal": "$125.00 CAD", "total": "$112.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Selank 10mg", "run_at": "2026-11-25T00:30:43-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 179d5e6bcbe438bf86ca666279f443ae5e653d9bc3e47aac84287c3b0365a4e6 | 
+Previous hash | 034080fce514dcda8924f25731b5e12bdec3be699920b76961dc41633cb81c1f |
 
-This hash | 4fbe32545e0674ecca6b79fe648c5112bebe476d2406de96add58e172e1d112f | 
+This hash | 4b3b0d280e04ab6efaf3923f0272e26c16b27f0cbe74bccf3bbff55da87bf8d6 |
 
-### 2026-09-23T10:38:16-04:00
-Product | HGH – Batch GGC39 420iu Kit | 
+### 2026-11-25T00:28:45-05:00
+Product | Survodutide 10mg |
 
-Subtotal | $400.00 CAD | 
+Subtotal | $100.00 CAD |
 
-Discount | $40.00 CAD | 
+Discount | $10.00 CAD |
 
-Total | $360.00 CAD | 
+Total | $90.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$40.00 CAD", "product": "HGH – Batch GGC39 420iu Kit", "run_at": "2026-09-23T10:38:16-04:00", "status": "PASS", "subtotal": "$400.00 CAD", "total": "$360.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-11-25T00:28:45-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
 
-Previous hash | 578716e3e1cb18d3f0617b188c8d9b7f5b30d020194b9bbe54160465befc9b69 | 
+Previous hash | 76984928aa9d894629a38c08bb8b90866a09d1d6edf70eb2c0be441bdb6841df |
 
-This hash | 179d5e6bcbe438bf86ca666279f443ae5e653d9bc3e47aac84287c3b0365a4e6 | 
+This hash | 034080fce514dcda8924f25731b5e12bdec3be699920b76961dc41633cb81c1f |
 
-### 2026-09-23T00:01:23-04:00
-Product | HGH – Batch GGC41 110iu Kit | 
+### 2026-11-25T00:15:41-05:00
+Product | Glutathione 1500mg |
 
-Subtotal | $175.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $17.50 CAD | 
+Discount | $5.00 CAD |
 
-Total | $157.50 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "HGH – Batch GGC41 110iu Kit", "run_at": "2026-09-23T00:01:23-04:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Glutathione 1500mg", "run_at": "2026-11-25T00:15:41-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | f3bee14ce6679abd29411fc4e131f707e82dd93524a492b6b96cb869097cf689 | 
+Previous hash | 23a145ae6e4ac6ad3a67415bdf42b3b78248247a5238ab848278b924b97cdbb6 |
 
-This hash | 578716e3e1cb18d3f0617b188c8d9b7f5b30d020194b9bbe54160465befc9b69 | 
+This hash | 76984928aa9d894629a38c08bb8b90866a09d1d6edf70eb2c0be441bdb6841df |
 
-### 2026-09-22T22:15:24-04:00
-Product | Sildenafil 50mg | 
+### 2026-11-24T22:15:49-05:00
+Product | Thymulin 15mg |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $50.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $5.00 CAD |
 
-Total | $54.00 CAD | 
+Total | $45.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sildenafil 50mg", "run_at": "2026-09-22T22:15:24-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Thymulin 15mg", "run_at": "2026-11-24T22:15:49-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
 
-Previous hash | 2fc2fb1772eaa5998b56fbc77f3bcf449304bedfdedd39f1cc9fb99105aca73c | 
+Previous hash | 6978f72b94a18043612d2b5772ba9896dfed0dfd1ed8be4293ab079bb78eab03 |
 
-This hash | f3bee14ce6679abd29411fc4e131f707e82dd93524a492b6b96cb869097cf689 | 
+This hash | 23a145ae6e4ac6ad3a67415bdf42b3b78248247a5238ab848278b924b97cdbb6 |
 
-### 2026-09-22T15:30:30-04:00
-Product | HGH – Batch GGC39 420iu Kit | 
+### 2026-11-24T15:30:43-05:00
+Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
 
-Subtotal | $400.00 CAD | 
+Subtotal | $75.00 CAD |
 
-Discount | $40.00 CAD | 
+Discount | $7.50 CAD |
 
-Total | $360.00 CAD | 
+Total | $67.50 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$40.00 CAD", "product": "HGH – Batch GGC39 420iu Kit", "run_at": "2026-09-22T15:30:30-04:00", "status": "PASS", "subtotal": "$400.00 CAD", "total": "$360.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-11-24T15:30:43-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
 
-Previous hash | 47ee4a76cd1bdb25408ff97a2492d4bc7eba0671857d6462325b9c59dd381b29 | 
+Previous hash | fb471fee975a329670cd399e79aead350e4fb83c75cb73e75e7c3f4d883630f9 |
 
-This hash | 2fc2fb1772eaa5998b56fbc77f3bcf449304bedfdedd39f1cc9fb99105aca73c | 
+This hash | 6978f72b94a18043612d2b5772ba9896dfed0dfd1ed8be4293ab079bb78eab03 |
 
-### 2026-09-22T09:32:07-04:00
-Product | Tadalafil 20mg | 
+### 2026-11-24T00:43:09-05:00
+Product | hCG 18,000 IU |
 
-Subtotal | $60.00 CAD | 
+Subtotal | $80.00 CAD |
 
-Discount | $6.00 CAD | 
+Discount | $8.00 CAD |
 
-Total | $54.00 CAD | 
+Total | $72.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Tadalafil 20mg", "run_at": "2026-09-22T09:32:07-04:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "hCG 18,000 IU", "run_at": "2026-11-24T00:43:09-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
 
-Previous hash | 1de8e1a8924be3a615ba2232b183baf50301cf6587763269e692c0e776834a2c | 
+Previous hash | 0c9cfe02b81adcd032c4e9cb3aded0ee563a8e5d3c63a51f52d538ced0b994b5 |
 
-This hash | 47ee4a76cd1bdb25408ff97a2492d4bc7eba0671857d6462325b9c59dd381b29 | 
+This hash | fb471fee975a329670cd399e79aead350e4fb83c75cb73e75e7c3f4d883630f9 |
 
-### 2026-09-22T03:39:28-04:00
-Product | Enclomiphene Tablets | 
+### 2026-11-24T00:30:50-05:00
+Product | Semaglutide 10mg |
 
-Subtotal | $90.00 CAD | 
+Subtotal | $80.00 CAD |
 
-Discount | $9.00 CAD | 
+Discount | $8.00 CAD |
 
-Total | $81.00 CAD | 
+Total | $72.00 CAD |
 
-Result | PASS | 
+Result | PASS |
 
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Enclomiphene Tablets", "run_at": "2026-09-22T03:39:28-04:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} | 
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Semaglutide 10mg", "run_at": "2026-11-24T00:30:50-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
 
-Previous hash | 092e9a4badbab744b82b23cbc71b3a3d11ff0e24f654525169ec84c05266e388 | 
+Previous hash | f26b08840e6ef6c9c02f669f6f26652c7c9db1a1b11bf931f1a4bcb2ef18859c |
 
-This hash | 1de8e1a8924be3a615ba2232b183baf50301cf6587763269e692c0e776834a2c | 
+This hash | 0c9cfe02b81adcd032c4e9cb3aded0ee563a8e5d3c63a51f52d538ced0b994b5 |
 
-Showing the most recent 60 of 112 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 401 entries. The chain begins 2026-08-30.

@@ -1,17 +1,21 @@
 # Vendor Communication Red Flags: The Tell Is How They Answer
 
-_The communication red flags that reveal a peptide vendor, and the one question that exposes them. Educational only._
+Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/peptide-vendor-communication-red-flags.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+# Vendor Communication Red Flags: The Tell Is How They Answer
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-> **Short answer:** How a vendor answers a simple testing question tells you more than its entire homepage. Evasiveness is the tell.
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+
+Short answer: How a vendor answers a simple testing question tells you more than its entire homepage. Evasiveness is the tell.
 
 ## Green flags
 
@@ -25,21 +29,62 @@ Deflection, screenshots instead of verifiable links, in-house-only numbers, or p
 
 "Can you link the independent COA for this batch, verifiable on the lab's portal?" A confident vendor answers in one message. The rest reveal themselves.
 
-Related: [vendor red-flags checklist](/articles/peptide-vendor-red-flags.html) · [how to read a COA](/articles/how-to-read-a-peptide-coa.html).
+## The pattern behind the individual flags
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Every communication red flag on a vendor list reduces to one question: does this seller answer a specific
+question with a specific answer? A legitimate operation can tell you which laboratory tested a batch, when,
+and where the report can be read, because those are facts it holds. An operation that does not hold them
+answers with reassurance instead — “all our products are tested”, “we use a top
+lab”, “trust us, thousands of happy customers”. The tell is not tone; it is the substitution
+of a general claim for the particular one you asked about.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## Five exchanges worth having before a first order
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Ask for the batch number and its report. The good answer is a batch identifier and a link that
+resolves on the laboratory's own site. A PDF sent as an attachment is weaker, because a file can be edited;
+a link on the lab's domain cannot.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Ask which laboratory, by name. Then look the laboratory up independently. A named lab with its own
+website, other clients and a way to verify a report number is the answer you want. A lab that exists only on
+the vendor's site is not a third party.
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Ask where the order ships from. The honest answer is a country and, ideally, a city. Evasiveness
+here usually means the parcel crosses a border the vendor would rather not mention, which matters in Canada
+because that border is where orders in this category most often stall.
 
-## Common questions
+Ask what happens if a parcel does not arrive. A reship or refund policy stated in plain words,
+before you have paid, is a commitment. “We have never had a problem” is not.
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Ask a question you already know the answer to. Something checkable from the public record —
+the lowest result they have published, the date of the most recent report. A vendor who answers accurately
+is reading its own record; one who answers with a better number than the record shows has just told you how
+it handles questions it cannot see.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## Timing and channel tell you less than people think
+
+Slow replies, a Telegram channel instead of an email address, or an informal register are weak signals.
+Small legitimate operations are slow and informal; large fraudulent ones are fast and polished. What
+survives contact with a real order is the content of the answers, not their speed or their polish, which is
+why the exchanges above are phrased as questions with checkable answers rather than as impressions.
+
+## The one flag that is close to decisive
+
+Pressure to move the conversation or the payment somewhere it cannot be traced or reversed —
+a personal account, a crypto wallet presented as the only option after a card was offered, a request to
+“confirm” through a different app — is the flag most strongly associated with a parcel
+that never arrives. Unusual payment options on their own are common in this category and prove little; a
+last-minute change of channel is different in kind.
+
+Related: vendor red-flags checklist · how to read a COA.
+
+Get 10% off with code HEALTHYLIFE10 →
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+Peptide Vendor Red Flags: The Checklist · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
+
+## What can be checked about this vendor
+Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

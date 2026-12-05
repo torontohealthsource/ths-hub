@@ -1,15 +1,6 @@
 # What Makes Ipamorelin Easy to Assay
 
-What Makes Ipamorelin Easy to Assay
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The highest purity figures in our set belong to an old, well-characterised molecule, and that is not a coincidence
 
@@ -63,11 +54,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- Reading a Certificate Header
-- What the HGH Assays Actually Measure
 - What the Retatrutide Evidence Actually Covers
 - What the BPC-157 Literature Actually Says
 - What the GHK-Cu Research Covers
 - What Separates Tirzepatide From the Rest
 - What the TB-500 Evidence Looks Like
 - What the Tesamorelin Evidence Covers
+- What the MOTS-c Research Covers
+- Why Semaglutide Is the Outlier Here

@@ -1,15 +1,6 @@
 # What the KPV Literature Amounts To
 
-What the KPV Literature Amounts To
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A three-amino-acid fragment with a small literature, where the honest answer is that there is not much to report
 
@@ -37,7 +28,7 @@ An interesting fragment with a real but small preclinical literature and no huma
 
 ## The published record for this item
 
-The published set we counted contains 4 report(s) naming KPV, averaging 99.63% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 5 report(s) naming KPV, averaging 99.55% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Preclinical breadth is not depth
 
@@ -66,11 +57,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- What Domestic Shipping Changes
-- Why Publishing Failures Matters
 - What a Refund Policy Reveals
 - How Long a Discount Code Should Last
 - What an Anonymous Report Is Worth
 - Reading a Certificate Header
 - What the HGH Assays Actually Measure
 - What the Retatrutide Evidence Actually Covers
+- What the BPC-157 Literature Actually Says
+- What the GHK-Cu Research Covers

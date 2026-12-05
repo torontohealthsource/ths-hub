@@ -1,17 +1,23 @@
 # Does a Peptide COA Expire? What the Date Really Means
 
-_A Certificate of Analysis is a snapshot of one batch on one date. What the date means, why batch-matching beats freshness, and what to ask for. Educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/does-a-peptide-coa-expire.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Does a Peptide COA Expire? What the Date Really MeansBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Does a Peptide COA Expire? What the Date Really Means
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-> **Short answer:** A COA is a snapshot of one batch tested on one date. It doesn't "expire" like milk — but an old COA tied to a batch you're not actually buying tells you little about the vial in your cart. Batch-matching matters more than the calendar.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Verified at checkout December 5, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+
+Short answer: A COA is a snapshot of one batch tested on one date. It doesn't "expire" like milk — but an old COA tied to a batch you're not actually buying tells you little about the vial in your cart. Batch-matching matters more than the calendar.
 
 ## What the date actually means
 
@@ -19,29 +25,65 @@ The date tells you when that specific batch was tested. It's useful context, but
 
 ## Batch-matching beats freshness
 
-The question that matters: does this COA correspond to the *batch you're receiving*? A perfectly fresh report for a different lot doesn't describe your product.
+The question that matters: does this COA correspond to the batch you're receiving? A perfectly fresh report for a different lot doesn't describe your product.
 
 ## What to ask for
 
-- A COA whose **batch or lot number matches** what you're buying.
+A COA whose batch or lot number matches what you're buying.
 
-- Verification on the **lab's own portal**, with the vendor named.
+- Verification on the lab's own portal, with the vendor named.
 
-Related: [COA reuse and theft](/articles/coa-reuse-and-theft.html) · [how to verify a COA](/articles/how-to-verify-a-coa.html).
+## What changes in a vial over time, and what does not
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+A certificate describes a sample on the day it was measured. The peptide in a sealed, lyophilised vial
+stored cold is chemically stable for a long time — months to years for most sequences — and a
+report from six months ago is usually still an accurate description of an unopened vial from the same
+batch. What changes is exposure: heat, light, moisture and repeated freeze-thaw cycles degrade peptides,
+and the report cannot know what the vial went through after it left the laboratory. So the date on a
+certificate is not an expiry; it is the moment the description was true, and the storage history since then
+is the part the certificate cannot cover.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## When an old report is fine, and when it is not
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+An old report on the right batch is good evidence for an unopened vial that was stored as the label
+says. An old report on a different batch is not evidence about your vial at any age, and neither is a new
+one. The date matters least; the batch matters most; and the storage conditions matter in between. A buyer
+who asks “is this COA still valid” is usually asking the wrong question; “is this COA for
+my batch, and how was the batch stored” is the one with an answer.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+## Re-testing: the report that answers the storage question
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+A vendor that re-tests a batch some months after the first report is measuring exactly the thing the
+first report could not: whether the material held up in the vendor's own storage. Two results on one batch
+that agree within a point or so are strong evidence of both the material and the storage. Two that diverge
+are the most informative result a buyer can see, and a vendor that publishes the divergence rather than the
+first result alone is one whose archive is worth reading.
 
-## Common questions
+## How to read a report's date against a listing
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+If a product listing points at a report dated before the batch on the label was made, the report is for
+an earlier batch and the listing has simply not been updated. That is common and not sinister, but it means
+your batch is untested until a newer report appears. If the report is dated after the batch was made and
+names that batch, it describes your vial. If the vendor cannot say which batch a report belongs to, the
+report's date is the least of the problems.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## Storage after delivery
+
+The certificate's description ends at the laboratory door; the buyer's storage begins at the letterbox.
+Lyophilised product kept cold, dark and dry stays close to the tested state for a long time; the same vial
+left on a warm shelf does not, and no certificate will reflect that. The report's date is a poor guide to
+the vial's condition; the buyer's own handling is a much better one.
+
+Related: COA reuse and theft · how to verify a COA.
+
+Get 10% off with code HEALTHYLIFE10 →
+Verified at checkout December 5, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+How to Read a Peptide COA (And Spot a Fake One) · COA Batch Numbers: Why They Have to Match Your Vial · How to Verify a Peptide COA on the Lab's Own Portal · Are Peptide Reviews Online Trustworthy?
+
+## How this vendor is documented
+Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

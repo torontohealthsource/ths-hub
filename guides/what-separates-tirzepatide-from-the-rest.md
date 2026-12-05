@@ -1,15 +1,6 @@
 # What Separates Tirzepatide From the Rest
 
-What Separates Tirzepatide From the Rest
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # It is the item in this index with a genuine approved-drug evidence base, and the contrast is instructive
 
@@ -54,11 +45,11 @@ The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtota
 
 ## Related
 
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
 - What a Purity Percentage Does and Does Not Measure
 - What a Tamper-Evident Record Is, and How to Recompute Ours
 - What 'Verified' Can and Cannot Mean on a Coupon Page
 - What This Site Does Not Establish
 - What HPLC Actually Measures on a Peptide Report
 - What Mass Spectrometry Adds That Purity Does Not
+- What a Reference Standard Is, and Why a Test Needs One
+- Lot-to-Lot Variability, and Why One Report Is Not a Catalogue

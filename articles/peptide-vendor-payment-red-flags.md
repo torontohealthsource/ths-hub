@@ -1,17 +1,23 @@
 # Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
 
-_How a peptide vendor lets you pay is a trust signal. Crypto-only with no card, no refund, and no Canadian business registration is the red flag. A sourcing explainer, educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/peptide-vendor-payment-red-flags.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Peptide Vendor Payment Red Flags: What the Checkout Screen Tells YouBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-> **What payment methods are a red flag when buying peptides in Canada?** The biggest red flag is a vendor that *only* accepts cryptocurrency or e-Transfer with no card option, no refund path, and no verifiable Canadian business registration. A trustworthy domestic vendor gives you at least one reversible or traceable option and a real business behind it. This is a sourcing question, not a health one.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+
+What payment methods are a red flag when buying peptides in Canada? The biggest red flag is a vendor that only accepts cryptocurrency or e-Transfer with no card option, no refund path, and no verifiable Canadian business registration. A trustworthy domestic vendor gives you at least one reversible or traceable option and a real business behind it. This is a sourcing question, not a health one.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
@@ -21,50 +27,48 @@ Here's what most people get wrong: they dismiss the checkout screen as an aftert
 
 ## Which payment options are safe, and which are warning signs?
 
-No single method is automatically good or bad — the pattern is what matters. One irreversible option among several is normal; *only* irreversible options is the tell.
+No single method is automatically good or bad — the pattern is what matters. One irreversible option among several is normal; only irreversible options is the tell.
 
-| Method | What it signals | Reversible? |
-| --- | --- | --- |
-| Credit / debit card | Vendor accepts chargeback exposure — a good sign | Yes (dispute) |
-| Interac e-Transfer | Common and fine *alongside* other options | No |
-| Crypto only | Red flag if it's the *sole* option | No |
-| Gift cards / wire to a person | Strong red flag — walk away | No |
+Method | What it signals | Reversible? |
+
+Credit / debit card | Vendor accepts chargeback exposure — a good sign | Yes (dispute) |
+
+Interac e-Transfer | Common and fine alongside other options | No |
+
+Crypto only | Red flag if it's the sole option | No |
+
+Gift cards / wire to a person | Strong red flag — walk away | No |
 
 ## What else should you check besides the payment method?
 
 Payment is one signal. Pair it with these before you spend anything:
 
-- **Business registration.** A real Canadian vendor is a registered business, not an anonymous handle. If you can't find a business name anywhere, that's a gap.
+Business registration. A real Canadian vendor is a registered business, not an anonymous handle. If you can't find a business name anywhere, that's a gap.
 
-- **A refund or reshipment policy in writing.** "All sales final, crypto only" is the combination that leaves you with zero recourse.
+- A refund or reshipment policy in writing. "All sales final, crypto only" is the combination that leaves you with zero recourse.
 
-- **An independent-lab COA you can verify.** See the vendor-vetting checklist on the [resource page](https://growthguys.coupons).
+- An independent-lab COA you can verify. See the vendor-vetting checklist on the resource page.
 
-- **Consistent contact details.** A support channel that answers specific questions with specific answers may point to a real team behind the site rather than an anonymous reseller.
+- Consistent contact details. A support channel that answers specific questions with specific answers may point to a real team behind the site rather than an anonymous reseller.
 
 ## The one-number rule
 
-A useful gut check: count your *reversible* payment options. If the answer is zero — no card, no dispute path, all money gone the instant it leaves your account — the order carries all of the risk and the vendor carries none. That imbalance is the actual red flag, regardless of how the site looks.
+A useful gut check: count your reversible payment options. If the answer is zero — no card, no dispute path, all money gone the instant it leaves your account — the order carries all of the risk and the vendor carries none. That imbalance is the actual red flag, regardless of how the site looks.
 
 ## Where to take this next
 
-If you want the full checklist in one place — payment, COA, batch matching, and domestic shipping — grab the free vendor-vetting quiz and COA checklist on the [resource page](https://growthguys.coupons). It's the same list I run before I order anything.
+If you want the full checklist in one place — payment, COA, batch matching, and domestic shipping — grab the free vendor-vetting quiz and COA checklist on the resource page. It's the same list I run before I order anything.
 
-**Note:** For research and educational purposes only. Not medical advice.
+Note: For research and educational purposes only. Not medical advice.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Get 10% off with code HEALTHYLIFE10 →
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Or run the free vendor-check quiz →
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Related guides
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Peptide Vendor Red Flags: The Checklist · Vendor Communication Red Flags: The Tell Is How They Answer · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
-
-## Common questions
-
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
-
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## The evidence behind the vendor
+262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

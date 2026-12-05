@@ -1,36 +1,87 @@
 # Importing Peptides From China to Canada: Why the Math Rarely Works
 
-_Ordering peptides direct from China to Canada looks cheap until you add customs risk, no recourse, and unverifiable testing. Here's the real math and the safer alternative._
+-
 
-Source: https://growthguyscanada.ca/articles/importing-peptides-china-canada.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely WorksBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **The headline price is not the real price.** Ordering direct from an overseas supplier looks cheapest per vial — until you price in customs seizures, zero recourse, and testing you can't verify. Once those are in the math, a domestic Canadian vendor with real independent testing usually wins on *expected* cost, not just peace of mind.
+Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+
+# Importing Peptides From China to Canada: Why the Math Rarely Works
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+The headline price is not the real price. Ordering direct from an overseas supplier looks cheapest per vial — until you price in customs seizures, zero recourse, and testing you can't verify. Once those are in the math, a domestic Canadian vendor with real independent testing usually wins on expected cost, not just peace of mind.
 
 ## The hidden costs the per-vial price hides
 
-- **Customs risk.** A held or seized shipment is a 100% loss — and there's no refund and no one to appeal to. Factor the probability of loss into every order and the "cheap" price climbs fast.
+Customs risk. A held or seized shipment is a 100% loss — and there's no refund and no one to appeal to. Factor the probability of loss into every order and the "cheap" price climbs fast.
 
-- **No recourse.** Wrong product, short fill, or nothing arrives? With an anonymous overseas seller, you have no realistic way to make it right.
+- No recourse. Wrong product, short fill, or nothing arrives? With an anonymous overseas seller, you have no realistic way to make it right.
 
-- **Unverifiable testing.** The COA you're shown is often the supplier's own — the same document passed around dozens of resellers ([COA reuse](/articles/coa-reuse-and-theft.html)). You can't tie it to your vial.
+- Unverifiable testing. The COA you're shown is often the supplier's own — the same document passed around dozens of resellers (COA reuse). You can't tie it to your vial.
 
-- **Time + hassle.** Long transit, tracking gaps, and the stress of wondering if it'll clear.
+- Time + hassle. Long transit, tracking gaps, and the stress of wondering if it'll clear.
 
 ## The expected-cost way to think about it
 
-Don't compare sticker prices — compare *expected* cost: price ÷ the chance it actually arrives as described. A slightly pricier domestic vial that reliably shows up, with testing you can verify on the [lab's own portal](/articles/how-to-verify-a-coa.html), beats a cheap one with a real chance of arriving as nothing.
+Don't compare sticker prices — compare expected cost: price ÷ the chance it actually arrives as described. A slightly pricier domestic vial that reliably shows up, with testing you can verify on the lab's own portal, beats a cheap one with a real chance of arriving as nothing.
 
 ## The safer Canadian alternative
 
-A vendor shipping [domestically within Canada](/articles/buy-peptides-canada-safely.html) with independent testing removes the border lottery entirely. See [how to evaluate a Canadian vendor](/articles/canadian-peptide-vendors.html), or score one instantly:
+A vendor shipping domestically within Canada with independent testing removes the border lottery entirely. See how to evaluate a Canadian vendor, or score one instantly:
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+🧪 Run the free vendor check →
+Related guides
 
-## Common questions
+Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide · Peptides and Canada Customs: What Actually Happens at the Border · The Safest Way to Buy Peptides in Canada
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## The arithmetic of expected cost
 
----
-_For research and educational purposes only. Not medical advice. Peptides discussed are not approved for human use in Canada._
+Compare two options honestly and the direct-import price stops looking cheap. Suppose a vial costs a
+third less from an overseas supplier than from a domestic vendor. Now weight each price by the probability
+the parcel arrives: domestic near certain; overseas reduced by whatever share of parcels are held,
+refused or lost, which in this category is not small and is not published. Add the cost of the time,
+because a held parcel is weeks of waiting and a refused one is a restart. Add the cost of testing, because
+an overseas supplier's report is upstream reuse by definition and you would need to test the fill yourself
+to know what arrived. The domestic price includes those things; the import price excludes them and asks you
+to carry them.
+
+## What Canadian customs actually does
+
+Parcels entering Canada are declared and may be examined. Products in this category can be released,
+referred to Health Canada for assessment, or refused, and refused goods are returned or destroyed at the
+importer's expense. There is no practical appeal on a consumer timescale. Buyers who import should read
+Health Canada's current guidance on personal importation of health products and should assume a refused
+parcel is a total loss unless the supplier's policy says otherwise in writing. This is a description of the
+process, not legal advice, and the rules change.
+
+## The recourse gap
+
+A domestic vendor is subject to Canadian consumer protection and reachable through Canadian channels; a
+card payment to a domestic vendor carries chargeback rights. An overseas supplier paid by wire or crypto is
+beyond any of that. The recourse gap does not show up in the price and it does not matter until something
+goes wrong, which is precisely when it is the only thing that matters.
+
+## When importing can still make sense
+
+For a buyer with the means to test what arrives at an independent laboratory, ordering larger quantities
+where the per-vial saving outweighs the risk of loss, and accepting the customs and recourse exposure with
+eyes open, the arithmetic can favour importing. That buyer is running a small supply chain, not making a
+purchase, and should budget for it as one. For anyone buying a few vials, the domestic vendor with a
+verifiable archive is cheaper in expectation almost every time.
+
+## A note on supplier reports
+
+Overseas synthesis houses often supply genuine reports from genuine laboratories. Those reports describe
+the material as it left the synthesis house, in bulk, before it was portioned, shipped, and filled by
+whoever you are buying from. They are the origin of the reuse problem described elsewhere on this site, and
+a buyer importing directly is at the far end of that chain with no report of their own.
+
+Disclosure of the worked example: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and reaches 30% off in total when Bitcoin adds the store's automatic 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## Testing, shipping, and time on the record
+Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

@@ -1,13 +1,6 @@
 # Minimums, Exclusions and Why a Code Can Fail on One Cart
 
-Minimums, Exclusions and Why a Code Can Fail on One Cart
-
-- 
-
- 
- 
-
- 
+-
 
 # What a code restriction actually looks like in a cart
 
@@ -23,20 +16,45 @@ Change one variable at a time. Raise the basket and retry — if it now applies,
 
 ## Why our tests rotate the basket
 
-A code tested against one cart proves only that it works on that cart. Across 662 reads the basket has been rotated over 85 distinct products and from $40.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
+A code tested against one cart proves only that it works on that cart. Across 2396 reads the basket has been rotated over 99 distinct products and from $32.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
 
 ## What this does not tell you
 
 That no restriction exists. It tells you none has appeared across the range we have tested. A restriction outside that range would not have been caught, and the honest claim is the narrow one.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum
-purchase and no product exclusions. Every dated cart test behind that claim is published:
-the evidence index, and the
-full code page.
+## What we would have to see to call a code dead
+
+A code is dead when it fails across the range, not when it fails once. Our standard is a failure that repeats on a fresh guest cart, at more than one basket value, on more than one product, across more than one run. Anything short of that is a reading we publish and keep watching. That threshold is deliberately hard to meet, because the cost of wrongly declaring a working code dead is a reader who stops checking.
+
+## Restrictions that are visible before you try
+
+Some limits are published and cost nothing to check: a minimum order, a category exclusion, a first-order-only flag, an expiry date. These usually sit in small print beside the code or on a terms page, and reading them takes less time than a failed checkout. The useful habit is to look for what is NOT said: a code advertised without a minimum, without exclusions and without an expiry is making three claims by omission, and each is checkable on a cart in seconds.
+
+## Restrictions you can only find at the cart
+
+The ones that matter are usually invisible until you try. A code that applies to most of a catalogue but silently skips one category. A percentage that caps at a maximum reduction. A single-use flag that only reveals itself on a second order. None of these produce a helpful error — the discount line is simply absent or smaller than expected. This is why a cart test at a realistic order size is worth more than any amount of reading, and why testing at several different values catches limits that one test at one value never would.
+
+## Testing at several values is what finds the hidden ones
+
+A single cart test at a convenient amount proves the code works at that amount. It cannot distinguish a flat sitewide discount from one that caps, tiers, or excludes a category you did not happen to add. Running the same code at a low value, a mid value and a high value costs three minutes and separates those cases cleanly: a flat rate produces exactly the same percentage at every point, and anything else produces a visible break. The cart values behind this site are deliberately varied between runs for that reason, rather than re-testing the same comfortable number.
+
+## Where to check this independently
+
+The claims on this page about what a code restriction actually looks like in a cart can be checked against sources outside this site:
+
+the code this site documents, and what it actually does
+- whether two codes can be stacked
+- the Competition Bureau of Canada, which regulates price claims
+
+HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no product carve-outs. The record of every check is public at the evidence index; the full code page explains how the checks are run.
 
 ## Related
 
-Where a discount code is actually applied, and why the stage matters
-- Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- Checking a code yourself, in about two minutes
+- Why Research Peptides Ship as a Dry Powder
+- What the Other One Percent Is
+- Reading the Units on a Peptide Label
+- Chain of Custody, and Why Who Sent the Sample Matters
+- What Actually Degrades a Peptide in Storage
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All

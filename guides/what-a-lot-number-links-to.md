@@ -1,15 +1,6 @@
 # What a Lot Number Links To
 
-What a Lot Number Links To
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The one field that makes a certificate checkable
 
@@ -66,11 +57,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- What a Product Recall Notice Does and Does Not Tell You
-- What Peer Review Checks, and What It Does Not
-- What Third-Party Testing Does Not Cover
-- How to Check a Laboratory Exists
-- How to Tell a Review From an Advert
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What a Meta-Analysis Adds
+- What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits
+- Randomisation and Why It Matters
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies

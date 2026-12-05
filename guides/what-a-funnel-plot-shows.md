@@ -1,15 +1,6 @@
 # What a Funnel Plot Shows
 
-What a Funnel Plot Shows
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A scatter that reveals what a literature is missing
 

@@ -1,15 +1,6 @@
 # What a References List Tells You
 
-What a References List Tells You
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The bibliography is evidence about the paper, before you read a word of it
 
@@ -70,11 +61,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- What a Confidence Interval Means
-- What a P-Value Does Not Say
-- Sample Size and What It Limits
-- Randomisation and Why It Matters
-- Blinding and What It Prevents
-- What a Surrogate Endpoint Hides
-- Publication Bias and the Missing Studies
-- Conflict of Interest Statements
+- How a Recall Is Communicated
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish
+- How to Weigh Conflicting Sources
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot

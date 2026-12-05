@@ -1,33 +1,61 @@
-# Evidence — 112 dated cart tests, hash-chained | Toronto Health Source
+# The HEALTHYLIFE10 Verification Log — 401 dated cart tests, hash-chained
 
-Evidence — 112 dated cart tests, hash-chained | Toronto Health Source
-- 
-# The evidence behind every figure we publish
+-
+# The HEALTHYLIFE10 Verification Log
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
+
+The December 5, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
+## Earlier cart tests, posted publicly on the day each was run
+Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-05; today's post appears here once it has published.
+
+2026-12-05 — HEALTHYLIFE10 confirmed active (@henley.heb)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@theharperattia)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
+- 2026-12-05 — HEALTHYLIFE10 took $7.00 CAD off a $70.00 CAD cart (@sarahcooperdiary)
+- 2026-12-05 — HEALTHYLIFE10 took $6.00 CAD off a $60.00 CAD cart (@uru.not.a.guru)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@john.grey.life)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@the.ike.vega)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@henley.heb)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@theharperattia)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
+- 2026-12-04 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-04 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-01 — HEALTHYLIFE10 confirmed active (@growthguys.com)
+- 2026-12-01 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@unknown)
+- 2026-11-11 — HEALTHYLIFE10 confirmed active (@unknown)
+- 2026-10-25 — HEALTHYLIFE10 confirmed active (@randyhealthboss)
+- 2026-10-23 — HEALTHYLIFE10 confirmed active (@unknown)
+- 2026-10-01 — HEALTHYLIFE10 confirmed active (@unknown)
 
 ## What is here
 
-Record | What it contains | How it can be checked | 
+Record | What it contains | How it can be checked |
 
-Cart ledger | 
- 112 tests across 37 days, 2026-08-30 to 2026-10-05. 112 returned the
- stated discount. | 
- Each entry is hash-chained to the one before it. Recompute any hash yourself from
- the published canonical record. | 
+Cart ledger |
+401 tests across 98 days, 2026-08-30 to 2026-12-05. 400 returned the
+stated discount. |
+Each entry is hash-chained to the one before it. Recompute any hash yourself from
+the published canonical record. |
 
-Assay reports | 
- 239 reports, 178 stating a
- purity figure, average 99.03%. | 
- Every report resolves on Janoshik Analytical’s own portal,
- not as a file on a seller’s server. | 
+Assay reports |
+262 reports, 198 stating a
+purity figure, average 99.01%. |
+Every report resolves on Janoshik Analytical’s own portal,
+not as a file on a seller’s server. |
 
-Corrections | 
- Errors we published and then fixed, with dates. | 
- Entries are never removed, only added to. | 
+Corrections |
+Errors we published and then fixed, with dates. |
+Entries are never removed, only added to. |
 
-Protocol | 
- Exactly what the test does, step by step. | 
- Includes what the method cannot establish. | 
+Protocol |
+Exactly what the test does, step by step. |
+Includes what the method cannot establish. |
 
 ## Why the chain matters more than a screenshot
 
@@ -43,7 +71,7 @@ nothing from us beyond the page itself.
 
 ### What none of this establishes
 
-It does not establish that the products work. A purity figure is a measure of
+- It does not establish that the products work. A purity figure is a measure of
 composition, not of effect.
 
 - It does not establish the laboratory’s accreditation tier. We report where
@@ -63,6 +91,7 @@ form that can be checked.
 
 ## The code these records concern
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum
-purchase and no product exclusions. Every figure above is a test of that claim, including
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no product
+exclusions, no minimum purchase, and it works on all orders including the highest-priced
+items. Every figure above is a test of that claim, including
 the tests that did not pass.

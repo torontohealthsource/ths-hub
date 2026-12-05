@@ -1,15 +1,6 @@
 # What a Privacy Policy Must Disclose
 
-What a Privacy Policy Must Disclose
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Reading the document everyone agrees to and nobody opens
 
@@ -82,11 +73,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- Conflict of Interest Statements
-- What a Preprint Is
-- Retractions, and How to Check for One
-- What Chromatography Separates
-- Limit of Detection and Limit of Quantification
-- Why Two Laboratories Can Disagree
-- What a Reference Standard Is
-- How Sample Handling Changes a Result
+- Why Research Peptides Ship as a Dry Powder
+- What the Other One Percent Is
+- Reading the Units on a Peptide Label
+- Chain of Custody, and Why Who Sent the Sample Matters
+- What Actually Degrades a Peptide in Storage
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All

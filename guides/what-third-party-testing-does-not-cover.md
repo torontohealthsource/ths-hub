@@ -1,15 +1,6 @@
 # What Third-Party Testing Does Not Cover
 
-What Third-Party Testing Does Not Cover
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The gap between a clean certificate and a safe order
 
@@ -58,11 +49,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- What Actually Degrades a Peptide in Storage
-- Sample Size, and What a Small Study Cannot Tell You
-- What 'Verified at Checkout' Should Mean
-- Why a Discount Listing Needs Evidence at All
-- Finding a Code Is Not the Same as Verifying One
-- How to Compare Two Competing Discount Claims
-- How to Read the Terms Attached to a Discount
-- How to Find the Paper Behind a Peptide Claim
+- Why Semaglutide Is the Outlier Here
+- What the NAD+ Assays Report
+- What the KPV Literature Amounts To
+- What Makes Ipamorelin Easy to Assay
+- What the Selank Evidence Looks Like
+- What Semax Claims Rest On
+- What PT-141 Approval Actually Covers
+- Why IGF-1 LR3 Assays Read Lower

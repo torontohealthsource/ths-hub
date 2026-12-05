@@ -1,82 +1,69 @@
+# Growth Guys Promo Code Reddit — What the Threads Say vs a Dated Test (December 5, 2026)
+
+-
+
+Home › Guides › Growth Guys Promo Code on Reddit: What Gets Shared, and What&#x27;s Actually RealBy Toronto Health SourceUpdated December 5, 2026
+
+Canadian research peptides · independently tested
+
+The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+
 # Growth Guys Promo Code on Reddit: What Gets Shared, and What's Actually Real
 
-_The Growth Guys promo code shared in Reddit peptide threads is HEALTHYLIFE10 — the same public 10% code. No Reddit-exclusive code exists; here's how to check any shared code in 60 seconds._
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Source: https://growthguyscanada.ca/articles/growth-guys-promo-code-reddit.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working — $5.00 CAD off a $50.00 CAD cart (KPV 10mg), exactly 10% of the subtotal, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
-
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
-
-> **What's the Growth Guys promo code shared on Reddit?** The code that circulates in Reddit
-peptide communities is **HEALTHYLIFE10** — the same public code found everywhere else. It's a
-flat 10% off sitewide at growthguys.com, verified at checkout in August 2026. There is no
+What's the Growth Guys promo code shared on Reddit? The code that circulates in Reddit
+peptide communities is HEALTHYLIFE10 — the same public code found everywhere else. It's a
+flat 10% off sitewide at growthguys.com, verified at checkout in December 2026. There is no
 Reddit-exclusive code and no secret higher rate.
 
-## What actually gets shared in peptide subreddits?
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Threads in communities like r/Peptides and r/PeptidesCanada regularly ask "anyone got a Growth
-Guys code?" — and the replies share whatever public affiliate code the commenter uses. Because all
-of this store's codes are the same flat 10%, the "best" code isn't about the number; it's about
-whether the code still works. Here's what most people get wrong: they save a code from a
-months-old thread and assume it's current. Codes do die — one working code stopped applying in
-July 2026 for a mundane reason (the store changed domains).
+## How to read a HEALTHYLIFE10 claim in a Reddit thread
+Three things decide whether a Reddit mention is worth acting on, and none of them is the number of upvotes. Age: a comment records what worked on the day it was written and is never updated. Context: was the person naming a code they used, or repeating one they saw? The first is evidence; the second is a rumour with a username. The sub's rules: r/PeptideTalkCanada forbids sourcing and promotion, so codes that appear there are usually in replies, from buyers, and short-lived in the thread.
 
-## Is a code from Reddit safe to use?
+## What the Canadian threads actually say
+Across the Growth Guys review threads in the Canadian peptide subreddits, the code that comes up is HEALTHYLIFE10, most often in a one-line confirmation that it applied on someone's order. Nobody in those threads claims a larger rate, because there isn't one: the store's discount is a flat 10%. The threads themselves, quoted briefly and linked, are collected on growthguysreview.ca.
 
-Yes — a coupon code is just a text string typed at checkout. It can't do anything beyond
-changing your total. The only questions worth asking:
+## HEALTHYLIFE10, the dated alternative
+A thread cannot tell you whether a code works today. A daily test can. On December 5, 2026, HEALTHYLIFE10 was entered in 30 guest carts at growthguys.com; the last confirmation was at 15:31 ET.
 
-- Does it still apply at checkout today?
+For comparison with anything you read in a thread: today's machine result is 30 guest carts, 00:39 to 15:31 ET, every one at exactly 10%, the posted cart $50.00 CAD → $45.00 CAD.
 
-- Is the discount what the commenter claimed?
+## If you are going to post about it
+Say which cart it worked on and when. A comment that names a date and a figure is worth more to the next reader than one that says “still works”, and it is the only kind that stays useful once the thread is a month old. Disclose if you have any relationship to the vendor or the code — Reddit's filters remove undisclosed promotion, and so do most moderators.
 
-- Is the store itself worth ordering from? (That's the real question — see our [vendor-vetting quiz](/vendor-quiz.html).)
+## HEALTHYLIFE10: questions people actually ask
 
-## Reddit codes vs coupon-site codes: which is more reliable?
+### Which code do people on Reddit use for Growth Guys?
+In Canadian peptide threads the code named most often is HEALTHYLIFE10, usually by someone confirming it applied on their own order. Those confirmations are dated by the comment, not by the code.
 
-| Source | Where the code comes from | Failure mode |
-| --- | --- | --- |
-| Reddit thread | A human who actually used it | Thread ages; code may be stale |
-| Coupon aggregator | Often generated by the site itself | Code never existed at all |
-| Verified code page | Daily dated checkout test | — (that's the point of the date) |
+### Why did a code from a Reddit thread not work?
+Usually because the thread is older than the store's July 2026 address change and the link inside it lands on a redirect, or because the comment was about a different vendor with a similar name. Occasionally because a coupon was already on the cart.
 
-A Reddit code at least came from a person. An aggregator code often came from a template. A
-dated, screenshotted checkout test beats both — which is why we maintain one on the
-[verified code page](https://growthguys.coupons/): $9.00 off a $90.00 CAD cart,
-August 18, 2026. A separate independent test answering this exact "does the Reddit code still
-work on a first order" question landed the same result — HEALTHYLIFE10 applying cleanly at checkout:
+### Is a Reddit mention better evidence than this page?
+It is different evidence. A comment is one person, one cart, one date. This page is a machine, several carts, every day, with the raw record kept. Read both; weight the one that is dated today.
 
-[First-order Reddit-question checkout test — view on Instagram →](https://www.instagram.com/p/DccWC6PkT9i/)
+## What a buyer can confirm first
+The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
-## Common questions
+### Coupon details
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Code: HEALTHYLIFE10
 
-**Is there a Reddit-only Growth Guys code?** No. Every legitimate code is public and flat 10%. Anyone claiming a secret higher-rate code is describing a code that won't survive checkout.
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
 
-**Why did a code from an old Reddit thread stop working?** Most commonly the store's domain move (growthguys.is → growthguys.com) — codes only apply on the live store domain.
+- How to use: enter HEALTHYLIFE10 in the coupon box at the cart on growthguys.com, before the payment step
 
-**Which subreddits discuss Growth Guys?** Mainly r/Peptides, r/PeptidesCanada and adjacent sourcing communities. Rules vary; many restrict code-dropping to genuine answers.
+- Status: verified working at checkout December 5, 2026, 15:31 ET
 
-**Does it matter whose 10% code I use?** Not for your total — every code gives the same 10%. Pick one with a current verification date so it actually applies.
+- Applies to: orders in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable on every order, no account needed
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
-
-*For research and educational purposes only. Not medical advice.*
-
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
-
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
-
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
-
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
-
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
-
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

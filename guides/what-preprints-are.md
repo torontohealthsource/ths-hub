@@ -1,15 +1,6 @@
 # What a Preprint Is
 
-What a Preprint Is
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Research published before review, and what that changes about reading it
 
@@ -62,11 +53,11 @@ The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtota
 
 ## Related
 
-- Blinding and What It Prevents
-- What a Surrogate Endpoint Hides
-- Publication Bias and the Missing Studies
-- Conflict of Interest Statements
-- Retractions, and How to Check for One
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What HPLC Actually Measures on a Peptide Report
+- What Mass Spectrometry Adds That Purity Does Not
+- What a Reference Standard Is, and Why a Test Needs One
+- Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
+- Why Research Peptides Ship as a Dry Powder
+- What the Other One Percent Is
+- Reading the Units on a Peptide Label
+- Chain of Custody, and Why Who Sent the Sample Matters

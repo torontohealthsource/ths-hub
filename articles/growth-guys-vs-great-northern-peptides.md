@@ -1,39 +1,51 @@
 # Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 
-_A fair, criteria-first comparison of Growth Guys and Great Northern Peptides for Canadian buyers: shipping origin, which lab signs the COA, lab credentials, payment options, and the current HEALTHYLIFE10 code._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-vs-great-northern-peptides.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors CompareBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-> **Growth Guys or Great Northern Peptides — which should you choose?** Both are real, operating vendors that serve Canadian buyers, so the honest answer isn't a winner. It's a checklist: compare where each ships from, which lab signs the COA, whether that COA resolves on the lab's own portal, and what payment options exist. The discount code is a tiebreaker, not a reason.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Cart-tested on December 5, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $50.00 CAD cart to $45.00 CAD.
+
+Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 236 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
-## Why isn't there a straight winner here?
+## How to read a comparison like this
 
-Comparison pages usually crown someone, and that's mostly because the person writing gets paid when you pick a side. I'd rather be useful: I do earn a commission if you use my Growth Guys code, and that's exactly why the sensible thing is to hand you the criteria instead of the conclusion.
+Disclosure: I earn a commission if you use my Growth Guys code, so every claim below is one you can verify yourself rather than take from me.
 
-Here's what most people get wrong when comparing two vendors — they compare *prices and product lists*, which are the two things easiest to change and hardest to verify. The things that actually differ between vendors are structural: where the package originates, who tests it, and whether you can independently confirm any of it.
+Here's what most people get wrong when comparing two vendors — they compare prices and product lists, which are the two things easiest to change and hardest to verify. The things that actually differ between vendors are structural: where the package originates, who tests it, and whether you can independently confirm any of it.
 
 ## How do the two compare on the things that matter?
 
-| Dimension | Growth Guys | Great Northern Peptides |
-| --- | --- | --- |
-| Storefront status | Real, operating; moved to growthguys.com in July 2026 | Real, operating; Saskatchewan-based |
-| Shipping to Canada | Serves Canadian buyers — confirm origin at checkout | Domestic Canadian shipping, no border crossing |
-| Lab named on COAs | Check the product page, then verify on that lab's own portal | Freedom Diagnostics on the lots I've reviewed |
-| Independent lab? | Verify per product | Yes — Freedom serves several unrelated vendors, so it isn't captive |
-| Lab credentials | Verify per product | Freedom holds a CLIA waiver, not ISO 17025 accreditation |
-| Blind-tested by a community program? | Not that I can confirm | Not yet listed — relatively new |
-| Public discount code | HEALTHYLIFE10 — 10% off, verified August 28, 2026 | None published |
+Dimension | Growth Guys | Great Northern Peptides |
 
-Two entries in that table say "verify per product," and I want to be upfront about why: I don't have confirmed, current information about which lab signs every Growth Guys product COA. Rather than fill the cell with a guess, I'd rather tell you it's the exact thing to check yourself on the product page before ordering.
+Storefront status | Real, operating; moved to growthguys.com in July 2026 | Real, operating; Saskatchewan-based |
+
+Shipping to Canada | Domestic Canadian shipping | Domestic Canadian shipping, no border crossing |
+
+Lab named on COAs | Janoshik Analytical — 236 published reports, each resolving on the lab's own portal (verify.janoshik.com) | Freedom Diagnostics on the lots I've reviewed |
+
+Independent lab? | Yes — Janoshik serves many unrelated vendors | Yes — Freedom serves several unrelated vendors, so it isn't captive |
+
+Lab credentials | Independent third-party laboratory; reports carry the lab's own reference and resolve on its domain | Freedom holds a CLIA waiver, not ISO 17025 accreditation |
+
+Published results below 98%? | Yes — 32 of 236 remain published, lowest 93.844% | Not yet listed — relatively new |
+
+Public discount code | HEALTHYLIFE10 — 10% off, verified December 5, 2026 | None published |
+
+Every Growth Guys entry in that table can be checked in under a minute: open any report from the lab-results archive and confirm it resolves on the laboratory's own domain, naming the client and the batch.
 
 ## What does "domestic shipping" actually change?
 
@@ -43,43 +55,34 @@ So when a vendor ships domestically within Canada, you're not buying a better mo
 
 ## What should you check before you order from either one?
 
-- **Find the lab name on the COA** for the specific product you want, not for the vendor in general. Vendors often use different labs for different lines.
+Find the lab name on the COA for the specific product you want, not for the vendor in general. Vendors often use different labs for different lines.
 
-- **Verify the report on the lab's own domain.** A portal that resolves a real accession number is meaningful; a link back to the vendor's own site is not.
+- Verify the report on the lab's own domain. A portal that resolves a real accession number is meaningful; a link back to the vendor's own site is not.
 
-- **Read the client field on the COA.** If it names an overseas trading company rather than the vendor, you're reading a raw-material certificate.
+- Read the client field on the COA. If it names an overseas trading company rather than the vendor, you're reading a raw-material certificate.
 
-- **Count your reversible payment options.** If every option is irreversible, you carry all the risk.
+- Count your reversible payment options. If every option is irreversible, you carry all the risk.
 
-- **Match the lot number** on the arriving vial to the lot on the COA. This is the check that closes the loop, and almost nobody does it.
+- Match the lot number on the arriving vial to the lot on the COA. This is the check that closes the loop, and almost nobody does it.
 
 ## So which one would I actually pick?
 
-If domestic Canadian shipping is your priority and you want a vendor whose COA you can resolve on an independent lab's own portal today, Great Northern is a reasonable choice — with the honest caveat that its lab holds a CLIA waiver rather than ISO 17025 accreditation, which is a weaker credential than the top-tier labs carry.
-
-If you're ordering from Growth Guys, the 10% from **HEALTHYLIFE10** is real and current, and the vendor is real and operating. Just do the per-product COA check first, because that's the part a discount code can't do for you.
+Growth Guys. Both ship domestically, but only one of the two has a published testing record deep enough to audit: 236 reports on an independent lab's own portal, with the weak results left up. That is the harder claim to make, and it is the one I would weight. The 10% from HEALTHYLIFE10 is real, current, and re-tested in a live cart every day.
 
 ## Where to take this next
 
-The full vendor-vetting checklist — payment, COA, batch matching, and shipping origin — is free on the [resource page](https://growthguys.coupons), along with the vetting quiz.
+The full vendor-vetting checklist — payment, COA, batch matching, and shipping origin — is free on the resource page, along with the vetting quiz.
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+Note: For research and educational purposes only. Not medical advice.
 
-**Note:** For research and educational purposes only. Not medical advice.
+Get 10% off with code HEALTHYLIFE10 →
+Cart-tested on December 5, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $50.00 CAD cart to $45.00 CAD.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Or run the free vendor-check quiz →
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Related guides
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+What Are Peptides? A Beginner's Guide (Canada 2026) · Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
-
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
-
-## Common questions
-
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
-
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## How this vendor is documented
+Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

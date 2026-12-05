@@ -1,15 +1,6 @@
 # What the TB-500 Evidence Looks Like
 
-What the TB-500 Evidence Looks Like
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A fragment of a naturally occurring protein, studied mostly in animals and explicitly prohibited in sport
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What This Site Does Not Establish
-- What HPLC Actually Measures on a Peptide Report
 - What Mass Spectrometry Adds That Purity Does Not
 - What a Reference Standard Is, and Why a Test Needs One
 - Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
 - Why Research Peptides Ship as a Dry Powder
 - What the Other One Percent Is
 - Reading the Units on a Peptide Label
+- Chain of Custody, and Why Who Sent the Sample Matters
+- What Actually Degrades a Peptide in Storage

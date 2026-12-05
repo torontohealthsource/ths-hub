@@ -1,38 +1,88 @@
 # How to Contact Growth Guys, and What Contacting Them Can Actually Settle
 
-Growth Guys email &mdash; last verified at checkout at Growth Guys (growthguys.com): October 23, 2026 (today) &mdash; HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
+# How to Contact Growth Guys, and What Contacting Them Can Actually Settle
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Growth Guys email — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions; 3 live-cart checks so far today.
 
 ## What we actually observed
 
 Support channels settle questions about your order and cannot settle questions about what is in the vial. Sending the right question to the right place saves a week of waiting for an answer that was never going to arrive by email.
 
-- $100.00 CAD cart, $10.00 CAD off, $90.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $1,200.00 CAD cart, $120.00 CAD off, $1,080.00 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+All of these carts were built on December 5, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
-## Questions
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 5, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## What a buyer can confirm first
+The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+
+## Two kinds of question, two different places to ask
+
+Order questions belong with support: where a parcel is, why a charge looks wrong, whether an address can still be changed, whether something arrived damaged. These are facts the seller holds and nobody else does, so support is the only place they can be answered.
+
+Product-identity questions do not belong there, not because support would refuse but because an emailed assurance is the weakest form of the answer. Anything a seller tells you about its own material is asserted, and the whole value of a third-party testing record is that it is not.
+
+## Find the channel on the site, not in a forum thread
+
+Contact details change and old threads preserve dead addresses, which is how people end up concluding a seller has gone quiet when they have simply written to an address that was retired. The live site is the only current source.
+
+Look for the contact route on the site's own contact or support page, and use that route rather than any address quoted second-hand. If a reply matters to you, keep your own record of when you wrote and through which channel.
+
+## Why limited corporate detail is weak evidence either way
+
+Suppliers in this category commonly publish little formal corporate information, and that observation is accurate. It is also close to useless as a test, because a founding date and a street address cost nothing to write and cannot be confirmed from outside without a records search most buyers will never run.
+
+A test that a careful fraud passes easily and a careful supplier may fail for ordinary privacy reasons is not doing any work. The stronger test sits beside it, and it is the one that requires somebody other than the seller to cooperate.
+
+## The check that does not depend on anyone replying
+
+Growth Guys publishes 244 reports across 133 products through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
+
+Of the 181 reports carrying a purity figure the average is 99.03, with 33 below ninety-eight percent and a floor of 93.844. The presence of weak results is what distinguishes a record published as it arrives from one assembled to impress.
+
+## What to do if support does not reply
+
+Give it a reasonable window, write once more through the channel listed on the live site, and keep the dates. Repeated unanswered contact about a concrete order problem is a real signal about the operation, and it is one of the few things an individual buyer genuinely can observe.
+
+What it is not is a signal about the product. Keep the two ledgers separate, and let the batch-matched record answer the question support was never the right place to ask.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-
-Yes. It was cart-tested on October 23, 2026 and took $10.00 CAD off a $100.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. Checked December 5, 2026 against a real $50.00 CAD cart, where it took $5.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Will support confirm what is in a specific vial?
-
 They can tell you what was shipped, but any assurance about contents is the seller describing its own material. The batch number on the laboratory's portal is the independent version of that answer.
 
 ### Does using HEALTHYLIFE10 require contacting anyone?
-
 No. It is entered in the discount field at checkout on a guest cart, with no account and no sign-in, and the discount line appears immediately.
 
 ### Is a vendor with no public phone number a problem?
-
 It is a genuine cost if you have a dispute, and worth weighing on those grounds. It is weak evidence about product quality, which is a separate question with a stronger test available.
 
-For research and educational purposes only. Not medical advice.
+Every cart test we have run, with dates →

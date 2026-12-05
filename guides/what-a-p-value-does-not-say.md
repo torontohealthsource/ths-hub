@@ -1,15 +1,6 @@
 # What a P-Value Does Not Say
 
-What a P-Value Does Not Say
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The most cited statistic in research is also the most widely misdescribed
 
@@ -69,11 +60,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- What the SS-31 Trials Actually Found
-- What a Systematic Review Is
-- What a Meta-Analysis Adds
-- What a Confidence Interval Means
-- Sample Size and What It Limits
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What Research Use Only Means
+- How Personal Imports Are Treated
+- What a Refund Policy Should State
+- What a Privacy Policy Must Disclose
+- How a Recall Is Communicated
+- What a Certificate of Analysis Does Not Cover
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews

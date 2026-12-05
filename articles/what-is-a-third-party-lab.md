@@ -1,17 +1,23 @@
 # What Is a Third-Party Lab, and Why Does It Matter?
 
-_What a third-party testing lab is, how it differs from in-house testing, and why independence is the whole point. Educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/what-is-a-third-party-lab.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › What Is a Third-Party Lab, and Why Does It Matter?By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# What Is a Third-Party Lab, and Why Does It Matter?
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
-> **Short answer:** A third-party lab is one with no financial stake in the outcome — it didn't make the product and doesn't profit if the result passes. That independence is the entire value.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+
+Short answer: A third-party lab is one with no financial stake in the outcome — it didn't make the product and doesn't profit if the result passes. That independence is the entire value.
 
 ## Third-party vs in-house
 
@@ -23,25 +29,59 @@ The PDF isn't the value — the lack of incentive to fudge it is. A widely used 
 
 ## What to ask for
 
-- An independent result, not in-house.
+An independent result, not in-house.
 - Verification on the lab's portal.
 - The vendor named as the client.
 
-Related: [Janoshik vs in-house](/articles/janoshik-vs-in-house-testing.html) · [spot a fake lab](/articles/how-to-spot-a-fake-testing-lab.html).
+## The test of independence, in practice
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+A laboratory is a third party when the person paying for the test cannot influence the result and cannot
+suppress it. That sounds abstract; it has concrete markers. The laboratory has other clients, including the
+vendor's competitors, and publishes for them under the same conditions. It issues reports with its own
+reference numbers, on its own domain, where anyone with the number can look them up. Its ownership is
+separate from the vendor's, and its address is not the vendor's address. And it has existed longer than the
+vendor's need for it — a laboratory whose website appeared a month after the vendor's, with one client,
+is not independent whatever its name says.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## Where the report lives is the whole question
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+The single most useful habit is to look at the address bar when you open a certificate. A report served
+from the laboratory's own domain, reached by entering its number on the laboratory's site, is a document the
+laboratory stands behind and the vendor cannot alter. The identical report served as a PDF from the vendor's
+site is a document the vendor controls: it may be genuine, but nothing about where you found it says so.
+The difference is not cosmetic. Certificates are copied, cropped and edited in this category often enough
+that the location of the file is a better guide than its appearance.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+## Accreditation, and what it adds
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Independence and competence are separate. An independent laboratory can still be a poor one. The
+recognised marker of competence for testing laboratories is ISO/IEC 17025 accreditation, which is granted by
+a national accreditation body after an audit of the laboratory's methods, equipment, staff and quality
+system, and renewed on re-audit. It is not the same as ISO 9001, which certifies a management system and
+says nothing about analytical competence, and it is not the same as a laboratory describing itself as
+“ISO-aligned”, which certifies nothing. A CLIA certificate, common in the United States, licenses
+a laboratory to test human samples for clinical purposes; it is a real credential but a different one, and
+it does not speak to chemical analysis of a product.
 
-## Common questions
+## What a third-party report still cannot tell you
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+It tells you about the sample the vendor sent. It does not tell you the vendor sent a representative
+sample, that the batch in your hand is the batch tested, or that the material was stored properly between
+the test and your order. Those gaps are closed by other habits — matching batch numbers, preferring
+vendors that re-test, and the existence of blind-testing programmes that buy at retail. A third-party report
+is the foundation of the evidence, not the whole building, and the vendors worth trusting are the ones
+whose record holds up when you go looking for the rest of it.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Related: Janoshik vs in-house · spot a fake lab.
+
+Get 10% off with code HEALTHYLIFE10 →
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+What Is a Captive Lab? · Growth Guys lab testing · What Is a CLIA Waiver — and Does It Qualify a Peptide Lab? · How to Spot a Fake Peptide Testing Lab
+
+## Testing, shipping, and time on the record
+Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

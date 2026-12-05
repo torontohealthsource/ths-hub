@@ -1,13 +1,6 @@
 # How a Discount Code Is Applied at the Cart Stage
 
-How a Discount Code Is Applied at the Cart Stage
-
-- 
-
- 
- 
-
- 
+-
 
 # Where a discount code is actually applied, and why the stage matters
 
@@ -15,7 +8,7 @@ A discount code goes in at the cart review stage, before any address or payment 
 
 ## The cart stage is not the payment stage
 
-A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 662 code-and-cart reads behind this site was taken that way and stopped there.
+A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 2396 code-and-cart reads behind this site was taken that way and stopped there.
 
 ## What you are looking for
 
@@ -29,14 +22,39 @@ Most carts accept a single code. If a code is already attached — from a banner
 
 Nothing past the cart. A code that applies cleanly says nothing about shipping, customs, fulfilment or what happens if an order goes wrong, because the test stops before payment and so does this page.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum
-purchase and no product exclusions. Every dated cart test behind that claim is published:
-the evidence index, and the
-full code page.
+## What a failed application looks like
+
+A code that does not apply produces one of three things, and they mean different things. An error naming a minimum means the basket is below a threshold. An error naming an excluded product means the code is fine and the item is not. And a silent non-event — no line, no error — usually means a code is already attached to the cart from an earlier visit or a referral link. Of 2396 reads behind this site, the one that returned nothing was the third kind, and it worked again on the next run hours later without anything changing. A single failure is a reading, not a verdict.
+
+## What to do when there is no code field at all
+
+Some stores hide the discount field behind a link reading 'Have a code?' or collapse it on mobile, and a surprising number of people conclude a store takes no codes because they could not find the box. Look directly under the order summary, then expand anything collapsible near the subtotal. If there is genuinely no field at the cart stage, the store applies discounts at a later step or not at all, and that is worth knowing before you fill in an address. A store that only reveals the field after payment details is asking you to commit first, which is the pattern worth declining.
+
+## Why the discount line is the only confirmation that counts
+
+A code can appear to be accepted without doing anything. The field clears, no error shows, and the page refreshes with the same total. That is not acceptance, it is a silent refusal, and it is the single most common reason a working code is reported as dead. The confirmation is a separate line under the subtotal naming the reduction. If you cannot point at the line, the code has not applied, regardless of what the field did. Check the line before the address step, every time, because every step after that costs you something to undo.
+
+## Why this is the cheapest check in the whole process
+
+Everything else about a vendor takes time to establish. Whether the testing is real, whether the shipping claim holds, whether a batch matches its report — each of those is a small research task. Confirming a code is not: it is one page, one field, and one line of output, and it happens before you have given the store anything at all. That asymmetry is worth exploiting. Run the cart check first, because if it fails you have saved yourself the rest of the investigation, and if it passes you have established the one fact the whole offer rests on at a cost of half a minute.
+
+## Where to check this independently
+
+The claims on this page about where a discount code is actually applied, and why the stage matters can be checked against sources outside this site:
+
+the code this site documents, and what it actually does
+- whether two codes can be stacked
+- the Competition Bureau of Canada, which regulates price claims
+
+The standing code is HEALTHYLIFE10: 10% off at growthguys.com, applied at the cart, with nothing excluded. Every dated cart test is published at the evidence index, and the full code page is the page it all supports.
 
 ## Related
 
-Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- What a code restriction actually looks like in a cart
-- Checking a code yourself, in about two minutes
+- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One
+- How to Read a Third-Party Peptide Lab Report
+- Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure

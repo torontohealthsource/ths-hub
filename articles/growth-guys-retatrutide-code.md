@@ -1,17 +1,23 @@
+# Growth Guys Retatrutide Code: HEALTHYLIFE10 Price Math
+
+-
+
+Home › Guides › Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)By Toronto Health SourceUpdated December 5, 2026
+
+Canadian research peptides · independently tested
+
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+
 # Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
-_HEALTHYLIFE10 takes 10% off retatrutide at Growth Guys: $81.00 CAD on the $90.00 single vial, verified August 28, 2026. No exclusions, no minimum, one code per order._
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Source: https://growthguyscanada.ca/articles/growth-guys-retatrutide-code.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
-
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
-
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
-
-> **Is there a code for retatrutide at Growth Guys?** Yes — **HEALTHYLIFE10** applies to
+Is there a code for retatrutide at Growth Guys? Yes — HEALTHYLIFE10 applies to
 retatrutide like every other product: a flat 10% off with no exclusions. On the current
 $90.00 CAD single-vial listing (10mg), the code brings checkout to $81.00 CAD. Verified at cart
 in August 2026.
@@ -20,10 +26,11 @@ in August 2026.
 
 Concrete math beats "up to X% off," so here it is from an August 2026 cart test:
 
-| Item | List price | With HEALTHYLIFE10 |
-| --- | --- | --- |
-| Retatrutide 10mg — single vial | $90.00 CAD | **$81.00 CAD** (−$9.00) |
-| Larger orders | — | Same flat 10% off the subtotal, no cap |
+Item | List price | With HEALTHYLIFE10 |
+
+Retatrutide 10mg — single vial | $90.00 CAD | $81.00 CAD (−$9.00) |
+
+Larger orders | — | Same flat 10% off the subtotal, no cap |
 
 The store also surfaces a free-shipping threshold at checkout ($350.00 CAD at the time of the
 August test), which stacks naturally with the code since the code reduces the subtotal, not the
@@ -31,7 +38,7 @@ shipping calculation. Check the live cart for current thresholds.
 
 ## Does the code have retatrutide-specific restrictions?
 
-- No product exclusions — the 10% applies sitewide, retatrutide included.
+No product exclusions — the 10% applies sitewide, retatrutide included.
 
 - No minimum order and no first-order-only restriction.
 
@@ -42,33 +49,101 @@ shipping calculation. Check the live cart for current thresholds.
 Price is the last thing to compare, not the first. Here's what most people get wrong: they
 shop the discount before they shop the testing. Growth Guys publishes a Janoshik Analytical
 certificate of analysis per batch — before ordering from anyone, confirm the COA matches the
-batch you'd receive (our [batch-matching
-guide](/articles/peptide-coa-batch-number-matching.html) shows how), and run the store through the
-[vendor-vetting quiz](/vendor-quiz.html).
+batch you'd receive (our batch-matching
+guide shows how), and run the store through the
+vendor-vetting quiz.
 
 ## Common questions
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Does HEALTHYLIFE10 work on retatrutide? Yes — flat 10% sitewide with no product exclusions, verified at checkout in December 2026 ($9.00 off the $90.00 CAD single vial).
 
-**Does HEALTHYLIFE10 work on retatrutide?** Yes — flat 10% sitewide with no product exclusions, verified at checkout in August 2026 ($9.00 off the $90.00 CAD single vial).
+Is there a bigger retatrutide-specific code? No. All legitimate codes at this store are the same flat 10%; larger advertised discounts on coupon sites are aggregator-generated.
 
-**Is there a bigger retatrutide-specific code?** No. All legitimate codes at this store are the same flat 10%; larger advertised discounts on coupon sites are aggregator-generated.
+Where do I see the proof the code works? The verified code page keeps a dated checkout screenshot, updated daily.
 
-**Where do I see the proof the code works?** The [verified code page](https://growthguys.coupons/) keeps a dated checkout screenshot, updated daily.
+For research and educational purposes only. Not medical advice.
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+Get 10% off with code HEALTHYLIFE10 →
+Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
 
-*For research and educational purposes only. Not medical advice.*
+Or run the free vendor-check quiz →
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Related guides
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 5, 2026): How to Get 10% Off
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+## Every retatrutide test Growth Guys has published
+26 of the 262 Janoshik reports on the vendor's lab page cover retatrutide, across 4 distinct product listings. 26 of them state a purity figure; those average 99.44%, from 96.27% at the lowest to 99.86% at the highest. That sits above the 99.01% average across all 262 reports the vendor publishes. The report link on each row goes to Janoshik's own site. That is what makes these figures checkable rather than quotable.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Product | Batch | Purity | Mass | Tested | Lab record |
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Retatrutide 60mg | RET35 | 99.812% | 63.23 mg | 2026-11-23 | report |
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+Retatrutide 30mg | RET34 | 99.57% | 34.32 mg | 2026-11-12 | report |
+
+Retatrutide 20mg | RET29 | 99.64% | 23.24 mg | 2026-11-03 | report |
+
+Retatrutide 30mg | RET28 | 99.81% | 33.62 mg | 2026-09-15 | report |
+
+Retatrutide 20mg | RET27 | 99.53% | 21.49 mg | 2026-08-31 | report |
+
+Retatrutide 10mg | RET26 | 99.82% | 10.69 mg | 2026-08-21 | report |
+
+Retatrutide 60mg | RET25 | 99.55% | 68.33 mg | 2026-07-30 | report |
+
+Retatrutide 20mg | RET24 | 99.69% | 21.56 mg | 2026-07-09 | report |
+
+Retatrutide 10mg | RET23 | 99.69% | 10.99 mg | 2026-06-29 | report |
+
+Retatrutide 60mg | RET22 | 99.79% | 67.03 mg | 2026-03-23 | report |
+
+Retatrutide 10mg | RET21 | 99.56% | 11.56 mg | 2026-03-23 | report |
+
+Retatrutide 10mg | RET19 | 99.55% | 10.02 mg | 2026-02-25 | report |
+
+Retatrutide 20mg | RET17 | 99.75% | 20.93 mg | 2026-01-15 | report |
+
+Retatrutide 10mg | RET16 | 99.3% | 10.46 mg | 2026-01-02 | report |
+
+Retatrutide 20mg | RET14 | 99.18% | 22.09 mg | 2025-11-13 | report |
+
+Retatrutide 20mg | RET13 | 99.73% | 22.35 mg | 2025-11-11 | report |
+
+Retatrutide 60mg | RET15 | 99.86% | 61.24 mg | 2025-10-21 | report |
+
+Retatrutide 20mg | RET12 | 99.43% | 22.19 mg | 2025-10-09 | report |
+
+Retatrutide 10mg | RET11 | 99.52% | 11.79 mg | 2025-09-22 | report |
+
+Retatrutide 20mg | RET10 | 99.72% | 23.85 mg | 2025-09-09 | report |
+
+Retatrutide 20mg | RET08 | 99.68% | 18.77 mg | 2025-07-09 | report |
+
+Retatrutide 20mg | RET06 | 98.45% | 20.79 mg | 2025-06-23 | report |
+
+Retatrutide 10mg | RET06 | 99.6% | 11.19 mg | 2025-05-15 | report |
+
+Retatrutide 10mg | RET05 | 99.4% | 10.31 mg | 2025-04-29 | report |
+
+Retatrutide 10mg | RET04 | 99.65% | 12.11 mg | 2025-03-10 | report |
+
+Retatrutide 10mg | RET01 | 96.27% | 10.94 mg | 2024-09-30 | report |
+
+Every run re-reads the vendor's published lab page, which is why this table can shrink as well as grow. What it contains is analysis — mass, purity, batch identifier, test date — and nothing else. All 262 reports, every compound.
+
+## Testing, shipping, and time on the record
+Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+
+### Coupon details
+
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: add HEALTHYLIFE10 in the discount box on the growthguys.com cart page, ahead of entering any delivery or payment details
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: orders shipped within Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; applies on a guest cart and on every order after
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

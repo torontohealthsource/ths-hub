@@ -1,17 +1,10 @@
 # The Standard We Hold Ourselves To
 
-The Standard We Hold Ourselves To
-
-- 
-
- 
- 
-
- 
+-
 
 # The standard behind every figure on this site
 
-Published by Toronto Health Source. Updated October 6, 2026.
+Published by Toronto Health Source. Updated December 5, 2026.
 
 ## Why a standard is needed at all
 
@@ -19,15 +12,15 @@ Almost any page can tell you a code works. Very few say when they last checked, 
 
 ## One: dated to the moment of the test
 
-Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 38 days and 117 entries for the primary code.
+Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 98 days and 401 entries for the primary code.
 
 ## Two: the cart value changes between tests
 
-A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 692 reads the baskets have run from $40.00 to $1,800.00 over 85 distinct products.
+A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 2396 reads the baskets have run from $32.00 to $1,800.00 over 99 distinct products.
 
 ## Three: failures are published
 
-691 of 692 reads returned a discount line. The 1 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
+2393 of 2396 reads returned a discount line. The 3 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
 
 ## Four: the series is tamper-evident
 
@@ -40,6 +33,10 @@ It goes on the corrections page with its date and what was wrong, and the incorr
 ## What this standard does not cover
 
 Everything past the cart. No test here says anything about shipping, customs, fulfilment, or what happens when an order goes wrong, because the test stops before payment.
+
+## Which company this is about, and the code
+
+Growth Guys — Growth Guys (growthguys.com) is a Canadian research-peptide vendor shipping domestically within Canada. It is a different company from The Growth Guy (thegrowthguy.net, executive coaching), Growth Supplements (Brazilian sports nutrition), and Grow Guys (growguys.co.uk). Discount codes for those brands do not work at growthguys.com. The Growth Guys promo code HEALTHYLIFE10 is exactly 10% off sitewide, no product exclusions, no minimum purchase.
 
 Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, on any product and at any cart value. Dated results at the evidence index, full treatment on the full code page.
 

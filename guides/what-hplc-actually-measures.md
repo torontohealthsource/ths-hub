@@ -1,14 +1,6 @@
 # What HPLC Actually Measures on a Peptide Report
 
-What HPLC Actually Measures on a Peptide Report
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # What an HPLC purity figure is a measurement of, and what it is not
 
@@ -46,11 +38,26 @@ Separation is never perfect. An impurity that travels at nearly the same speed a
 
 The trace itself carries information the summary figure discards: how many impurities there were, whether they were one large one or many small ones, and whether the main peak is clean or shouldered. Reports that publish the trace are offering more than reports that publish only the percentage, and the difference costs the laboratory nothing to provide.
 
+## Where to check this independently
+
+The claims on this page about what an HPLC purity figure is a measurement of, and what it is not can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- how a certificate's purity and identity figures differ
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthguys.com, reusable, no account needed. Each day's result is kept at the evidence index, and the full code page sets out the method.
 
 ## Related
 
-What freeze-drying does, and what it means for handling
-- What makes up the non-target fraction, and why its composition matters
-- Milligrams, micrograms and international units, and why they do not convert
-- What a certificate assumes about the sample it describes
+- What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits
+- Randomisation and Why It Matters
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides
+- Publication Bias and the Missing Studies
+- Conflict of Interest Statements

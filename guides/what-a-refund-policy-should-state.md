@@ -1,15 +1,6 @@
 # What a Refund Policy Should State
 
-What a Refund Policy Should State
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Six things a usable policy answers, and what silence on each implies
 
@@ -66,11 +57,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- What This Site Does Not Establish
+- What HPLC Actually Measures on a Peptide Report
+- What Mass Spectrometry Adds That Purity Does Not
+- What a Reference Standard Is, and Why a Test Needs One
+- Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
+- Why Research Peptides Ship as a Dry Powder
+- What the Other One Percent Is
+- Reading the Units on a Peptide Label

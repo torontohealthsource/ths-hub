@@ -1,15 +1,6 @@
 # What a Dose-Response Pattern Suggests
 
-What a Dose-Response Pattern Suggests
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # More produces more is one of the stronger signals a causal claim can carry
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- What an Abstract Leaves Out
-- How to Find the Full Text
-- What a References List Tells You
-- What an Impact Factor Measures
-- What Grey Literature Is
-- Reading a Regulatory Decision
-- What Research Use Only Means
-- How Personal Imports Are Treated
+- What Peer Review Checks, and What It Does Not
+- What Third-Party Testing Does Not Cover
+- How to Check a Laboratory Exists
+- What a Lot Number Links To
+- How to Tell a Review From an Advert
+- What Domestic Shipping Changes
+- Why Publishing Failures Matters
+- What a Refund Policy Reveals

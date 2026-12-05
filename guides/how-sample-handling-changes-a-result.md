@@ -1,15 +1,6 @@
 # How Sample Handling Changes a Result
 
-How Sample Handling Changes a Result
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What happens between a batch and a bench, and why it belongs on the report
 
@@ -63,11 +54,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- Publication Bias and the Missing Studies
-- Conflict of Interest Statements
-- What a Preprint Is
-- Retractions, and How to Check for One
-- What Chromatography Separates
-- Limit of Detection and Limit of Quantification
-- Why Two Laboratories Can Disagree
-- What a Reference Standard Is
+- What the HGH Assays Actually Measure
+- What the Retatrutide Evidence Actually Covers
+- What the BPC-157 Literature Actually Says
+- What the GHK-Cu Research Covers
+- What Separates Tirzepatide From the Rest
+- What the TB-500 Evidence Looks Like
+- What the Tesamorelin Evidence Covers
+- What the MOTS-c Research Covers

@@ -1,15 +1,6 @@
 # Blinding and What It Prevents
 
-Blinding and What It Prevents
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Who knows which group a participant is in, and what changes when they do
 
@@ -61,11 +52,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What the GHK-Cu Research Covers
-- What Separates Tirzepatide From the Rest
-- What the TB-500 Evidence Looks Like
-- What the Tesamorelin Evidence Covers
-- What the MOTS-c Research Covers
-- Why Semaglutide Is the Outlier Here
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says
+- What an Intention-to-Treat Analysis Is
+- What Number Needed to Treat Means
+- What Subgroup Analysis Can and Cannot Do
+- What a Funnel Plot Shows
+- What a Confidence Level Is Not

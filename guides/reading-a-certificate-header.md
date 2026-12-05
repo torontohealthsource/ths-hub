@@ -1,15 +1,6 @@
 # Reading a Certificate Header
 
-Reading a Certificate Header
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The top of the page carries most of what can be checked
 
@@ -66,11 +57,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- Why Publishing Failures Matters
-- What a Refund Policy Reveals
-- How Long a Discount Code Should Last
-- What an Anonymous Report Is Worth
-- What the HGH Assays Actually Measure
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What a Dose-Response Pattern Suggests
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish
+- How to Weigh Conflicting Sources
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You

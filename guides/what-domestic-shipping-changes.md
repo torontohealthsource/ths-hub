@@ -1,15 +1,6 @@
 # What Domestic Shipping Changes
 
-What Domestic Shipping Changes
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Why the origin of a parcel is a practical question, not a patriotic one
 
@@ -63,11 +54,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- What HPLC Actually Measures on a Peptide Report
-- What Mass Spectrometry Adds That Purity Does Not
-- What a Reference Standard Is, and Why a Test Needs One
-- Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
-- Why Research Peptides Ship as a Dry Powder
-- What the Other One Percent Is
-- Reading the Units on a Peptide Label
-- Chain of Custody, and Why Who Sent the Sample Matters
+- Retractions, and How to Check for One
+- What Chromatography Separates
+- Limit of Detection and Limit of Quantification
+- Why Two Laboratories Can Disagree
+- What a Reference Standard Is
+- How Sample Handling Changes a Result
+- What a Blank Run Controls For
+- What Animal Studies Can Establish

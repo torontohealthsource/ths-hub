@@ -1,15 +1,6 @@
 # What the NAD+ Assays Report
 
-What the NAD+ Assays Report
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Not a peptide at all, which changes what the laboratory can tell you about it
 
@@ -37,7 +28,7 @@ That the supplied material is what it claims to be at the point of testing. Give
 
 ## The published record for this item
 
-The published set we counted contains 12 report(s) naming NAD+, reported by measured mass rather than a purity percentage.
+The published set we counted contains 10 report(s) naming NAD+, reported by measured mass rather than a purity percentage.
 
 ## Assay figures describe the sample, not an effect
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What Peer Review Checks, and What It Does Not
-- What Third-Party Testing Does Not Cover
 - How to Check a Laboratory Exists
 - What a Lot Number Links To
 - How to Tell a Review From an Advert
 - What Domestic Shipping Changes
 - Why Publishing Failures Matters
 - What a Refund Policy Reveals
+- How Long a Discount Code Should Last
+- What an Anonymous Report Is Worth

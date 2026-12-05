@@ -1,15 +1,6 @@
 # Why Semaglutide Is the Outlier Here
 
-Why Semaglutide Is the Outlier Here
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The most heavily evidenced molecule in this index, which makes it the best illustration of what the others lack
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- How to Read the Terms Attached to a Discount
-- How to Find the Paper Behind a Peptide Claim
 - How to Read a Clinical Trial Registry Entry
 - How to Check a Citation Actually Says What It Is Cited For
 - What a Product Recall Notice Does and Does Not Tell You
 - What Peer Review Checks, and What It Does Not
 - What Third-Party Testing Does Not Cover
 - How to Check a Laboratory Exists
+- What a Lot Number Links To
+- How to Tell a Review From an Advert

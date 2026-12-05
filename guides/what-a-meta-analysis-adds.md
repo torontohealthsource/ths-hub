@@ -1,15 +1,6 @@
 # What a Meta-Analysis Adds
 
-What a Meta-Analysis Adds
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Combining results statistically, and the conditions under which that is legitimate
 
@@ -60,11 +51,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- What the Tesamorelin Evidence Covers
-- What the MOTS-c Research Covers
-- Why Semaglutide Is the Outlier Here
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
+- Correlation and What It Cannot Show
+- What a Case Report Establishes
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out
+- How to Find the Full Text
+- What a References List Tells You
+- What an Impact Factor Measures

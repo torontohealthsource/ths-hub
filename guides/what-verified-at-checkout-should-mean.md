@@ -1,18 +1,10 @@
 # What 'Verified at Checkout' Should Mean
 
-What 'Verified at Checkout' Should Mean
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # The difference between a claim that was tested and one that was repeated
 
-Updated October 7, 2026.
+'Verified at checkout' appears on listing pages that tested something and on listing pages that copied someone who said they did.
 
 ## A phrase that is doing two different jobs
 
@@ -42,11 +34,28 @@ A verification note written for a reader states what was checked. A verification
 
 Nothing about a discount is intuitively checkable: the number is small, the arithmetic is slightly counter-intuitive when two reductions interact, and almost nobody reruns it. That combination is exactly where unverified claims survive longest, which is why the standard of evidence has to be set by the page rather than by the reader.
 
+## Where to check this independently
+
+The claims on this page about the difference between a claim that was tested and one that was repeated can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- the code this site documents, and what it actually does
+- whether two codes can be stacked
+- whether vendor reviews can be trusted
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthguys.com, reusable, no account needed. Each day's result is kept at the evidence index, and the full code page sets out the method.
 
 ## Related
 
-The known material every measurement is compared against
-- Why results differ between production runs of the same product
-- What freeze-drying does, and what it means for handling
-- What makes up the non-target fraction, and why its composition matters
+- What a Confidence Level Is Not
+- How a Discount Code Is Applied at the Cart Stage
+- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One
+- How to Read a Third-Party Peptide Lab Report

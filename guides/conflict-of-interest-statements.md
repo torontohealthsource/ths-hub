@@ -1,15 +1,6 @@
 # Conflict of Interest Statements
 
-Conflict of Interest Statements
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What they disclose, what they do not, and how much weight to give them
 
@@ -59,11 +50,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-What a Meta-Analysis Adds
-- What a Confidence Interval Means
-- What a P-Value Does Not Say
-- Sample Size and What It Limits
-- Randomisation and Why It Matters
-- Blinding and What It Prevents
-- What a Surrogate Endpoint Hides
-- Publication Bias and the Missing Studies
+Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure
+- What a Tamper-Evident Record Is, and How to Recompute Ours
+- What 'Verified' Can and Cannot Mean on a Coupon Page
+- What This Site Does Not Establish
+- What HPLC Actually Measures on a Peptide Report
+- What Mass Spectrometry Adds That Purity Does Not
+- What a Reference Standard Is, and Why a Test Needs One

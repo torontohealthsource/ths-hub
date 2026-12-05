@@ -1,51 +1,62 @@
-# Growth Guys Review (2026): Honest Take + Discount Code
+# What's Verifiable About Growth Guys — HEALTHYLIFE10, 10% Off
 
-_An honest 2026 look at Growth Guys — what's verifiable about their testing and shipping, what to check yourself, and the working discount code. Educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-review.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Growth Guys Review (2026): Honest Take + Discount CodeBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **The short version:** Growth Guys is a Canadian-shipping peptide vendor that uses independent third-party lab testing (Janoshik). Domestic fulfilment avoids the customs delays that plague overseas orders. As with anything in this space, do your own diligence — and you can knock **10% off with code HEALTHYLIFE10**. Research/educational use only.
+Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+
+# Growth Guys Review (2026): An Honest Take
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+
+The short version: Growth Guys is a Canadian-shipping peptide vendor that uses independent third-party lab testing (Janoshik). Domestic fulfilment avoids the customs delays that plague overseas orders. As with anything in this space, do your own diligence — and you can knock 10% off with code HEALTHYLIFE10. Research/educational use only.
 
 ## What's actually verifiable (the only stuff worth reviewing)
 
-Most "reviews" in this niche are useless because they review things you can't verify. So here's only what you *can* check yourself:
+Most "reviews" in this niche are useless because they review things you can't verify. So here's only what you can check yourself:
 
-- **Independent testing:** they use Janoshik — a genuinely independent lab (used by hundreds of competing vendors, ~12-year track record). That independence is the thing that matters; a captive lab serving one master means nothing.
+Independent testing: they use Janoshik — a genuinely independent lab (used by hundreds of competing vendors, ~12-year track record). That independence is the thing that matters; a captive lab serving one master means nothing.
 
-- **Domestic shipping (Canada):** ships inside Canada, which avoids the customs delays/seizures that plague overseas orders.
+- Domestic shipping (Canada): ships inside Canada, which avoids the customs delays/seizures that plague overseas orders.
 
-- **Transparency:** testing is shown rather than hand-waved with "ISO-aligned" weasel wording.
+- Transparency: testing is shown rather than hand-waved with "ISO-aligned" weasel wording.
 
 ## What I'd still check before buying (from anyone)
 
-A good vendor doesn't excuse you from diligence. Run the same checks I'd run on any vendor — does the COA verify on the lab's own portal? Is the lab independent? Full method here: [how to read a peptide COA](/articles/how-to-read-a-peptide-coa.html). Or score it automatically:
+A good vendor doesn't excuse you from diligence. Run the same checks I'd run on any vendor — does the COA verify on the lab's own portal? Is the lab independent? Full method here: how to read a peptide COA. Or score it automatically:
 
-[🧪 Run the free vendor check →](/vendor-quiz.html)
+🧪 Run the free vendor check →
 
 ## The discount
 
-`Apply at checkout · 10% off · verified August 28, 2026
-**HEALTHYLIFE10**`
+Apply at checkout · 10% off · verified December 5, 2026
+HEALTHYLIFE10
 
-[Use the code →](https://growthguys.coupons)
+Use the code →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 ## Common questions
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Is Growth Guys legit? On the factors you can actually verify — independent third-party testing (Janoshik), domestic Canadian shipping, and transparency that shows results rather than hand-waving — it holds up better than most. Always run your own COA check before buying from any vendor.
 
-**Is Growth Guys legit?** On the factors you can actually verify — independent third-party testing (Janoshik), domestic Canadian shipping, and transparency that shows results rather than hand-waving — it holds up better than most. Always run your own COA check before buying from any vendor.
+Does Growth Guys ship within Canada? Yes. Fulfilment is domestic within Canada, which avoids the customs delays and seizures that commonly affect overseas orders.
 
-**Does Growth Guys ship within Canada?** Yes. Fulfilment is domestic within Canada, which avoids the customs delays and seizures that commonly affect overseas orders.
-
-**Is there a Growth Guys discount code?** Yes — HEALTHYLIFE10 takes 10% off your order at checkout. Enter it in the discount field before paying.
+Is there a Growth Guys discount code? Yes — HEALTHYLIFE10 takes 10% off your order at checkout. Enter it in the discount field before paying.
 
 ## Bottom line
 
 On the things you can actually verify — independent testing, domestic shipping, transparency — Growth Guys holds up better than most. Just don't skip your own COA check, and the 10% is a nice bonus.
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Related guides
 
----
-_**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
-For research and educational purposes only. Not medical advice. Peptides discussed are not approved for human use in Canada._
+Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · Peptide lab results too good · Your Peptide Package Arrived Under a Different Company Name — Is That a Scam? · Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
+
+Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+## Before spending anything, this is checkable
+The report count: 262, through Janoshik Analytical, spanning 123 products. The purity: 99.01% mean over the 198 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+
+The complete Growth Guys review, with the scoring and every source behind it.

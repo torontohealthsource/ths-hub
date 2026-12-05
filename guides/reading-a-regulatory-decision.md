@@ -1,15 +1,6 @@
 # Reading a Regulatory Decision
 
-Reading a Regulatory Decision
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # What an approval document says, and the questions it was never asked
 
@@ -71,11 +62,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-What a Blank Run Controls For
-- What Animal Studies Can Establish
-- In Vitro, and What a Dish Cannot Show
-- Correlation and What It Cannot Show
-- What a Case Report Establishes
-- What a Cohort Study Can Show
-- Replication, and Why It Matters More Than Novelty
-- What an Abstract Leaves Out
+What Number Needed to Treat Means
+- What Subgroup Analysis Can and Cannot Do
+- What a Funnel Plot Shows
+- What a Confidence Level Is Not
+- How a Discount Code Is Applied at the Cart Stage
+- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart

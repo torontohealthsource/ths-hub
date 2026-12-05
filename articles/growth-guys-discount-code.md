@@ -1,81 +1,102 @@
-# Growth Guys Discount Code (Verified August 28, 2026) — 10% Off
+# Growth Guys Discount Code (Verified December 5, 2026) — 10% Off, 30% With Bitcoin
 
-_The working Growth Guys discount code is HEALTHYLIFE10 for 10% off. How to apply it, and why the vendor's testing matters more than the discount. Cart-tested August 28, 2026._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-discount-code.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Growth Guys Discount Code (Verified December 5, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-> **Does Growth Guys have a discount code?** Yes. The current working code is **HEALTHYLIFE10**, which takes **10% off** your order. Enter it in the discount/coupon field at checkout. Verified working as of **August 2026**.
+262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-`Apply at checkout · 10% off · verified on August 28, 2026
-**HEALTHYLIFE10**`
+# Growth Guys Discount Code (Verified December 5, 2026): How to Get 10% Off
 
-[Use the code on the verified vendor →](https://growthguys.coupons)
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, giving $5.00 CAD back on a $50.00 CAD cart (KPV 10mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+
+Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
+
+Apply at checkout · 10% off · verified on December 5, 2026
+HEALTHYLIFE10
+
+Use the code on the verified vendor →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 ## How to apply it (10 seconds)
 
-- Add what you want to your cart.
+Add what you want to your cart.
 
 - Go to checkout.
 
-- Paste **HEALTHYLIFE10** into the discount/coupon field.
+- Paste HEALTHYLIFE10 into the discount/coupon field.
 
 - Confirm the 10% comes off before you pay.
 
 ## The code, in plain terms
 
-| **Code** | HEALTHYLIFE10 |
-| --- | --- |
-| **Discount** | 10% off |
-| **Where** | The discount/coupon box at checkout |
-| **Last verified** | August 2026 |
+Code | HEALTHYLIFE10 |
+
+Discount | 10% off |
+
+Where | The discount/coupon box at checkout |
+
+Last verified | December 2026 |
 
 ## Why the vendor matters more than the % off
 
-A discount is only a deal if the product behind it is real. Before chasing any code, check the vendor's *testing*: does the Certificate of Analysis verify on the lab's own portal? Is the lab independent (used by many vendors) or captive (only this one)? Is there independent blind testing? That's why this code points to a vendor using genuine third-party testing — the discount is the cherry on top.
+A discount is only a deal if the product behind it is real. Before chasing any code, check the vendor's testing: does the Certificate of Analysis verify on the lab's own portal? Is the lab independent (used by many vendors) or captive (only this one)? Is there independent blind testing? That's why this code points to a vendor using genuine third-party testing — the discount is the cherry on top.
 
-[Check any vendor in 60 seconds →](/vendor-quiz.html)
+Check any vendor in 60 seconds →
 
 ## How to tell a verified code from a bare listing
 
 Not every code you find online has been checked the same way. Compare what's actually behind the claim, not just the percentage:
 
-|  | **A dated, cart-tested code (this page)** | **A bare listing** |
-| --- | --- | --- |
-| **Dated proof** | Yes — cart-tested, screenshot on the [verification log](/verification-log.html) | Often none |
-| **Re-checked** | Daily | Rarely stated |
-| **Shows the actual math** | Yes ($X off a $Y cart) | Rarely |
+| A dated, cart-tested code (this page) | A bare listing |
 
-A code is just a text string; the only real test is whether it still applies at checkout today, with a date attached. See [every code we've actually cart-tested](/articles/growth-guys-codes-list.html) for the full comparison. Independent checkout tests posted elsewhere show the same result, with real math and a screenshot:
+Dated proof | Yes — cart-tested, screenshot on the verification log | Often none |
 
-[](https://x.com/growthguyspeps/status/2089834175989752147)
+Re-checked | Daily | Rarely stated |
 
-[Another checkout test, code applied — view on Instagram →](https://www.instagram.com/p/DcfchFEDVPd/)
+Shows the actual math | Yes ($X off a $Y cart) | Rarely |
+
+A code is just a text string; the only real test is whether it still applies at checkout today, with a date attached. See every code we've actually cart-tested for the full comparison. Independent checkout tests posted elsewhere show the same result, with real math and a screenshot:
 
 ## FAQ
 
-**Is the Growth Guys code still working?** Yes — HEALTHYLIFE10 is verified for August 2026. This page is re-checked on August 28, 2026; see the exact timestamp on the [verification log](/verification-log.html).
+Is the Growth Guys code still working? Yes — HEALTHYLIFE10 is verified for December 2026. This page is re-checked on August 28, 2026; see the exact timestamp on the verification log.
 
-**How much do I save?** 10% off your order subtotal.
+How much do I save? 10% off your order subtotal.
 
-**Does the code expire?** No fixed expiry is currently published. Codes can still stop working if the store changes its promotions — that's exactly why this page is re-checked daily instead of listed once and left alone.
+Does the code expire? No fixed expiry is currently published. Codes can still stop working if the store changes its promotions — that's exactly why this page is re-checked daily instead of listed once and left alone.
 
-**Can I stack this with another code?** No — checkout accepts one discount code per order.
+Can I stack this with another code? No — checkout accepts one discount code per order.
 
-**Is Growth Guys itself legit, separate from the code?** That's a different question from whether the code works — see our [independent legitimacy breakdown](/articles/are-growth-guys-peptides-legit.html) for testing, shipping, and sourcing specifics, sourced and reviewed separately from this page.
+Is Growth Guys itself legit, separate from the code? That's a different question from whether the code works — see our independent legitimacy breakdown for testing, shipping, and sourcing specifics, sourced and reviewed separately from this page.
 
-**Where does Growth Guys ship from?** Domestically within Canada — see [does Growth Guys ship to Canada](/articles/does-growth-guys-ship-to-canada.html) for details.
+Where does Growth Guys ship from? Domestically within Canada — see does Growth Guys ship to Canada for details.
 
-**Is this the official Growth Guys page?** No — TorontoHealth is an independent research resource. The storefront, products, and policies belong to growthguys.com; we document code verification, we don't run the store.
+Is this the official Growth Guys page? No — TorontoHealth is an independent research resource. The storefront, products, and policies belong to growthguys.com; we document code verification, we don't run the store.
 
-**How can I tell this is real verification, not just a badge?** Every check retains the store's raw cart API response, not just a screenshot — that's the underlying evidence, linked from every entry in the [verification log](/verification-log.html). A badge alone proves nothing; a retained, inspectable record does.
+How can I tell this is real verification, not just a badge? Every check retains the store's raw cart API response, not just a screenshot — that's the underlying evidence, linked from every entry in the verification log. A badge alone proves nothing; a retained, inspectable record does.
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [Free vendor-check quiz](/vendor-quiz.html)
+Related guides
 
-## Common questions
+HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys Bitcoin discount — 20% off, and HEALTHYLIFE10 makes it 30% · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+## Where these numbers come from
+Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
----
-_**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 23, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
-For research and educational purposes only. Not medical advice._
+### Coupon details
+
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

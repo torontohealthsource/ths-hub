@@ -1,15 +1,6 @@
 # What a Blank Run Controls For
 
-What a Blank Run Controls For
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The test with nothing in it, and what its absence allows
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusion
 
 ## Related
 
-- Limit of Detection and Limit of Quantification
-- Why Two Laboratories Can Disagree
-- What a Reference Standard Is
-- How Sample Handling Changes a Result
-- What Animal Studies Can Establish
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What the TB-500 Evidence Looks Like
+- What the Tesamorelin Evidence Covers
+- What the MOTS-c Research Covers
+- Why Semaglutide Is the Outlier Here
+- What the NAD+ Assays Report
+- What the KPV Literature Amounts To
+- What Makes Ipamorelin Easy to Assay
+- What the Selank Evidence Looks Like

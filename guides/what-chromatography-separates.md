@@ -1,15 +1,6 @@
 # What Chromatography Separates
 
-What Chromatography Separates
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The technique behind most purity figures, in terms a buyer can check
 
@@ -62,11 +53,11 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 ## Related
 
-- What the TB-500 Evidence Looks Like
-- What the Tesamorelin Evidence Covers
-- What the MOTS-c Research Covers
-- Why Semaglutide Is the Outlier Here
-- What the NAD+ Assays Report
-- What the KPV Literature Amounts To
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims
+- How to Read the Terms Attached to a Discount
+- How to Find the Paper Behind a Peptide Claim
+- How to Read a Clinical Trial Registry Entry
+- How to Check a Citation Actually Says What It Is Cited For

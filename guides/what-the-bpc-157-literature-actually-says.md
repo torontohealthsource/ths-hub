@@ -1,15 +1,6 @@
 # What the BPC-157 Literature Actually Says
 
-What the BPC-157 Literature Actually Says
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Almost all of it is animal work, which is a specific limitation rather than a general dismissal
 
@@ -37,7 +28,7 @@ A registered, adequately powered human trial with published results. Until one e
 
 ## The published record for this item
 
-The published set we counted contains 22 report(s) naming BPC-157, averaging 99.57% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 23 report(s) naming BPC-157, averaging 99.6% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## A large preclinical literature, little else
 
@@ -60,11 +51,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
+- What a Funnel Plot Shows
+- What a Confidence Level Is Not
 - How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
 - Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One

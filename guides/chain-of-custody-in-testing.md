@@ -1,14 +1,6 @@
 # Chain of Custody, and Why Who Sent the Sample Matters
 
-Chain of Custody, and Why Who Sent the Sample Matters
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # What a certificate assumes about the sample it describes
 
@@ -46,11 +38,27 @@ Realistically: that a document exists, that it resolves on a laboratory's own do
 
 Across many lots and a long period, selection effects become harder to sustain: consistently choosing favourable vials for dozens of tests is a different undertaking from doing it once. Volume and continuity therefore partly substitute for custody documentation — not perfectly, but enough that a long series deserves more weight than a short one, independent of how good the individual numbers look.
 
+## Where to check this independently
+
+The claims on this page about what a certificate assumes about the sample it describes can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- how a certificate's purity and identity figures differ
+- what a testing laboratory's credential actually covers
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no threshold and no excluded products. Everything behind that sentence is at the evidence index, with the longer version on the full code page.
 
 ## Related
 
-Why results differ between production runs of the same product
-- What freeze-drying does, and what it means for handling
-- What makes up the non-target fraction, and why its composition matters
-- Milligrams, micrograms and international units, and why they do not convert
+- Survivorship Bias in Reviews
+- What a Testimonial Cannot Establish
+- How to Weigh Conflicting Sources
+- What a Seller Can and Cannot Prove About Itself
+- What an Archive Proves That a Page Cannot
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You
+- What a Control Group Is For

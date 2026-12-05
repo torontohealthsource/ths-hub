@@ -1,15 +1,6 @@
 # What Animal Studies Can Establish
 
-What Animal Studies Can Establish
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Why a result in mice is a reason to run a trial, not a conclusion about people
 
@@ -61,11 +52,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+- What the KPV Literature Amounts To
+- What Makes Ipamorelin Easy to Assay
+- What the Selank Evidence Looks Like
+- What Semax Claims Rest On
+- What PT-141 Approval Actually Covers
+- Why IGF-1 LR3 Assays Read Lower
+- What the SS-31 Trials Actually Found
+- What a Systematic Review Is

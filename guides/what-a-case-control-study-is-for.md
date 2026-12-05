@@ -1,15 +1,6 @@
 # What a Case-Control Study Is For
 
-What a Case-Control Study Is For
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Working backwards from outcome to exposure, and why that is sometimes the only option
 
@@ -69,11 +60,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What an Archive Proves That a Page Cannot
-- Why Checkability Beats Confidence
-- What This Kind of Record Cannot Tell You
-- What a Control Group Is For
-- What a Cross-Sectional Study Shows
-- How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
+- What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show
+- Correlation and What It Cannot Show
+- What a Case Report Establishes
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out

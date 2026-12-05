@@ -1,17 +1,23 @@
 # Is It Safe to Buy Peptides Online in Canada? (2026 Health Canada Guide)
 
-_Is it safe to buy peptides online in Canada? Health Canada issued multiple 2026 advisories against unauthorized sellers — here's what's legal, what happened, and the exact checklist to tell a compliant vendor from a risky one._
+-
 
-Source: https://growthguyscanada.ca/articles/health-canada-peptide-crackdown-2026-buying-safely.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Is It Safe to Buy Peptides Online in Canada?By Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Is It Safe to Buy Peptides Online in Canada? (2026 Health Canada Guide)
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-> **Short answer:** The category itself is not banned. Health Canada issued multiple 2026 advisories against specific unauthorized injectable peptide sellers — including a permanent injunction against one company — but none of these actions name Growth Guys. Safety depends far more on who you buy from than on the compound itself. Below is the exact, sourced checklist for telling a compliant Canadian source from a risky one.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Cart-tested on December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $50.00 CAD cart pays $45.00 CAD.
+
+Short answer: The category itself is not banned. Health Canada issued multiple 2026 advisories against specific unauthorized injectable peptide sellers — including a permanent injunction against one company — but none of these actions name Growth Guys. Safety depends far more on who you buy from than on the compound itself. Below is the exact, sourced checklist for telling a compliant Canadian source from a risky one.
 
 ## Are peptides legal in Canada?
 
@@ -19,18 +25,21 @@ Research peptides are legal to purchase and possess when properly labeled for la
 
 ## What did Health Canada actually announce in 2026?
 
-Public advisories on [canada.ca](https://recalls-rappels.canada.ca/en/search/site?search_api_fulltext=peptides) named unauthorized injectable peptide sellers including [a company called Canada Peptide](https://recalls-rappels.canada.ca/en/alert-recall/unauthorized-injectable-peptide-drugs-seized-and-sold-canada-peptide-may-pose-serious), an advisory tied to a [Calgary wellness centre](https://recalls-rappels.canada.ca/en/alert-recall/unauthorized-injectable-peptide-drugs-seized-optimum-wellness-centre-calgary-alberta), action against a seller called Prime Research, and a [permanent injunction against a company called Canlab Research](https://www.canada.ca/en/health-canada/news/2026/07/health-canada-obtains-permanent-injunction-preventing-canlab-researchs-illegal-sale-of-injectable-peptides-in-canada.html). Coverage from [CBC News](https://www.cbc.ca/news/canada/montreal/health-canada-injunction-canlab-research-9.7291883) and [Global News](https://globalnews.ca/news/12001410/health-canada-permanent-injunction-peptides/) confirmed the injunction, and the College of Physicians and Surgeons of Alberta separately warned members about unauthorized injectable peptides reaching patients.
+Public advisories on canada.ca named unauthorized injectable peptide sellers including a company called Canada Peptide, an advisory tied to a Calgary wellness centre, action against a seller called Prime Research, and a permanent injunction against a company called Canlab Research. Coverage from CBC News and Global News confirmed the injunction, and the College of Physicians and Surgeons of Alberta separately warned members about unauthorized injectable peptides reaching patients.
 
 ## How do I tell if a peptide vendor is legit?
 
-| Signal | Lower risk | Red flag |
-| --- | --- | --- |
-| Lab testing | Independent third-party (e.g. Janoshik) | Seller's own in-house numbers only |
-| Lot matching | COA lot number matches the vial received | Generic COA, no lot verification |
-| Labeling | Explicit "research use only," no dosing-for-humans language | Marketed with human dosing/injection instructions |
-| Claims | No therapeutic/medical claims | Promises of treatment, cure, or guaranteed results |
+Signal | Lower risk | Red flag |
 
-- Ask for the Certificate of Analysis before you buy, not after.
+Lab testing | Independent third-party (e.g. Janoshik) | Seller's own in-house numbers only |
+
+Lot matching | COA lot number matches the vial received | Generic COA, no lot verification |
+
+Labeling | Explicit "research use only," no dosing-for-humans language | Marketed with human dosing/injection instructions |
+
+Claims | No therapeutic/medical claims | Promises of treatment, cure, or guaranteed results |
+
+Ask for the Certificate of Analysis before you buy, not after.
 
 - Confirm the testing lab is independent — a seller grading its own homework isn't verification.
 
@@ -40,21 +49,16 @@ Public advisories on [canada.ca](https://recalls-rappels.canada.ca/en/search/sit
 
 ## Is Growth Guys affected by these advisories?
 
-No. Growth Guys is not named in any of Health Canada's 2026 advisories. It publishes independent Janoshik lab results and labels products for research use — the same pattern this checklist describes as lower-risk. That's a fact worth verifying yourself rather than taking on faith: check the [verification log](/verification-log.html) and run the [vendor-check quiz](/vendor-quiz.html) before buying from any source, including this one.
+No. Growth Guys is not named in any of Health Canada's 2026 advisories. It publishes independent Janoshik lab results and labels products for research use — the same pattern this checklist describes as lower-risk. That's a fact worth verifying yourself rather than taking on faith: check the verification log and run the vendor-check quiz before buying from any source, including this one.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Get 10% off with code HEALTHYLIFE10 →
+Cart-tested on December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $50.00 CAD cart pays $45.00 CAD.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Or run the free vendor-check quiz →
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Related guides
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Buying Peptides in Canada (2026): A Practical Sourcing Guide · The Safest Way to Buy Peptides in Canada · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
-
-## Common questions
-
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
-
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice. This page may contain a sponsored link — the price you pay does not change._
+## What the testing actually shows
+Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

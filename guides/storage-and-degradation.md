@@ -1,14 +1,6 @@
 # What Actually Degrades a Peptide in Storage
 
-What Actually Degrades a Peptide in Storage
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # The four routes a compound breaks down by, and which ones you control
 
@@ -50,11 +42,21 @@ Temperature is only one of the four routes, and it is the one people remember be
 
 Keep the dry vial cool, dark and sealed. Treat reconstitution as the start of a much shorter clock. Avoid repeated freeze-thaw. Expect gradual loss rather than a cliff, and read a certificate as a statement about the past rather than a guarantee about the present.
 
+## Where to check this independently
+
+The claims on this page about the four routes a compound breaks down by, and which ones you control can be checked against sources outside this site:
+
+the ICH quality guidelines, which set how stability is tested
+
 Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, on any product and at any cart value. Dated results at the evidence index, full treatment on the full code page.
 
 ## Related
 
-Milligrams, micrograms and international units, and why they do not convert
-- What a certificate assumes about the sample it describes
-- Why n matters, and what a result from a small group does and does not support
-- Where a discount code is actually applied, and why the stage matters
+- Why Checkability Beats Confidence
+- What This Kind of Record Cannot Tell You
+- What a Control Group Is For
+- What a Case-Control Study Is For
+- What a Cross-Sectional Study Shows
+- What an Odds Ratio Actually Says
+- What an Intention-to-Treat Analysis Is
+- What Number Needed to Treat Means

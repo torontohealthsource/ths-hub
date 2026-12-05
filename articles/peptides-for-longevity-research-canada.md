@@ -1,11 +1,18 @@
 # Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026)
 
-_What research literature says — and doesn't say — about epitalon, GHK-Cu, and BPC-157 in longevity contexts. Claim-free summary distinguishing plausible from unproven in humans._
+Home › Guides › Peptides Discussed in Longevity ResearchBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/peptides-for-longevity-research-canada.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
-> **What does "longevity peptide" actually mean?** It's a research-community category
+# Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026)
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+What does "longevity peptide" actually mean? It's a research-community category
 people search for, not a scientific conclusion. This page summarizes what the literature does
 and doesn't establish for three commonly discussed compounds — nothing here is a
 recommendation, and human lifespan-extension is unproven for all three.
@@ -19,9 +26,9 @@ research is largely non-human or early-stage.
 
 ## GHK-Cu (copper tripeptide)
 
-This is a case where form matters more than the compound name. **Topical GHK-Cu** has a
+This is a case where form matters more than the compound name. Topical GHK-Cu has a
 comparatively solid human research base, mostly in dermatology and cosmetic-science literature.
-**Injectable GHK-Cu** has essentially no human trial data — the evidence bases for the two
+Injectable GHK-Cu has essentially no human trial data — the evidence bases for the two
 forms are not interchangeable, and copper-load considerations are a separate discussion point
 raised in the literature for the injectable route specifically.
 
@@ -43,23 +50,23 @@ would to a vendor's own marketing copy.
 
 ## FAQ
 
-**What is epitalon researched for?** Telomere and pineal/circadian biology in preliminary contexts; sleep/circadian effects described as plausible; lifespan extension unproven in humans.
+What is epitalon researched for? Telomere and pineal/circadian biology in preliminary contexts; sleep/circadian effects described as plausible; lifespan extension unproven in humans.
 
-**What is GHK-Cu researched for?** Topical use has solid human data (dermatology); injectable use has essentially no human trials — the two forms aren't interchangeable evidence-wise.
+What is GHK-Cu researched for? Topical use has solid human data (dermatology); injectable use has essentially no human trials — the two forms aren't interchangeable evidence-wise.
 
-**What is BPC-157 researched for?** Soft-tissue contexts, mostly from preclinical/animal data. Human trials are limited. A pro-angiogenesis mechanism is an open safety question in the literature, with no established cancer-risk link confirmed either way.
+What is BPC-157 researched for? Soft-tissue contexts, mostly from preclinical/animal data. Human trials are limited. A pro-angiogenesis mechanism is an open safety question in the literature, with no established cancer-risk link confirmed either way.
 
-**Does "longevity peptide" mean proven lifespan extension?** No — it's a search/discussion category, not a scientific conclusion.
+Does "longevity peptide" mean proven lifespan extension? No — it's a search/discussion category, not a scientific conclusion.
 
-**Is this page a recommendation?** No — a claim-free summary of what is and isn't documented.
+Is this page a recommendation? No — a claim-free summary of what is and isn't documented.
 
-*For research and educational purposes only. Not medical advice.*
+For research and educational purposes only. Not medical advice.
 
-Related guides[What are peptides?](/articles/what-are-peptides.html) · [How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [Free vendor-vetting quiz](/vendor-quiz.html)
+Related guides
 
-## Common questions
+Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide · Peptides and Canada Customs: What Actually Happens at the Border · The Safest Way to Buy Peptides in Canada
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 5, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
----
-_General educational information summarizing research literature, not claims about any specific company or compound's effects. For research and educational purposes only. Not medical advice._
+## The evidence behind the vendor
+262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

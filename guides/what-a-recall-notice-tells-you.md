@@ -1,24 +1,10 @@
 # What a Product Recall Notice Does and Does Not Tell You
 
-What a Product Recall Notice Does and Does Not Tell You
-
-- 
-
- 
- 
- 
- 
-
- 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 244 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+-
 
 # Reading a recall for what it establishes
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-Updated October 7, 2026.
+A recall notice records that a specific product, in specific lots, was withdrawn for a stated reason.
 
 ## A recall is an action, and actions have scopes
 
@@ -52,11 +38,22 @@ Regulators also publish warning letters, import alerts and seizure notices, and 
 
 Canada and the United States both publish searchable recall records through their health regulators, and the databases are free. Searching by company name and by product name separately is worth doing, because a product recalled under a brand may be listed under the manufacturer or the distributor instead.
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum purchase and no product exclusions, and every test of it is dated and published — the evidence index, and the full code page.
+## Where to check this independently
+
+The claims on this page about reading a recall for what it establishes can be checked against sources outside this site:
+
+Health Canada's recalls and safety alerts database
+- the Office of Consumer Affairs, on consumer rights in Canada
+
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
-What a registry record tells you before any results exist
-- Verifying that a source supports the sentence attached to it
-- The specific thing 'peer-reviewed' certifies
-- Where a discount code is actually applied, and why the stage matters
+- What an Anonymous Report Is Worth
+- Reading a Certificate Header
+- What the HGH Assays Actually Measure
+- What the Retatrutide Evidence Actually Covers
+- What the BPC-157 Literature Actually Says
+- What the GHK-Cu Research Covers
+- What Separates Tirzepatide From the Rest
+- What the TB-500 Evidence Looks Like

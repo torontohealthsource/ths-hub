@@ -1,14 +1,6 @@
 # The Published Growth Guys Lab Record, Compound by Compound
 
-The Published Growth Guys Lab Record, Compound by Compound
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # The published lab record, compound by compound
 
@@ -33,7 +25,7 @@ Retatrutide — 26 report(s), 99.44% mean purity
 - IGF-1 LR3 — 4 report(s), 98.91% mean purity
 - SS-31 — 4 report(s), 99.82% mean purityEach compound below carries its own batch table: the batch identifier, the labelled strength, the purity figure, the measured mass, and a link that resolves on the testing laboratory's own portal rather than on a file hosted by the seller or by us. That last column is the one worth using.
 
-## 
+##
 
 ## Retatrutide
 
@@ -43,59 +35,59 @@ Retatrutide appears in 26 of the 262 third-party reports this vendor publishes, 
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-RET01 | 10 mg | 96.27 | 10.94 mg | report | 
+RET01 | 10 mg | 96.27 | 10.94 mg | report |
 
-RET04 | 10 mg | 99.65 | 12.11 mg | report | 
+RET04 | 10 mg | 99.65 | 12.11 mg | report |
 
-RET05 | 10 mg | 99.4 | 10.31 mg | report | 
+RET05 | 10 mg | 99.4 | 10.31 mg | report |
 
-RET06 | 20 mg | 98.45 | 20.79 mg | report | 
+RET06 | 20 mg | 98.45 | 20.79 mg | report |
 
-RET06 | 10 mg | 99.6 | 11.19 mg | report | 
+RET06 | 10 mg | 99.6 | 11.19 mg | report |
 
-RET08 | 20 mg | 99.68 | 18.77 mg | report | 
+RET08 | 20 mg | 99.68 | 18.77 mg | report |
 
-RET10 | 20 mg | 99.72 | 23.85 mg | report | 
+RET10 | 20 mg | 99.72 | 23.85 mg | report |
 
-RET11 | 10 mg | 99.52 | 11.79 mg | report | 
+RET11 | 10 mg | 99.52 | 11.79 mg | report |
 
-RET12 | 20 mg | 99.43 | 22.19 mg | report | 
+RET12 | 20 mg | 99.43 | 22.19 mg | report |
 
-RET13 | 20 mg | 99.73 | 22.35 mg | report | 
+RET13 | 20 mg | 99.73 | 22.35 mg | report |
 
-RET14 | 20 mg | 99.18 | 22.09 mg | report | 
+RET14 | 20 mg | 99.18 | 22.09 mg | report |
 
-RET15 | 60 mg | 99.86 | 61.24 mg | report | 
+RET15 | 60 mg | 99.86 | 61.24 mg | report |
 
-RET16 | 10 mg | 99.3 | 10.46 mg | report | 
+RET16 | 10 mg | 99.3 | 10.46 mg | report |
 
-RET17 | 20 mg | 99.75 | 20.93 mg | report | 
+RET17 | 20 mg | 99.75 | 20.93 mg | report |
 
-RET19 | 10 mg | 99.55 | 10.02 mg | report | 
+RET19 | 10 mg | 99.55 | 10.02 mg | report |
 
-RET21 | 10 mg | 99.56 | 11.56 mg | report | 
+RET21 | 10 mg | 99.56 | 11.56 mg | report |
 
-RET22 | 60 mg | 99.79 | 67.03 mg | report | 
+RET22 | 60 mg | 99.79 | 67.03 mg | report |
 
-RET23 | 10 mg | 99.69 | 10.99 mg | report | 
+RET23 | 10 mg | 99.69 | 10.99 mg | report |
 
-RET24 | 20 mg | 99.69 | 21.56 mg | report | 
+RET24 | 20 mg | 99.69 | 21.56 mg | report |
 
-RET25 | 60 mg | 99.55 | 68.33 mg | report | 
+RET25 | 60 mg | 99.55 | 68.33 mg | report |
 
-RET26 | 10 mg | 99.82 | 10.69 mg | report | 
+RET26 | 10 mg | 99.82 | 10.69 mg | report |
 
-RET27 | 20 mg | 99.53 | 21.49 mg | report | 
+RET27 | 20 mg | 99.53 | 21.49 mg | report |
 
-RET28 | 30 mg | 99.81 | 33.62 mg | report | 
+RET28 | 30 mg | 99.81 | 33.62 mg | report |
 
-RET29 | 20 mg | 99.64 | 23.24 mg | report | 
+RET29 | 20 mg | 99.64 | 23.24 mg | report |
 
-RET34 | 30 mg | 99.57 | 34.32 mg | report | 
+RET34 | 30 mg | 99.57 | 34.32 mg | report |
 
-RET35 | 60 mg | 99.812 | 63.23 mg | report | 
+RET35 | 60 mg | 99.812 | 63.23 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -111,53 +103,53 @@ BPC-157 appears in 23 of the 262 third-party reports this vendor publishes, acro
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-ARG01 | 500 mcg | — | 542 mcg | report | 
+ARG01 | 500 mcg | — | 542 mcg | report |
 
-BPC02 | 10 mg | 99.44 | 11.82 mg | report | 
+BPC02 | 10 mg | 99.44 | 11.82 mg | report |
 
-BPC03 | 5 mg | 99.84 | 6.12 mg | report | 
+BPC03 | 5 mg | 99.84 | 6.12 mg | report |
 
-BPC04 | 5 mg | 99.59 | 5.07 mg | report | 
+BPC04 | 5 mg | 99.59 | 5.07 mg | report |
 
-BPC05 | 10 mg | 99.77 | 10.53 mg | report | 
+BPC05 | 10 mg | 99.77 | 10.53 mg | report |
 
-BPC06 | 10 mg | 99.3 | 12.93 mg | report | 
+BPC06 | 10 mg | 99.3 | 12.93 mg | report |
 
-BPC07 | 5 mg | 99.47 | 5.86 mg | report | 
+BPC07 | 5 mg | 99.47 | 5.86 mg | report |
 
-BPC08 | 5 mg | 99.83 | 6.01 mg | report | 
+BPC08 | 5 mg | 99.83 | 6.01 mg | report |
 
-BPC08-10 | 10 mg | 99.72 | 12.53 mg | report | 
+BPC08-10 | 10 mg | 99.72 | 12.53 mg | report |
 
-BPC09 | 10 mg | 99.89 | 12.23 mg | report | 
+BPC09 | 10 mg | 99.89 | 12.23 mg | report |
 
-BPC09 | 5 mg | 99.88 | 5.84 mg | report | 
+BPC09 | 5 mg | 99.88 | 5.84 mg | report |
 
-BPC10 | 10 mg | 98.51 | 11.22 mg | report | 
+BPC10 | 10 mg | 98.51 | 11.22 mg | report |
 
-BPC13 | 10 mg | 99.93 | 10.56 mg | report | 
+BPC13 | 10 mg | 99.93 | 10.56 mg | report |
 
-BPCTB01 | 6 mg | — | 6.5 mg | report | 
+BPCTB01 | 6 mg | — | 6.5 mg | report |
 
-BPCTB02 | — | — | 4.89 mg | report | 
+BPCTB02 | — | — | 4.89 mg | report |
 
-BPCTB03 | — | — | 5.30 mg | report | 
+BPCTB03 | — | — | 5.30 mg | report |
 
-BPCTB04 | — | — | 5.09 mg | report | 
+BPCTB04 | — | — | 5.09 mg | report |
 
-BPCTB05 | — | — | 10.97 mg | report | 
+BPCTB05 | — | — | 10.97 mg | report |
 
-BPCTB06 | 6 mg | — | 7.13 mg | report | 
+BPCTB06 | 6 mg | — | 7.13 mg | report |
 
-BPCTB07 | 10 mg | — | 22.54 mg | report | 
+BPCTB07 | 10 mg | — | 22.54 mg | report |
 
-BPCTB08 | 6 mg | — | 12.65 mg | report | 
+BPCTB08 | 6 mg | — | 12.65 mg | report |
 
-BPCTB09 | 6 mg | — | 11.74 mg | report | 
+BPCTB09 | 6 mg | — | 11.74 mg | report |
 
-BPCTB10 | 10 mg | — | 20.39 mg | report | 
+BPCTB10 | 10 mg | — | 20.39 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -173,27 +165,27 @@ Tesamorelin appears in 10 of the 262 third-party reports this vendor publishes, 
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-TES01 | 10 mg | 99.205 | 10.77 mg | report | 
+TES01 | 10 mg | 99.205 | 10.77 mg | report |
 
-TES02 | 10 mg | 99.25 | 10.48 mg | report | 
+TES02 | 10 mg | 99.25 | 10.48 mg | report |
 
-TES03 | 10 mg | 99.11 | 10.72 mg | report | 
+TES03 | 10 mg | 99.11 | 10.72 mg | report |
 
-TES03-01 | 10 mg | 99.32 | 10.29 mg | report | 
+TES03-01 | 10 mg | 99.32 | 10.29 mg | report |
 
-TES04 | 10 mg | 99.54 | 11.78 mg | report | 
+TES04 | 10 mg | 99.54 | 11.78 mg | report |
 
-TES05 | 20 mg | 99.6 | 23.84 mg | report | 
+TES05 | 20 mg | 99.6 | 23.84 mg | report |
 
-TES06 | 10 mg | 99.89 | 11.91 mg | report | 
+TES06 | 10 mg | 99.89 | 11.91 mg | report |
 
-TES07 | 10 mg | 99.86 | 11.83 mg | report | 
+TES07 | 10 mg | 99.86 | 11.83 mg | report |
 
-TES08 | 20 mg | 97.74 | 22.47 mg | report | 
+TES08 | 20 mg | 97.74 | 22.47 mg | report |
 
-TES09 | 10 mg | 98.17 | 11.01 mg | report | 
+TES09 | 10 mg | 98.17 | 11.01 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -209,31 +201,31 @@ GHK-Cu appears in 12 of the 262 third-party reports this vendor publishes, acros
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-GHK01 | 50 mg | 99.9 | 57.75 mg | report | 
+GHK01 | 50 mg | 99.9 | 57.75 mg | report |
 
-GHK03 | 50 mg | 99.98 | 51.9 mg | report | 
+GHK03 | 50 mg | 99.98 | 51.9 mg | report |
 
-GHK04 | 70 mg | 99.52 | 72.33 mg | report | 
+GHK04 | 70 mg | 99.52 | 72.33 mg | report |
 
-GHK05 | 50 mg | 99.29 | 64.7 mg | report | 
+GHK05 | 50 mg | 99.29 | 64.7 mg | report |
 
-GHK06 | 70 mg | 99.8 | 68.24 mg | report | 
+GHK06 | 70 mg | 99.8 | 68.24 mg | report |
 
-GHK07 | 70 mg | 99.94 | 66.32 mg | report | 
+GHK07 | 70 mg | 99.94 | 66.32 mg | report |
 
-GHK09 | 70 mg | 99.005 | 71.91 mg | report | 
+GHK09 | 70 mg | 99.005 | 71.91 mg | report |
 
-GHK10 | 50 mg | 99.66 | 48.81 mg | report | 
+GHK10 | 50 mg | 99.66 | 48.81 mg | report |
 
-GHK11 | 100 mg | 99.51 | 95.57 mg | report | 
+GHK11 | 100 mg | 99.51 | 95.57 mg | report |
 
-GHK12 | 90 mg | 99.83 | 91.46 mg | report | 
+GHK12 | 90 mg | 99.83 | 91.46 mg | report |
 
-GHK14 | 50 mg | 99.53 | 56.78 mg | report | 
+GHK14 | 50 mg | 99.53 | 56.78 mg | report |
 
-GHK15 | 100 mg | 99.52 | 110.16 mg | report | 
+GHK15 | 100 mg | 99.52 | 110.16 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -249,23 +241,23 @@ Tirzepatide appears in 8 of the 262 third-party reports this vendor publishes, a
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-TZ03 | 10 mg | 99.74 | 10.57 mg | report | 
+TZ03 | 10 mg | 99.74 | 10.57 mg | report |
 
-TZ03 | 10 mg | 99.19 | 10.74 mg | report | 
+TZ03 | 10 mg | 99.19 | 10.74 mg | report |
 
-TZ04 | 30 mg | 99.88 | 32.81 mg | report | 
+TZ04 | 30 mg | 99.88 | 32.81 mg | report |
 
-TZ04-10 | 10 mg | 99.49 | 11.20 mg | report | 
+TZ04-10 | 10 mg | 99.49 | 11.20 mg | report |
 
-TZ05 | 10 mg | 99.86 | 11.49 mg | report | 
+TZ05 | 10 mg | 99.86 | 11.49 mg | report |
 
-TZ06 | 60 mg | 99.88 | 68.85 mg | report | 
+TZ06 | 60 mg | 99.88 | 68.85 mg | report |
 
-TZ07 | 10 mg | 99.51 | 10.62 mg | report | 
+TZ07 | 10 mg | 99.51 | 10.62 mg | report |
 
-TZ07 | 30 mg | 99.81 | 35.30 mg | report | 
+TZ07 | 30 mg | 99.81 | 35.30 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -281,43 +273,43 @@ TB-500 appears in 18 of the 262 third-party reports this vendor publishes, acros
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-BPCTB01 | 6 mg | — | 6.5 mg | report | 
+BPCTB01 | 6 mg | — | 6.5 mg | report |
 
-BPCTB02 | — | — | 4.89 mg | report | 
+BPCTB02 | — | — | 4.89 mg | report |
 
-BPCTB03 | — | — | 5.30 mg | report | 
+BPCTB03 | — | — | 5.30 mg | report |
 
-BPCTB04 | — | — | 5.09 mg | report | 
+BPCTB04 | — | — | 5.09 mg | report |
 
-BPCTB05 | — | — | 10.97 mg | report | 
+BPCTB05 | — | — | 10.97 mg | report |
 
-BPCTB06 | 6 mg | — | 7.13 mg | report | 
+BPCTB06 | 6 mg | — | 7.13 mg | report |
 
-BPCTB07 | 10 mg | — | 22.54 mg | report | 
+BPCTB07 | 10 mg | — | 22.54 mg | report |
 
-BPCTB08 | 6 mg | — | 12.65 mg | report | 
+BPCTB08 | 6 mg | — | 12.65 mg | report |
 
-BPCTB09 | 6 mg | — | 11.74 mg | report | 
+BPCTB09 | 6 mg | — | 11.74 mg | report |
 
-BPCTB10 | 10 mg | — | 20.39 mg | report | 
+BPCTB10 | 10 mg | — | 20.39 mg | report |
 
-TB02 | 5 mg | 99.2 | 4.87 mg | report | 
+TB02 | 5 mg | 99.2 | 4.87 mg | report |
 
-TB03 | 5 mg | 99.43 | 5.28 mg | report | 
+TB03 | 5 mg | 99.43 | 5.28 mg | report |
 
-TB04 | 10 mg | 99.45 | 11.10 mg | report | 
+TB04 | 10 mg | 99.45 | 11.10 mg | report |
 
-TB05 | 10 mg | 99.53 | 12.13 mg | report | 
+TB05 | 10 mg | 99.53 | 12.13 mg | report |
 
-TB06 | 10 mg | 99.15 | 11.57 mg | report | 
+TB06 | 10 mg | 99.15 | 11.57 mg | report |
 
-TB07 | 5 mg | 99.742 | 5.87 mg | report | 
+TB07 | 5 mg | 99.742 | 5.87 mg | report |
 
-TB08 | 5 mg | 99.87 | 5.82 mg | report | 
+TB08 | 5 mg | 99.87 | 5.82 mg | report |
 
-TB09 | 10 mg | 97.66 | 9.95 mg | report | 
+TB09 | 10 mg | 97.66 | 9.95 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -333,31 +325,31 @@ MOTS-C appears in 12 of the 262 third-party reports this vendor publishes, acros
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-MOTS01 | 10 mg | 99.39 | 10.72 mg | report | 
+MOTS01 | 10 mg | 99.39 | 10.72 mg | report |
 
-MOTS02 | 10 mg | 99.04 | 10.77 mg | report | 
+MOTS02 | 10 mg | 99.04 | 10.77 mg | report |
 
-MOTS04 | 10 mg | 99.457 | 11.23 mg | report | 
+MOTS04 | 10 mg | 99.457 | 11.23 mg | report |
 
-MOTS05 | 10 mg | 99.58 | 11.94 mg | report | 
+MOTS05 | 10 mg | 99.58 | 11.94 mg | report |
 
-MOTS06 | 40 mg | 99.84 | 45.98 mg | report | 
+MOTS06 | 40 mg | 99.84 | 45.98 mg | report |
 
-MOTS07 | 10 mg | 99.762 | 11.81 mg | report | 
+MOTS07 | 10 mg | 99.762 | 11.81 mg | report |
 
-MOTS08 | 10 mg | 98.84 | 10.67 mg | report | 
+MOTS08 | 10 mg | 98.84 | 10.67 mg | report |
 
-MOTS09 | 40 mg | 99.24 | 42.46 mg | report | 
+MOTS09 | 40 mg | 99.24 | 42.46 mg | report |
 
-MOTS10 | 40 mg | 99.57 | 45.97 mg | report | 
+MOTS10 | 40 mg | 99.57 | 45.97 mg | report |
 
-MOTS13 | 10 mg | 97.21 | 10.03 mg | report | 
+MOTS13 | 10 mg | 97.21 | 10.03 mg | report |
 
-MOTS14 | 20 mg | 98.36 | 19.94 mg | report | 
+MOTS14 | 20 mg | 98.36 | 19.94 mg | report |
 
-MOTS15 | 40 mg | 98.77 | 39.18 mg | report | 
+MOTS15 | 40 mg | 98.77 | 39.18 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -373,17 +365,17 @@ Semaglutide appears in 5 of the 262 third-party reports this vendor publishes, a
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-SG01 | 5 mg | 99.33 | 5.30 mg | report | 
+SG01 | 5 mg | 99.33 | 5.30 mg | report |
 
-SG02 | 5 mg | 99.39 | 5.76 mg | report | 
+SG02 | 5 mg | 99.39 | 5.76 mg | report |
 
-SG03 | 5 mg | 99.42 | 5.2 mg | report | 
+SG03 | 5 mg | 99.42 | 5.2 mg | report |
 
-SG04 | 10 mg | 99.64 | 10.85 mg | report | 
+SG04 | 10 mg | 99.64 | 10.85 mg | report |
 
-SG05 | 5 mg | 99.39 | 5.03 mg | report | 
+SG05 | 5 mg | 99.39 | 5.03 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -399,17 +391,17 @@ NAD+ appears in 5 of the 262 third-party reports this vendor publishes, across 5
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-NAD01 | 600 mg | — | 595 mg | report | 
+NAD01 | 600 mg | — | 595 mg | report |
 
-NAD02 | 500 mg | — | 522.45 mg | report | 
+NAD02 | 500 mg | — | 522.45 mg | report |
 
-NAD03 | 500 mg | — | 499.55 mg | report | 
+NAD03 | 500 mg | — | 499.55 mg | report |
 
-NAD04 | 350 mg | — | 345.80 mg | report | 
+NAD04 | 350 mg | — | 345.80 mg | report |
 
-NAD05 | 600 mg | — | 602.01 mg | report | 
+NAD05 | 600 mg | — | 602.01 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -425,17 +417,17 @@ KPV appears in 5 of the 262 third-party reports this vendor publishes, across 5 
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-KPV01 | 12.5 mg | 99.87 | 13.14 mg | report | 
+KPV01 | 12.5 mg | 99.87 | 13.14 mg | report |
 
-KPV02 | 10 mg | 99.76 | 9.7 mg | report | 
+KPV02 | 10 mg | 99.76 | 9.7 mg | report |
 
-KPV03 | 10 mg | 99.35 | 11.64 mg | report | 
+KPV03 | 10 mg | 99.35 | 11.64 mg | report |
 
-KPV04 | 10 mg | 99.55 | 10.82 mg | report | 
+KPV04 | 10 mg | 99.55 | 10.82 mg | report |
 
-KPV05 | 10 mg | 99.24 | 11.58 mg | report | 
+KPV05 | 10 mg | 99.24 | 11.58 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -451,23 +443,23 @@ Ipamorelin appears in 8 of the 262 third-party reports this vendor publishes, ac
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-CJCIPA01 | 10 mg | — | 9.81 mg | report | 
+CJCIPA01 | 10 mg | — | 9.81 mg | report |
 
-CJCIPA03 | 10 mg | — | 11.17 mg | report | 
+CJCIPA03 | 10 mg | — | 11.17 mg | report |
 
-CJCIPA04 | 10 mg | — | 11.40 mg | report | 
+CJCIPA04 | 10 mg | — | 11.40 mg | report |
 
-CJCIPA05 | 10 mg | — | 11.2 mg | report | 
+CJCIPA05 | 10 mg | — | 11.2 mg | report |
 
-IPA01 | 10 mg | 99.83 | 10.96 mg | report | 
+IPA01 | 10 mg | 99.83 | 10.96 mg | report |
 
-IPA02 | 10 mg | 99.89 | 10.06 mg | report | 
+IPA02 | 10 mg | 99.89 | 10.06 mg | report |
 
-IPA03 | 10 mg | 99.82 | 11.72 mg | report | 
+IPA03 | 10 mg | 99.82 | 11.72 mg | report |
 
-IPA04 | 10 mg | 99.88 | 11.06 mg | report | 
+IPA04 | 10 mg | 99.88 | 11.06 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -483,19 +475,19 @@ Selank appears in 6 of the 262 third-party reports this vendor publishes, across
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-COG01 | 6 mg | — | 13 mg | report | 
+COG01 | 6 mg | — | 13 mg | report |
 
-COG02 | 6 mg | — | 12.18 mg | report | 
+COG02 | 6 mg | — | 12.18 mg | report |
 
-SEL01 | 10 mg | 99.92 | 10.38 mg | report | 
+SEL01 | 10 mg | 99.92 | 10.38 mg | report |
 
-SEL02 | 12.5 mg | 99.88 | 13.43 mg | report | 
+SEL02 | 12.5 mg | 99.88 | 13.43 mg | report |
 
-SEL03 | 12.5 mg | 99.57 | 13.78 mg | report | 
+SEL03 | 12.5 mg | 99.57 | 13.78 mg | report |
 
-SEL04 | 10 mg | 99.85 | 11.21 mg | report | 
+SEL04 | 10 mg | 99.85 | 11.21 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -511,21 +503,21 @@ Semax appears in 7 of the 262 third-party reports this vendor publishes, across 
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-COG01 | 6 mg | — | 13 mg | report | 
+COG01 | 6 mg | — | 13 mg | report |
 
-COG02 | 6 mg | — | 12.18 mg | report | 
+COG02 | 6 mg | — | 12.18 mg | report |
 
-SEM01 | 10 mg | 99.78 | 11.66 mg | report | 
+SEM01 | 10 mg | 99.78 | 11.66 mg | report |
 
-SEM02 | 10 mg | 99.61 | 11.7 mg | report | 
+SEM02 | 10 mg | 99.61 | 11.7 mg | report |
 
-SEM03 | 10 mg | 98.9 | 13.41 mg | report | 
+SEM03 | 10 mg | 98.9 | 13.41 mg | report |
 
-SEM04 | 10 mg | 99.317 | 12.11 mg | report | 
+SEM04 | 10 mg | 99.317 | 12.11 mg | report |
 
-SEM05 | 10 mg | 99.27 | 10.48 mg | report | 
+SEM05 | 10 mg | 99.27 | 10.48 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -541,15 +533,15 @@ PT-141 appears in 4 of the 262 third-party reports this vendor publishes, across
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-PT01 | 10 mg | 99.83 | 11.31 mg | report | 
+PT01 | 10 mg | 99.83 | 11.31 mg | report |
 
-PT02 | 10 mg | 99.87 | 11.98 mg | report | 
+PT02 | 10 mg | 99.87 | 11.98 mg | report |
 
-PT03 | 10 mg | 99.89 | 10.77 mg | report | 
+PT03 | 10 mg | 99.89 | 10.77 mg | report |
 
-PT04 | 10 mg | 99.48 | 11.30 mg | report | 
+PT04 | 10 mg | 99.48 | 11.30 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -565,15 +557,15 @@ IGF-1 LR3 appears in 4 of the 262 third-party reports this vendor publishes, acr
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-IGF02 | 1 mg | 99.51 | 1.11 mg | report | 
+IGF02 | 1 mg | 99.51 | 1.11 mg | report |
 
-IGF03 | 1 mg | 98.39 | 1.20 mg | report | 
+IGF03 | 1 mg | 98.39 | 1.20 mg | report |
 
-IGF04 | 1 mg | 98.38 | 1.02 mg | report | 
+IGF04 | 1 mg | 98.38 | 1.02 mg | report |
 
-IGF1 | — | 99.354 | 1.03 mg | report | 
+IGF1 | — | 99.354 | 1.03 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 
@@ -589,15 +581,15 @@ SS-31 appears in 4 of the 262 third-party reports this vendor publishes, across 
 
 ### Every report, batch by batch
 
-Batch | Labelled | Purity % | Measured mass | Source | 
+Batch | Labelled | Purity % | Measured mass | Source |
 
-S3101 | 60 mg | 99.86 | 62.05 mg | report | 
+S3101 | 60 mg | 99.86 | 62.05 mg | report |
 
-SS02 | 50 mg | 99.78 | 50.27 mg | report | 
+SS02 | 50 mg | 99.78 | 50.27 mg | report |
 
-SS03 | 50 mg | 99.89 | 52.49 mg | report | 
+SS03 | 50 mg | 99.89 | 52.49 mg | report |
 
-SS04 | 50 mg | 99.746 | 48.32 mg | report | 
+SS04 | 50 mg | 99.746 | 48.32 mg | report |
 
 Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
 

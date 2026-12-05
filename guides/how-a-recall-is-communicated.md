@@ -1,15 +1,6 @@
 # How a Recall Is Communicated
 
-How a Recall Is Communicated
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Who announces it, who hears, and where the gaps are
 
@@ -66,11 +57,11 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 
 ## Related
 
-- Why Two Laboratories Can Disagree
-- What a Reference Standard Is
-- How Sample Handling Changes a Result
-- What a Blank Run Controls For
-- What Animal Studies Can Establish
-- In Vitro, and What a Dish Cannot Show
-- Correlation and What It Cannot Show
-- What a Case Report Establishes
+- Sample Size, and What a Small Study Cannot Tell You
+- What 'Verified at Checkout' Should Mean
+- Why a Discount Listing Needs Evidence at All
+- Finding a Code Is Not the Same as Verifying One
+- How to Compare Two Competing Discount Claims
+- How to Read the Terms Attached to a Discount
+- How to Find the Paper Behind a Peptide Claim
+- How to Read a Clinical Trial Registry Entry

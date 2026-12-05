@@ -1,15 +1,6 @@
 # What the Selank Evidence Looks Like
 
-What the Selank Evidence Looks Like
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Clinical evidence exists, in a national literature most readers cannot independently verify
 
@@ -66,11 +57,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- What Separates Tirzepatide From the Rest
-- What the TB-500 Evidence Looks Like
 - What the Tesamorelin Evidence Covers
 - What the MOTS-c Research Covers
 - Why Semaglutide Is the Outlier Here
 - What the NAD+ Assays Report
 - What the KPV Literature Amounts To
 - What Makes Ipamorelin Easy to Assay
+- What Semax Claims Rest On
+- What PT-141 Approval Actually Covers

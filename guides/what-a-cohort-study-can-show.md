@@ -1,15 +1,6 @@
 # What a Cohort Study Can Show
 
-What a Cohort Study Can Show
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Following groups forward, and where the design is strong and weak
 
@@ -69,11 +60,11 @@ Where this applies: HEALTHYLIFE10 takes 10% off the subtotal at growthguys.com, 
 
 ## Related
 
-- What a Preprint Is
-- Retractions, and How to Check for One
-- What Chromatography Separates
 - Limit of Detection and Limit of Quantification
 - Why Two Laboratories Can Disagree
 - What a Reference Standard Is
 - How Sample Handling Changes a Result
 - What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show
+- Correlation and What It Cannot Show

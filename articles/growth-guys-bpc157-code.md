@@ -1,30 +1,36 @@
 # BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
-_HEALTHYLIFE10 gives 10% off BPC-157 at Growth Guys (verified August 28, 2026). On small orders, the $350 CAD free-shipping threshold matters more — here's the math._
+-
 
-Source: https://growthguyscanada.ca/articles/growth-guys-bpc157-code.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order TrapBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
-> **Is there a discount code for BPC-157 at Growth Guys?** Yes — **HEALTHYLIFE10** gives a
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+
+Is there a discount code for BPC-157 at Growth Guys? Yes — HEALTHYLIFE10 gives a
 flat 10% off BPC-157 and everything else in the catalog at growthguys.com. No exclusions, no
-minimum order, verified at checkout in August 2026. On small orders the percentage is modest in
+minimum order, verified at checkout in December 2026. On small orders the percentage is modest in
 dollars — which is exactly why the free-shipping threshold matters more than most buyers think.
 
 ## The small-order math most BPC-157 buyers miss
 
 BPC-157 is one of the lower-priced listings in most research catalogs, and small carts feel
 cheap to discount: 10% off a $50 vial is $5. The lever that actually changes a small order's
-total is shipping. At the August 2026 checkout test, Growth Guys showed a **$350.00 CAD
-free-shipping threshold** — so a small BPC-157 order pays shipping, while a consolidated order
+total is shipping. At the August 2026 checkout test, Growth Guys showed a $350.00 CAD
+free-shipping threshold — so a small BPC-157 order pays shipping, while a consolidated order
 doesn't:
 
-- Order under the threshold: 10% off subtotal, shipping added.
+Order under the threshold: 10% off subtotal, shipping added.
 
 - Order over $350 CAD: 10% off subtotal, shipping free — the code and the threshold work together.
 
@@ -32,38 +38,102 @@ doesn't:
 
 ## What to verify on a BPC-157 listing before price-shopping
 
-| Check | Why it outranks the discount |
-| --- | --- |
-| Batch COA (Janoshik or equivalent) | Purity claims without a current certificate are just labels |
-| Batch number matches your vial | A COA for last year's batch proves nothing about yours |
-| Domestic shipping | Border transit is the main cause of failed orders — see our [customs guide](/articles/peptides-canada-customs.html) |
+Check | Why it outranks the discount |
 
-Run any vendor — this one included — through the [vendor-vetting
-quiz](/vendor-quiz.html) before you compare prices. A discount on an untested vial is not a discount.
+Batch COA (Janoshik or equivalent) | Purity claims without a current certificate are just labels |
+
+Batch number matches your vial | A COA for last year's batch proves nothing about yours |
+
+Domestic shipping | Border transit is the main cause of failed orders — see our customs guide |
+
+Run any vendor — this one included — through the vendor-vetting
+quiz before you compare prices. A discount on an untested vial is not a discount.
 
 ## Common questions
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+Does HEALTHYLIFE10 work on BPC-157? Yes — flat 10% sitewide including BPC-157, verified at checkout August 2026.
 
-**Does HEALTHYLIFE10 work on BPC-157?** Yes — flat 10% sitewide including BPC-157, verified at checkout August 2026.
+Is 10% the best BPC-157 discount available? It's the only verified sitewide rate at this store. Bigger numbers on coupon sites are generated listings with no issuer and no test date.
 
-**Is 10% the best BPC-157 discount available?** It's the only verified sitewide rate at this store. Bigger numbers on coupon sites are generated listings with no issuer and no test date.
+How do I avoid paying shipping on a small BPC-157 order? Consolidate supplies into one cart above the store's free-shipping threshold ($350.00 CAD at the August 2026 check).
 
-**How do I avoid paying shipping on a small BPC-157 order?** Consolidate supplies into one cart above the store's free-shipping threshold ($350.00 CAD at the August 2026 check).
+For research and educational purposes only. Not medical advice.
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+Get 10% off with code HEALTHYLIFE10 →
+Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
 
-*For research and educational purposes only. Not medical advice.*
+Or run the free vendor-check quiz →
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Related guides
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys coupon code · Growth Guys Discount Code (Verified December 5, 2026): How to Get 10% Off · Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+## Every BPC-157 test Growth Guys has published
+23 of the 262 Janoshik reports on the vendor's lab page cover BPC-157, across 6 distinct product listings. 12 of them state a purity figure; those average 99.6%, from 98.51% at the lowest to 99.93% at the highest. That sits above the 99.01% average across all 262 reports the vendor publishes. Every row carries its report link to verify.janoshik.com — the lab's portal, not a vendor-hosted copy that could have been altered.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Product | Batch | Purity | Mass | Tested | Lab record |
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+BPC-157 10mg | BPC13 | 99.93% | 10.56 mg | 2026-11-13 | report |
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+BPC-157 10mg | BPC10 | 98.51% | 11.22 mg | 2026-07-31 | report |
+
+BPC-157 / TB-500 Blend 10mg/10mg | BPCTB10 | — | 20.39 mg | 2026-07-29 | report |
+
+BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | — | 11.74 mg | 2026-04-16 | report |
+
+BPC-157 10mg | BPC09 | 99.89% | 12.23 mg | 2026-03-24 | report |
+
+BPC-157 / TB-500 Blend 6mg/6mg | BPCTB08 | — | 12.65 mg | 2026-02-12 | report |
+
+BPC-157 5mg | BPC09 | 99.88% | 5.84 mg | 2026-01-15 | report |
+
+BPC-157 / TB-500 Blend 10mg/10mg | BPCTB07 | — | 22.54 mg | 2026-01-02 | report |
+
+BPC-157 Arginate 500mcg Tablets | ARG01 | — | 542 mcg | 2025-12-12 | report |
+
+BPC-157 / TB-500 Blend 6mg/6mg | BPCTB06 | — | 7.13 mg | 2025-12-11 | report |
+
+BPC-157 5mg | BPC08 | 99.83% | 6.01 mg | 2025-12-10 | report |
+
+BPC-157 10mg | BPC08-10 | 99.72% | 12.53 mg | 2025-10-21 | report |
+
+BPC-157 / TB-500 Blend | BPCTB05 | — | 10.97 mg | 2025-09-22 | report |
+
+BPC-157 5mg | BPC07 | 99.47% | 5.86 mg | 2025-09-22 | report |
+
+BPC-157 10mg | BPC06 | 99.3% | 12.93 mg | 2025-09-22 | report |
+
+BPC-157 / TB-500 Blend | BPCTB04 | — | 5.09 mg | 2025-08-07 | report |
+
+BPC-157 / TB-500 Blend | BPCTB03 | — | 5.30 mg | 2025-05-23 | report |
+
+BPC-157 10mg | BPC05 | 99.77% | 10.53 mg | 2025-04-29 | report |
+
+BPC-157 5mg | BPC04 | 99.59% | 5.07 mg | 2025-04-29 | report |
+
+BPC-157 / TB-500 Blend | BPCTB02 | — | 4.89 mg | 2025-04-28 | report |
+
+BPC-157 / TB-500 Blend 6mg/6mg | BPCTB01 | — | 6.5 mg | 2024-09-30 | report |
+
+BPC-157 5mg | BPC03 | 99.84% | 6.12 mg | 2024-09-30 | report |
+
+BPC-157 10mg | BPC02 | 99.44% | 11.82 mg | 2024-09-30 | report |
+
+This is a live read of the vendor's published lab page, repeated each run, so the count moves when theirs does. Purity, mass, batch and test date are the whole of it; no claim is made here about effect. All 262 reports, every compound.
+
+## The vendor's record, in figures
+262 Janoshik reports. 99.01% mean purity across the 198 that state one, from 93.844% at the bottom to 99.99% at the top, over 123 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+
+### Coupon details
+
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

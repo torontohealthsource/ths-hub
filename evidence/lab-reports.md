@@ -1,28 +1,27 @@
-# Assay reports — 239 published, 33 below 98% | Toronto Health Source
+# Assay reports — 262 published, 36 below 98% | Toronto Health Source
 
-Assay reports — 239 published, 33 below 98% | Toronto Health Source 
 # The assay record
-239 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+262 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
-Measure | Value | 
+Measure | Value |
 
-Reports published | 239 | 
+Reports published | 262 |
 
-Stating a purity figure | 178 | 
+Stating a purity figure | 198 |
 
-Average purity | 99.03% | 
+Average purity | 99.01% |
 
-Below 98% | 33 | 
+Below 98% | 36 |
 
-Lowest on record | 93.844% | 
+Lowest on record | 93.844% |
 
-Distinct products covered | 131 | 
+Distinct products covered | 123 |
 
 A published set containing only strong results has been filtered, and a filtered set
 tells you about the filter rather than about the products. The
-33 results below 98% are the reason the average above is worth
+36 results below 98% are the reason the average above is worth
 reading at all.
 
 ## Where a report has to resolve
@@ -35,167 +34,167 @@ worth making.
 
 ## The record
 
-Product | Batch | Purity | Tested | 
+Product | Batch | Purity | Tested |
 
-Human Growth Hormone | GGC42 | 97.05% | — | 
+KPV 10mg | KPV05 | 99.24% | — |
 
-Retatrutide 30mg | RET28 | 99.81% | — | 
+Retatrutide 30mg | RET34 | 99.57% | — |
 
-TB-500 (TB4) 10mg | TB09 | 97.66% | — | 
+Enclomiphene 12.5mg Tablets | ENC04 | None | — |
 
-Retatrutide 10mg | RET26 | 99.82% | — | 
+Tesamorelin 10mg | TES09 | 98.17% | — |
 
-Cartalax 20mg | CAR02 | 99.88% | — | 
+GHK-Cu 50mg | GHK14 | 99.53% | — |
 
-Retatrutide | RET01 | 96.27% | — | 
+GHK-Cu 100mg | GHK15 | 99.52% | — |
 
-KPV 10mg | KPV04 | 99.55% | — | 
+MOTS-C 40mg | MOTS15 | 98.77% | — |
 
-Aromasin 12.5mg | EXE01 | None | — | 
+MOTS-C 20mg | MOTS14 | 98.36% | — |
 
-5-Amino-1MQ 50mg | 5AM03 | None | — | 
+MOTS-C 10mg | MOTS13 | 97.21% | — |
 
-Tesamorelin 20mg | TES08 | 97.74% | — | 
+460iu HGH Kit | GGC44 | 95.92% | — |
 
-KLOW Blend | KLO06 | None | — | 
+280iu HGH Kit | GGC43 | 95.27% | — |
 
-NAD+ 600mg | NAD05 | None | — | 
+BPC-157 10mg | BPC13 | 99.93% | — |
 
-Retatrutide 20mg | RET27 | 99.53% | — | 
+Glutathione 1500mg | 26062901 | 99.367% | — |
 
-Tadalafil 20mg | TAD04 | None | — | 
+GHK-Cu 90mg | GHK12 | 99.83% | — |
 
-MOTS-C 10mg | MOTS08 | 98.84% | — | 
+Retatrutide 20mg | RET29 | 99.64% | — |
 
-Human Growth Hormone | GGC41 | 97.68% | — | 
+CJC-1295 no DAC 10mg | CJC03 | 99.54% | — |
 
-GHK-Cu 100mg | None | 99.51% | — | 
+MOTS-C 40mg | MOTS10 | 99.57% | — |
 
-Human Chorionic Gonadotropin 18,000iu | HCG08 | None | — | 
+Human Chorionic Gonadotropin (hCG) 7000iu | HCG07 | None | — |
 
-Human Chorionic Gonadotropin 8500iu | HCG07 | None | — | 
+ARA-290 10mg | ARA02 | 99.94% | — |
 
-Eloralintide 10mg | ELO01 | 99.54% | — | 
+DSIP 10mg | DSP03 | 99.04% | — |
 
-Thymosin Alpha-1 12.5mg | TA03 | 99.74% | — | 
+Semax 10mg | SEM05 | 99.27% | — |
 
-PT-141 10mg | PT04 | 99.48% | — | 
+MOTS-c 40mg | MOTS09 | 99.24% | — |
 
-Kisspeptin 5mg | KIS02 | 99.76% | — | 
+CJC-1295 No DAC + Ipamorelin 10mg | CJCIPA05 | None | — |
 
-CJC-1295 with DAC 5mg | DAC02 | 98.99% | — | 
+120iu HGH Kit | GGC42 | 97.05% | — |
 
-Selank 10mg | SEL04 | 99.85% | — | 
+Retatrutide 30mg | RET28 | 99.81% | — |
 
-Melanotan 1 (MT-1) 10mg | MT101 | 99.65% | — | 
+Retatrutide 10mg | RET26 | 99.82% | — |
 
-Ipamorelin | IPA04 | 99.88% | — | 
+TB-500 10mg | TB09 | 97.66% | — |
 
-SS-31 50mg | SS04 | 99.746% | — | 
+KPV 10mg | KPV04 | 99.55% | — |
 
-Semax / Selank Blend 6mg/6mg | COG02 | None | — | 
+Cartalax 20mg | CAR02 | 99.88% | — |
 
-GHK-Cu 50mg | GHK10 | 99.66% | — | 
+5-Amino-1MQ 50mg | 5AM03 | None | — |
 
-BPC-157 10mg | BPC10 | 98.51% | — | 
+Aromasin (Exemestane) Tablets 12.5mg | EXE01 | None | — |
 
-Retatrutide 60mg | RET25 | 99.55% | — | 
+Tesamorelin 20mg | TES08 | 97.74% | — |
 
-BPC-157 / TB-500 Blend 10mg/10mg | BPCTB10 | None | — | 
+KLOW Blend | KLO06 | None | — |
 
-Human Growth Hormone | GGC40 | 96.94% | — | 
+Retatrutide 20mg | RET27 | 99.53% | — |
 
-Human Growth Hormone | GGC39 | 96.57% | — | 
+NAD+ 600mg | NAD05 | None | — |
 
-Tirzepatide 10mg | TZ07 | 99.51% | — | 
+Tadalafil 20mg Tablets | TAD04 | None | — |
 
-Tadalafil 5mg | TAD03 | None | — | 
+MOTS-c 10mg | MOTS08 | 98.84% | — |
 
-Enclomiphene 12.5mg Tablets | ENC03 | None | — | 
+GHK-Cu 100mg | GHK11 | 99.51% | — |
 
-Human Growth Hormone | GGC38 | 93.844% | — | 
+110iu HGH Kit | GGC41 | 97.68% | — |
 
-Human Growth Hormone | GGC37 | 96.79% | — | 
+Melanotan-1 10mg | MT102 | 99.65% | — |
 
-FOXO4-DRI | FOX01 | 97.04% | — | 
+Selank 10mg | SEL04 | 99.85% | — |
 
-VIP 10mg | VIP01 | 99.8% | — | 
+CJC-1295 with DAC 5mg | DAC02 | 98.99% | — |
 
-GHRP-2 5mg | RP201 | 99.85% | — | 
+Kisspeptin 5mg | KIS02 | 99.76% | — |
 
-GHRP-6 5mg | GHR601 | 99.02% | — | 
+PT-141 10mg | PT04 | 99.48% | — |
 
-Retatrutide 20mg | RET24 | 99.69% | — | 
+Thymosin Alpha-1 12.5mg | TA03 | 99.74% | — |
 
-Melanotan-2 10mg | MT204 | 99.74% | — | 
+Eloralintide 10mg | ELO01 | 99.54% | — |
 
-GLOW Blend | GLO06 | None | — | 
+Human Chorionic Gonadotropin 8500iu | HCG07 | None | — |
 
-Semax 10mg | SEM04 | 99.317% | — | 
+hCG 18,000iu | HCG08 | None | — |
 
-DSIP | DSIP02 | 99.51% | — | 
+Ipamorelin 10mg | IPA04 | 99.88% | — |
 
-KLOW Blend | KLO05 | None | — | 
+SS-31 50mg | SS04 | 99.746% | — |
 
-Retatrutide 10mg | RET23 | 99.69% | — | 
+GHK-Cu 50mg | GHK10 | 99.66% | — |
 
-Tesamorelin 10mg | TES07 | 99.86% | — | 
+Semax / Selank Blend 6mg/6mg | COG02 | None | — |
 
-BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | None | — | 
+BPC-157 10mg | BPC10 | 98.51% | — |
 
-Selank 12.5mg | SEL03 | 99.57% | — | 
+Retatrutide 60mg | RET25 | 99.55% | — |
 
-AOD-9604 2.5mg | AOD01 | 99.48% | — | 
+420iu HGH Kit | GGC39 | 96.57% | — |
 
-ARA-290 10mg | ARA01 | 99.87% | — | 
+430iu HGH Kit | GGC40 | 96.94% | — |
 
-Pinnealon 10mg | PIN01 | 99.39% | — | 
+BPC-157 / TB-500 Blend 10mg/10mg | BPCTB10 | None | — |
 
-GHK-Cu 70mg | GHK09 | 99.005% | — | 
+Tirzepatide 10mg | TZ07 | 99.51% | — |
 
-NAD+ 350mg | NAD04 | None | — | 
+Enclomiphene 12.5mg Tablets | ENC03 | None | — |
 
-SS-31 50mg | SS03 | 99.89% | — | 
+Tadalafil 5mg Tablets | TAD03 | None | — |
 
-Human Growth Hormone | GGC35 | 97.33% | — | 
+280iu HGH Kit | GGC38 | 93.844% | — |
 
-Human Growth Hormone | GGC36 | 97.85% | — | 
+GHRP-6 5mg | GHR601 | 99.02% | — |
 
-IGF-1 LR3 1mg | IGF04 | 98.38% | — | 
+GHRP-2 5mg | RP201 | 99.85% | — |
 
-Human Growth Hormone | GGC34 | 96.65% | — | 
+VIP 10mg | VIP01 | 99.8% | — |
 
-L-Carnitine 750mg/mL 30mL | LCAR03 | None | — | 
+FOXO4-DRI 10mg | FOX01 | 97.04% | — |
 
-TB-500 5mg | TB08 | 99.87% | — | 
+450iu HGH Kit | GGC37 | 96.79% | — |
 
-KPV 10mg | KPV03 | 99.35% | — | 
+Retatrutide 20mg | RET24 | 99.69% | — |
 
-Retatrutide 60mg | RET22 | 99.79% | — | 
+GLOW Blend | GLO06 | None | — |
 
-Tirzepatide 60mg | TZ06 | 99.88% | — | 
+Melanotan-2 10mg | MT204 | 99.74% | — |
 
-NAD+ 500mg | NAD03 | None | — | 
+DSIP | DSIP02 | 99.51% | — |
 
-PT-141 10mg | PT03 | 99.89% | — | 
+Semax 10mg | SEM04 | 99.317% | — |
 
-Retatrutide 10mg | RET21 | 99.56% | — | 
+KLOW Blend | KLO05 | None | — |
 
-GHK-Cu 70mg | GHK07 | 99.94% | — | 
+Retatrutide 10mg | RET23 | 99.69% | — |
 
-5-Amino-1MQ 10mg | 5AM02 | None | — | 
+Tesamorelin 10mg | TES07 | 99.86% | — |
 
-BPC-157 10mg | BPC09 | 99.89% | — | 
+Selank 12.5mg | SEL03 | 99.57% | — |
 
-TB-500 5mg | TB07 | 99.742% | — | 
+BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | None | — |
 
-Retatrutide 20mg | RET17 | 99.75% | — | 
+GHK-Cu 70mg | GHK09 | 99.005% | — |
 
-Tirzepatide 10mg | TZ05 | 99.86% | — | 
+Pinealon 10mg | PIN01 | 99.39% | — |
 
-Tirzepatide 30mg | TZ07 | 99.81% | — | 
+ARA-290 10mg | ARA01 | 99.87% | — |
 
-Thymosin Alpha-1 12.5mg | TA02 | 99.69% | — | 
+AOD-9604 2.5mg | AOD01 | 99.48% | — |
 
-Showing 80 of 239 reports. Last
-harvested 2026-10-05.
+Showing 80 of 262 reports. Last
+harvested 2026-12-05.

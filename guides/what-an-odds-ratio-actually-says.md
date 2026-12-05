@@ -1,15 +1,6 @@
 # What an Odds Ratio Actually Says
 
-What an Odds Ratio Actually Says
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The most commonly misread number in observational research
 

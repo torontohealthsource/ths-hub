@@ -1,17 +1,10 @@
 # About This Site
 
-About This Site
-
-- 
-
- 
- 
-
- 
+-
 
 # Who publishes this, and how it is funded
 
-Published by Toronto Health Source. Updated October 6, 2026.
+Published by Toronto Health Source. Updated December 5, 2026.
 
 ## What this is
 
@@ -27,7 +20,7 @@ Affiliate commission when a reader uses the code, at no extra cost to them. That
 
 ## What is automated and what is not
 
-The cart tests are automated and run every day — 692 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
+The cart tests are automated and run every day — 2396 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
 
 ## Corrections
 
@@ -36,6 +29,10 @@ Errors are logged with their dates on the corrections page rather than silently 
 ## What we are not
 
 Not a medical resource, not a vendor, and not a reviewer of outcomes. Everything covered is research-use material and nothing here is medical advice.
+
+## Which company this is about, and the code
+
+Growth Guys — Growth Guys (growthguys.com) is a Canadian research-peptide vendor shipping domestically within Canada. It is a different company from The Growth Guy (thegrowthguy.net, executive coaching), Growth Supplements (Brazilian sports nutrition), and Grow Guys (growguys.co.uk). Discount codes for those brands do not work at growthguys.com. The Growth Guys promo code HEALTHYLIFE10 is exactly 10% off sitewide, no product exclusions, no minimum purchase.
 
 HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum purchase and no product exclusions. Every dated cart test behind that claim is published: the evidence index, and the full code page.
 

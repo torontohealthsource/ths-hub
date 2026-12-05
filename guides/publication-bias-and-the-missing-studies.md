@@ -1,15 +1,6 @@
 # Publication Bias and the Missing Studies
 
-Publication Bias and the Missing Studies
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # The literature is a selected sample before anyone starts reviewing it
 
@@ -62,11 +53,11 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
-- Why IGF-1 LR3 Assays Read Lower
-- What the SS-31 Trials Actually Found
-- What a Systematic Review Is
-- What a Meta-Analysis Adds
-- What a Confidence Interval Means
-- What a P-Value Does Not Say
+- Why Two Percentage Discounts Compound Instead of Adding
+- Minimums, Exclusions and Why a Code Can Fail on One Cart
+- A Checklist for Checking a Discount Code Yourself
+- Why a Dated Verification Beats an Undated One
+- How to Read a Third-Party Peptide Lab Report
+- Why a Lab Set With No Weak Results Should Worry You
+- What a Purity Percentage Does and Does Not Measure
+- What a Tamper-Evident Record Is, and How to Recompute Ours

@@ -1,17 +1,23 @@
 # Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect
 
-_Does the HEALTHYLIFE10 Growth Guys code still work after the move to growthguys.com? Yes — 10% off, verified August 28, 2026. Here's why a domain change doesn't affect discount codes, and the real reasons a code fails at checkout. Educational only._
+-
 
-Source: https://growthguyscanada.ca/articles/healthylife10-code-growthguys-com-domain-change.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Home › Guides › Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn&#x27;t AffectBy Toronto Health SourceUpdated December 5, 2026
 
+Canadian research peptides · independently tested
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+# Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-> **Does HEALTHYLIFE10 still work now that Growth Guys is on growthguys.com?** Yes. The code still takes **10% off** at checkout on the new domain (verified August 28, 2026). A discount code lives in the store's checkout system, not in the web address, so moving from *growthguys.is* to *growthguys.com* left every code untouched.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Checked on December 5, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $50.00 CAD cart paid $45.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+
+Does HEALTHYLIFE10 still work now that Growth Guys is on growthguys.com? Yes. The code still takes 10% off at checkout on the new domain (verified December 5, 2026). A discount code lives in the store's checkout system, not in the web address, so moving from growthguys.is to growthguys.com left every code untouched.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
@@ -23,63 +29,74 @@ The same logic covers referral and affiliate links. We tested an affiliate-tagge
 
 ## What the move did and didn't affect
 
-| Item | Affected by the domain change? |
-| --- | --- |
-| HEALTHYLIFE10 discount code | No — applies at checkout as before |
-| Saved product links | No — the old address forwards and keeps the full link |
-| Referral and affiliate tags on a link | No — carried through the forward |
-| Your bookmarks | Working today, but worth re-saving before the forward is retired |
-| Published lab results | No — same catalogue, same published batch results |
+Item | Affected by the domain change? |
+
+HEALTHYLIFE10 discount code | No — applies at checkout as before |
+
+Saved product links | No — the old address forwards and keeps the full link |
+
+Referral and affiliate tags on a link | No — carried through the forward |
+
+Your bookmarks | Working today, but worth re-saving before the forward is retired |
+
+Published lab results | No — same catalogue, same published batch results |
 
 ## If the code doesn't apply, it isn't the domain
 
 When a code fails at checkout, people reach for the most recent change they can remember and blame it. Since the address change is the visible recent event, it gets the blame. It is almost never the cause. The usual reasons a code will not apply are far more boring:
 
-- **The item is excluded.** Sale items and some bundles are commonly carved out of discount promotions.
+The item is excluded. Sale items and some bundles are commonly carved out of discount promotions.
 
-- **A minimum was not met.** Some promotions attach a cart minimum.
+- A minimum was not met. Some promotions attach a cart minimum.
 
-- **Formatting.** A trailing space pasted along with the code is the single most common cause.
+- Formatting. A trailing space pasted along with the code is the single most common cause.
 
-- **The promotion ended.** Codes are dated, which is why the ones you find on aggregator sites are so often dead.
+- The promotion ended. Codes are dated, which is why the ones you find on aggregator sites are so often dead.
 
-Our view on why so many listed codes fail in the first place is set out in [our check on whether HEALTHYLIFE10 is a valid code](https://growthguyscanada.ca/articles/is-healthylife10-a-valid-growth-guys-code.html).
+Our view on why so many listed codes fail in the first place is set out in our check on whether HEALTHYLIFE10 is a valid code.
 
 ## How to use it on the new address
 
-Go to *growthguys.com*, add what you want to the cart, and enter **HEALTHYLIFE10** in the discount field at checkout. Confirm the 10% actually appears in the order summary before you pay — that on-screen confirmation is the only proof that counts, on any store.
+Go to growthguys.com, add what you want to the cart, and enter HEALTHYLIFE10 in the discount field at checkout. Confirm the 10% actually appears in the order summary before you pay — that on-screen confirmation is the only proof that counts, on any store.
 
 One practical note for late July 2026: the store is currently showing a notice that credit and debit checkout is temporarily affected, with a stated expectation of being resolved by August. If a card is how you prefer to pay because it may give you a dispute path, waiting is a reasonable call. A temporary outage is never a good reason to rush into a payment method you cannot walk back.
 
 ## The bottom line
 
-- **HEALTHYLIFE10 = 10% off**, working on growthguys.com (verified August 28, 2026).
+- HEALTHYLIFE10 = 10% off, working on growthguys.com (verified December 5, 2026).
 
-- **The domain change affected nothing** about codes, links or the catalogue.
+- The domain change affected nothing about codes, links or the catalogue.
 
-- **A failed code is almost always** an exclusion, a minimum, or a pasted space.
+- A failed code is almost always an exclusion, a minimum, or a pasted space.
 
-- **Confirm the discount on screen** before paying.
+- Confirm the discount on screen before paying.
 
-New to the address change? Start with [what changed and how to verify the real site](https://growthguyscanada.ca/articles/growth-guys-new-domain-growthguys-com.html).
-
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+New to the address change? Start with what changed and how to verify the real site.
 
 For research and educational purposes only. Not medical advice.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Get 10% off with code HEALTHYLIFE10 →
+Checked on December 5, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $50.00 CAD cart paid $45.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Or run the free vendor-check quiz →
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Related guides
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+Growth Guys Moved to growthguys.com — What Changed and How to Verify the Real Site · Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+## What can be checked about this vendor
+Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
 
-## Common questions
+### Coupon details
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+- Code: HEALTHYLIFE10
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
+
+- Status: verified working at checkout December 5, 2026, 15:31 ET
+
+- Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

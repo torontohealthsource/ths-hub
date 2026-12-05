@@ -1,24 +1,10 @@
 # How to Check a Citation Actually Says What It Is Cited For
 
-How to Check a Citation Actually Says What It Is Cited For
-
-- 
-
- 
- 
- 
- 
-
- 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 244 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+-
 
 # Verifying that a source supports the sentence attached to it
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-Updated October 7, 2026.
+A footnote establishes that a document exists. It does not establish that the document says what the sentence above it says.
 
 ## Citation presence is not citation support
 
@@ -52,11 +38,26 @@ Errors of this kind are not randomly distributed. A misreading that makes a prod
 
 A check is only useful if it is written down with enough detail for someone else to repeat it: the identifier of the source, the sentence it was cited for, and what the source actually says. A verification that exists only as a conclusion is a claim like any other.
 
+## Where to check this independently
+
+The claims on this page about verifying that a source supports the sentence attached to it can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- whether vendor reviews can be trusted
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
 HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusions, no account. If you want the evidence rather than the claim, it is at the evidence index and on the full code page.
 
 ## Related
 
-The four routes a compound breaks down by, and which ones you control
-- Why n matters, and what a result from a small group does and does not support
-- Tracing a claim back to the study it came from
-- What a registry record tells you before any results exist
+- How to Tell a Review From an Advert
+- What Domestic Shipping Changes
+- Why Publishing Failures Matters
+- What a Refund Policy Reveals
+- How Long a Discount Code Should Last
+- What an Anonymous Report Is Worth
+- Reading a Certificate Header
+- What the HGH Assays Actually Measure

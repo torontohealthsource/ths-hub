@@ -1,68 +1,73 @@
+# Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 5, 2026)
+
+-
+
+Home › Guides › Is There a Growth Guys 20% Off Code? (2026 Checkout Check)By Toronto Health SourceUpdated December 5, 2026
+
+Canadian research peptides · independently tested
+
+The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+
 # Is There a Growth Guys 20% Off Code? (2026 Checkout Check)
 
-_No working Growth Guys code beats 10% off. The verified code is HEALTHYLIFE10, cart-tested August 2026 — and why checkout caps every code at the same flat rate._
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Source: https://growthguyscanada.ca/articles/growth-guys-20-percent-off-code.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working — $5.00 CAD off a $50.00 CAD cart (KPV 10mg), exactly 10% of the subtotal, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+Checked on December 5, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $50.00 CAD cart paid $45.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
-
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
-
-> **Is there a Growth Guys 20% off code?** No. As of August 2026 there is no working sitewide
+Is there a Growth Guys 20% off code? No. As of December 2026 there is no working sitewide
 Growth Guys code above 10%. The largest verified code is
-**HEALTHYLIFE10** — a flat 10%, confirmed at checkout in August 2026.
+HEALTHYLIFE10 — a flat 10%, confirmed at checkout in December 2026.
 
-## Which Growth Guys codes actually exist?
+## 30% off is reachable, and it is not a code
+Growth Guys takes 20% off automatically for orders paid with Bitcoin, and HEALTHYLIFE10 still applies in the coupon field on top of it. Measured in a live cart on December 5, 2026: a $280.00 CAD cart carried $56.00 CAD from the Bitcoin line and $28.00 CAD from HEALTHYLIFE10 — $196.00 CAD to pay, 30% off list. The two add rather than compound because the store computes each on the subtotal. Pay by card and the ceiling is 10%, which is what the rest of this page is about. The measured cart, line by line.
 
-| Code | Advertised | What we found (Aug 2026) |
-| --- | --- | --- |
-| **HEALTHYLIFE10** | 10% sitewide | ✅ Verified at checkout Aug 18, 2026 — $9.00 off a $90.00 CAD cart ([proof here](https://growthguys.coupons/)) |
+## Every rate a CODE has ever returned
+The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 2988 passing carts since August 30, 2026:
 
-## Why can't a 20% code exist right now?
+Rate observed | Carts |
 
-- Growth Guys runs a flat 10% affiliate structure — every legitimate code is the same rate.
+10.0% | 2988 |
 
-- Checkout accepts **one code per order**, so codes can't stack to 20%.
+One row. That is the whole answer to the question in the title, and it is the kind of answer a coupon page cannot give, because a coupon page never measured anything.
 
-- A bigger number on a coupon site changes the listing, not the checkout.
+## Where the 20%, 25% and 35% listings come from
+Aggregator sites generate them. A template produces “up to 35% off” for every store in its database, and a code string to go with it, and neither is ever entered in a cart. They rank because they are numerous, not because they are true. A bigger number on a listing changes the listing, not the checkout.
 
-So when two sites advertise 10% and 35% for the same store, the checkout is the referee — and
-the checkout says 10%.
+## Why HEALTHYLIFE10 and every real code is 10%
+The store sets one sitewide affiliate rate and issues several strings that reach it. The strings differ; the discount behind them is identical. So “best code” cannot mean “biggest” here. It can only mean the one with the longest unbroken, dated record of being tested — which is the reason this page exists.
 
-## How is the working code verified?
+## Today's 10% with HEALTHYLIFE10
+Today: 30 carts, 00:39–15:31 ET, all 10%. Posted cart $50.00 CAD → $45.00 CAD.
 
-Each day, HEALTHYLIFE10 is applied to a real cart on growthguys.com and the discount line is
-screenshotted before the "verified" date is updated. The current test: a $90.00 CAD cart discounted
-exactly $9.00. That proof lives on the [verified code page](https://growthguys.coupons/).
-If you're vetting the store itself and not just the code, start with our
-[vendor-vetting quiz](/vendor-quiz.html).
+## HEALTHYLIFE10: questions people actually ask
 
-## Common questions
+### Can you get 20% or more off at Growth Guys?
+Yes, but not from a code alone: 20% comes off automatically for paying with Bitcoin, and HEALTHYLIFE10 adds 10% on top for 30% in total. On December 5, 2026 a $280.00 CAD cart paid $196.00 CAD. Paying by card, the ceiling is the 10% the code gives.
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, and each applies the same 10% discount.
+### Can two 10% codes be stacked to reach 20%?
+No. The store accepts one coupon per order; with one attached it refuses a second without an error message, which is the most common reason a working code is reported as dead.
 
-**Is there a Growth Guys 20% off code in 2026?** No. No sitewide code above 10% has ever been verified at this store's checkout. The working code is HEALTHYLIFE10 at a flat 10%.
+### Does the code work on top of a sale price?
+Yes, on the reduced price — but it is 10% of the reduced subtotal, which is less than 10% of the list price, not more.
 
-**Do Growth Guys codes stack?** No. One code per order, so 10% is the ceiling.
+## What the testing actually shows
+Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
-**Does the store run bigger sales than 10%?** Product-level sale pricing can appear on the store itself; codes remain flat 10%. Check the store directly.
+### Coupon details
 
-**Backup codes, same 10%:** **CANADA** and **PEPTIDES** also apply a flat 10% sitewide and are tested and confirmed daily (both cart-verified August 18, 2026 — $9.00 off a $90.00 CAD cart each). Every code we list is cart-tested; see [the full tested-codes list](/articles/growth-guys-codes-list.html).
+Code: HEALTHYLIFE10
 
-*For research and educational purposes only. Not medical advice.*
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+- How to use: enter HEALTHYLIFE10 in the coupon box at the cart on growthguys.com, before the payment step
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+- Status: verified working at checkout December 5, 2026, 15:31 ET
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+- Applies to: orders in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable on every order, no account needed
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
-
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
-
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

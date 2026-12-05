@@ -1,15 +1,6 @@
 # What PT-141 Approval Actually Covers
 
-What PT-141 Approval Actually Covers
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # An approved product exists — for one indication, one population, one dose and one route
 
@@ -59,11 +50,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-How a Discount Code Is Applied at the Cart Stage
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
-- Minimums, Exclusions and Why a Code Can Fail on One Cart
-- A Checklist for Checking a Discount Code Yourself
-- Why a Dated Verification Beats an Undated One
-- How to Read a Third-Party Peptide Lab Report
-- Why a Lab Set With No Weak Results Should Worry You
+What a Systematic Review Is
+- What a Meta-Analysis Adds
+- What a Confidence Interval Means
+- What a P-Value Does Not Say
+- Sample Size and What It Limits
+- Randomisation and Why It Matters
+- Blinding and What It Prevents
+- What a Surrogate Endpoint Hides

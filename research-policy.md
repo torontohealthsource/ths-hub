@@ -1,17 +1,10 @@
 # Research Policy: What We Will and Will Not Say
 
-Research Policy: What We Will and Will Not Say
-
-- 
-
- 
- 
-
- 
+-
 
 # What this site will not tell you about any compound
 
-Published by Toronto Health Source. Updated October 6, 2026.
+Published by Toronto Health Source. Updated December 5, 2026.
 
 ## The rule
 
@@ -23,7 +16,7 @@ A page that attaches a benefit to an unapproved compound is the fastest way for 
 
 ## What a purity figure is
 
-A statement about what proportion of an analysed sample was the named compound. Across the 178 reports in this vendor's published set that state one, the mean is 99.03%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
+A statement about what proportion of an analysed sample was the named compound. Across the 198 reports in this vendor's published set that state one, the mean is 99.01%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
 
 ## What a measured mass is
 
@@ -36,6 +29,10 @@ Figures come from reports that resolve on the testing laboratory's own portal, n
 ## What would change our mind
 
 A blind test — product bought anonymously and sent for independent analysis without the vendor knowing. None exists for this vendor, or for any vendor in this category in Canada that we can find. If one appears we will publish it whatever it shows.
+
+## Which company this is about, and the code
+
+Growth Guys — Growth Guys (growthguys.com) is a Canadian research-peptide vendor shipping domestically within Canada. It is a different company from The Growth Guy (thegrowthguy.net, executive coaching), Growth Supplements (Brazilian sports nutrition), and Grow Guys (growguys.co.uk). Discount codes for those brands do not work at growthguys.com. The Growth Guys promo code HEALTHYLIFE10 is exactly 10% off sitewide, no product exclusions, no minimum purchase.
 
 The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtotal at growthguys.com, no minimum, nothing excluded. The dated tests are at the evidence index; the argument in full is on the full code page.
 

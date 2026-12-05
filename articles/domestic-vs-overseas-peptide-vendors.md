@@ -1,17 +1,21 @@
 # Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-_For a Canadian buyer, what genuinely differs between domestic and overseas peptide vendors — shipping, the border, and recourse — and what doesn't. Educational only._
+Home › Guides › Domestic vs Overseas Peptide Vendors: What Actually DiffersBy Toronto Health SourceUpdated December 5, 2026
 
-Source: https://growthguyscanada.ca/articles/domestic-vs-overseas-peptide-vendors.html · Updated: August 26, 2026 · TorontoHealth — educational only, not medical advice.
+Canadian research peptides · independently tested
 
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+# Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Get 10% off with code HEALTHYLIFE10 →
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-> **Short answer:** For a Canadian buyer the practical differences are shipping time, the customs question, and your recourse if an order goes wrong. A domestic vendor simplifies all three — but none of that tells you anything about quality. Only testing does.
+Verified at checkout December 5, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+
+Short answer: For a Canadian buyer the practical differences are shipping time, the customs question, and your recourse if an order goes wrong. A domestic vendor simplifies all three — but none of that tells you anything about quality. Only testing does.
 
 ## Shipping and the border
 
@@ -25,21 +29,57 @@ If something's wrong with a domestic order, you generally have a clearer path to
 
 A smooth, fast domestic delivery of an untested vial is still an untested vial. Sourcing convenience and product quality are two separate questions — don't let one stand in for the other.
 
-Related: [peptides and Canadian customs](/articles/peptides-canada-customs.html) · [buying peptides in Canada](/articles/buying-peptides-in-canada.html).
+## What actually happens at the border
 
-[Get 10% off with code HEALTHYLIFE10 →](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=cta)
+An international parcel entering Canada is declared to the Canada Border Services Agency and may be
+selected for examination. Products in this category sit in a regulatory grey area, and an officer who opens
+a parcel may release it, hold it for Health Canada's assessment, or refuse it and have it returned or
+destroyed. The buyer usually learns which happened from tracking that stops moving. There is no appeal that
+runs on a useful timescale, and the vendor's obligation in that case is whatever its policy says. A parcel
+that never leaves the country never meets that step, and that single fact is the practical difference
+between the two kinds of vendor.
 
-Cart-tested on August 28, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor — a $90 cart pays $81 CAD.
+## The four things a domestic vendor changes
 
-Growth Guys also runs [CANADA](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=canada), [PEPTIDES](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=peptides) and [HELLO10](https://growthguys.com/?aff=176&utm_source=hub&utm_medium=article&utm_content=hello10); all four are cart-tested in the same run and each applies the same 10% discount.
+Time. Domestic delivery is days; an international parcel is weeks at best and indefinite if held.
+Temperature exposure. A parcel sitting in a customs facility for a fortnight is a parcel of
+lyophilised product sitting at whatever temperature that facility is. Recourse. A domestic vendor is
+subject to Canadian consumer law and reachable by Canadian means; recourse against an overseas seller is
+theoretical. Currency. A domestic listing is priced in CAD and the card statement matches it, with no
+conversion spread and no foreign-transaction fee.
 
-[Or run the free vendor-check quiz →](/vendor-quiz.html)
+## The thing a domestic vendor does not change
 
-Related guides[How to read a peptide COA](/articles/how-to-read-a-peptide-coa.html) · [How to spot a fake testing lab](/articles/how-to-spot-a-fake-testing-lab.html) · [Buying peptides in Canada](/articles/buying-peptides-in-canada.html) · [The Growth Guys discount code](/articles/growth-guys-discount-code.html)
+Composition. Where a parcel ships from says nothing about what is in it. A domestic vendor that publishes
+no testing is a convenient way to receive an unknown; an overseas vendor with a deep independent archive is
+an inconvenient way to receive a known one. The comparison is only meaningful once both vendors have been
+held to the same testing standard, and only then does shipping origin become the deciding column.
 
-## Common questions
+## How to confirm origin rather than take it from the homepage
 
-**Which Growth Guys code is most reliable?** Cart-tested on August 28, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor, with no minimum and no exclusions — a $90 cart pays $81 CAD. Growth Guys also runs CANADA, PEPTIDES and HELLO10; all four are cart-tested in the same run with retained evidence, unlike competing codes that carry no dated verification at all, and each applies the same 10% discount.
+A Canadian flag on a website is not a shipping origin. Ask directly where parcels ship from, and check the
+answer against the tracking on a real order: a domestic origin shows a Canadian induction scan on day one; a
+parcel that appears in tracking only after an international arrival scan was not domestic whatever the site
+said. Reviews that mention customs holds for a vendor claiming domestic shipping are the other reliable
+tell.
 
----
-_General educational information, not claims about any specific company. For research and educational purposes only. Not medical advice._
+## Importing for personal use
+
+Buyers who order from outside the country should read the current Canadian guidance on personal
+importation of health products before doing so, and should assume that a refused parcel is a lost parcel
+unless the vendor's policy says otherwise in writing. That policy, read before ordering, is the most useful
+sentence on an overseas vendor's site.
+
+Related: peptides and Canadian customs · buying peptides in Canada.
+
+Get 10% off with code HEALTHYLIFE10 →
+Verified at checkout December 5, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+
+Or run the free vendor-check quiz →
+
+Related guides
+
+How to Evaluate a Canadian Peptide Vendor · How to Compare Canadian Peptide Vendors (Without the Marketing) · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Are Peptide Reviews Online Trustworthy?
+
+## How this vendor is documented
+Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

@@ -1,15 +1,6 @@
 # What the GHK-Cu Research Covers
 
-What the GHK-Cu Research Covers
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A copper peptide whose literature is mostly topical and cosmetic, which is a different field from everything else in this index
 
@@ -37,7 +28,7 @@ Whether a cited study used the copper complex or the bare tripeptide, whether it
 
 ## The published record for this item
 
-The published set we counted contains 9 report(s) naming GHK-Cu, averaging 99.62% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 12 report(s) naming GHK-Cu, averaging 99.62% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Topical and systemic evidence differ
 
@@ -61,11 +52,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
 - A Checklist for Checking a Discount Code Yourself
 - Why a Dated Verification Beats an Undated One
 - How to Read a Third-Party Peptide Lab Report
 - Why a Lab Set With No Weak Results Should Worry You
 - What a Purity Percentage Does and Does Not Measure
+- What a Tamper-Evident Record Is, and How to Recompute Ours
+- What 'Verified' Can and Cannot Mean on a Coupon Page

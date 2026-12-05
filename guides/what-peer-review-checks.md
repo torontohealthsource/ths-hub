@@ -1,24 +1,10 @@
 # What Peer Review Checks, and What It Does Not
 
-What Peer Review Checks, and What It Does Not
-
-- 
-
- 
- 
- 
- 
-
- 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 244 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+-
 
 # The specific thing 'peer-reviewed' certifies
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-Updated October 7, 2026.
+A reviewer reads a manuscript and advises an editor on whether the work is sound enough to publish: whether the methods support the conclusions, whether the analysis is appropriate, whether the literature is fairly represented.
 
 ## What reviewers are asked to do
 
@@ -52,11 +38,25 @@ Papers are withdrawn after publication for error, misconduct or irreproducibilit
 
 None of this makes peer review worthless; a peer-reviewed paper is a far better starting point than an unreviewed claim. It means the work has passed a trained reader's judgement, which is a real bar. It just is not a guarantee of truth, and nothing in the process claims to be.
 
+## Where to check this independently
+
+The claims on this page about the specific thing 'peer-reviewed' certifies can be checked against sources outside this site:
+
+whether vendor reviews can be trusted
+- ClinicalTrials.gov, the US registry of clinical studies
+- PubMed Central, the NIH full-text archive
+- the EQUATOR Network's reporting guidelines for research
+- the US National Library of Medicine
+
 HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no minimum purchase and no product exclusions. Every dated cart test behind that claim is published: the evidence index, and the full code page.
 
 ## Related
 
-Where a discount code is actually applied, and why the stage matters
-- Reading a cart total line by line
-- Two reductions do not add, and the difference is real money
-- What a code restriction actually looks like in a cart
+- What the GHK-Cu Research Covers
+- What Separates Tirzepatide From the Rest
+- What the TB-500 Evidence Looks Like
+- What the Tesamorelin Evidence Covers
+- What the MOTS-c Research Covers
+- Why Semaglutide Is the Outlier Here
+- What the NAD+ Assays Report
+- What the KPV Literature Amounts To

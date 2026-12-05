@@ -1,14 +1,6 @@
 # Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
 
-Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
-
-- 
-
- 
- 
- 
-
- 
+-
 
 # Why results differ between production runs of the same product
 
@@ -28,7 +20,7 @@ A product name is shared by every lot ever sold under it. Only the lot or batch 
 
 ## Repeat testing is the expensive signal
 
-Testing one lot of a product is cheap and proves little. Testing the same product across several lots costs real money and is the only way a buyer can see whether quality held. In the record behind this site, 240 reports cover 88 distinct products, and a substantial minority of those products appear more than once under different run numbers.
+Testing one lot of a product is cheap and proves little. Testing the same product across several lots costs real money and is the only way a buyer can see whether quality held. In the record behind this site, 262 reports cover 99 distinct products, and a substantial minority of those products appear more than once under different run numbers.
 
 ## What to ask when your lot is missing
 
@@ -50,11 +42,27 @@ Because lots differ, a first purchase is an observation about one lot rather tha
 
 An average purity across many lots describes a distribution, not the vial you will receive. If the spread is narrow the average is a reasonable expectation; if it is wide the average describes a point few individual lots actually sit at. Before taking an average as a forecast, look at the range it was computed over — the lowest published figure is the more honest guide to the worst case you might actually get.
 
+## Where to check this independently
+
+The claims on this page about why results differ between production runs of the same product can be checked against sources outside this site:
+
+our own dated cart record, every test retained
+- how a certificate's purity and identity figures differ
+- what endotoxin testing is for
+- the testing laboratory's own verification portal
+- StatPearls, on how laboratory reference values are set
+- NIST Standard Reference Materials, the calibration standards a percentage is measured against
+- ISO/IEC 17025, the accreditation standard for testing laboratories
+
 HEALTHYLIFE10 gives 10% off sitewide at growthguys.com. No minimum, no exclusions, no account. If you want the evidence rather than the claim, it is at the evidence index and on the full code page.
 
 ## Related
 
-What a code restriction actually looks like in a cart
-- Checking a code yourself, in about two minutes
-- A claim without a date cannot be wrong, which is the problem
-- Reading a third-party assay report, field by field
+- What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show
+- Correlation and What It Cannot Show
+- What a Case Report Establishes
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
+- What an Abstract Leaves Out

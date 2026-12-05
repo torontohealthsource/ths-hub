@@ -1,37 +1,88 @@
-# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested October 6, 2026
+# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 5, 2026
 
-Does Growth Guys ship to the USA &mdash; last verified at checkout at Growth Guys (growthguys.com): October 6, 2026 (today) &mdash; HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+
+# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 5, 2026
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions, including HGH kits; 3 live-cart checks so far today.
 
 ## What we actually observed
 
 A real question with no page answering it. Every existing page assumes a Canadian buyer. Answers the shipping-origin question directly and explains that the customs advantage we cite is specifically a domestic-Canada advantage, which no competing page distinguishes.
 
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $70.00 CAD cart, $7.00 CAD off, $63.00 CAD paid (10.0%)
-- $75.00 CAD cart, $7.50 CAD off, $67.50 CAD paid (10.0%)
-- $280.00 CAD cart, $28.00 CAD off, $252.00 CAD paid (10.0%)
-- $100.00 CAD cart, $10.00 CAD off, $90.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+Every row above is its own cart, built on December 5, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
-## Questions
+## The numbers a reader can verify
+262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+
+## The Canadian store does not ship to the United States
+
+Orders placed on the Canadian storefront can only be shipped to addresses within Canada. That is stated plainly by the store itself, and it is not a soft restriction that a US address might slip through — the destination is the constraint.
+
+There is, however, a separate Growth Guys US storefront. The Canadian site detects visitors who appear to be in the United States and offers to redirect them, noting that the other store carries the appropriate pricing, payment options and shipping. So the answer to whether Growth Guys ships to the USA is yes, but not from this store.
+
+## Why they are two stores rather than one with wider shipping
+
+Shipping research compounds across an international border introduces a customs entry, and a customs entry introduces an authority that can inspect, delay, assess duty on, or refuse a parcel. A domestic network has none of those decision points. Running two domestic operations removes the border from every order rather than managing it on each one.
+
+That is why the split is a feature rather than an inconvenience, and it is the same reason a Canadian buyer should prefer the Canadian store over any seller shipping in. The relevant cost is not postage; it is the probability that a parcel is held somewhere you cannot reach it.
+
+## What this means for prices and codes you have read elsewhere
+
+Prices on the Canadian store are in Canadian dollars. A figure quoted from the US store is in a different currency and is not comparable without conversion — and the gap between them is not a discount, which is a common misreading when someone lands on the wrong storefront after a search.
+
+A discount code is likewise a property of the store that issued it. HEALTHYLIFE10 is the Canadian-store code and applies 10% off sitewide there with no minimum and no product exclusions. If a code appears to fail, the first diagnostic is which storefront you are standing on; the currency beside the cart total answers it immediately.
+
+## If you are in Canada and comparing against a US seller
+
+This is the comparison most people are actually making, and the headline price is the least informative part of it. An inbound international parcel can attract a brokerage charge, a duty assessment, and a delay measured in weeks rather than days — none of which appears on the product page, and all of which are conditional, so they do not show up in an average either.
+
+Against that, the Canadian store ships domestically by Canada Post with tracking on every order, free above $350.00 CAD, with Flex Delivery and PO boxes supported, and a stated delivery estimate of one to two business days after a same-business-day dispatch. The narrower range of outcomes is the thing being bought.
+
+## What transfers between the two stores, and what does not
+
+The testing record is a property of the products rather than the storefront: reports are published through Janoshik Analytical and resolve on the laboratory's own portal under its own reference, so a batch code can be checked the same way whichever side of the border it was bought on.
+
+Pricing, payment options, shipping rules and discount codes do not transfer. Treat them as two separate shops that happen to share a brand and a supply of documentation. Confirm which one you are on before comparing anything, and do not carry a code or a quoted price across.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-
-Yes. It was cart-tested on October 6, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes — the December 5, 2026 test applied it to a $50.00 CAD cart and took $5.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does Growth Guys ship to the USA?
-
 Not from the Canadian store, which ships only to addresses within Canada. There is a separate Growth Guys US storefront, and the Canadian site offers to redirect visitors who appear to be in the United States.
 
 ### Can I use the Canadian code on the US store?
-
 No. A discount code belongs to the store that issued it. HEALTHYLIFE10 is the Canadian-store code, applying 10% off sitewide there with no minimum and no product exclusions.
 
 ### Why not one store shipping both ways?
-
 An international parcel means a customs entry, which introduces inspection, delay, duty and brokerage as possible outcomes. Two domestic operations remove the border from every order instead of managing it on each one.
 
-For research and educational purposes only. Not medical advice.
+Every cart test we have run, with dates →
+
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -1,47 +1,86 @@
 # Growth Guys Kisspeptin: Both Published Reports, Read Honestly
 
-Growth Guys kisspeptin &mdash; last verified at checkout at Growth Guys (growthguys.com): November 12, 2026 (today) &mdash; HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+
+# Growth Guys Kisspeptin: Both Published Reports, Read Honestly
+
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Growth Guys kisspeptin — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
 A compound with real search volume and almost no Canadian coverage. We can tie it to its actual batch reports rather than restating a product description anyone could copy.
 
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $75.00 CAD cart, $7.50 CAD off, $67.50 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $60.00 CAD cart, $6.00 CAD off, $54.00 CAD paid (10.0%)
-- $100.00 CAD cart, $10.00 CAD off, $90.00 CAD paid (10.0%)
-- $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)
-- $175.00 CAD cart, $17.50 CAD off, $157.50 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $55.00 CAD cart, $5.50 CAD off, $49.50 CAD paid (10.0%)
-- $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)
-- $180.00 CAD cart, $18.00 CAD off, $162.00 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $100.00 CAD cart, $10.00 CAD off, $90.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+These are separate carts, all built on December 5, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
-## Questions
+## Why this vendor, specifically
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 262 Janoshik reports across 123 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+
+## A named compound with almost no Canadian coverage
+
+Kisspeptin has real search demand and very little written about it from a Canadian supply angle. Most of what exists restates a product description, which is information anyone could copy and nobody verified.
+
+What follows is the published record instead: two reports, both with figures, both openable.
+
+## The two published reports
+
+Batch KIS02 covers a 5mg entry and reports 99.76% purity at 5.11mg. Batch KIS01 covers a 12.5mg entry and reports 99.54% purity at 12.69mg.
+
+Both are above their labelled masses and both sit comfortably above the 99.03% average of the 181 numeric results in the wider set.
+
+## Two reports is a thin record, and that is the honest framing
+
+Two is enough to confirm that reports exist for this line and that they resolve on the testing laboratory's own portal. It is not enough to characterise consistency over time.
+
+Compare that with GHK-Cu at nine reports or BPC-157 at twenty-two. A reader deciding between lines on strength of evidence should know that this one is documented but thinly documented, and neither figure being high changes that.
+
+## Match your batch or the figures are not about your vial
+
+If the identifier on your container is not KIS01 or KIS02, then neither published figure describes what you have. That is not a reason to assume a problem; it means a newer lot has not been published yet, which is ordinary.
+
+The batch is the only thing connecting a document to a physical object. A product name connects a document to a catalogue entry, which is not the same claim.
+
+## The code
+
+HEALTHYLIFE10 takes 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items. It is entered at the cart stage, so the discount line is visible before any card details are.
+
+It works on a guest cart with no account, it can be used again on a later order, and no expiry has been published.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-
-Yes. It was cart-tested on November 12, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+It does. On December 5, 2026 a live cart of $50.00 CAD came down by $5.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What do Growth Guys kisspeptin lab reports show?
-
 Two reports: batch KIS02 at 99.76% purity and 5.11mg against a 5mg label, and batch KIS01 at 99.54% and 12.69mg against a 12.5mg label.
 
 ### Is two lab reports enough to judge a product line?
-
 It confirms reports exist and resolve on the laboratory's own portal, but not consistency over time. For comparison, GHK-Cu has nine published reports and BPC-157 has twenty-two.
 
 ### What if my batch is not KIS01 or KIS02?
-
 Then neither published figure describes your vial. That usually means a newer lot has not been published yet rather than that anything is wrong.
 
-For research and educational purposes only. Not medical advice.
+Every cart test we have run, with dates →

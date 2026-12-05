@@ -1,15 +1,6 @@
 # Limit of Detection and Limit of Quantification
 
-Limit of Detection and Limit of Quantification
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # Not found means below a threshold, and the threshold is rarely stated
 
@@ -62,11 +53,11 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 
 ## Related
 
-- What the KPV Literature Amounts To
-- What Makes Ipamorelin Easy to Assay
-- What the Selank Evidence Looks Like
-- What Semax Claims Rest On
-- What PT-141 Approval Actually Covers
-- Why IGF-1 LR3 Assays Read Lower
-- What the SS-31 Trials Actually Found
-- What a Systematic Review Is
+- How to Find the Paper Behind a Peptide Claim
+- How to Read a Clinical Trial Registry Entry
+- How to Check a Citation Actually Says What It Is Cited For
+- What a Product Recall Notice Does and Does Not Tell You
+- What Peer Review Checks, and What It Does Not
+- What Third-Party Testing Does Not Cover
+- How to Check a Laboratory Exists
+- What a Lot Number Links To

@@ -1,15 +1,6 @@
 # Why Publishing Failures Matters
 
-Why Publishing Failures Matters
-
-- 
-
- 
- 
- 
- 
-
- 
+-
 
 # A record with no bad results has not been tested as a record
 
@@ -57,11 +48,11 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 
 ## Related
 
-- What the Other One Percent Is
-- Reading the Units on a Peptide Label
-- Chain of Custody, and Why Who Sent the Sample Matters
-- What Actually Degrades a Peptide in Storage
-- Sample Size, and What a Small Study Cannot Tell You
-- What 'Verified at Checkout' Should Mean
-- Why a Discount Listing Needs Evidence at All
-- Finding a Code Is Not the Same as Verifying One
+- How Sample Handling Changes a Result
+- What a Blank Run Controls For
+- What Animal Studies Can Establish
+- In Vitro, and What a Dish Cannot Show
+- Correlation and What It Cannot Show
+- What a Case Report Establishes
+- What a Cohort Study Can Show
+- Replication, and Why It Matters More Than Novelty
