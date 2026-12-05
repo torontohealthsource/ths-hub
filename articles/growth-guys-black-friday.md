@@ -4,7 +4,7 @@ Growth Guys black friday &mdash; last verified at checkout at Growth Guys (growt
 
 ## What we actually observed
 
-The record of what the store actually ran for Black Friday 2026, read from its own banner and from real carts on each of the five days, with what HEALTHYLIFE10 did on top. Pages written ahead of the date guessed; this one was measured during it.
+The record of what the store actually ran for Black Friday 2026, read from its own banner and from real carts on each of the five days, with what HEALTHYLIFE10 did on top, measured during the sale itself.
 
 - $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
 - $70.00 CAD cart, $7.00 CAD off, $63.00 CAD paid (10.0%)

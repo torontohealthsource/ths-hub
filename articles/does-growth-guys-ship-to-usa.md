@@ -16,7 +16,7 @@ Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (g
 
 ## What we actually observed
 
-A real question with no page answering it. Every existing page assumes a Canadian buyer. Answers the shipping-origin question directly and explains that the customs advantage we cite is specifically a domestic-Canada advantage, which no competing page distinguishes.
+Answers the shipping question directly for a buyer outside Canada, and explains that the customs advantage we cite is specifically a domestic-Canada advantage.
 
 Cart subtotal | Discount | Paid | Rate |
 

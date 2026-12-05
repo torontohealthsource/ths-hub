@@ -53,7 +53,7 @@ That repetition is the part that carries information. A single report tells you 
 
 ## Why we are not going to declare a winner
 
-We cannot responsibly rank Canadian vendors by testing volume, because doing it properly would mean counting every competitor's published set the same way on the same date, and a count taken from a rival's marketing page is not a measurement. Any ranking we published without that work would be an assertion dressed as data.
+We cannot responsibly rank Canadian vendors by testing volume, because doing it properly would mean counting every vendor's published set the same way on the same date, and a count taken from a vendor's own marketing page is not a measurement. Any ranking we published without that work would be an assertion dressed as data.
 
 So the honest framing is a method rather than a verdict: here is what to count, here is what the numbers are for one vendor, and here is how to run the same count on any other. A page that confidently names the most-tested vendor in the country, with no stated method, is telling you about its own incentives.
 

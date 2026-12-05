@@ -16,7 +16,7 @@ Growth Guys dsip — last verified at checkout at Growth Guys (growthguys.com): 
 
 ## What we actually observed
 
-Low-volume but entirely uncontested, and it is in the published lab set — a page that resolves a specific batch is cheap to make and nobody else has one.
+DSIP is in the published lab set, so this page can point to the specific batches tested and the purity figure on each.
 
 Cart subtotal | Discount | Paid | Rate |
 
@@ -39,9 +39,9 @@ Put HEALTHYLIFE10 into the cart's discount box and check the subtotal moves befo
 ## What stands behind the figures on this page
 Not the storefront's word for it. 262 reports from Janoshik Analytical across 123 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 198 that carry a purity figure average 99.01% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
-## A line nobody else has written up, and it is in the published set
+## A specific question with a documented answer
 
-DSIP is low-volume and essentially uncontested in Canadian search. It is also documented, which makes the combination unusual: a specific question with a specific answer and no competing page carrying it.
+DSIP is a specific question with a specific answer: it is in the published lab set, batch by batch.
 
 Three reports cover it, and all three carry purity figures.
 

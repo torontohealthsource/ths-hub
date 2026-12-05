@@ -26,12 +26,9 @@ promising “$100 off” or “20–30% sitewide” are auto-generated guesses.
 
 Updated August 2026 · General educational information, not medical or legal advice.
 
-## Why do coupon sites list Growth Guys codes that don't work?
+## Why do some Growth Guys codes found online not work?
 
-Because most of them never had a code to begin with. The large coupon aggregators run automated
-systems that scrape a store's checkout page, generate plausible-looking strings, and publish them with
-a success rate badge. If one in fifty happens to land, the page still earns its click. Nobody at the
-store ever issued the other forty-nine.
+Because the store never issued them. Growth Guys issues its codes through named affiliates, and every working one is a flat 10%. A string promising more, with no issuer and no date, is not a Growth Guys code, so the checkout refuses it. The quick test is the cart: apply the code and read the discount line.
 
 Here's what most people get wrong: they read a failed code as evidence the store is shady, or that
 the discount programme was quietly cancelled. Usually it means the opposite — the real programme
@@ -40,9 +37,7 @@ relationship to the store at all.
 
 ## Which Growth Guys codes are actually real?
 
-There is a short answer and a long one. The short answer is that every genuine code we have been
-able to catalogue in this niche is a flat 10% — not just at Growth Guys, but at the rival stores
-too. That consistency is the tell. Anything advertising a materially bigger number deserves suspicion
+There is a short answer and a long one. The short answer is that every genuine Growth Guys code we have been able to catalogue is a flat 10%. That consistency is the tell. Anything advertising a materially bigger number deserves suspicion
 before it deserves a click.
 
 What you'll see | What it actually is | Works? |
@@ -51,11 +46,9 @@ HEALTHYLIFE10 — 10% off | A real affiliate code (this site's). Verified Decemb
 
 “$100 OFF” / “20–30% sitewide” | Aggregator-generated. No issuer, no expiry, no source | No |
 
-Codes like ORION10 or SHELBY10 | Real codes — but for a different store. They will never apply here | No |
+A code issued by a different store | Real codes — but for a different store. They will never apply here | No |
 
-Notice the pattern in the last row. A lot of “Growth Guys code” pages are simply lists of
-every peptide-store code the scraper has ever seen, pooled together. A code that belongs to a rival
-brand fails at this checkout for the most ordinary reason possible: it isn't for this shop.
+Notice the pattern in the last row. A code issued for a different store fails at this checkout for the most ordinary reason possible: it isn't for this shop.
 
 ## Did the domain change break the code?
 
@@ -116,7 +109,7 @@ does Growth Guys ship to Canada.
 ## How do you tell a real code page from a generated one?
 
 This is the durable skill, because the aggregators will keep publishing and the codes will keep
-rotating. Four tells separate a page that knows something from a page that guessed:
+rotating. Four tells mark a code claim you can check:
 
 - A date. A real listing says when it was last checked. “Verified December 5, 2026” is a
 claim someone can be held to; “verified today” auto-generated on every page load is not.

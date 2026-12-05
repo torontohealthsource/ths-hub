@@ -24,7 +24,7 @@ A page about a store, written by someone unconnected to it, carries different in
 
 ## Check the dates against each other
 
-Two pages dated differently are not describing the same moment. Terms change, and the older page may have been right when written. Comparing a claim from last month with one from this morning as though they were rival accounts of the same fact is a category error.
+Two pages dated differently are not describing the same moment. Terms change, and the older page may have been right when written. Comparing a claim from last month with one from this morning as though they were two accounts of the same fact is a category error.
 
 ## Prefer the page that says what it does not know
 

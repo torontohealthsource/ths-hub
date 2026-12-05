@@ -20,7 +20,7 @@ GrowthGuys promo code — last verified at checkout at Growth Guys (growthguys.c
 
 ## What we actually observed
 
-The one-word spelling is a distinct query with its own results, and no page we own targets it even though our Instagram topic page already ranks for it. Documents that growthguys.com and Growth Guys Canada are the same store, which nothing else states.
+Growthguys written as one word and Growth Guys are the same store: growthguys.com is Growth Guys Canada, and the code works the same whichever spelling you searched.
 
 Cart subtotal | Discount | Paid | Rate |
 

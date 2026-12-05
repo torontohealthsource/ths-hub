@@ -16,7 +16,7 @@ Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): D
 
 ## What we actually observed
 
-HGH is sold by kit and by IU, so the per-unit price a buyer compares is not the price on the page. We have the measured kit fill, which turns a confusing listing into arithmetic — and nothing else ranking for this states the fill at all.
+HGH is sold by kit and by IU, so the per-unit price a buyer compares is not the price on the page. We have the measured kit fill, which turns a confusing listing into arithmetic.
 
 Cart subtotal | Discount | Paid | Rate |
 

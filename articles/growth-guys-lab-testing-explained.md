@@ -16,7 +16,7 @@ Growth Guys lab testing — last verified at checkout at Growth Guys (growthguys
 
 ## What we actually observed
 
-Every published report counted and averaged, including the ones below 98%. Nobody else has computed the distribution.
+Every published report counted and averaged, including the ones below 98%, with the full distribution shown.
 
 Cart subtotal | Discount | Paid | Rate |
 

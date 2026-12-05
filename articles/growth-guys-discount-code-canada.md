@@ -45,7 +45,7 @@ The report count: 262, through Janoshik Analytical, spanning 123 products. The p
 
 ## This search is two questions, and conflating them costs money
 
-People typing "growth guys discount code canada" are usually asking two things at once: what the code is, and what a Canadian order actually totals. Nearly every page competing for this phrase answers only the first and presents it as though it answered both. The code is the easy half and the smaller number.
+People typing "growth guys discount code canada" are usually asking two things at once: what the code is, and what a Canadian order actually totals. This page answers both. The code is the easy half and the smaller number.
 
 The code is HEALTHYLIFE10, 10% off sitewide, no minimum and no product exclusions. That is settled in a sentence. The rest of this page is the second question, which is where the larger and less predictable amounts live: shipping, items you have to buy separately, and costs that exist only when a parcel crosses a border.
 

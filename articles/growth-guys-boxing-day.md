@@ -4,7 +4,7 @@ Growth Guys boxing day &mdash; last verified at checkout at Growth Guys (growthg
 
 ## What we actually observed
 
-No page from anyone answers the Boxing Day question, and the rival pages that covered Black Friday guessed. This one carries the store's actual November sale, measured in real carts for five days, with the code's result on top of it, and says plainly what is and is not known about December 26.
+This page carries the store's actual November sale, measured in real carts for five days, with the code's result on top of it, and says plainly what is and is not known about December 26.
 
 - $60.00 CAD cart, $6.00 CAD off, $54.00 CAD paid (10.0%)
 - $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)

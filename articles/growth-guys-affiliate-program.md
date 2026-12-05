@@ -16,7 +16,7 @@ Growth Guys affiliate program — last verified at checkout at Growth Guys (grow
 
 ## What we actually observed
 
-Discloses plainly that this site earns a commission on the code, which no competing coupon page does. Turns the disclosure obligation into the differentiator: a page that tells you how it makes money is more credible than one that hides it.
+Discloses plainly that this site earns a commission on the code. You know exactly how this page makes money, so you can weigh everything else it says with that in mind.
 
 Cart subtotal | Discount | Paid | Rate |
 

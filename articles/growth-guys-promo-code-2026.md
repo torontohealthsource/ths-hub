@@ -47,7 +47,7 @@ Across 123 distinct products Growth Guys has put 262 Janoshik reports on the rec
 
 Pages titled with the current year are everywhere in this category, and the year is doing no work. It is typed once when the page is written and never changes, which means a page titled 2026 can have been last checked in January and still look current in October. The year tells you when someone expected to be read, not when they last verified anything.
 
-The question worth asking of any coupon page is narrower and harder to fake: when did you last put this code through a cart, and what did it come to? That has an answer that can be wrong, which is exactly why most pages do not state it.
+The question worth asking of any coupon page is narrower and harder to fake: when did you last put this code through a cart, and what did it come to? That has an answer that can be wrong, which is exactly why this page states it, with the date.
 
 ## What was actually checked, and when
 

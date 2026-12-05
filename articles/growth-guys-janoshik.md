@@ -16,7 +16,7 @@ Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.co
 
 ## What we actually observed
 
-People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 244 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs — the distinction that separates a tested claim from an asserted one, and the one nobody else states.
+People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 244 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs  — the distinction that separates a tested claim from an asserted one.
 
 Cart subtotal | Discount | Paid | Rate |
 
