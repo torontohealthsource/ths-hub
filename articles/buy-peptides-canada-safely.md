@@ -6,7 +6,7 @@ Home › Guides › The Safest Way to Buy Peptides in Canada (2026 Guide)By Toro
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # The Safest Way to Buy Peptides in Canada
 

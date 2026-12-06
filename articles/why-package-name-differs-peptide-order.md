@@ -6,7 +6,7 @@ Home › Guides › Your Peptide Package Arrived Under a Different Company Name 
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?
 

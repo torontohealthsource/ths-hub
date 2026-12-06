@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # A label with a legal meaning that differs from how it is usually read
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Research use only designates material supplied for laboratory work rather than for administration to people.
 
 ## It is a statement about intended use

@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # The highest purity figures in our set belong to an old, well-characterised molecule, and that is not a coincidence
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 This compound returns among the highest average purities in our published set. That is worth explaining rather than presenting as a virtue of the supplier: a short, well-established sequence that has been synthesised for decades is simply easier to make cleanly than a long or heavily modified one.
 
 ## The cleanest numbers in the index
@@ -54,7 +56,7 @@ our own dated cart record, every test retained
 - NIST Standard Reference Materials, the calibration standards a percentage is measured against
 - ISO/IEC 17025, the accreditation standard for testing laboratories
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no product exclusions, no minimum purchase, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 

@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Growth Guys GHK-Cu: 9 Reports, and Why a Copper Peptide Reads Differently
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 applies 10% off
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 

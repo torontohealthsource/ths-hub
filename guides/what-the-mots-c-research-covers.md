@@ -8,6 +8,10 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # A mitochondrial-derived peptide from a research area barely a decade old, where almost everything is cell and animal work
 
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Mitochondrial-derived peptides were only described in the last fifteen years. That makes this one of the newest subjects in this index, and newness has a specific consequence: there has not been time for independent replication, long-term observation or human trials at scale.
 
 ## A genuinely new class
@@ -64,3 +68,5 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 - How to Read a Clinical Trial Registry Entry
 - How to Check a Citation Actually Says What It Is Cited For
 - What a Product Recall Notice Does and Does Not Tell You
+
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Appl
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
@@ -107,7 +107,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 5, 2026, 15:31 ET
+- Status: verified working at checkout December 5, 2026, 22:16 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 

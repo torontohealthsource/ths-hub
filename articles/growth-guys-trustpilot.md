@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off s
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no minimum purchase and no product exclusions; 3 live-cart checks so far today.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -84,5 +84,3 @@ Treat it as a handful of anecdotes rather than a measurement. A small sample mov
 No. It applies at checkout on a guest cart with no account and no sign-in, and nothing is asked of you afterwards.
 
 Every cart test we have run, with dates →
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

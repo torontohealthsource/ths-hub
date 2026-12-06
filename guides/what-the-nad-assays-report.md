@@ -8,6 +8,10 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Not a peptide at all, which changes what the laboratory can tell you about it
 
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 NAD+ is a nucleotide coenzyme present in every cell, not a synthesised peptide. It sits in this index because it is sold alongside peptides, but almost nothing said about peptide testing applies to it unchanged.
 
 ## A coenzyme, not a peptide
@@ -65,3 +69,5 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 - What a Refund Policy Reveals
 - How Long a Discount Code Should Last
 - What an Anonymous Report Is Worth
+
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -4,7 +4,7 @@ Home › Guides › How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flag
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # How to Spot a Fake Peptide Testing Lab
 

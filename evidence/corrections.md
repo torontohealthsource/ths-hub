@@ -1,9 +1,5 @@
 # Corrections — errors we published, and when we fixed them | Toronto Health Source
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Corrections
 Every correction we have made to a published figure, with the date and what changed. Nothing is removed from this list.
 

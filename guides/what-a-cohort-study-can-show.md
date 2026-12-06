@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Following groups forward, and where the design is strong and weak
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A cohort study identifies groups that differ in some exposure and follows them, recording outcomes as they occur.
 
 ## Following people forward in time

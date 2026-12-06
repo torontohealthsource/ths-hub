@@ -8,6 +8,10 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Three minutes that separate a real analysis from a letterhead
 
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A report names an organisation. That organisation either has an independent presence -- its own site, its own published method list, its own contact route -- or it does not.
 
 ## Start with the laboratory, not the seller
@@ -49,7 +53,7 @@ our own dated cart record, every test retained
 - NIST Standard Reference Materials, the calibration standards a percentage is measured against
 - ISO/IEC 17025, the accreditation standard for testing laboratories
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no product exclusions, no minimum purchase, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
@@ -61,3 +65,5 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 - What a Meta-Analysis Adds
 - What a Confidence Interval Means
 - What a P-Value Does Not Say
+
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

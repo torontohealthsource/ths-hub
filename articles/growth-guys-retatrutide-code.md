@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Retatrutide Code: Real Price Math With HEALTHYLI
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
@@ -142,7 +142,7 @@ Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 1
 
 - How to use: add HEALTHYLIFE10 in the discount box on the growthguys.com cart page, ahead of entering any delivery or payment details
 
-- Status: verified working at checkout December 5, 2026, 15:31 ET
+- Status: verified working at checkout December 5, 2026, 22:16 ET
 
 - Applies to: orders shipped within Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; applies on a guest cart and on every order after
 

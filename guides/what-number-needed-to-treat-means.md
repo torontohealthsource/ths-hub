@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Turning a relative effect into how many people must be treated for one to benefit
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 The number needed to treat is how many must receive an intervention for one additional person to benefit, derived from the absolute difference between groups.
 
 ## It converts a difference into people

@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # The word 'verified' does almost no work on its own
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 The word 'verified' on a coupon page can mean four different things, and the page usually does not say which. When, against what, and what happened on failure are the questions that separate them.
 
 ## Four things the word is used for

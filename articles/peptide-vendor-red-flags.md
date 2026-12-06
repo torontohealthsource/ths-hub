@@ -4,7 +4,7 @@ Home › Guides › Peptide Vendor Red Flags: The Checklist (2026)By Toronto Hea
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Peptide Vendor Red Flags: The Checklist
 

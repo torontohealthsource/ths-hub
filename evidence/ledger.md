@@ -1,14 +1,27 @@
-# Cart ledger — 401 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
-
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+# Cart ledger — 402 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-401 tests across 98 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+402 tests across 98 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-05T22:16:20-05:00
+Product | PT-141 10mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-12-05T22:16:20-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | e95677e607af05b598b24e061122989d748c180761cbd8d175f392c666b0567f |
+
+This hash | afc14153d18e6ca1853de4a0bcc4bf456996d91f01a2950473e003ea0f0342da |
 
 ### 2026-12-05T15:31:09-05:00
 Product | CJC-1295 with DAC 5mg |
@@ -1013,21 +1026,4 @@ Previous hash | 0c9cfe02b81adcd032c4e9cb3aded0ee563a8e5d3c63a51f52d538ced0b994b5
 
 This hash | fb471fee975a329670cd399e79aead350e4fb83c75cb73e75e7c3f4d883630f9 |
 
-### 2026-11-24T00:30:50-05:00
-Product | Semaglutide 10mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Semaglutide 10mg", "run_at": "2026-11-24T00:30:50-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | f26b08840e6ef6c9c02f669f6f26652c7c9db1a1b11bf931f1a4bcb2ef18859c |
-
-This hash | 0c9cfe02b81adcd032c4e9cb3aded0ee563a8e5d3c63a51f52d538ced0b994b5 |
-
-Showing the most recent 60 of 401 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 402 entries. The chain begins 2026-08-30.

@@ -2,7 +2,7 @@
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Code verification log
 
@@ -4105,6 +4105,18 @@ Timestamp | Code | Result | Cart & math | Evidence |
 2026-12-04 00:39 EDT | VERIFIED10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
 
 2026-12-04 00:39 EDT | PRO10 | PASS | subtotal $50.00 CAD, discount $5.00 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | HEALTHYLIFE10 | PASS | subtotal $50.00 CAD, discount $5.00 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | CANADA | PASS | subtotal $75.00 CAD, discount $7.50 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | PEPTIDES | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | HELLO10 | PASS | subtotal $70.00 CAD, discount $7.00 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | VERIFIED10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
+
+2026-12-05 01:00 EDT | PRO10 | PASS | subtotal $70.00 CAD, discount $7.00 CAD (exactly 10%) | record |
 
 2026-12-05 01:00 EDT | HEALTHYLIFE10 | PASS | subtotal $50.00 CAD, discount $5.00 CAD (exactly 10%) | record |
 

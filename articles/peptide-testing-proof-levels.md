@@ -6,7 +6,7 @@ Home › Guides › The 5 Levels of Peptide Testing Proof (And Which One You Act
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # The 5 Levels of Peptide Testing Proof (And Which One You Actually Have)
 

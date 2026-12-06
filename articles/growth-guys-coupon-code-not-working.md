@@ -4,7 +4,7 @@
 
 Home › Guides › Growth Guys Coupon Code Not Working? Here&#x27;s Which Codes Are RealBy Toronto Health SourceUpdated December 5, 2026
 
-Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 15:31 ET: a $50.00 CAD cart paid $45.00 CAD.
+Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 5, 2026, 22:16 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # Growth Guys Coupon Code Not Working? Here's Which Codes Are Real
 
@@ -12,9 +12,9 @@ Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 applies 10% off
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, worth $5.00 CAD against a $50.00 CAD cart (KPV 10mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, worth $5.00 CAD against a $50.00 CAD cart (KPV 10mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -158,7 +158,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 5, 2026, 15:31 ET
+- Status: verified working at checkout December 5, 2026, 22:16 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

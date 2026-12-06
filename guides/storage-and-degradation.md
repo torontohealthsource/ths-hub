@@ -8,6 +8,8 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # The four routes a compound breaks down by, and which ones you control
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Four separate routes degrade a peptide — hydrolysis, oxidation, aggregation and adsorption — and reconstitution reopens all of them at once, which is why dry-state shelf life says nothing about the period after a diluent is added.
 
 ## Four routes, not one

@@ -6,7 +6,7 @@ Home › Guides › Growth Guys HGH Code: The Biggest Dollar Saving the 10% Deli
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
@@ -150,7 +150,7 @@ The testing volume: 262 reports over 123 products, each verifiable on the testin
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 5, 2026, 15:31 ET
+- Status: verified working at checkout December 5, 2026, 22:16 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

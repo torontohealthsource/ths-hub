@@ -8,6 +8,10 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # It is the item in this index with a genuine approved-drug evidence base, and the contrast is instructive
 
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Unlike most items in this index, this compound has completed large registered trials and holds regulatory approval in several jurisdictions under brand names.
 
 ## An approved molecule with published phase three data
@@ -57,3 +61,5 @@ The code discussed throughout this site is HEALTHYLIFE10 — 10% off the subtota
 - What Mass Spectrometry Adds That Purity Does Not
 - What a Reference Standard Is, and Why a Test Needs One
 - Lot-to-Lot Variability, and Why One Report Is Not a Catalogue
+
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

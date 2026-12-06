@@ -8,6 +8,10 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # The conditions that decide whether a code works on your cart
 
+Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A minimum is the most common condition and the easiest to miss, because a code that fails on a small cart and works on a larger one looks like an expired code to the person testing it.
 
 ## Minimum spend
@@ -46,7 +50,7 @@ the code this site documents, and what it actually does
 - whether two codes can be stacked
 - the Competition Bureau of Canada, which regulates price claims
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no product exclusions, no minimum purchase, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
@@ -58,3 +62,17 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 - Finding a Code Is Not the Same as Verifying One
 - How to Compare Two Competing Discount Claims
 - How to Find the Paper Behind a Peptide Claim
+
+### Coupon details
+
+- Code: HEALTHYLIFE10
+
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+
+- How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
+
+- Status: verified working at checkout December 5, 2026, 22:16 ET
+
+- Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
+
+See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

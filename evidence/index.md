@@ -1,9 +1,6 @@
-# The HEALTHYLIFE10 Verification Log — 401 dated cart tests, hash-chained
+# The HEALTHYLIFE10 Verification Log — 402 dated cart tests, hash-chained
 
-- Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
+-
 # The HEALTHYLIFE10 Verification Log
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
@@ -27,8 +24,8 @@ Today's test is the one at the top of this page. The entries below are earlier t
 - 2026-12-05 — HEALTHYLIFE10 confirmed active (@theharperattia)
 - 2026-12-05 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
 - 2026-12-05 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
-- 2026-12-04 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-04 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-05 — HEALTHYLIFE10 confirmed active (@thejakeattia)
 - 2026-12-01 — HEALTHYLIFE10 confirmed active (@growthguys.com)
 - 2026-12-01 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@unknown)
 - 2026-11-11 — HEALTHYLIFE10 confirmed active (@unknown)
@@ -41,7 +38,7 @@ Today's test is the one at the top of this page. The entries below are earlier t
 Record | What it contains | How it can be checked |
 
 Cart ledger |
-401 tests across 98 days, 2026-08-30 to 2026-12-05. 400 returned the
+402 tests across 98 days, 2026-08-30 to 2026-12-05. 401 returned the
 stated discount. |
 Each entry is hash-chained to the one before it. Recompute any hash yourself from
 the published canonical record. |

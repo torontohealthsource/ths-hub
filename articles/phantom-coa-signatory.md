@@ -6,7 +6,7 @@ Home › Guides › The Phantom "Principal Chemist": When a COA Signature Isn't 
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # The Phantom "Principal Chemist"
 

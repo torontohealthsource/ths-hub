@@ -1,9 +1,6 @@
 # How we verify — the cart test protocol | Toronto Health Source
 
-- Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
+-
 # How we verify
 The same test runs unattended every day against the live store. This is what it does, in order, and what it deliberately does not do.
 

@@ -6,7 +6,7 @@ Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health Sourc
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # COA Reuse and Theft, Explained
 

@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Free Shipping: The $350 Threshold and How the Co
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026)
 

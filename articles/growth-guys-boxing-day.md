@@ -4,11 +4,13 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # Growth Guys Boxing Day 2026: HEALTHYLIFE10 on Top of the Sale
 
-Growth Guys boxing day — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today) — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Growth Guys boxing day — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,17 +28,11 @@ $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 5, 2026. The value is varied deliberately, because a
-code that only worked at one price point would otherwise go unnoticed. Nothing was ordered
-and no payment details were entered — every figure comes from the guest-cart stage, which is
-the same place you can check it yourself before paying.
+Each line is an independent cart from December 5, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
-Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart stage, and
-confirm the discount line changes before you continue. No account and no sign-in are needed;
-the code applies to a guest cart, and it is reusable, so it behaves the same on a second
-order as a first.
+Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart stage, and confirm the discount line changes before you continue. No account and no sign-in are needed; the code applies to a guest cart, and it is reusable, so it behaves the same on a second order as a first.
 
 ## What the testing actually shows
 Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

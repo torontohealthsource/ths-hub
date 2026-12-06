@@ -4,7 +4,7 @@ Home › Guides › Peptides Discussed in Longevity ResearchBy Toronto Health So
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026)
 
