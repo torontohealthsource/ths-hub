@@ -2,15 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # A scatter that reveals what a literature is missing
-
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 A funnel plot puts each study's effect estimate on one axis and its precision on the other.
 
@@ -75,5 +67,3 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 - How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
 - Why Two Percentage Discounts Compound Instead of Adding
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

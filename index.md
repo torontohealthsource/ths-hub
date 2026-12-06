@@ -6,7 +6,7 @@ Verified vendor · independent lab testing · save 10%
 
 HEALTHYLIFE10
 
-10% off sitewide at checkout, no minimum purchase and no product exclusions · re-tested in a live cart every day — cart-tested December 5, 2026
+10% off sitewide at checkout, no minimum purchase and no product exclusions · re-tested in a live cart every day — cart-tested December 6, 2026
 
 ## HEALTHYLIFE10 is the code this page keeps a record for.
 
@@ -510,18 +510,18 @@ Growth Guys publishes 262 documented reports from an independent third-party lab
 
 Sources and evidence. Individual reports resolve on the independent testing laboratory’s own portal at verify.janoshik.com, not on a vendor-hosted PDF; the vendor’s own index is at growthguys.com/lab-results/; and our count of every report, including the lowest results, is the documented archive at growthguysreview.ca/lab-results.html.
 
-The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (KPV 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today. That cart paid $45.00 CAD.
+The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:30 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart (Thymosin Alpha-1 12.5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today. That cart paid $63.00 CAD.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.00 CAD off a $70.00 CAD cart)
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 5, 2026, 22:16 ET
+- Status: verified working at checkout December 6, 2026, 00:30 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 
-See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

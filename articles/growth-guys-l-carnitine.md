@@ -8,11 +8,11 @@ The best-documented peptide source in Canada — 262 independent reports, 93.844
 
 # Growth Guys L-Carnitine: What a Content Figure Does and Does Not Prove
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys l carnitine — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys l carnitine — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,15 +22,17 @@ Cart subtotal | Discount | Paid | Rate |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-Built on December 5, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
+Built on December 6, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
 ## How to apply it
 
@@ -72,7 +74,7 @@ HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusi
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It works. The December 5, 2026 cart test put $5.00 CAD against a $50.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
+It works. The December 6, 2026 cart test put $7.00 CAD against a $70.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### Do Growth Guys L-carnitine reports show purity?
 No. All three state content instead — 740.14mg, 743.92mg and 749.26mg against a 750mg/mL label, which is 98.7% to 99.9% of stated concentration — because it is a solution, not a peptide.

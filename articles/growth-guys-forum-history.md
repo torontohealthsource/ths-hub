@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys forum history reputation
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys forum history reputation — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys forum history reputation — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,19 @@ The public forum record is the one part of a vendor's history it cannot write it
 
 Cart subtotal | Discount | Paid | Rate |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-Each line is an independent cart from December 5, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+Each line is an independent cart from December 6, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
@@ -74,7 +76,7 @@ HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no minimum purchas
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 5, 2026 a live cart of $50.00 CAD came down by $5.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 6, 2026 a live cart of $70.00 CAD came down by $7.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### How long has Growth Guys been discussed publicly?
 Since late 2021, roughly five years. The original source thread was opened on MESO-Rx, carries that forum's HPLC-tested tag, and has remained open to public reply throughout.

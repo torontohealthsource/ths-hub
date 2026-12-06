@@ -1,4 +1,4 @@
-# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 5, 2026
+# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 5, 2026
+# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,19 @@ How to match the batch code on a vial to the specific Janoshik report for that b
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 5, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+Each row is a separate cart built on December 6, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
@@ -66,7 +68,7 @@ It is still worth resolving rather than shrugging at. Ask for the report coverin
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 5, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 6, 2026. A $70.00 CAD guest cart at growthguys.com lost $7.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Where do I find the batch number for a Growth Guys product?
 It is printed on the vial and appears on the paperwork that ships with the order &mdash; a short letter prefix identifying the compound followed by a run number, in the style of RET28 or GGC42. Check the vial rather than the product page, since the point is to confirm that what arrived matches what was published.

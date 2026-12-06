@@ -22,7 +22,7 @@ When, against what, and what happened when it failed. A page that answers all th
 
 ## What we mean by it here
 
-A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2396 times, 2393 of which returned a discount line. No order was ever submitted.
+A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2402 times, 2399 of which returned a discount line. No order was ever submitted.
 
 ## What this does not tell you
 

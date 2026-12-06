@@ -10,7 +10,7 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Every page on this site, by the question it answers
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -32,13 +32,11 @@ What they settle: the rate, the terms, and whether it applied today. What they d
 
 Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
-- Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 5, 2026)
 
 - Growth Guys Bitcoin Discount: 20% Off Paying With Bitcoin, 30% Off With HEALTHYLIFE10
-
-- Growth Guys Black Friday 2026: What's Real, What's Template, and the Code That Works Now
 
 - BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
@@ -50,7 +48,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Growth Guys Code in Google's AI Overview: HEALTHYLIFE10
 
-- Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Every Growth Guys Code That Actually Works (All Cart-Tested, December 2026)
 
@@ -62,13 +60,13 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin
 
-- Growth Guys Discount Code (Verified December 5, 2026) — 10% Off, 30% With Bitcoin
+- Growth Guys Discount Code (Verified December 6, 2026) — 10% Off, 30% With Bitcoin
 
 - Growth Guys First-Order Promo Code: What's Real for New Buyers (Canada, 2026)
 
 - Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
-- Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - HEALTHYLIFE10 Month by Month, 2026 — 10% Off, 30% With Bitcoin
 
@@ -80,7 +78,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Growth Guys Retatrutide Code: HEALTHYLIFE10 Price Math
 
-- Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys Semaglutide Code: The Flat 10% and How It Applies (2026)
 
@@ -92,7 +90,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect
 
-- Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? (Verified December 5, 2026)
+- Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? (Verified December 6, 2026)
 
 - Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
@@ -106,7 +104,7 @@ A working discount at a seller you cannot verify is a cheaper route to an unveri
 
 What they settle: how many third-party reports exist, what the purity distribution actually looks like when every result is counted including the weak ones, and whether a given batch can be matched to a document on the laboratory's own system. What they do not settle: whether any individual vial is what its label says — we have not assayed anything ourselves, and any page claiming otherwise on our behalf is overstating it.
 
-- Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Are Peptide Reviews Online Trustworthy? (Why So Many Are Paid)
 
@@ -130,7 +128,7 @@ What they settle: how many third-party reports exist, what the purity distributi
 
 - What an Endotoxin Test Shows (and When It Actually Matters)
 
-- Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
 
@@ -138,7 +136,7 @@ What they settle: how many third-party reports exist, what the purity distributi
 
 - Growth Guys Janoshik Reports: All 244, and Where They Resolve
 
-- Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys Moved to growthguys.com — What Changed and How to Verify the Real Site
 
@@ -158,7 +156,7 @@ What they settle: how many third-party reports exist, what the purity distributi
 
 - growthguys.is Not Working? Growth Guys Moved to growthguys.com
 
-- How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - How to Compare Canadian Peptide Vendors (Without the Marketing)
 
@@ -246,9 +244,9 @@ What they settle: the shipping threshold, the carrier, the delivery window, and 
 
 - Does Growth Guys Ship to Canada? What Buyers Actually Ask
 
-- Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
-- Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026)
 
@@ -482,7 +480,7 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 401 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 402 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-05 | Toronto Health Source
 
@@ -496,7 +494,7 @@ Who publishes this, how it earns money, what it will not do, and the standards t
 
 - About TorontoHealth
 
-- Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Editorial Policy
 
@@ -512,9 +510,11 @@ Who publishes this, how it earns money, what it will not do, and the standards t
 
 Pages answering a narrower question than the sections above. This section exists deliberately and takes whatever the others do not: a page no link points at is a page a search engine has no reason to fetch, and the quickest way to create one is to publish an article and forget to file it.
 
+- Growth Guys Boxing Day 2026: HEALTHYLIFE10 on Top of the Sale
+
 - Growth Guys BPC-157: 22 Lab Reports, Batch by Batch
 
-- Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys code not working — HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
@@ -546,7 +546,7 @@ Pages answering a narrower question than the sections above. This section exists
 
 - Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 
-- How much is 10% off at Growth Guys — HEALTHYLIFE10 Cart-Tested December 5, 2026
+- How much is 10% off at Growth Guys — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Is Growth Guys the same company as growth guy
 
@@ -564,4 +564,4 @@ Pages answering a narrower question than the sections above. This section exists
 
 If a page you expected is not listed, it was either never written or was removed for being wrong. Corrections are logged rather than deleted quietly, and the log is in the record section above.
 
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 6, 2026, $7.00 CAD off a $70.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

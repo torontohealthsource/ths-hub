@@ -1,6 +1,6 @@
 # COA Batch Numbers: Why They Have to Match Your Vial
 
-Home › Guides › COA Batch Numbers: Why They Have to Match Your VialBy Toronto Health SourceUpdated December 5, 2026
+Home › Guides › COA Batch Numbers: Why They Have to Match Your VialBy Toronto Health SourceUpdated December 6, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Canadian research peptides · independently tested
 
 # COA Batch Numbers: Why They Have to Match Your Vial
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+Verified December 6, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $70.00 CAD cart into $63.00 CAD.
 
 The core idea: A COA only describes the specific batch it was run on. If the batch number on the certificate doesn't match the number on your vial, the report isn't about your product.
 
@@ -72,7 +72,7 @@ covers, and check whether the item you are buying is among them.
 Related: COA reuse and theft · how to verify a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 5, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
+Verified December 6, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $70.00 CAD cart into $63.00 CAD.
 
 Or run the free vendor-check quiz →
 

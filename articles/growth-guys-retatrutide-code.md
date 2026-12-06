@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)By Toronto Health SourceUpdated December 5, 2026
+Home › Guides › Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)By Toronto Health SourceUpdated December 6, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Canadian research peptides · independently tested
 
 # Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+Cart-verified on December 6, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $70.00 CAD cart to $63.00 CAD.
 
 Is there a code for retatrutide at Growth Guys? Yes — HEALTHYLIFE10 applies to
 retatrutide like every other product: a flat 10% off with no exclusions. On the current
@@ -64,13 +64,13 @@ Where do I see the proof the code works? The verified code page keeps a dated ch
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 5, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+Cart-verified on December 6, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $70.00 CAD cart to $63.00 CAD.
 
 Or run the free vendor-check quiz →
 
 Related guides
 
-Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 5, 2026): How to Get 10% Off
+Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 6, 2026): How to Get 10% Off
 
 ## Every retatrutide test Growth Guys has published
 26 of the 262 Janoshik reports on the vendor's lab page cover retatrutide, across 4 distinct product listings. 26 of them state a purity figure; those average 99.44%, from 96.27% at the lowest to 99.86% at the highest. That sits above the 99.01% average across all 262 reports the vendor publishes. The report link on each row goes to Janoshik's own site. That is what makes these figures checkable rather than quotable.
@@ -138,12 +138,12 @@ Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 1
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.00 CAD off a $70.00 CAD cart)
 
 - How to use: add HEALTHYLIFE10 in the discount box on the growthguys.com cart page, ahead of entering any delivery or payment details
 
-- Status: verified working at checkout December 5, 2026, 22:16 ET
+- Status: verified working at checkout December 6, 2026, 00:30 ET
 
 - Applies to: orders shipped within Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; applies on a guest cart and on every order after
 
-See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

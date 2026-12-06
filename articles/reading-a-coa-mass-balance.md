@@ -1,6 +1,6 @@
 # Mass Balance on a COA: Does It All Add Up to 100%?
 
-Home › Guides › Mass Balance on a COA: Does It All Add Up to 100%?By Toronto Health SourceUpdated December 5, 2026
+Home › Guides › Mass Balance on a COA: Does It All Add Up to 100%?By Toronto Health SourceUpdated December 6, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # Mass Balance on a COA: Does It All Add Up to 100%?
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
+Checked December 6, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $70.00 CAD cart is paid at $63.00 CAD.
 
 The core idea: Mass balance asks a simple question — do all the components reported on the COA add up to roughly one hundred percent? A missing chunk is unexplained material.
 
@@ -69,7 +69,7 @@ vendors have chosen to be measured on the whole vial rather than the flattering 
 Related: purity vs identity · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 5, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
+Checked December 6, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $70.00 CAD cart is paid at $63.00 CAD.
 
 Or run the free vendor-check quiz →
 

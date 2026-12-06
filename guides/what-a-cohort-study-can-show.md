@@ -2,13 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Following groups forward, and where the design is strong and weak
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 A cohort study identifies groups that differ in some exposure and follows them, recording outcomes as they occur.
 

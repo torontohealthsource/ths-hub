@@ -2,13 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # The range matters more than the point estimate, and most summaries drop it
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 A confidence interval gives the range of values compatible with the data collected. A wide interval says the study could not pin the answer down; a narrow one says it could.
 

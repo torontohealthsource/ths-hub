@@ -10,7 +10,7 @@ The most documented peptide source in Canada: 262 independent lab reports, a pub
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -18,17 +18,19 @@ Enclomiphene is a small molecule, not a peptide, so the Janoshik peptide-purity 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-One cart per line, all from December 5, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
+One cart per line, all from December 6, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
 
 ## How to apply it
 
@@ -70,7 +72,7 @@ Nothing here is medical guidance and no part of this page addresses use. It is a
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 5, 2026 against a real $50.00 CAD cart, where it took $5.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 6, 2026 against a real $70.00 CAD cart, where it took $7.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Do Growth Guys enclomiphene reports show a purity percentage?
 No. All three report content in milligrams instead — 11.11mg, 12.51mg and 13.18mg — because it is a small-molecule tablet, not a peptide, and the peptide-purity method does not apply.

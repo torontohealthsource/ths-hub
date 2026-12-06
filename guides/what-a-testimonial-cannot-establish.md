@@ -2,15 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # A first-hand account is real evidence of something, and not of what it is used for
-
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 A testimonial is evidence that a person reported an experience. That is a genuine fact and a narrow one, and almost all the weight placed on testimonials rests on inferences well beyond it.
 
@@ -65,7 +57,7 @@ our own dated cart record, every test retained
 - the EQUATOR Network's reporting guidelines for research
 - the US National Library of Medicine
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no product exclusions, no minimum purchase, and every test of it is dated and published — the evidence index, and the full code page.
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 
@@ -77,5 +69,3 @@ The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com
 - What Separates Tirzepatide From the Rest
 - What the TB-500 Evidence Looks Like
 - What the Tesamorelin Evidence Covers
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 5, 2026, $5.00 CAD off a $50.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 5, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

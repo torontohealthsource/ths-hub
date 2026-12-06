@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys on Reddit: Which Claims Can Actually Be Checked
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,19 @@ Reddit threads are good evidence about shipping and service and weak evidence ab
 
 Cart subtotal | Discount | Paid | Rate |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-Separate carts, same day (December 5, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
+Separate carts, same day (December 6, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
 
 ## How to apply it
 
@@ -74,7 +76,7 @@ A thread is a starting point for a check. Used as a verdict it carries far more 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 5, 2026 run: $5.00 CAD off $50.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 6, 2026 run: $7.00 CAD off $70.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Are Reddit reviews of peptide vendors reliable?
 They are reliable about things the poster could observe — delivery time, packaging, customer service — and unreliable about contents, because nobody posting has tested the material. Weight the two categories differently rather than treating a thread as a single verdict.

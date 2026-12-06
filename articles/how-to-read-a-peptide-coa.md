@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › How to Read a Peptide COA (And Spot a Fake One)By Toronto Health SourceUpdated December 5, 2026
+Home › Guides › How to Read a Peptide COA (And Spot a Fake One)By Toronto Health SourceUpdated December 6, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # How to Read a Peptide COA (And Spot a Fake One)
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

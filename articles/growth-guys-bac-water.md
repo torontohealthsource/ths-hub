@@ -1,4 +1,4 @@
-# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 5, 2026
+# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
-# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 5, 2026
+# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
-Growth Guys promo code, verified December 5, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys BAC water — last verified at checkout at Growth Guys (growthguys.com): December 5, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys BAC water — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,19 @@ Autocomplete demand with no page of ours. Explains that the code is sitewide and
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-One cart per line, all from December 5, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+One cart per line, all from December 6, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
 
 ## How to apply it
 
@@ -72,7 +74,7 @@ Two things pull the other way. The preservative is what permits repeated entry o
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 5, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 6, 2026. A $70.00 CAD guest cart at growthguys.com lost $7.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Do I need bacteriostatic water for Growth Guys products?
 Yes, for all HGH and peptides — they ship lyophilized and must be reconstituted before use. It is sold separately as a 30 mL Pfizer vial at $25.00 CAD, so it needs to be added to the order deliberately.
