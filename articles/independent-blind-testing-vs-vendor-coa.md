@@ -10,7 +10,7 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # Independent Blind Testing vs a Vendor's COA: The Real Gold Standard
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

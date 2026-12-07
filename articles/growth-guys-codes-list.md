@@ -10,9 +10,9 @@ Canadian research peptides · independently tested
 
 # Every Growth Guys Code That Actually Works (All Cart-Tested, December 2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, giving $6.00 CAD back on a $60.00 CAD cart (BPC-157 10mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, giving $6.00 CAD back on a $60.00 CAD cart (BPC-157 10mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -125,7 +125,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Can you stack Growth Guys codes · How to check a peptide vendor canada · Vendor Communication Red Flags: The Tell Is How They Answer · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
+Can you stack Growth Guys codes · Vendor Communication Red Flags: The Tell Is How They Answer · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You · Peptide Vendor Red Flags: The Checklist
 
 ## The evidence behind the vendor
 262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
@@ -138,7 +138,7 @@ Can you stack Growth Guys codes · How to check a peptide vendor canada · Vendo
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 7, 2026, 00:30 ET
+- Status: verified working at checkout December 7, 2026, 15:31 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

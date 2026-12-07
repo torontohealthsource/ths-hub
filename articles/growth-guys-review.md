@@ -10,7 +10,7 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Growth Guys Review (2026): An Honest Take
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 The short version: Growth Guys is a Canadian-shipping peptide vendor that uses independent third-party lab testing (Janoshik). Domestic fulfilment avoids the customs delays that plague overseas orders. As with anything in this space, do your own diligence — and you can knock 10% off with code HEALTHYLIFE10. Research/educational use only.
 
@@ -52,7 +52,7 @@ On the things you can actually verify — independent testing, domestic shipping
 
 Related guides
 
-Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · What "Research Use Only" Actually Means on a Peptide · Where is Growth Guys located · Peptide lab results too good
+Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · Where is Growth Guys located · Peptide lab results too good · Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?
 
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 

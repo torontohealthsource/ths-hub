@@ -1,13 +1,30 @@
-# Cart ledger — 412 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 413 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-412 tests across 100 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+413 tests across 100 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-07T15:31:16-05:00
+Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-07T15:31:16-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | ed3149ae90d5b83ccd8b7848f8d5963e16a6e946b8d9a3ebc4b704b7b54012ad |
+
+This hash | e671d86adf06939e0aa8f1c532becab204688ce9af63a50f2dc8c285d68b4c19 |
 
 ### 2026-12-07T00:30:41-05:00
 Product | Orforglipron 6mg Tablets |
@@ -1012,21 +1029,4 @@ Previous hash | 192875a6d48684ffb88e081c53e485e913667af1d3f8a83eff260510b1d972a6
 
 This hash | 6f5aec33c0d647e1c4dc0c518d7e53e1a76e3c799e50de24f5c1740c93e7a8b0 |
 
-### 2026-11-26T00:12:01-05:00
-Product | Retatrutide 30mg |
-
-Subtotal | $144.00 CAD |
-
-Discount | $14.40 CAD |
-
-Total | $129.60 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.40 CAD", "product": "Retatrutide 30mg", "run_at": "2026-11-26T00:12:01-05:00", "status": "PASS", "subtotal": "$144.00 CAD", "total": "$129.60 CAD"} |
-
-Previous hash | f0ea3187aaedb5cc829e6220c84f0d2e751922713a34a4fe29c680ea5c7fa911 |
-
-This hash | 192875a6d48684ffb88e081c53e485e913667af1d3f8a83eff260510b1d972a6 |
-
-Showing the most recent 60 of 412 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 413 entries. The chain begins 2026-08-30.

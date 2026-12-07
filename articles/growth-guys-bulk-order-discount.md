@@ -10,11 +10,11 @@ Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 7, 2026
 
-Growth Guys promo code, verified December 7, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $175.00 CAD cart settling at $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -97,7 +97,7 @@ Code: HEALTHYLIFE10
 
 - How to use: key HEALTHYLIFE10 into the growthguys.com cart's discount field; the total updates there, not at checkout
 
-- Status: verified working at checkout December 7, 2026, 00:30 ET
+- Status: verified working at checkout December 7, 2026, 15:31 ET
 
 - Applies to: any Canadian order, large or small — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, and it survives repeat use
 

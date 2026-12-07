@@ -474,7 +474,7 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 412 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 413 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-07 | Toronto Health Source
 
@@ -503,8 +503,6 @@ Who publishes this, how it earns money, what it will not do, and the standards t
 ## Everything else, in one place
 
 Pages answering a narrower question than the sections above. This section exists deliberately and takes whatever the others do not: a page no link points at is a page a search engine has no reason to fetch, and the quickest way to create one is to publish an article and forget to file it.
-
-- Growth Guys Boxing Day 2026: HEALTHYLIFE10 on Top of the Sale
 
 - Growth Guys BPC-157: 22 Lab Reports, Batch by Batch
 

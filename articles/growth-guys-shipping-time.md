@@ -10,7 +10,7 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $122.50 CAD on a $175.00 CAD cart. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -72,7 +72,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Are Peptide Reviews Online Trustworthy?
+Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Are Peptides Legal in Canada? What the Rules Actually Say
 
 ## Where these numbers come from
 Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

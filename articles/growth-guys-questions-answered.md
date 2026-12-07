@@ -8,7 +8,7 @@ The most documented peptide source in Canada: 262 independent lab reports, a pub
 
 # Growth Guys: Every Question People Actually Google, Answered (August 2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -78,7 +78,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Does Growth Guys Ship to Canada? What Buyers Actually Ask · Does Growth Guys ship to the USA · Domestic vs Overseas Peptide Vendors: What Actually Differs · Editorial Policy
+Does Growth Guys ship to the USA · Domestic vs Overseas Peptide Vendors: What Actually Differs · Editorial Policy · What an Endotoxin Test Shows (and When It Actually Matters)
 
 ## Before spending anything, this is checkable
 The report count: 262, through Janoshik Analytical, spanning 123 products. The purity: 99.01% mean over the 198 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

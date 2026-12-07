@@ -10,7 +10,7 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # Are Peptide Reviews Online Trustworthy?
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -84,7 +84,7 @@ the shipping origin as shown by tracking, whether the report for your batch reso
 site, and any relationship you have to the vendor. A review with those five things in it is evidence; a
 review without them is a mood.
 
-Where this site's cart figures come from: HEALTHYLIFE10 at Growth Guys (growthguys.com), 10% off sitewide on any payment method and 30% off in total paying with Bitcoin — a $280.00 CAD cart paid $196.00 CAD on December 7, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Where this site's cart figures come from: HEALTHYLIFE10 at Growth Guys (growthguys.com), 10% off sitewide on any payment method and 30% off in total paying with Bitcoin — a $175.00 CAD cart paid $122.50 CAD on December 7, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The numbers a reader can verify
 262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

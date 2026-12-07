@@ -10,7 +10,7 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # Growth Guys Semaglutide Code: The Flat 10% and How It Applies (2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -109,7 +109,7 @@ Not from the vendor's marketing. 262 test reports are published through Janoshik
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 7, 2026, 00:30 ET
+- Status: verified working at checkout December 7, 2026, 15:31 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

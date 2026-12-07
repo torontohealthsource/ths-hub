@@ -8,7 +8,7 @@ Canadian research peptides · independently tested
 
 # Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -66,7 +66,7 @@ Related guides
 
 Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide · Peptides and Canada Customs: What Actually Happens at the Border · The Safest Way to Buy Peptides in Canada
 
-Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 7, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $175.00 CAD became $122.50 CAD on December 7, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The evidence behind the vendor
 262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

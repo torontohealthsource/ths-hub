@@ -14,15 +14,15 @@ Almost any page can tell you a code works. Very few say when they last checked, 
 
 ## One: dated to the moment of the test
 
-Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 100 days and 412 entries for the primary code.
+Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 100 days and 413 entries for the primary code.
 
 ## Two: the cart value changes between tests
 
-A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 2462 reads the baskets have run from $32.00 to $1,800.00 over 99 distinct products.
+A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 2468 reads the baskets have run from $32.00 to $1,800.00 over 99 distinct products.
 
 ## Three: failures are published
 
-2459 of 2462 reads returned a discount line. The 3 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
+2465 of 2468 reads returned a discount line. The 3 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
 
 ## Four: the series is tamper-evident
 

@@ -4,17 +4,17 @@
 
 Home › Guides › Growth Guys Coupon Code Not Working? Here&#x27;s Which Codes Are RealBy Toronto Health SourceUpdated December 7, 2026
 
-Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 00:11 ET: a $60.00 CAD cart paid $54.00 CAD.
+Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 15:31 ET: a $60.00 CAD cart paid $54.00 CAD.
 
 # Growth Guys Coupon Code Not Working? Here's Which Codes Are Real
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $122.50 CAD on a $175.00 CAD cart. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, worth $6.00 CAD against a $60.00 CAD cart (BPC-157 10mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, worth $6.00 CAD against a $60.00 CAD cart (BPC-157 10mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -158,7 +158,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 7, 2026, 00:30 ET
+- Status: verified working at checkout December 7, 2026, 15:31 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

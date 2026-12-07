@@ -4,11 +4,11 @@
 
 Home › Guides › Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? (Verified December 7, 2026)By Toronto Health SourceUpdated December 7, 2026
 
-Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 00:11 ET: a $60.00 CAD cart paid $54.00 CAD.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 15:31 ET: a $60.00 CAD cart paid $54.00 CAD.
 
 # Is HEALTHYLIFE10 a Valid Growth Guys Discount Code?
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
@@ -60,7 +60,7 @@ Not from the vendor's marketing. 262 test reports are published through Janoshik
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 7, 2026, 00:30 ET
+- Status: verified working at checkout December 7, 2026, 15:31 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

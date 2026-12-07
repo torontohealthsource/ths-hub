@@ -10,7 +10,7 @@ Documented rather than described: 262 independent lab reports, a purity floor ke
 
 # What "Research Use Only" Actually Means on a Peptide
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -62,7 +62,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-What "Research Use Only" Actually Means on Peptides · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · What does 99% purity mean peptides · Growth Guys Canada coupon code
+What "Research Use Only" Actually Means on Peptides · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · What does 99% purity mean peptides · Growth Guys CJC-1295 Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
 ## How this vendor is documented
 Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

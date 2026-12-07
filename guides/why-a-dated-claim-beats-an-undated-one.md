@@ -18,7 +18,7 @@ Stamping today's date on an unchanged page is trivial. What distinguishes a page
 
 ## The freshness window that matters
 
-Our record runs 100 days with 412 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
+Our record runs 100 days with 413 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
 
 ## What this does not tell you
 

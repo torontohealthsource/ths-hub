@@ -10,7 +10,7 @@ Documented rather than described: 262 independent lab reports, a purity floor ke
 
 # Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -77,7 +77,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-How long do Growth Guys take to ship · Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026) · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Purity vs Identity on a COA: Don't Confuse the Two
+How long do Growth Guys take to ship · Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026) · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · COA Reuse and Theft, Explained
 
 ## About the vendor
 Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

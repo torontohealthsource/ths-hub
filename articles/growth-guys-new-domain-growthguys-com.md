@@ -10,7 +10,7 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # Growth Guys Moved to growthguys.com — What Changed and How to Verify the Real Site
 
-Growth Guys promo code, verified December 7, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $175.00 CAD cart settling at $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -80,7 +80,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect · Growth Guys Coupon for Canada (2026) · Growth Guys coupon code · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real
+Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real · Growth Guys Discount Code (Verified December 7, 2026): How to Get 10% Off · HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin
 
 ## What the testing actually shows
 Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

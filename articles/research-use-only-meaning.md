@@ -10,7 +10,7 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # What "Research Use Only" Actually Means on Peptides
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -33,7 +33,7 @@ Because no regulator vets these products, the label actually raises the importan
 🧪 Score a vendor's testing in 60 seconds →
 Related guides
 
-What "Research Use Only" Actually Means on a Peptide · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · The Safest Way to Buy Peptides in Canada · Buying Peptides in Canada (2026): A Practical Sourcing Guide
+What "Research Use Only" Actually Means on a Peptide · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · Buying Peptides in Canada (2026): A Practical Sourcing Guide · Can you stack Growth Guys codes
 
 ## Where the label comes from
 
