@@ -4,6 +4,8 @@
 
 # A single page states today; a retained series constrains itself
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Any live page states what is true now and can be edited at any moment without leaving a trace a reader would see.
 
 ## A page can be rewritten silently

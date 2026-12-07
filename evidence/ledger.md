@@ -1,10 +1,47 @@
-# Cart ledger — 406 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 408 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-406 tests across 99 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+408 tests across 99 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-06T22:16:23-05:00
+Product | MOTS-c 40mg |
+
+Subtotal | $120.00 CAD |
+
+Discount | $12.00 CAD |
+
+Total | $108.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-06T22:16:23-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
+
+Previous hash | 8dbe9b5169c20feeedadf8898de134aeaa7d44d3e9cb362fe54436da46b9016a |
+
+This hash | 683c6601a287d380c5f8c9fedec1091c95e69bf27876f6eaea678da028a1b1e8 |
+
+### 2026-12-06T15:31:24-05:00
+Product | Retatrutide 60mg |
+
+Subtotal | $300.00 CAD |
+
+Discount | $30.00 CAD |
+
+Total | $270.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$30.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-12-06T15:31:24-05:00", "status": "PASS", "subtotal": "$300.00 CAD", "total": "$270.00 CAD"} |
+
+Previous hash | 417c181c9a0638ce2e14c0cdf54fd1b6e21a925ac9313b99d34246c49cb17f86 |
+
+This hash | 8dbe9b5169c20feeedadf8898de134aeaa7d44d3e9cb362fe54436da46b9016a |
 
 ### 2026-12-06T00:30:42-05:00
 Product | Survodutide 10mg |
@@ -992,38 +1029,4 @@ Previous hash | 4b3b0d280e04ab6efaf3923f0272e26c16b27f0cbe74bccf3bbff55da87bf8d6
 
 This hash | 898ac92e09543850b6605bd6d30b28e06a5970a80052f30d3ba70aa3019c799b |
 
-### 2026-11-25T00:30:43-05:00
-Product | Selank 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Selank 10mg", "run_at": "2026-11-25T00:30:43-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 034080fce514dcda8924f25731b5e12bdec3be699920b76961dc41633cb81c1f |
-
-This hash | 4b3b0d280e04ab6efaf3923f0272e26c16b27f0cbe74bccf3bbff55da87bf8d6 |
-
-### 2026-11-25T00:28:45-05:00
-Product | Survodutide 10mg |
-
-Subtotal | $100.00 CAD |
-
-Discount | $10.00 CAD |
-
-Total | $90.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-11-25T00:28:45-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
-
-Previous hash | 76984928aa9d894629a38c08bb8b90866a09d1d6edf70eb2c0be441bdb6841df |
-
-This hash | 034080fce514dcda8924f25731b5e12bdec3be699920b76961dc41633cb81c1f |
-
-Showing the most recent 60 of 406 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 408 entries. The chain begins 2026-08-30.

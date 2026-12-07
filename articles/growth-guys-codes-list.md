@@ -12,7 +12,7 @@ Canadian research peptides · independently tested
 
 Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, giving $7.00 CAD back on a $70.00 CAD cart (Thymosin Alpha-1 12.5mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, giving $7.00 CAD back on a $70.00 CAD cart (Thymosin Alpha-1 12.5mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -125,7 +125,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Can you stack Growth Guys codes · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You · Peptide Vendor Red Flags: The Checklist · Peptides and Canada Customs: What Actually Happens at the Border
+Can you stack Growth Guys codes · How to check a peptide vendor canada · Vendor Communication Red Flags: The Tell Is How They Answer · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
 
 ## The evidence behind the vendor
 262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
@@ -138,7 +138,7 @@ Can you stack Growth Guys codes · Peptide Vendor Payment Red Flags: What the Ch
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 6, 2026, 00:30 ET
+- Status: verified working at checkout December 6, 2026, 22:16 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

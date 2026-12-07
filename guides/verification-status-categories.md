@@ -2,10 +2,6 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # The word 'verified' does almost no work on its own
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -22,7 +18,7 @@ When, against what, and what happened when it failed. A page that answers all th
 
 ## What we mean by it here
 
-A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2402 times, 2399 of which returned a discount line. No order was ever submitted.
+A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2438 times, 2435 of which returned a discount line. No order was ever submitted.
 
 ## What this does not tell you
 

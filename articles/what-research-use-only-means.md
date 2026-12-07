@@ -62,7 +62,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-What "Research Use Only" Actually Means on Peptides · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · What does 99% purity mean peptides · Growth Guys Code: What Google's AI Overview Says About HEALTHYLIFE10
+What "Research Use Only" Actually Means on Peptides · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · What does 99% purity mean peptides · Growth Guys Canada coupon code
 
 ## How this vendor is documented
 Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

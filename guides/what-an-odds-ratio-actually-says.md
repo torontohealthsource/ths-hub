@@ -4,6 +4,8 @@
 
 # The most commonly misread number in observational research
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Probability is the chance of something happening out of all outcomes. Odds are the ratio of it happening to it not happening.
 
 ## Odds are not probability

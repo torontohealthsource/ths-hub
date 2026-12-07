@@ -4,6 +4,8 @@
 
 # A finding repeated independently is a different object from a finding reported once
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A single study, however well conducted, establishes that a result occurred once under one set of conditions.
 
 ## One result is a hypothesis

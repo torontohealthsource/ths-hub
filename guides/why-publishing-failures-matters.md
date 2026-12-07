@@ -4,6 +4,8 @@
 
 # A record with no bad results has not been tested as a record
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Any process that runs long enough produces an occasional poor result. A published set with none has either been unusually fortunate or has been selected.
 
 ## A clean set is either excellent or filtered

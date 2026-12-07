@@ -4,6 +4,8 @@
 
 # Not a peptide at all, which changes what the laboratory can tell you about it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 NAD+ is a nucleotide coenzyme present in every cell, not a synthesised peptide. It sits in this index because it is sold alongside peptides, but almost nothing said about peptide testing applies to it unchanged.
 
 ## A coenzyme, not a peptide

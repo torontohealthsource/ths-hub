@@ -37,7 +37,7 @@ Want the deeper version? Read how to read a peptide COA.
 
 Related guides
 
-Growth Guys lab testing · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure · Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not · What Is a Captive Lab?
+Growth Guys lab testing · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure · Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not · How many lab reports should a peptide vendor publish
 
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 

@@ -1,6 +1,9 @@
 # Assay reports — 262 published, 36 below 98% | Toronto Health Source
 
 # The assay record
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 262 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution

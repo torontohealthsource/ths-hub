@@ -132,7 +132,7 @@ This is a live read of the vendor's published lab page, repeated each run, so th
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 6, 2026, 00:30 ET
+- Status: verified working at checkout December 6, 2026, 22:16 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 

@@ -1,38 +1,86 @@
 # Growth Guys Brain Blend (Semax/Selank): 2 Lab Reports, 6 Cart Tests
 
-Growth Guys brain blend &mdash; last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today) &mdash; HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+TorontoHealth › Guides
+
+Canadian research peptides · independently tested
+
+Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+
+# Growth Guys Brain Blend (Semax/Selank): 2 Lab Reports, 6 Cart Tests
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+Growth Guys brain blend — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
 
 ## What we actually observed
 
 The brain blend is Semax and Selank in one vial, and both halves are also sold and tested on their own. That makes it the one blend where the single-compound records can be set beside the blend's own reports, and this page does that with our dated cart tests on it.
 
-- $175.00 CAD cart, $17.50 CAD off, $157.50 CAD paid (10.0%)
-- $90.00 CAD cart, $9.00 CAD off, $81.00 CAD paid (10.0%)
-- $40.00 CAD cart, $4.00 CAD off, $36.00 CAD paid (10.0%)
-- $70.00 CAD cart, $7.00 CAD off, $63.00 CAD paid (10.0%)
-- $50.00 CAD cart, $5.00 CAD off, $45.00 CAD paid (10.0%)
-- $80.00 CAD cart, $8.00 CAD off, $72.00 CAD paid (10.0%)
+Cart subtotal | Discount | Paid | Rate |
+
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+These are separate carts, all built on December 6, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
-Enter HEALTHYLIFE10 in the discount field at the cart stage. No account needed; reusable.
+Enter HEALTHYLIFE10 where the cart asks for a discount code and make sure the figure changes before continuing. Guest carts are fine, no account is needed, and the code is not spent by using it once.
 
-## Questions
+## Why this vendor, specifically
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 262 Janoshik reports across 123 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+
+## The brain blend is Semax with Selank, 6mg of each
+
+The product searched for as the brain blend is listed as Semax / Selank Blend 6mg/6mg: 12mg of material in one vial, split between two compounds. Its lab reports are filed under the brain blend name on the laboratory's portal.
+
+Both compounds are also sold on their own, as Semax 10mg and Selank 10mg. That is what makes this blend easier to read than most: each half has a separate testing record to set beside the combined one.
+
+## Two blend reports, both stating mass
+
+Batch COG01, dated November 27, 2025, reports 13mg. Batch COG02, dated August 7, 2026, reports 12.18mg. Against the 12mg combined label those are 108.3% and 101.5%.
+
+Neither carries a purity percentage. With two compounds in the vial there is no single substance for one percentage to describe, so the report confirms the combined amount is present and stops there.
+
+## The single-compound reports cover what the blend cannot
+
+Semax on its own has five reports, batches SEM01 to SEM05, at 98.90% to 99.78% purity. Selank on its own has four, batches SEL01 to SEL04, at 99.57% to 99.92%.
+
+Those figures describe the single products, not the blend vial, and should not be quoted as if they did. What they show is that both compounds, made on their own, have a consistent purity record. Whether that carries into the blend is an inference, and that is the honest limit of the published record.
+
+## Six cart tests on the blend, every one at 10%
+
+Our dated cart record holds six HEALTHYLIFE10 tests on the Semax / Selank blend between October 11 and December 4, 2026. Every one was a $60.00 CAD subtotal that paid $54.00, a $6.00 discount.
+
+The blend was never excluded and the rate never narrowed across those eight weeks. Six identical $60.00 carts also make a simple reference: on this product the discount line should read $6.00 per vial, and any other figure means something else is in the cart.
+
+## What to check on your own vial
+
+Find the batch identifier on the vial and match it to COG01 or COG02. A blend vial from any other batch has no published report of its own, and the single-compound figures do not stand in for it.
+
+COG01 is now more than a year old and COG02 is from August 2026. A newer batch will need its own report before the reading on this page extends to it.
+
+## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-
-Yes. It was cart-tested on December 6, 2026 and took $7.00 CAD off a $70.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+It does. On December 6, 2026 a live cart of $70.00 CAD came down by $7.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What is in the Growth Guys brain blend?
-
 It is listed as Semax / Selank Blend 6mg/6mg: 12mg combined, 6mg of each compound in one vial.
 
 ### Do the brain blend lab reports show a purity figure?
-
 No. Both, COG01 and COG02, state combined mass: 13mg and 12.18mg against a 12mg label. Purity figures exist for Semax and Selank sold on their own.
 
 ### Does HEALTHYLIFE10 work on the brain blend?
-
 Yes. Six dated cart tests from October 11 to December 4, 2026, each $60.00 CAD to $54.00.
 
-For research and educational purposes only. Not medical advice.
+Every cart test we have run, with dates →

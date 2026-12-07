@@ -4,6 +4,8 @@
 
 # Cells in isolation answer a narrower question than their results are used for
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 In vitro means cells or tissue studied outside a living organism. It allows precise control and direct observation of what a substance does to a cell, and removes everything a body would otherwise do to the substance first.
 
 ## Cells without a body

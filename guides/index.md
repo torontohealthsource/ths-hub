@@ -2,15 +2,11 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Guides: how to check the evidence yourself
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-112 guides on reading the evidence behind a discount code and a lab report, each one showing our own record rather than describing one. Updated December 5, 2026.
+112 guides on reading the evidence behind a discount code and a lab report, each one showing our own record rather than describing one. Updated December 6, 2026.
 
 ##
 

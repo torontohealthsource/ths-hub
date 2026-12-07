@@ -4,6 +4,8 @@
 
 # More produces more is one of the stronger signals a causal claim can carry
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 If increasing an exposure produces a correspondingly larger effect, the pattern is difficult to explain by confounding alone, because a confounder would have to track the exposure across its whole range.
 
 ## A graded relationship is hard to fake

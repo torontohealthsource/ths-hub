@@ -1,6 +1,9 @@
 # Corrections — errors we published, and when we fixed them | Toronto Health Source
 
 # Corrections
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Every correction we have made to a published figure, with the date and what changed. Nothing is removed from this list.
 
 ## 2026-10-07 — the 28% correction below was itself wrong; the figure is 30%

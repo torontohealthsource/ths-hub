@@ -4,6 +4,8 @@
 
 # What a listing is asserting, and what would make it false
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A page that says a code gives a stated reduction is claiming something about the world that is either true or false at a given moment.
 
 ## A listing makes a factual claim

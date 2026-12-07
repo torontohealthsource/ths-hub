@@ -4,6 +4,8 @@
 
 # The highest purity figures in our set belong to an old, well-characterised molecule, and that is not a coincidence
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 This compound returns among the highest average purities in our published set. That is worth explaining rather than presenting as a virtue of the supplier: a short, well-established sequence that has been synthesised for decades is simply easier to make cleanly than a long or heavily modified one.
 
 ## The cleanest numbers in the index

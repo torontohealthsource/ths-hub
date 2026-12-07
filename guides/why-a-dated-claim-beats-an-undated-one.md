@@ -2,13 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # A claim without a date cannot be wrong, which is the problem
-
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -20,11 +14,11 @@ A page saying a code is 'verified' with no date makes a claim that can never be 
 
 ## A date alone is not enough either
 
-Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today KPV 10mg at $50.00 CAD — and the entry count advances.
+Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today Thymosin Alpha-1 12.5mg at $70.00 CAD — and the entry count advances.
 
 ## The freshness window that matters
 
-Our record runs 98 days with 402 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
+Our record runs 99 days with 408 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
 
 ## What this does not tell you
 
@@ -71,5 +65,3 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 - What Peer Review Checks, and What It Does Not
 - What Third-Party Testing Does Not Cover
 - How to Check a Laboratory Exists
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 6, 2026, $7.00 CAD off a $70.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

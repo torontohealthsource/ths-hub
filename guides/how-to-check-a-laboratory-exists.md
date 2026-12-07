@@ -4,6 +4,8 @@
 
 # Three minutes that separate a real analysis from a letterhead
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A report names an organisation. That organisation either has an independent presence -- its own site, its own published method list, its own contact route -- or it does not.
 
 ## Start with the laboratory, not the seller

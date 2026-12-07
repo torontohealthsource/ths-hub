@@ -4,6 +4,8 @@
 
 # A scatter that reveals what a literature is missing
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A funnel plot puts each study's effect estimate on one axis and its precision on the other.
 
 ## Effect against precision

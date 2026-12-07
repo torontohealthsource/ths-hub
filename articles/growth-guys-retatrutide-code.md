@@ -142,7 +142,7 @@ Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 1
 
 - How to use: add HEALTHYLIFE10 in the discount box on the growthguys.com cart page, ahead of entering any delivery or payment details
 
-- Status: verified working at checkout December 6, 2026, 00:30 ET
+- Status: verified working at checkout December 6, 2026, 22:16 ET
 
 - Applies to: orders shipped within Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; applies on a guest cart and on every order after
 

@@ -109,7 +109,7 @@ Not from the vendor's marketing. 262 test reports are published through Janoshik
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 6, 2026, 00:30 ET
+- Status: verified working at checkout December 6, 2026, 22:16 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

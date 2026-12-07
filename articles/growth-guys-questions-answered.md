@@ -78,7 +78,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Domestic vs Overseas Peptide Vendors: What Actually Differs · Editorial Policy · What an Endotoxin Test Shows (and When It Actually Matters) · Is There a Growth Guys 20% Off Code? (2026 Checkout Check)
+Does Growth Guys Ship to Canada? What Buyers Actually Ask · Does Growth Guys ship to the USA · Domestic vs Overseas Peptide Vendors: What Actually Differs · Editorial Policy
 
 ## Before spending anything, this is checkable
 The report count: 262, through Janoshik Analytical, spanning 123 products. The purity: 99.01% mean over the 198 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

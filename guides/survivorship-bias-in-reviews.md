@@ -4,6 +4,8 @@
 
 # Reading only from the people still present, and what that systematically omits
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Reviews, testimonials and follow-up surveys collect from people who stayed. Those who stopped, left, or had a bad outcome are disproportionately absent, and the resulting picture is of the survivors rather than of everyone who started.
 
 ## The sample is who remained

@@ -72,7 +72,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
+Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Are Peptide Reviews Online Trustworthy?
 
 ## Where these numbers come from
 Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

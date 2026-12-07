@@ -4,6 +4,8 @@
 
 # One person, described in detail, and the narrow claim that supports
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A case report describes one patient in detail: what happened, in what order, with what was measured.
 
 ## A single documented instance

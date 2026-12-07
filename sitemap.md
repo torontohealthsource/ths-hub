@@ -4,17 +4,11 @@
 
 ← TorontoHealth home
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Every page on this site, by the question it answers
-
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Index rebuilt December 5, 2026
+Index rebuilt December 6, 2026
 
 This is every page on this site, filed under the question it answers rather than by date or alphabet. The sections below are ordered the way the questions usually arrive: what the code is, whether the vendor is worth buying from, what an order actually costs from Canada, and how to check any of it without taking our word for it.
 
@@ -34,7 +28,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
-- Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 5, 2026)
+- Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 6, 2026)
 
 - Growth Guys Bitcoin Discount: 20% Off Paying With Bitcoin, 30% Off With HEALTHYLIFE10
 
@@ -72,7 +66,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - HEALTHYLIFE10: 10% Off, 30% Bitcoin — Works on Every Reorder
 
-- Growth Guys Promo Code Reddit — What the Threads Say vs a Dated Test (December 5, 2026)
+- Growth Guys Promo Code Reddit — What the Threads Say vs a Dated Test (December 6, 2026)
 
 - Growth Guys Promo Code Today: HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
@@ -480,9 +474,9 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 402 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 408 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
-- HEALTHYLIFE10 cart record — 2026-12-05 | Toronto Health Source
+- HEALTHYLIFE10 cart record — 2026-12-06 | Toronto Health Source
 
 - Growth Guys Code Verification Log — Every Cart Test Recorded
 
@@ -514,6 +508,8 @@ Pages answering a narrower question than the sections above. This section exists
 
 - Growth Guys BPC-157: 22 Lab Reports, Batch by Batch
 
+- Growth Guys Brain Blend (Semax/Selank): 2 Lab Reports, 6 Cart Tests
+
 - Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 6, 2026
 
 - Growth Guys code not working — HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
@@ -529,6 +525,8 @@ Pages answering a narrower question than the sections above. This section exists
 - Growth Guys forum history reputation
 
 - Growth Guys GHK-Cu: 9 Reports, and Why a Copper Peptide Reads Differently
+
+- Growth Guys Glutathione: One Lab Report at 99.37% and 6 Cart Tests
 
 - Growth Guys HGH: What the Kit Reports Measure Per Vial, Not Per Kit
 
@@ -563,5 +561,3 @@ Pages answering a narrower question than the sections above. This section exists
 - Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?
 
 If a page you expected is not listed, it was either never written or was removed for being wrong. Corrections are logged rather than deleted quietly, and the log is in the record section above.
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 6, 2026, $7.00 CAD off a $70.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -4,6 +4,8 @@
 
 # A compound that reached real human trials and returned mixed results, which is more informative than never having been tested
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Under its development name this molecule progressed to registered human studies for mitochondrial conditions.
 
 ## It reached clinical trials, which most items here did not

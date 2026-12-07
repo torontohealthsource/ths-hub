@@ -4,6 +4,8 @@
 
 # A fragment of a naturally occurring protein, studied mostly in animals and explicitly prohibited in sport
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 This item is a synthetic fragment of a larger naturally occurring protein. Much of the literature cited for it concerns the full protein, not the fragment, and the two are routinely discussed as though findings transfer.
 
 ## It is a fragment, and that distinction gets lost

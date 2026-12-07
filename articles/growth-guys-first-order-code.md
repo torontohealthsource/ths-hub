@@ -4,7 +4,7 @@
 
 Home › Guides › Growth Guys First-Order Promo Code: What&#x27;s Real for New Buyers (Canada, 2026)By Toronto Health SourceUpdated December 6, 2026
 
-Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 6, 2026, 00:30 ET: a $70.00 CAD cart paid $63.00 CAD.
+Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 6, 2026, 22:16 ET: a $70.00 CAD cart paid $63.00 CAD.
 
 # Growth Guys First-Order Promo Code: What's Real for New Buyers (Canada, 2026)
 
@@ -96,7 +96,7 @@ The testing volume: 262 reports over 123 products, each verifiable on the testin
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 6, 2026, 00:30 ET
+- Status: verified working at checkout December 6, 2026, 22:16 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

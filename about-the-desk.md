@@ -2,17 +2,11 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Who publishes this, and how it is funded
-
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Published by Toronto Health Source. Updated December 5, 2026.
+Published by Toronto Health Source. Updated December 6, 2026.
 
 ## What this is
 
@@ -28,7 +22,7 @@ Affiliate commission when a reader uses the code, at no extra cost to them. That
 
 ## What is automated and what is not
 
-The cart tests are automated and run every day — 2402 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
+The cart tests are automated and run every day — 2438 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
 
 ## Corrections
 
@@ -49,5 +43,3 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 The evidence index
 - How to check it yourself
 - The published lab record
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 6, 2026, $7.00 CAD off a $70.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

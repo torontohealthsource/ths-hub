@@ -4154,6 +4154,30 @@ Timestamp | Code | Result | Cart & math | Evidence |
 
 2026-12-06 00:11 EDT | PRO10 | PASS | subtotal $300.00 CAD, discount $30.00 CAD (exactly 10%) | record |
 
+2026-12-06 00:11 EDT | HEALTHYLIFE10 | PASS | subtotal $70.00 CAD, discount $7.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | CANADA | PASS | subtotal $80.00 CAD, discount $8.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | PEPTIDES | PASS | subtotal $55.00 CAD, discount $5.50 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | HELLO10 | PASS | subtotal $140.00 CAD, discount $14.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | VERIFIED10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | PRO10 | PASS | subtotal $300.00 CAD, discount $30.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | HEALTHYLIFE10 | PASS | subtotal $70.00 CAD, discount $7.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | CANADA | PASS | subtotal $80.00 CAD, discount $8.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | PEPTIDES | PASS | subtotal $55.00 CAD, discount $5.50 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | HELLO10 | PASS | subtotal $140.00 CAD, discount $14.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | VERIFIED10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
+
+2026-12-06 00:11 EDT | PRO10 | PASS | subtotal $300.00 CAD, discount $30.00 CAD (exactly 10%) | record |
+
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 
 This page may earn a commission on qualifying purchases, at no extra cost to you. Independent — not officially connected to or endorsed by Growth Guys.

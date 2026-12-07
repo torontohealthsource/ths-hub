@@ -4,6 +4,8 @@
 
 # The clause that tells you what the seller expects to go wrong
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A refund policy is drafted around the problems a seller has actually had. An unusually specific exclusion is therefore informative: it describes a situation that arose often enough to be worth writing down.
 
 ## Policies are written against experience

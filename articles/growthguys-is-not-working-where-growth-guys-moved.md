@@ -70,7 +70,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Growth Guys code not working · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real · Where is Growth Guys located · Is Growth Guys the same company as growth guy
+Growth Guys code not working · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real · Where is Growth Guys located · Growth Guys code not applying at checkout
 
 ## What the testing actually shows
 Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

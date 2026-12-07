@@ -77,7 +77,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-How long do Growth Guys take to ship · Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026) · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · How Much Does It Cost to Test Your Own Peptide Vial?
+How long do Growth Guys take to ship · Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026) · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Purity vs Identity on a COA: Don't Confuse the Two
 
 ## About the vendor
 Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

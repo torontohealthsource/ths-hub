@@ -4,6 +4,8 @@
 
 # What happens at a border, and why the outcome is not a judgement on the goods
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A parcel crossing a border is assessed against rules on what may enter, in what quantity and with what documentation.
 
 ## Border agencies assess admissibility

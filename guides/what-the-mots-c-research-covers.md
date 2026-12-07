@@ -4,6 +4,8 @@
 
 # A mitochondrial-derived peptide from a research area barely a decade old, where almost everything is cell and animal work
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Mitochondrial-derived peptides were only described in the last fifteen years. That makes this one of the newest subjects in this index, and newness has a specific consequence: there has not been time for independent replication, long-term observation or human trials at scale.
 
 ## A genuinely new class

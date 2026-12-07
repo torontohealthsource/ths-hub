@@ -4,6 +4,8 @@
 
 # It is the item in this index with a genuine approved-drug evidence base, and the contrast is instructive
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Unlike most items in this index, this compound has completed large registered trials and holds regulatory approval in several jurisdictions under brand names.
 
 ## An approved molecule with published phase three data

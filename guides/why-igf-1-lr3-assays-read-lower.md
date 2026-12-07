@@ -4,6 +4,8 @@
 
 # The lowest purity average among the peptides in our set belongs to the hardest one to make, which is the explanation
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Among the peptide items we have counted, this one returns the lowest average purity. That is a real figure and the explanation is structural rather than a verdict on any particular supplier.
 
 ## The lowest peptide average in our record

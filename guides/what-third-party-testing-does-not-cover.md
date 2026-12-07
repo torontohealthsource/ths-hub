@@ -4,6 +4,8 @@
 
 # The gap between a clean certificate and a safe order
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A laboratory reports on what arrived in its hands. It cannot speak to the other units in the batch, to how the material was handled afterwards, or to whether the box you receive was drawn from the lot that was tested.
 
 ## A certificate describes a sample, not a shipment

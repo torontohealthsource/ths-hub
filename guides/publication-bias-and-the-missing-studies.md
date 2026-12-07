@@ -4,6 +4,8 @@
 
 # The literature is a selected sample before anyone starts reviewing it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Studies finding no effect are submitted less often and accepted less often than studies finding one.
 
 ## Null results are published less

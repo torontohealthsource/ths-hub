@@ -33,7 +33,7 @@ Because no regulator vets these products, the label actually raises the importan
 🧪 Score a vendor's testing in 60 seconds →
 Related guides
 
-What "Research Use Only" Actually Means on a Peptide · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · Can you stack Growth Guys codes · How to Evaluate a Canadian Peptide Vendor
+What "Research Use Only" Actually Means on a Peptide · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · The Safest Way to Buy Peptides in Canada · Buying Peptides in Canada (2026): A Practical Sourcing Guide
 
 ## Where the label comes from
 

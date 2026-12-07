@@ -2,13 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Reading a cart total line by line
-
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -20,7 +14,7 @@ A cart total is built in a fixed order and reading it out of order is where most
 
 ## Why we quote the discount against the subtotal
 
-Every figure published on this site is the discount as a proportion of the SUBTOTAL, because that is the only base that is the same on every cart. Across 2402 reads the rate has held at exactly 10% of subtotal, on baskets from $32.00 to $1,800.00.
+Every figure published on this site is the discount as a proportion of the SUBTOTAL, because that is the only base that is the same on every cart. Across 2438 reads the rate has held at exactly 10% of subtotal, on baskets from $32.00 to $1,800.00.
 
 ## Rounding
 
@@ -32,7 +26,7 @@ This page describes how to read the figures a cart shows you. It does not tell y
 
 ## Why the order of operations is not a technicality
 
-If a store applies a code before tax and shipping, the discount is computed on the goods alone. If it applies after, the same percentage comes off a larger number and you save more. Stores differ, and almost none say which they do. The only way to know is to read the cart: put the code in, and see whether the discount line is exactly the percentage of the subtotal or of something larger. On the carts behind this site it is always the subtotal — 2402 reads, every one of them exactly 10% of the goods.
+If a store applies a code before tax and shipping, the discount is computed on the goods alone. If it applies after, the same percentage comes off a larger number and you save more. Stores differ, and almost none say which they do. The only way to know is to read the cart: put the code in, and see whether the discount line is exactly the percentage of the subtotal or of something larger. On the carts behind this site it is always the subtotal — 2438 reads, every one of them exactly 10% of the goods.
 
 ## The order the lines settle in, and why it matters
 
@@ -66,5 +60,3 @@ HEALTHYLIFE10 is the code these checks are run against: 10% sitewide at growthgu
 - What This Site Does Not Establish
 - What HPLC Actually Measures on a Peptide Report
 - What Mass Spectrometry Adds That Purity Does Not
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 6, 2026, $7.00 CAD off a $70.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

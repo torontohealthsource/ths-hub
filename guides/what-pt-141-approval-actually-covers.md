@@ -4,6 +4,8 @@
 
 # An approved product exists — for one indication, one population, one dose and one route
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A product containing this molecule holds approval for a single specific indication in a defined population, at a defined dose and route.
 
 ## Approved, very narrowly

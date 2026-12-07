@@ -76,7 +76,7 @@ Reading a COA isn't about trusting a PDF — it's about asking whose sample, ver
 
 Related guides
 
-Does a Peptide COA Expire? What the Date Really Means · COA Batch Numbers: Why They Have to Match Your Vial · How to Verify a Peptide COA on the Lab's Own Portal · Are Peptide Reviews Online Trustworthy?
+Does a Peptide COA Expire? What the Date Really Means · COA Batch Numbers: Why They Have to Match Your Vial · How to Verify a Peptide COA on the Lab's Own Portal · How to tell a real COA from a fake
 
 Disclosure of the worked example: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and reaches 30% off in total when Bitcoin adds the store's automatic 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 

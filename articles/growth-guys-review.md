@@ -52,7 +52,7 @@ On the things you can actually verify — independent testing, domestic shipping
 
 Related guides
 
-Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · Peptide lab results too good · Your Peptide Package Arrived Under a Different Company Name — Is That a Scam? · Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
+Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · What "Research Use Only" Actually Means on a Peptide · Where is Growth Guys located · Peptide lab results too good
 
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 

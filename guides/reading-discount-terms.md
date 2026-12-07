@@ -4,6 +4,8 @@
 
 # The conditions that decide whether a code works on your cart
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A minimum is the most common condition and the easiest to miss, because a code that fails on a small cart and works on a larger one looks like an expired code to the person testing it.
 
 ## Minimum spend

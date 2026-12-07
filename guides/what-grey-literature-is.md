@@ -4,6 +4,8 @@
 
 # Reports, theses and regulatory documents that never reach a journal
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Grey literature covers government reports, regulatory submissions, theses, conference proceedings and technical documents from institutions.
 
 ## Research outside commercial publishing

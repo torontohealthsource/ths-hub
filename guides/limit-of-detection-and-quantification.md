@@ -4,6 +4,8 @@
 
 # Not found means below a threshold, and the threshold is rarely stated
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Every instrument has a concentration below which it cannot distinguish a substance from background noise.
 
 ## Not detected is not the same as absent

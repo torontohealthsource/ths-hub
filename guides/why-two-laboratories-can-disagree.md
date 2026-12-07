@@ -4,6 +4,8 @@
 
 # Different results on identical material, without either being wrong
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Any measurement repeated produces a distribution rather than a single value. Two laboratories drawing from that distribution will differ, and the size of the expected difference is a property of the method.
 
 ## Measurement has a spread

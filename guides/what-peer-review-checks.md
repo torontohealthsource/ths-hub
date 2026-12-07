@@ -4,6 +4,8 @@
 
 # The specific thing 'peer-reviewed' certifies
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A reviewer reads a manuscript and advises an editor on whether the work is sound enough to publish: whether the methods support the conclusions, whether the analysis is appropriate, whether the literature is fairly represented.
 
 ## What reviewers are asked to do

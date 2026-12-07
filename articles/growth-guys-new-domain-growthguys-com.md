@@ -80,7 +80,7 @@ Or run the free vendor-check quiz →
 
 Related guides
 
-Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect · Growth Guys Discount Code (Verified December 6, 2026): How to Get 10% Off · HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin · Growth Guys DSIP: 3 Lab Reports, and the Two Batch Prefixes
+Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect · Growth Guys Coupon for Canada (2026) · Growth Guys coupon code · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real
 
 ## What the testing actually shows
 Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

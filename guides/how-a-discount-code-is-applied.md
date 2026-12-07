@@ -2,13 +2,7 @@
 
 -
 
-Canadian research peptides · independently tested
-
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
-
 # Where a discount code is actually applied, and why the stage matters
-
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -16,7 +10,7 @@ A discount code goes in at the cart review stage, before any address or payment 
 
 ## The cart stage is not the payment stage
 
-A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 2402 code-and-cart reads behind this site was taken that way and stopped there.
+A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 2438 code-and-cart reads behind this site was taken that way and stopped there.
 
 ## What you are looking for
 
@@ -32,7 +26,7 @@ Nothing past the cart. A code that applies cleanly says nothing about shipping, 
 
 ## What a failed application looks like
 
-A code that does not apply produces one of three things, and they mean different things. An error naming a minimum means the basket is below a threshold. An error naming an excluded product means the code is fine and the item is not. And a silent non-event — no line, no error — usually means a code is already attached to the cart from an earlier visit or a referral link. Of 2402 reads behind this site, the one that returned nothing was the third kind, and it worked again on the next run hours later without anything changing. A single failure is a reading, not a verdict.
+A code that does not apply produces one of three things, and they mean different things. An error naming a minimum means the basket is below a threshold. An error naming an excluded product means the code is fine and the item is not. And a silent non-event — no line, no error — usually means a code is already attached to the cart from an earlier visit or a referral link. Of 2438 reads behind this site, the one that returned nothing was the third kind, and it worked again on the next run hours later without anything changing. A single failure is a reading, not a verdict.
 
 ## What to do when there is no code field at all
 
@@ -66,17 +60,3 @@ The standing code is HEALTHYLIFE10: 10% off at growthguys.com, applied at the ca
 - How to Read a Third-Party Peptide Lab Report
 - Why a Lab Set With No Weak Results Should Worry You
 - What a Purity Percentage Does and Does Not Measure
-
-### Coupon details
-
-- Code: HEALTHYLIFE10
-
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.00 CAD off a $70.00 CAD cart)
-
-- How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
-
-- Status: verified working at checkout December 6, 2026, 00:30 ET
-
-- Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
-
-See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
