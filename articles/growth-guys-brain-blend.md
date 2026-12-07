@@ -10,7 +10,7 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys brain blend — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
+Growth Guys brain blend — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -18,19 +18,19 @@ The brain blend is Semax and Selank in one vial, and both halves are also sold a
 
 Cart subtotal | Discount | Paid | Rate |
 
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
-
 $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-These are separate carts, all built on December 6, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
+These are separate carts, all built on December 7, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
@@ -72,7 +72,7 @@ COG01 is now more than a year old and COG02 is from August 2026. A newer batch w
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 6, 2026 a live cart of $70.00 CAD came down by $7.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 7, 2026 a live cart of $60.00 CAD came down by $6.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What is in the Growth Guys brain blend?
 It is listed as Semax / Selank Blend 6mg/6mg: 12mg combined, 6mg of each compound in one vial.

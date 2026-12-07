@@ -6,7 +6,7 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Published by Toronto Health Source. Updated December 6, 2026.
+Published by Toronto Health Source. Updated December 7, 2026.
 
 ## Why a standard is needed at all
 
@@ -14,15 +14,15 @@ Almost any page can tell you a code works. Very few say when they last checked, 
 
 ## One: dated to the moment of the test
 
-Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 99 days and 408 entries for the primary code.
+Every figure carries the date and time it was read. Not the date the page was edited — the date the cart was built. Our record runs 100 days and 412 entries for the primary code.
 
 ## Two: the cart value changes between tests
 
-A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 2438 reads the baskets have run from $32.00 to $1,800.00 over 99 distinct products.
+A code tested repeatedly against one basket proves only that it works on that basket. A minimum-purchase threshold or a category exclusion would never be exercised. Across 2462 reads the baskets have run from $32.00 to $1,800.00 over 99 distinct products.
 
 ## Three: failures are published
 
-2435 of 2438 reads returned a discount line. The 3 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
+2459 of 2462 reads returned a discount line. The 3 that did not are in the record with the rest. A series containing no failures at all is either very short or has been groomed, and a reader cannot tell which.
 
 ## Four: the series is tamper-evident
 

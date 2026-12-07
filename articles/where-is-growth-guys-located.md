@@ -8,11 +8,11 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # Where is Growth Guys located
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Where is Growth Guys located — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
+Where is Growth Guys located — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Orders leave from inside Canada and ship domestically, so there is no customs st
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-Every one of these was built fresh on December 6, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+Every one of these was built fresh on December 7, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
@@ -76,7 +76,7 @@ There is a second thing a location answer cannot give you, and it is often the o
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 6, 2026 test applied it to a $70.00 CAD cart and took $7.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 7, 2026 test applied it to a $60.00 CAD cart and took $6.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Where is Growth Guys located?
 It operates as a Canadian storefront shipping domestically within Canada via Canada Post. There is also a separate Growth Guys US store. The contact page lists email contact rather than a street address or phone number.

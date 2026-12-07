@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health SourceUpdated December 6, 2026
+Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health SourceUpdated December 7, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canada’s most documented peptide supply: 262 independent lab reports, a floor 
 
 # COA Reuse and Theft, Explained
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

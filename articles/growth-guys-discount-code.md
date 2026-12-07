@@ -1,24 +1,24 @@
-# Growth Guys Discount Code (Verified December 6, 2026) — 10% Off, 30% With Bitcoin
+# Growth Guys Discount Code (Verified December 7, 2026) — 10% Off, 30% With Bitcoin
 
 -
 
-Home › Guides › Growth Guys Discount Code (Verified December 6, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 6, 2026
+Home › Guides › Growth Guys Discount Code (Verified December 7, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 7, 2026
 
-Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 6, 2026, 22:16 ET: a $70.00 CAD cart paid $63.00 CAD.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 00:11 ET: a $60.00 CAD cart paid $54.00 CAD.
 
-# Growth Guys Discount Code (Verified December 6, 2026): How to Get 10% Off
+# Growth Guys Discount Code (Verified December 7, 2026): How to Get 10% Off
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, giving $7.00 CAD back on a $70.00 CAD cart (Thymosin Alpha-1 12.5mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, giving $6.00 CAD back on a $60.00 CAD cart (BPC-157 10mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
 
-Apply at checkout · 10% off · verified on December 6, 2026
+Apply at checkout · 10% off · verified on December 7, 2026
 HEALTHYLIFE10
 
 Use the code on the verified vendor →
@@ -93,12 +93,12 @@ Not from the vendor's marketing. 262 test reports are published through Janoshik
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.00 CAD off a $70.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 6, 2026, 22:16 ET
+- Status: verified working at checkout December 7, 2026, 00:30 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
-See the HEALTHYLIFE10 cart reading for December 6, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 7, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

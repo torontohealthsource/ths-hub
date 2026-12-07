@@ -1,6 +1,6 @@
 # Vendor Communication Red Flags: The Tell Is How They Answer
 
-Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerBy Toronto Health SourceUpdated December 6, 2026
+Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerBy Toronto Health SourceUpdated December 7, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ The most documented peptide source in Canada: 262 independent lab reports, a pub
 
 # Vendor Communication Red Flags: The Tell Is How They Answer
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 6, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $70.00 CAD cart to $63.00 CAD.
+Cart-verified on December 7, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $60.00 CAD cart to $54.00 CAD.
 
 Short answer: How a vendor answers a simple testing question tells you more than its entire homepage. Evasiveness is the tell.
 
@@ -78,7 +78,7 @@ last-minute change of channel is different in kind.
 Related: vendor red-flags checklist · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 6, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $70.00 CAD cart to $63.00 CAD.
+Cart-verified on December 7, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $60.00 CAD cart to $54.00 CAD.
 
 Or run the free vendor-check quiz →
 

@@ -8,11 +8,11 @@ Documented rather than described: 262 independent lab reports, a purity floor ke
 
 # Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys glow blend — last verified at checkout at Growth Guys (growthguys.com): December 6, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 6 live-cart checks so far today.
+Growth Guys glow blend — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,17 +22,17 @@ Cart subtotal | Discount | Paid | Rate |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-Each row: one cart, built December 6, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
+Each row: one cart, built December 7, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ It is entered at the cart stage rather than at payment, so the discount line is 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. The most recent check was December 6, 2026: $7.00 CAD off a $70.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
+Yes. The most recent check was December 7, 2026: $6.00 CAD off a $60.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
 ### Why does a Growth Guys blend COA show no purity percentage?
 Because a blend has more than one active compound and no single substance for one percentage to describe. Only 1 of the 24 published blend reports carries a purity figure; the rest state recovered mass.

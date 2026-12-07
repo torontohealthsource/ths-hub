@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely WorksBy Toronto Health SourceUpdated December 6, 2026
+Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely WorksBy Toronto Health SourceUpdated December 7, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canada’s most documented peptide supply: 262 independent lab reports, a floor 
 
 # Importing Peptides From China to Canada: Why the Math Rarely Works
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

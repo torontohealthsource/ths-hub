@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › What a CBSA Secondary Inspection Means for a Peptide OrderBy Toronto Health SourceUpdated December 6, 2026
+Home › Guides › What a CBSA Secondary Inspection Means for a Peptide OrderBy Toronto Health SourceUpdated December 7, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ The best-documented peptide source in Canada — 262 independent reports, 93.844
 
 # What a CBSA Secondary Inspection Means for a Peptide Order
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 6, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $70.00 CAD cart down to $63.00 CAD.
+Verified at checkout December 7, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $60.00 CAD cart down to $54.00 CAD.
 
 What does a CBSA "secondary inspection" mean for a peptide order? It means the Canada Border Services Agency has pulled your package aside for a closer look, which can hold it for days to a few weeks. Ordering from a vendor that ships domestically inside Canada avoids the border entirely, so there's no inspection step to get stuck in. This is a shipping-logistics explainer, not medical advice.
 
@@ -58,7 +58,7 @@ Customs risk isn't really a shipping problem — it's a sourcing decision made u
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 6, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $70.00 CAD cart down to $63.00 CAD.
+Verified at checkout December 7, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $60.00 CAD cart down to $54.00 CAD.
 
 Or run the free vendor-check quiz →
 

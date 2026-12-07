@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026)By Toronto Health SourceUpdated December 6, 2026
+Home › Guides › Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026)By Toronto Health SourceUpdated December 7, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026)
 
-Growth Guys promo code, verified December 6, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked on December 6, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $70.00 CAD cart paid $63.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Checked on December 7, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $60.00 CAD cart paid $54.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 What do people on Reddit actually say about Growth Guys? The honest summary from Canadian
 peptide communities: broadly legit, third-party tested, but not the cheapest — the most common
@@ -84,7 +84,7 @@ Where's the most honest Growth Guys review? Read several Reddit threads for rang
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked on December 6, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $70.00 CAD cart paid $63.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Checked on December 7, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $60.00 CAD cart paid $54.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Or run the free vendor-check quiz →
 

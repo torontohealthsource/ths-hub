@@ -18,7 +18,7 @@ Change one variable at a time. Raise the basket and retry — if it now applies,
 
 ## Why our tests rotate the basket
 
-A code tested against one cart proves only that it works on that cart. Across 2438 reads the basket has been rotated over 99 distinct products and from $32.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
+A code tested against one cart proves only that it works on that cart. Across 2462 reads the basket has been rotated over 99 distinct products and from $32.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
 
 ## What this does not tell you
 
