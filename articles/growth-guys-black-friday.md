@@ -1,3 +1,3 @@
 # Moved
 
-This guide now lives at https://growthguyscanada.ca/articles/growth-guys-boxing-day.html (markdown: https://growthguyscanada.ca/articles/growth-guys-boxing-day.md).
+This guide now lives at https://growthguyscanada.ca/articles/best-growth-guys-code.html (markdown: https://growthguyscanada.ca/articles/best-growth-guys-code.md).
