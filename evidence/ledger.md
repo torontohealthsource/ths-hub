@@ -1,13 +1,98 @@
-# Cart ledger — 413 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 418 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-413 tests across 100 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+418 tests across 101 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-08T00:57:45-05:00
+Product | Retatrutide 20mg |
+
+Subtotal | $140.00 CAD |
+
+Discount | $14.00 CAD |
+
+Total | $126.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.00 CAD", "product": "Retatrutide 20mg", "run_at": "2026-12-08T00:57:45-05:00", "status": "PASS", "subtotal": "$140.00 CAD", "total": "$126.00 CAD"} |
+
+Previous hash | a6393e8890cd36d47ba0ea4c91162b1a5d0a614c68ed80592fb59b1ade613f20 |
+
+This hash | f02b19f41b291250c23193d7f1db119bbf3f12ddff1408062385d7102c577a69 |
+
+### 2026-12-08T00:32:58-05:00
+Product | Retatrutide 30mg |
+
+Subtotal | $180.00 CAD |
+
+Discount | $18.00 CAD |
+
+Total | $162.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$18.00 CAD", "product": "Retatrutide 30mg", "run_at": "2026-12-08T00:32:58-05:00", "status": "PASS", "subtotal": "$180.00 CAD", "total": "$162.00 CAD"} |
+
+Previous hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd |
+
+This hash | a6393e8890cd36d47ba0ea4c91162b1a5d0a614c68ed80592fb59b1ade613f20 |
+
+### 2026-12-08T00:17:50-05:00
+Product | MOTS-c 20mg |
+
+Subtotal | $70.00 CAD |
+
+Discount | $7.00 CAD |
+
+Total | $63.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "MOTS-c 20mg", "run_at": "2026-12-08T00:17:50-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
+
+Previous hash | 211653766c344943eb94cbe2ba2821661090a3b6a9a13375e053bd40d4a9f47a |
+
+This hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd |
+
+### 2026-12-08T00:09:41-05:00
+Product | Telmisartan 40mg Tablets |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-12-08T00:09:41-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | fda57935a39774dda737b5b4d5ab870943154f980e529095260c3a8c264bdb14 |
+
+This hash | 211653766c344943eb94cbe2ba2821661090a3b6a9a13375e053bd40d4a9f47a |
+
+### 2026-12-07T22:17:01-05:00
+Product | PT-141 10mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-12-07T22:17:01-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | e671d86adf06939e0aa8f1c532becab204688ce9af63a50f2dc8c285d68b4c19 |
+
+This hash | fda57935a39774dda737b5b4d5ab870943154f980e529095260c3a8c264bdb14 |
 
 ### 2026-12-07T15:31:16-05:00
 Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
@@ -944,89 +1029,4 @@ Previous hash | 19a9dc7b379fddc160588973c89196bd5946deedc682446b763fb07b96ee67af
 
 This hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c |
 
-### 2026-11-27T01:14:34-05:00
-Product | GLOW Blend 70mg |
-
-Subtotal | $68.00 CAD |
-
-Discount | $6.80 CAD |
-
-Total | $61.20 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.80 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-11-27T01:14:34-05:00", "status": "PASS", "subtotal": "$68.00 CAD", "total": "$61.20 CAD"} |
-
-Previous hash | 9bab6f2adecb210bfbbecc0bee9a0bca84d5fb63225ab91848dd91f760f7952d |
-
-This hash | 19a9dc7b379fddc160588973c89196bd5946deedc682446b763fb07b96ee67af |
-
-### 2026-11-27T00:49:59-05:00
-Product | VIP 10mg |
-
-Subtotal | $56.00 CAD |
-
-Discount | $5.60 CAD |
-
-Total | $50.40 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "VIP 10mg", "run_at": "2026-11-27T00:49:59-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
-
-Previous hash | df56c29f05d69f880665326f1fee2effd96648396c7dc8590e5dcb8ef2e739de |
-
-This hash | 9bab6f2adecb210bfbbecc0bee9a0bca84d5fb63225ab91848dd91f760f7952d |
-
-### 2026-11-26T22:15:53-05:00
-Product | Ipamorelin 10mg |
-
-Subtotal | $56.00 CAD |
-
-Discount | $5.60 CAD |
-
-Total | $50.40 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-11-26T22:15:53-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
-
-Previous hash | 58c464713687e083e12c7a3b0bb762961621a1203a4f98ff08fd4b23b332bdaa |
-
-This hash | df56c29f05d69f880665326f1fee2effd96648396c7dc8590e5dcb8ef2e739de |
-
-### 2026-11-26T15:30:50-05:00
-Product | PT-141 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "PT-141 10mg", "run_at": "2026-11-26T15:30:50-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 6f5aec33c0d647e1c4dc0c518d7e53e1a76e3c799e50de24f5c1740c93e7a8b0 |
-
-This hash | 58c464713687e083e12c7a3b0bb762961621a1203a4f98ff08fd4b23b332bdaa |
-
-### 2026-11-26T00:30:48-05:00
-Product | Thymosin Alpha-1 12.5mg |
-
-Subtotal | $56.00 CAD |
-
-Discount | $5.60 CAD |
-
-Total | $50.40 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Thymosin Alpha-1 12.5mg", "run_at": "2026-11-26T00:30:48-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
-
-Previous hash | 192875a6d48684ffb88e081c53e485e913667af1d3f8a83eff260510b1d972a6 |
-
-This hash | 6f5aec33c0d647e1c4dc0c518d7e53e1a76e3c799e50de24f5c1740c93e7a8b0 |
-
-Showing the most recent 60 of 413 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 418 entries. The chain begins 2026-08-30.

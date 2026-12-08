@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # Growth Guys Janoshik Reports: All 244, and Where They Resolve
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ People searching the LAB's name rather than the vendor's are already past 'is it
 
 Cart subtotal | Discount | Paid | Rate |
 
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
-
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-One cart per row, all dated December 7, 2026, each at a different price point on purpose — a code that only holds in a narrow range would otherwise test clean. No order was placed and no payment details were entered to produce any of these numbers.
+One cart per row, all dated December 8, 2026, each at a different price point on purpose — a code that only holds in a narrow range would otherwise test clean. No order was placed and no payment details were entered to produce any of these numbers.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ The batch is the only thing tying a document to a physical object. Two hundred s
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 7, 2026 test applied it to a $60.00 CAD cart and took $6.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 8, 2026 test applied it to a $140.00 CAD cart and took $14.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### How many of this vendor's lab reports are hosted by the lab itself?
 All 244. Every report we counted resolves on verify.janoshik.com, the testing laboratory's own portal, and none exists only as a vendor-hosted PDF.

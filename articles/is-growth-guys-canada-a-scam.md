@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ A scam accusation and a quality complaint are different claims needing different
 
 Cart subtotal | Discount | Paid | Rate |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
-
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-All of these carts were built on December 7, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+
+All of these carts were built on December 8, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
 
 ## How to apply it
 
@@ -76,7 +76,7 @@ For the counted lab record behind these checks, weak results included, see is Gr
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 7, 2026 against a real $60.00 CAD cart, where it took $6.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 8, 2026 against a real $140.00 CAD cart, where it took $14.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Does a fast delivery mean a vendor is not a scam?
 It answers the commercial question for that order and says nothing about the material. Those are separate claims with separate evidence, and delivery speed is only evidence for the first.

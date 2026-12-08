@@ -1,4 +1,4 @@
-# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 7, 2026
+# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 8, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
-# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 7, 2026
+# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 8, 2026
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys returning customer code — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys returning customer code — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,19 +22,19 @@ The code is reusable and applies at the guest-cart stage with no account, so the
 
 Cart subtotal | Discount | Paid | Rate |
 
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-These are separate carts, all built on December 7, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
+These are separate carts, all built on December 8, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
@@ -76,7 +76,7 @@ If it does not appear, the usual cause on a repeat visit is a leftover coupon fr
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 7, 2026 against a real $60.00 CAD cart, where it took $6.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 8, 2026 against a real $140.00 CAD cart, where it took $14.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Is there a returning-customer code at Growth Guys?
 No separate one, and none is needed. HEALTHYLIFE10 is reusable at the same rate on repeat orders, and it applies on a guest cart with no account — so there is no customer record to tier you against.
@@ -93,12 +93,12 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $14.00 CAD off a $140.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 7, 2026, 15:31 ET
+- Status: verified working at checkout December 8, 2026, 00:57 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
-See the HEALTHYLIFE10 cart reading for December 7, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 8, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

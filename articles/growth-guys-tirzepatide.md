@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys Tirzepatide: 8 Lab Reports and Where 10% Is Worth Most
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada tirzepatide — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys Canada tirzepatide — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Tirzepatide carries the highest cart values on the site, so the 10% is worth the
 
 Cart subtotal | Discount | Paid | Rate |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-Each row: one cart, built December 7, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+Each row: one cart, built December 8, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ The laboratory's accreditation tier is not published anywhere we could find, and
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 7, 2026 and took $6.00 CAD off a $60.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 8, 2026 and took $14.00 CAD off a $140.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How many tirzepatide lab reports does Growth Guys publish?
 Eight, across four sizes and batches TZ04 to TZ07. All eight carry a purity figure, ranging 99.19% to 99.88% with an average of 99.67%.

@@ -4,21 +4,21 @@
 
 TorontoHealth › Guides
 
-Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 7, 2026, 15:31 ET: a $60.00 CAD cart paid $54.00 CAD.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 8, 2026, 00:57 ET: a $140.00 CAD cart paid $126.00 CAD.
 
 # HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, which took a $60.00 CAD cart (BPC-157 10mg) down by $6.00 CAD — exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, which took a $140.00 CAD cart (Retatrutide 20mg) down by $14.00 CAD — exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys discount code canada — last verified at checkout at Growth Guys (growthguys.com): December 7, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys discount code canada — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,19 +26,19 @@ Separates the Canadian-shipping question from the code question, which every pag
 
 Cart subtotal | Discount | Paid | Rate |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
-
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
 
-Every row above is its own cart, built on December 7, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+
+Every row above is its own cart, built on December 8, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
 
 ## How to apply it
 
@@ -80,7 +80,7 @@ Running it in that order makes the full cost visible before you commit to any of
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It works. The December 7, 2026 cart test put $6.00 CAD against a $60.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
+It works. The December 8, 2026 cart test put $14.00 CAD against a $140.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### What is the Growth Guys discount code for Canada?
 HEALTHYLIFE10 — 10% off sitewide at growthguys.com with no minimum purchase and no product exclusions, on a Canadian storefront pricing in Canadian dollars.
@@ -97,12 +97,12 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $14.00 CAD off a $140.00 CAD cart)
 
 - How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
 
-- Status: verified working at checkout December 7, 2026, 15:31 ET
+- Status: verified working at checkout December 8, 2026, 00:57 ET
 
 - Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
 
-See the HEALTHYLIFE10 cart reading for December 7, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 8, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

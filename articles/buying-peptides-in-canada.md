@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Buying Peptides in Canada (2026): A Practical Sourcing GuideBy Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Buying Peptides in Canada (2026): A Practical Sourcing GuideBy Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ The best-documented peptide source in Canada — 262 independent reports, 93.844
 
 # Buying Peptides in Canada (2026): A Practical Sourcing Guide
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 How do you buy peptides in Canada? Buy from a domestic (Canadian) vendor to avoid customs delays and seizures, and choose one whose purity is confirmed by independent, third-party lab testing — not just a PDF the vendor uploaded. Peptides here are sold for research and educational purposes only; they are not approved for human use.
 

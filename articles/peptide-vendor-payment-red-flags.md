@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Peptide Vendor Payment Red Flags: What the Checkout Screen Tells YouBy Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Peptide Vendor Payment Red Flags: What the Checkout Screen Tells YouBy Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 7, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $60.00 CAD cart into $54.00 CAD.
+Verified December 8, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $140.00 CAD cart into $126.00 CAD.
 
 What payment methods are a red flag when buying peptides in Canada? The biggest red flag is a vendor that only accepts cryptocurrency or e-Transfer with no card option, no refund path, and no verifiable Canadian business registration. A trustworthy domestic vendor gives you at least one reversible or traceable option and a real business behind it. This is a sourcing question, not a health one.
 
@@ -62,7 +62,7 @@ If you want the full checklist in one place — payment, COA, batch matching, an
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 7, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $60.00 CAD cart into $54.00 CAD.
+Verified December 8, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $140.00 CAD cart into $126.00 CAD.
 
 Or run the free vendor-check quiz →
 

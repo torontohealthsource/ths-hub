@@ -1,6 +1,6 @@
 # Growth Guys: Every Question People Actually Google, Answered (August 2026)
 
-Home › Guides › Growth Guys: Every Question People Actually Google, Answered (August 2026)By Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Growth Guys: Every Question People Actually Google, Answered (August 2026)By Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ The most documented peptide source in Canada: 262 independent lab reports, a pub
 
 # Growth Guys: Every Question People Actually Google, Answered (August 2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 7, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $60.00 CAD cart to $54.00 CAD.
+Cart-verified on December 8, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $140.00 CAD cart to $126.00 CAD.
 
 What do people actually ask Google about Growth Guys? The same ~20 questions, over and
 over — about the promo code, legitimacy, reviews, shipping, and specific products. This page
@@ -28,7 +28,7 @@ Is there a Growth Guys promo code for the first order? The tested codes are not 
 
 What's the Growth Guys promo code from Reddit? The codes shared in peptide subreddits are the same public ones listed here. There's no Reddit-exclusive code — details in the Reddit code guide.
 
-Is there a Growth Guys promo code for free shipping? No dedicated free-shipping code exists; the store shows a $350.00 CAD free-shipping threshold at checkout (verified December 7, 2026), and the 10% codes apply on top.
+Is there a Growth Guys promo code for free shipping? No dedicated free-shipping code exists; the store shows a $350.00 CAD free-shipping threshold at checkout (verified December 8, 2026), and the 10% codes apply on top.
 
 Growth Guys promo code 2026 — still working? Yes. Each code on the tested list carries its last cart-test date, and every automated test is published in the public verification log — failures included.
 
@@ -72,7 +72,7 @@ dates are.
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 7, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $60.00 CAD cart to $54.00 CAD.
+Cart-verified on December 8, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $140.00 CAD cart to $126.00 CAD.
 
 Or run the free vendor-check quiz →
 

@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors CompareBy Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors CompareBy Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ The most documented peptide source in Canada: 262 independent lab reports, a pub
 
 # Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 7, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $60.00 CAD cart to $54.00 CAD.
+Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
 
 Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 236 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
 
@@ -43,7 +43,7 @@ Lab credentials | Independent third-party laboratory; reports carry the lab's ow
 
 Published results below 98%? | Yes — 32 of 236 remain published, lowest 93.844% | Not yet listed — relatively new |
 
-Public discount code | HEALTHYLIFE10 — 10% off, verified December 7, 2026 | None published |
+Public discount code | HEALTHYLIFE10 — 10% off, verified December 8, 2026 | None published |
 
 Every Growth Guys entry in that table can be checked in under a minute: open any report from the lab-results archive and confirm it resolves on the laboratory's own domain, naming the client and the batch.
 
@@ -76,7 +76,7 @@ The full vendor-vetting checklist — payment, COA, batch matching, and shipping
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 7, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $60.00 CAD cart to $54.00 CAD.
+Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
 
 Or run the free vendor-check quiz →
 

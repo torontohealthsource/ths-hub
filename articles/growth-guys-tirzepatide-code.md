@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Canadian research peptides · independently tested
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $60.00 CAD cart is paid at $54.00 CAD.
+Checked December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $140.00 CAD cart is paid at $126.00 CAD.
 
 Is there a Growth Guys code for tirzepatide? Yes. HEALTHYLIFE10 takes a flat 10%
 off tirzepatide — and every other listing — at growthguys.com. No product exclusions, no
@@ -65,7 +65,7 @@ Does the code work on bundles and stacks? Yes — the 10% comes off the whole su
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 7, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $60.00 CAD cart is paid at $54.00 CAD.
+Checked December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $140.00 CAD cart is paid at $126.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -103,12 +103,12 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $14.00 CAD off a $140.00 CAD cart)
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 7, 2026, 15:31 ET
+- Status: verified working at checkout December 8, 2026, 00:57 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 
-See the HEALTHYLIFE10 cart reading for December 7, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 8, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

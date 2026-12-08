@@ -1,6 +1,6 @@
 # HPLC vs Mass Spec: What Each Peptide Test Actually Tells You
 
-Home › Guides › HPLC vs Mass Spec: What Each Peptide Test Actually Tells YouBy Toronto Health SourceUpdated December 7, 2026
+Home › Guides › HPLC vs Mass Spec: What Each Peptide Test Actually Tells YouBy Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,7 +8,7 @@ Independently tested, 262 reports deep, with the 93.844% floor published rather 
 
 # HPLC vs Mass Spec: What Each Peptide Test Actually Tells You
 
-Growth Guys promo code, verified December 7, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $175.00 CAD cart settling at $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $175.00 CAD cart settling at $122.50 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

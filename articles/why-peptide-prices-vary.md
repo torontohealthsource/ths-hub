@@ -1,6 +1,6 @@
 # Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
-Home › Guides › Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)By Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)By Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Canadian research peptides · independently tested
 
 # Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 7, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $60.00 CAD cart to $54.00 CAD.
+Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
 
 Short answer: Price gaps between vendors usually reflect testing, sourcing, and shipping — not a deal. The cheapest vial is often the untested one.
 
@@ -75,7 +75,7 @@ not change with the size of the discount.
 Related: cost to test a vial · comparing Canadian vendors.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 7, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $60.00 CAD cart to $54.00 CAD.
+Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
 
 Or run the free vendor-check quiz →
 

@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Review (2026): Honest Take + Discount CodeBy Toronto Health SourceUpdated December 7, 2026
+Home › Guides › Growth Guys Review (2026): Honest Take + Discount CodeBy Toronto Health SourceUpdated December 8, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canada’s most documented peptide source — 262 independent lab reports, a pub
 
 # Growth Guys Review (2026): An Honest Take
 
-Growth Guys promo code, verified December 7, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
 The short version: Growth Guys is a Canadian-shipping peptide vendor that uses independent third-party lab testing (Janoshik). Domestic fulfilment avoids the customs delays that plague overseas orders. As with anything in this space, do your own diligence — and you can knock 10% off with code HEALTHYLIFE10. Research/educational use only.
 
@@ -32,7 +32,7 @@ A good vendor doesn't excuse you from diligence. Run the same checks I'd run on 
 
 ## The discount
 
-Apply at checkout · 10% off · verified December 7, 2026
+Apply at checkout · 10% off · verified December 8, 2026
 HEALTHYLIFE10
 
 Use the code →
