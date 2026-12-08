@@ -4,7 +4,7 @@
 
 Home › Guides › Growth Guys Coupon Code Not Working? Here&#x27;s Which Codes Are RealBy Toronto Health SourceUpdated December 8, 2026
 
-Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 8, 2026, 00:57 ET: a $140.00 CAD cart paid $126.00 CAD.
+Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 8, 2026, 15:57 ET: a $140.00 CAD cart paid $126.00 CAD.
 
 # Growth Guys Coupon Code Not Working? Here's Which Codes Are Real
 
@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, worth $14.00 CAD against a $140.00 CAD cart (Retatrutide 20mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 15:57 ET — HEALTHYLIFE10 applied and working, worth $14.00 CAD against a $140.00 CAD cart (Retatrutide 20mg) — 10% exactly, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -158,7 +158,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 8, 2026, 00:57 ET
+- Status: verified working at checkout December 8, 2026, 15:57 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

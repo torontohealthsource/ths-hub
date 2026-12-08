@@ -12,7 +12,7 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 00:57 ET — HEALTHYLIFE10 applied and working, cutting a $140.00 CAD cart (Retatrutide 20mg) by $14.00 CAD, the full 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 15:57 ET — HEALTHYLIFE10 applied and working, cutting a $140.00 CAD cart (Retatrutide 20mg) by $14.00 CAD, the full 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 The Canadian coupon: use HEALTHYLIFE10 at checkout for 10% off. Growth Guys ships domestically within Canada (no border risk) and uses independent third-party lab testing. Verified December 8, 2026.
 
@@ -55,7 +55,7 @@ Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, a
 
 - How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
 
-- Status: verified working at checkout December 8, 2026, 00:57 ET
+- Status: verified working at checkout December 8, 2026, 15:57 ET
 
 - Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
 

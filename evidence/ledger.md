@@ -1,13 +1,30 @@
-# Cart ledger — 418 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 419 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-418 tests across 101 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+419 tests across 101 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-08T15:57:33-05:00
+Product | NAD+ 600mg |
+
+Subtotal | $55.00 CAD |
+
+Discount | $5.50 CAD |
+
+Total | $49.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "NAD+ 600mg", "run_at": "2026-12-08T15:57:33-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
+
+Previous hash | f02b19f41b291250c23193d7f1db119bbf3f12ddff1408062385d7102c577a69 |
+
+This hash | 45d69fae8257b04119871b5429b929cacda96eca87eb661b7bcdb45416c12d36 |
 
 ### 2026-12-08T00:57:45-05:00
 Product | Retatrutide 20mg |
@@ -1012,21 +1029,4 @@ Previous hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c
 
 This hash | 9f82213a929f53017216a904a9388964b14a0cc7ee7d8642d48d4b884172ebcc |
 
-### 2026-11-27T15:30:52-05:00
-Product | Ipamorelin 10mg |
-
-Subtotal | $56.00 CAD |
-
-Discount | $5.60 CAD |
-
-Total | $50.40 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.60 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-11-27T15:30:52-05:00", "status": "PASS", "subtotal": "$56.00 CAD", "total": "$50.40 CAD"} |
-
-Previous hash | 19a9dc7b379fddc160588973c89196bd5946deedc682446b763fb07b96ee67af |
-
-This hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c |
-
-Showing the most recent 60 of 418 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 419 entries. The chain begins 2026-08-30.

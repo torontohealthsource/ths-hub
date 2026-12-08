@@ -111,7 +111,7 @@ Code: HEALTHYLIFE10
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 8, 2026, 00:57 ET
+- Status: verified working at checkout December 8, 2026, 15:57 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 
