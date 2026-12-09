@@ -1,6 +1,6 @@
 # Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-Home › Guides › Domestic vs Overseas Peptide Vendors: What Actually DiffersBy Toronto Health SourceUpdated December 8, 2026
+Home › Guides › Domestic vs Overseas Peptide Vendors: What Actually DiffersBy Toronto Health SourceUpdated December 9, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 8, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $140.00 CAD cart down to $126.00 CAD.
+Verified at checkout December 9, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $150.00 CAD cart down to $135.00 CAD.
 
 Short answer: For a Canadian buyer the practical differences are shipping time, the customs question, and your recourse if an order goes wrong. A domestic vendor simplifies all three — but none of that tells you anything about quality. Only testing does.
 
@@ -73,7 +73,7 @@ sentence on an overseas vendor's site.
 Related: peptides and Canadian customs · buying peptides in Canada.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 8, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $140.00 CAD cart down to $126.00 CAD.
+Verified at checkout December 9, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $150.00 CAD cart down to $135.00 CAD.
 
 Or run the free vendor-check quiz →
 

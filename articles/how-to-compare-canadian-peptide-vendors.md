@@ -1,6 +1,6 @@
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 8, 2026
+Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 9, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $140.00 CAD cart is paid at $126.00 CAD.
+Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
 
 Short answer: Comparing Canadian peptide vendors comes down to three things you can actually verify — independent testing, domestic shipping, and a track record — not the marketing on the homepage.
 
@@ -74,7 +74,7 @@ also told you something, and it cost you nothing to learn it.
 Related: buying peptides in Canada · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $140.00 CAD cart is paid at $126.00 CAD.
+Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
 
 Or run the free vendor-check quiz →
 

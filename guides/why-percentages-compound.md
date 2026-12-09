@@ -14,7 +14,7 @@ When two percentage reductions apply to one order, the second is calculated agai
 
 ## Worked on a real cart
 
-On the cart we read for this: $175.00 CAD subtotal. The code removes $17.50 CAD. The payment-method reduction then removes $35.00 CAD — calculated against the remainder, not the original — for $52.50 CAD off in total and $122.50 CAD to pay. That is 30%, not 30%.
+On the cart we read for this: $280.00 CAD subtotal. The code removes $28.00 CAD. The payment-method reduction then removes $56.00 CAD — calculated against the remainder, not the original — for $84.00 CAD off in total and $196.00 CAD to pay. That is 30%, not 30%.
 
 ## We published this wrong
 

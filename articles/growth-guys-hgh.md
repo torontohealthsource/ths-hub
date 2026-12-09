@@ -8,11 +8,11 @@ Documented rather than described: 262 independent lab reports, a purity floor ke
 
 # Growth Guys HGH: What the Kit Reports Measure Per Vial, Not Per Kit
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $175.00 CAD cart paid $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 15:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ HGH is sold by kit and by IU, so the per-unit price a buyer compares is not the 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
-
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
-
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-Built on December 8, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+
+Built on December 9, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusi
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 8, 2026 run: $14.00 CAD off $140.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 9, 2026 run: $15.00 CAD off $150.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Why does a Growth Guys HGH report show about a tenth of the labelled strength?
 Because the report covers one vial and the product name states the whole kit. The six published kit reports are consistent with ten vials per kit; read per vial they land at 97.2% to 109.4% of label.

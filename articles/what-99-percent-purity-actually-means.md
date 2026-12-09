@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 262 lab reports published in full,
 
 # What does 99% purity mean peptides
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $175.00 CAD cart to $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 15:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Purity is a proportion, not a quantity. Explains what the figure does and does n
 
 Cart subtotal | Discount | Paid | Rate |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
-
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 $160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-These are separate carts, all built on December 8, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+
+These are separate carts, all built on December 9, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
@@ -68,7 +68,7 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 8, 2026. A $140.00 CAD guest cart at growthguys.com lost $14.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 9, 2026. A $150.00 CAD guest cart at growthguys.com lost $15.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
 No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 240 published reports, 178 carry a purity percentage and 62 are identity or content tests.

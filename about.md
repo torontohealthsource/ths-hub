@@ -8,7 +8,7 @@ Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # About TorontoHealth
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $122.50 CAD on a $175.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -29,7 +29,7 @@ Toronto Health Source is the publisher of this site, and the verification work i
 ## How the verification actually works
 Every dated claim on this site comes from the same procedure, and it is worth stating plainly because most coupon pages carry a date that only records when someone last opened the file.
 
-An automated checker builds a real guest cart at growthguys.com, adds a product, enters the code at the cart stage and reads the discount line back with a timestamp. On December 8, 2026 it ran 5 times, covering 6 codes across 17 separate carts spanning $40.00 to $160.00 CAD. The product and the cart value change between runs on purpose: a code with an undisclosed minimum would pass a fixed-value test every time and fail for a reader at the till. The most recent pass was recorded at 15:57 ET.
+An automated checker builds a real guest cart at growthguys.com, adds a product, enters the code at the cart stage and reads the discount line back with a timestamp. On December 9, 2026 it ran 4 times, covering 6 codes across 17 separate carts spanning $40.00 to $300.00 CAD. The product and the cart value change between runs on purpose: a code with an undisclosed minimum would pass a fixed-value test every time and fail for a reader at the till. The most recent pass was recorded at 15:31 ET.
 
 ## What happens when a test fails
 The date stops moving. It is the date of the last pass, not the date of the last attempt, so a code that stopped working freezes the stamp rather than quietly refreshing it. Failed runs are kept in the verification log next to the passes — a log containing only successes would be a marketing page, and would tell a reader nothing about whether to trust the next entry. Nothing is ordered at any point and no payment details are ever entered; every figure is read at the guest-cart stage, which is a screen any reader can reach without spending anything.

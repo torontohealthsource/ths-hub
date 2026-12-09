@@ -1,4 +1,4 @@
-# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 8, 2026
+# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 9, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 8, 2026
+# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 9, 2026
 
-Growth Guys promo code, verified December 8, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $175.00 CAD cart settling at $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys code not applying at checkout — last verified at checkout at Growth Guys (growthguys.com): December 8, 2026 (today), 15:57 ET — HEALTHYLIFE10 applied and working, taking $14.00 CAD off a $140.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys code not applying at checkout — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,19 +22,19 @@ Variable products do not enter the cart until a variant is chosen, so the code g
 
 Cart subtotal | Discount | Paid | Rate |
 
-$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
-
-Separate carts, same day (December 8, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
+Separate carts, same day (December 9, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
 
 ## How to apply it
 
@@ -76,7 +76,7 @@ If all five are clean and the discount line still does not appear, then the code
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 8, 2026 run: $14.00 CAD off $140.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 9, 2026 run: $15.00 CAD off $150.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Why is my Growth Guys code not applying?
 Most often the cart is empty without looking empty: most peptides are variable products that do not enter the cart until you choose a packaging option. A code applied to an empty cart cannot do anything. Confirm there is a line item with a quantity first.
@@ -93,11 +93,11 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $14.00 CAD off a $140.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $15.00 CAD off a $150.00 CAD cart)
 
 - How to use: key HEALTHYLIFE10 into the growthguys.com cart's discount field; the total updates there, not at checkout
 
-- Status: verified working at checkout December 8, 2026, 15:57 ET
+- Status: verified working at checkout December 9, 2026, 15:31 ET
 
 - Applies to: any Canadian order, large or small — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, and it survives repeat use
 

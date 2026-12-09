@@ -1,13 +1,98 @@
-# Cart ledger — 419 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 424 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-419 tests across 101 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+424 tests across 102 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-09T15:31:27-05:00
+Product | Epitalon 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-09T15:31:27-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | b4b372b9ffc2e401ae8c859f35fe1a987ec73bb50875d5192b3cb6913de6f35f |
+
+This hash | 1f93cca1878558a5b73d444a91ffc45a3c0b5977d45df417ffa8ffec0613d9b7 |
+
+### 2026-12-09T13:04:32-05:00
+Product | Eloralintide 10mg |
+
+Subtotal | $150.00 CAD |
+
+Discount | $15.00 CAD |
+
+Total | $135.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-12-09T13:04:32-05:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} |
+
+Previous hash | 9c7b6e15a452afe08300dceddc586597973618e019db198f76e19f7b0f290974 |
+
+This hash | b4b372b9ffc2e401ae8c859f35fe1a987ec73bb50875d5192b3cb6913de6f35f |
+
+### 2026-12-09T00:11:04-05:00
+Product | Glutathione 1500mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Glutathione 1500mg", "run_at": "2026-12-09T00:11:04-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | d47484803612686edc7cbcb4795e730e805c907e02196c5f9e55ad3465df18dd |
+
+This hash | 9c7b6e15a452afe08300dceddc586597973618e019db198f76e19f7b0f290974 |
+
+### 2026-12-09T00:06:12-05:00
+Product | Retatrutide 10mg |
+
+Subtotal | $80.00 CAD |
+
+Discount | $8.00 CAD |
+
+Total | $72.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Retatrutide 10mg", "run_at": "2026-12-09T00:06:12-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
+
+Previous hash | 548e100f04b94aea41e1685a830f45ef71c8cc41bfee65ac86d795680e92609d |
+
+This hash | d47484803612686edc7cbcb4795e730e805c907e02196c5f9e55ad3465df18dd |
+
+### 2026-12-08T22:16:24-05:00
+Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-08T22:16:24-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 45d69fae8257b04119871b5429b929cacda96eca87eb661b7bcdb45416c12d36 |
+
+This hash | 548e100f04b94aea41e1685a830f45ef71c8cc41bfee65ac86d795680e92609d |
 
 ### 2026-12-08T15:57:33-05:00
 Product | NAD+ 600mg |
@@ -944,89 +1029,4 @@ Previous hash | fc9ef8732927497bbecd672e6ff0524e44c9f614fa8f7a89ece1a1dc49e2f4dd
 
 This hash | b7c74c6bc91537683cbf57974cc8e4f2ce495afb2690d0b9c092a54c2b4ea0fd |
 
-### 2026-11-28T00:30:46-05:00
-Product | Retatrutide 60mg |
-
-Subtotal | $240.00 CAD |
-
-Discount | $24.00 CAD |
-
-Total | $216.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$24.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-11-28T00:30:46-05:00", "status": "PASS", "subtotal": "$240.00 CAD", "total": "$216.00 CAD"} |
-
-Previous hash | 2357770084317be27423a34ec5f7f593e5d7587e37711f1599c6ca7a50ca4184 |
-
-This hash | fc9ef8732927497bbecd672e6ff0524e44c9f614fa8f7a89ece1a1dc49e2f4dd |
-
-### 2026-11-28T00:24:25-05:00
-Product | Epitalon 10mg |
-
-Subtotal | $32.00 CAD |
-
-Discount | $3.20 CAD |
-
-Total | $28.80 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "Epitalon 10mg", "run_at": "2026-11-28T00:24:25-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
-
-Previous hash | 925edbe9ac874f51a3ea72a9dcd0be400be27d4f3a996d29701945ea85a8136b |
-
-This hash | 2357770084317be27423a34ec5f7f593e5d7587e37711f1599c6ca7a50ca4184 |
-
-### 2026-11-28T00:10:47-05:00
-Product | Survodutide 10mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-11-28T00:10:47-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | 730814c55dc114b63659cee61716101037afe61a67a347de270d5f498ce1a815 |
-
-This hash | 925edbe9ac874f51a3ea72a9dcd0be400be27d4f3a996d29701945ea85a8136b |
-
-### 2026-11-28T00:05:46-05:00
-Product | BPC-157 / TB-500 Blend 10mg/10mg |
-
-Subtotal | $64.00 CAD |
-
-Discount | $6.40 CAD |
-
-Total | $57.60 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.40 CAD", "product": "BPC-157 / TB-500 Blend 10mg/10mg", "run_at": "2026-11-28T00:05:46-05:00", "status": "PASS", "subtotal": "$64.00 CAD", "total": "$57.60 CAD"} |
-
-Previous hash | 9f82213a929f53017216a904a9388964b14a0cc7ee7d8642d48d4b884172ebcc |
-
-This hash | 730814c55dc114b63659cee61716101037afe61a67a347de270d5f498ce1a815 |
-
-### 2026-11-27T22:16:20-05:00
-Product | PT-141 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "PT-141 10mg", "run_at": "2026-11-27T22:16:20-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 7b72c48d2971102377173039eeb06d43979e62b6ce87203d5ec3a7ccf410bd3c |
-
-This hash | 9f82213a929f53017216a904a9388964b14a0cc7ee7d8642d48d4b884172ebcc |
-
-Showing the most recent 60 of 419 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 424 entries. The chain begins 2026-08-30.

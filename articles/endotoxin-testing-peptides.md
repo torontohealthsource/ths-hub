@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › What an Endotoxin Test Shows (and When It Actually Matters)By Toronto Health SourceUpdated December 8, 2026
+Home › Guides › What an Endotoxin Test Shows (and When It Actually Matters)By Toronto Health SourceUpdated December 9, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Canadian research peptides · independently tested
 
 # What an Endotoxin Test Shows (and When It Actually Matters)
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $122.50 CAD on a $175.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
+Cart-tested on December 9, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $150.00 CAD cart to $135.00 CAD.
 
 What does an endotoxin test on a peptide show? It checks for endotoxins — fragments left behind by bacteria — that a purity test (HPLC) does not detect. A peptide can read 99% pure for identity and still carry endotoxins, because the two tests measure completely different things. It matters most for peptides made biosynthetically.
 
@@ -50,7 +50,7 @@ For chemically-synthesized peptides: identity + purity are the core checks; an e
 This builds on the basics in how to read a peptide COA and purity vs identity on a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 8, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $140.00 CAD cart to $126.00 CAD.
+Cart-tested on December 9, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $150.00 CAD cart to $135.00 CAD.
 
 Or run the free vendor-check quiz →
 

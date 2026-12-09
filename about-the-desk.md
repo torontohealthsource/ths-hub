@@ -6,7 +6,7 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Published by Toronto Health Source. Updated December 8, 2026.
+Published by Toronto Health Source. Updated December 9, 2026.
 
 ## What this is
 
@@ -22,7 +22,7 @@ Affiliate commission when a reader uses the code, at no extra cost to them. That
 
 ## What is automated and what is not
 
-The cart tests are automated and run every day — 2504 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
+The cart tests are automated and run every day — 2534 reads so far. The laboratory record is parsed from the vendor's published reports. The writing is reviewed before it goes out. Nothing is published that was not measured.
 
 ## Corrections
 

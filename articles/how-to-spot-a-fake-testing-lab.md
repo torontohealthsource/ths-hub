@@ -1,6 +1,6 @@
 # How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)
 
-Home › Guides › How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)By Toronto Health SourceUpdated December 8, 2026
+Home › Guides › How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)By Toronto Health SourceUpdated December 9, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,7 +8,7 @@ Canadian research peptides · independently tested
 
 # How to Spot a Fake Peptide Testing Lab
 
-Growth Guys promo code, verified December 8, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $175.00 CAD cart paying $122.50 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
