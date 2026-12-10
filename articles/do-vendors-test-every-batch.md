@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › Do Peptide Companies Test Every Batch? (The Honest Answer)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Do Peptide Companies Test Every Batch? (The Honest Answer)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Do Peptide Companies Test Every Batch?
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -83,4 +83,4 @@ same size that does not.
 Editor's note: the code we test daily at Growth Guys (growthguys.com) is HEALTHYLIFE10 — 10% off sitewide on any payment method, and 30% off in total when the order is paid with Bitcoin, which the store discounts a further 20% automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The numbers a reader can verify
-262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+264 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

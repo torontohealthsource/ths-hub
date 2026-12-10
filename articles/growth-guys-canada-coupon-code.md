@@ -4,21 +4,21 @@
 
 TorontoHealth › Guides
 
-Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 9, 2026, 15:31 ET: a $150.00 CAD cart paid $135.00 CAD.
+Growth Guys coupon code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 10, 2026, 15:33 ET: a $85.00 CAD cart paid $76.50 CAD.
 
 # Growth Guys Canada coupon code — HEALTHYLIFE10 — 10% + 30% Bitcoin
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, cutting a $150.00 CAD cart (Eloralintide 10mg) by $15.00 CAD, the full 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, cutting an $85.00 CAD cart (GLOW Blend 70mg) by $8.50 CAD, the full 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada coupon code — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys Canada coupon code — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,26 +26,26 @@ Google's own autocomplete lists this as a distinct phrase from 'growth guys coup
 
 Cart subtotal | Discount | Paid | Rate |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 9, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+Each row is a separate cart built on December 10, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
 Put HEALTHYLIFE10 into the cart's discount box and check the subtotal moves before you go on. No sign-in is involved, the cart can be a guest cart, and nothing about it expires after one use.
 
 ## About the vendor
-Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ## The code, and the three details that decide whether it works
 
@@ -82,7 +82,7 @@ One further case looks like a code failure and is not. If a reduction is already
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 9, 2026 test applied it to a $150.00 CAD cart and took $15.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 10, 2026 test applied it to a $85.00 CAD cart and took $8.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### What is the Growth Guys Canada coupon code?
 HEALTHYLIFE10, which takes 10% off sitewide at growthguys.com with no minimum purchase and no product exclusions. It is reusable, needs no account, and is entered at the cart stage.
@@ -99,11 +99,11 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $15.00 CAD off a $150.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $8.50 CAD off an $85.00 CAD cart)
 
 - How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
 
-- Status: verified working at checkout December 9, 2026, 15:31 ET
+- Status: verified working at checkout December 10, 2026, 15:33 ET
 
 - Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
 

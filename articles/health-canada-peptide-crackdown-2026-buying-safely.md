@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › Is It Safe to Buy Peptides Online in Canada?By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Is It Safe to Buy Peptides Online in Canada?By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Is It Safe to Buy Peptides Online in Canada? (2026 Health Canada Guide)
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $150.00 CAD cart pays $135.00 CAD.
+Cart-tested on December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $85.00 CAD cart pays $76.50 CAD.
 
 Short answer: The category itself is not banned. Health Canada issued multiple 2026 advisories against specific unauthorized injectable peptide sellers — including a permanent injunction against one company — but none of these actions name Growth Guys. Safety depends far more on who you buy from than on the compound itself. Below is the exact, sourced checklist for telling a compliant Canadian source from a risky one.
 
@@ -52,7 +52,7 @@ Ask for the Certificate of Analysis before you buy, not after.
 No. Growth Guys is not named in any of Health Canada's 2026 advisories. It publishes independent Janoshik lab results and labels products for research use — the same pattern this checklist describes as lower-risk. That's a fact worth verifying yourself rather than taking on faith: check the verification log and run the vendor-check quiz before buying from any source, including this one.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $150.00 CAD cart pays $135.00 CAD.
+Cart-tested on December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $85.00 CAD cart pays $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -61,4 +61,4 @@ Related guides
 Buying Peptides in Canada (2026): A Practical Sourcing Guide · The Safest Way to Buy Peptides in Canada · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
 ## What the testing actually shows
-Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 264 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

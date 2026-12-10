@@ -14,7 +14,7 @@ A seller choosing which reports to publish can produce a flawless record without
 
 ## So read for the floor, not the average
 
-The useful question is not the mean but the worst published result. In this vendor's set of 262 reports, 36 come in below 98% and the lowest on record is 93.844%. Those sit alongside the strong ones.
+The useful question is not the mean but the worst published result. In this vendor's set of 264 reports, 36 come in below 98% and the lowest on record is 93.844%. Those sit alongside the strong ones.
 
 ## What a visible floor is evidence of
 

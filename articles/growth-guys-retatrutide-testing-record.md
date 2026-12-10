@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-262 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+264 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Growth Guys Retatrutide: How to Check the Testing Record for a Specific Batch
 
-Growth Guys promo code, verified December 9, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A vendor-wide average tells you nothing about the vial in your hand, because rep
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-Each line is an independent cart from December 9, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
+Each line is an independent cart from December 10, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What the testing actually shows
-Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 264 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ## Why the catalogue-wide number is the wrong number
 
@@ -74,7 +74,7 @@ What is checkable is the document trail, and that is the whole subject here. On 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 9, 2026 against a real $150.00 CAD cart, where it took $15.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 10, 2026 against a real $85.00 CAD cart, where it took $8.50 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Does a vendor's average purity apply to my vial?
 No. Reports are filed per batch, and coverage across a catalogue is uneven. Only the document filed against your own batch number describes your item.

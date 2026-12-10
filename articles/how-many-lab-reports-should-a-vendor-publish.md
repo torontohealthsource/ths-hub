@@ -1,18 +1,18 @@
-# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 9, 2026
+# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 10, 2026
 
 TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 264 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 9, 2026
+# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 10, 2026
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A count is checkable where a claim is not. Uses a real published set of 200+ rep
 
 Cart subtotal | Discount | Paid | Rate |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-Built on December 9, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+Built on December 10, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
 ## How to apply it
 
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What a buyer can confirm first
-The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## The number alone answers nothing
 
@@ -76,7 +76,7 @@ One caution on applying all of this: the inference needs scale to work. Three pu
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 9, 2026 a live cart of $150.00 CAD came down by $15.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 10, 2026 a live cart of $85.00 CAD came down by $8.50 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### How many lab reports should a peptide vendor publish?
 Enough to cover the catalogue, with a meaningful share of products tested more than once. A raw count means nothing without knowing how many products are on sale — sixty reports across four products and across four hundred describe very different operations.

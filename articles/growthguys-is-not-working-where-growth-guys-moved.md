@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › growthguys.is Not Working? Growth Guys Moved to growthguys.comBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › growthguys.is Not Working? Growth Guys Moved to growthguys.comBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # growthguys.is Not Working? Growth Guys Moved to growthguys.com
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $150.00 CAD cart pays $135.00 CAD.
+Cart-tested on December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $85.00 CAD cart pays $76.50 CAD.
 
 Why isn't growthguys.is loading the way it used to? Because Growth Guys changed its web address. The store now lives at growthguys.com, and the old .is address forwards there automatically. Nothing has been lost — your saved links still arrive at the right storefront, and the HEALTHYLIFE10 code still takes 10% off at checkout.
 
@@ -49,7 +49,7 @@ A forward from an address you already trusted to the vendor's new home is the or
 
 ## Does my discount code still apply?
 
-Yes. HEALTHYLIFE10 gives 10% off and works at checkout on the new address exactly as it did before (verified December 9, 2026). Codes are held in the store's checkout system rather than in the domain name, so an address change leaves them alone. There is more detail on that in what the domain change did and didn't affect for the code, and our standing reference page on the Growth Guys discount code.
+Yes. HEALTHYLIFE10 gives 10% off and works at checkout on the new address exactly as it did before (verified December 10, 2026). Codes are held in the store's checkout system rather than in the domain name, so an address change leaves them alone. There is more detail on that in what the domain change did and didn't affect for the code, and our standing reference page on the Growth Guys discount code.
 
 ## The bottom line
 
@@ -64,7 +64,7 @@ growthguys.is is not broken — it forwards to growthguys.com.
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $150.00 CAD cart pays $135.00 CAD.
+Cart-tested on December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $85.00 CAD cart pays $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -73,4 +73,4 @@ Related guides
 Growth Guys code not working · Growth Guys Coupon Code Not Working? Here's Which Codes Are Real · Where is Growth Guys located · Growth Guys code not applying at checkout
 
 ## What the testing actually shows
-Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 264 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

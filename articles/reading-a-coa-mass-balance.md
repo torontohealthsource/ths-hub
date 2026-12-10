@@ -1,19 +1,19 @@
 # Mass Balance on a COA: Does It All Add Up to 100%?
 
-Home › Guides › Mass Balance on a COA: Does It All Add Up to 100%?By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Mass Balance on a COA: Does It All Add Up to 100%?By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 264 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # Mass Balance on a COA: Does It All Add Up to 100%?
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
+Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
 
 The core idea: Mass balance asks a simple question — do all the components reported on the COA add up to roughly one hundred percent? A missing chunk is unexplained material.
 
@@ -69,7 +69,7 @@ vendors have chosen to be measured on the whole vial rather than the flattering 
 Related: purity vs identity · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
+Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -78,4 +78,4 @@ Related guides
 How to Verify a Peptide COA on the Lab's Own Portal · COA Reuse and Theft, Explained · Does a Peptide COA Expire? What the Date Really Means · How to Read a Peptide COA (And Spot a Fake One)
 
 ## What a buyer can confirm first
-The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.

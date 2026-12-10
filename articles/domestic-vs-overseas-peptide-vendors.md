@@ -1,19 +1,19 @@
 # Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-Home › Guides › Domestic vs Overseas Peptide Vendors: What Actually DiffersBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Domestic vs Overseas Peptide Vendors: What Actually DiffersBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Domestic vs Overseas Peptide Vendors: What Actually Differs
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 9, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $150.00 CAD cart down to $135.00 CAD.
+Verified at checkout December 10, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $85.00 CAD cart down to $76.50 CAD.
 
 Short answer: For a Canadian buyer the practical differences are shipping time, the customs question, and your recourse if an order goes wrong. A domestic vendor simplifies all three — but none of that tells you anything about quality. Only testing does.
 
@@ -73,7 +73,7 @@ sentence on an overseas vendor's site.
 Related: peptides and Canadian customs · buying peptides in Canada.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 9, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $150.00 CAD cart down to $135.00 CAD.
+Verified at checkout December 10, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $85.00 CAD cart down to $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -82,4 +82,4 @@ Related guides
 How to Evaluate a Canadian Peptide Vendor · How to Compare Canadian Peptide Vendors (Without the Marketing) · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Are Peptide Reviews Online Trustworthy?
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 262 reports for Growth Guys over 123 products, each opening on the lab's own site. The 198 that quote a purity figure average 99.01% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
+Through the laboratory, not the storefront. Janoshik Analytical holds 264 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

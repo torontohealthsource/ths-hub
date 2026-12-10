@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › What Is a Captive Lab? (And Why It Matters for Peptides)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › What Is a Captive Lab? (And Why It Matters for Peptides)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Independent testing at 262 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 264 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # What Is a Captive Lab?
 
-Growth Guys promo code, verified December 9, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -83,4 +83,4 @@ using one has chosen the harder path for a reason.
 If you came here from a code page: HEALTHYLIFE10 is the tested one — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, 30% off in total when the order is paid in Bitcoin, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What the testing actually shows
-Across 123 distinct products Growth Guys has put 262 Janoshik reports on the record. 198 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 264 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

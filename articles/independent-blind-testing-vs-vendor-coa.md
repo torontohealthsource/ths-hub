@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › Independent Blind Testing vs a Vendor&#x27;s COA: The Real Gold StandardBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Independent Blind Testing vs a Vendor&#x27;s COA: The Real Gold StandardBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Independently tested, 262 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
+Independently tested, 264 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
 # Independent Blind Testing vs a Vendor's COA: The Real Gold Standard
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -81,4 +81,4 @@ Purity vs Identity on a COA: Don't Confuse the Two · Janoshik vs In-House Testi
 For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total when Bitcoin adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## About the vendor
-Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

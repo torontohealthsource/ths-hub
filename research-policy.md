@@ -6,7 +6,7 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Published by Toronto Health Source. Updated December 9, 2026.
+Published by Toronto Health Source. Updated December 10, 2026.
 
 ## The rule
 
@@ -18,7 +18,7 @@ A page that attaches a benefit to an unapproved compound is the fastest way for 
 
 ## What a purity figure is
 
-A statement about what proportion of an analysed sample was the named compound. Across the 198 reports in this vendor's published set that state one, the mean is 99.01%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
+A statement about what proportion of an analysed sample was the named compound. Across the 199 reports in this vendor's published set that state one, the mean is 99.02%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
 
 ## What a measured mass is
 

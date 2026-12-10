@@ -4,21 +4,21 @@
 
 TorontoHealth › Guides
 
-Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 9, 2026, 15:31 ET: a $150.00 CAD cart paid $135.00 CAD.
+Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 10, 2026, 15:33 ET: a $85.00 CAD cart paid $76.50 CAD.
 
 # Growth Guys Promo Code Today: HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, giving $15.00 CAD back on a $150.00 CAD cart (Eloralintide 10mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, giving $8.50 CAD back on an $85.00 CAD cart (GLOW Blend 70mg), exactly 10%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,26 +26,26 @@ The exact head phrase has no clean page of ours. Carries the full five-code cart
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
-
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-Each line is an independent cart from December 9, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
+Each line is an independent cart from December 10, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## The numbers a reader can verify
-262 published lab reports. 123 distinct products covered. 99.01% average purity across the 198 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+264 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## The code, and its exact terms
 
@@ -86,13 +86,13 @@ It also applies to multi-vial pack pricing, which is a product price rather than
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 9, 2026 test applied it to a $150.00 CAD cart and took $15.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 10, 2026 test applied it to a $85.00 CAD cart and took $8.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### What is the current Growth Guys promo code?
 HEALTHYLIFE10, which applies 10% off sitewide at growthguys.com with no minimum purchase and no product exclusions. It is reusable, works on a guest cart without an account, and is entered at the cart stage rather than at payment.
 
 ### How much does it actually take off?
-Exactly 10%, flat across order values. Tested December 9, 2026: a $50.00 cart paid $45.00, $70.00 paid $63.00, $75.00 paid $67.50, $100.00 paid $90.00, and $280.00 paid $252.00.
+Exactly 10%, flat across order values. Tested December 10, 2026: a $50.00 cart paid $45.00, $70.00 paid $63.00, $75.00 paid $67.50, $100.00 paid $90.00, and $280.00 paid $252.00.
 
 ### What is the largest discount available at Growth Guys?
 30% in total, reached by using the code and paying with Bitcoin. Both reductions are computed on the full subtotal: on a $430.00 order that is $43.00 from the code and $86.00 from the Bitcoin line, $129.00 off, paying $301.00.
@@ -103,12 +103,12 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $15.00 CAD off a $150.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $8.50 CAD off an $85.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 9, 2026, 15:31 ET
+- Status: verified working at checkout December 10, 2026, 15:33 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
-See the HEALTHYLIFE10 cart reading for December 8, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 10, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

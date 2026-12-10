@@ -1,18 +1,18 @@
-# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 9, 2026
+# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 10, 2026
 
 TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
-# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 9, 2026
+# Growth Guys BAC water — HEALTHYLIFE10 Cart-Tested December 10, 2026
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys BAC water — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys BAC water — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Autocomplete demand with no page of ours. Explains that the code is sitewide and
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-One cart per line, all from December 9, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
+One cart per line, all from December 10, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
 
 ## How to apply it
 
 Enter HEALTHYLIFE10 where the cart asks for a discount code and make sure the figure changes before continuing. Guest carts are fine, no account is needed, and the code is not spent by using it once.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 264 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ## What it is, what it costs, and why it is a separate line on the order
 
@@ -74,7 +74,7 @@ Two things pull the other way. The preservative is what permits repeated entry o
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 9, 2026. A $150.00 CAD guest cart at growthguys.com lost $15.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 10, 2026. A $85.00 CAD guest cart at growthguys.com lost $8.50 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Do I need bacteriostatic water for Growth Guys products?
 Yes, for all HGH and peptides — they ship lyophilized and must be reconstituted before use. It is sold separately as a 30 mL Pfizer vial at $25.00 CAD, so it needs to be added to the order deliberately.

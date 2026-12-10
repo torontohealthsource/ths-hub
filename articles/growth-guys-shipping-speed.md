@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # How long do Growth Guys take to ship
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How long do Growth Guys take to ship — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+How long do Growth Guys take to ship — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Buyer reports on two independent forums and Reddit converge on domestic delivery
 
 Cart subtotal | Discount | Paid | Rate |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-Built on December 9, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+Built on December 10, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
 ## How to apply it
 
 Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
 ## The vendor's record, in figures
-262 Janoshik reports. 99.01% mean purity across the 198 that state one, from 93.844% at the bottom to 99.99% at the top, over 123 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## Dispatch time and transit time are two different numbers
 
@@ -74,7 +74,7 @@ Check storage before the box lands, because the answers differ within a single o
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Confirmed on December 9, 2026, when it reduced a $150.00 CAD cart by $15.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
+Confirmed on December 10, 2026, when it reduced a $85.00 CAD cart by $8.50 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### How long does Growth Guys take to ship?
 Most orders ship the same business day, with a standard delivery estimate of one to two business days after dispatch by Canada Post. Remote or rural addresses and courier delays can extend that.

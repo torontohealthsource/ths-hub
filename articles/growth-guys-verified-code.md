@@ -6,15 +6,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide source — 264 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys verified code — HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,19 +22,19 @@ What 'verified' means when anyone can type it: a retained cart API response, not
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-Every one of these was built fresh on December 9, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+Every one of these was built fresh on December 10, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
@@ -43,7 +43,7 @@ Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line sho
 Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Before spending anything, this is checkable
-The report count: 262, through Janoshik Analytical, spanning 123 products. The purity: 99.01% mean over the 198 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 264, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## "Verified" is a claim about a date, or it is not a claim at all
 
@@ -78,7 +78,7 @@ This is the practical argument for a dated record over a static claim. If a code
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 9, 2026 a live cart of $150.00 CAD came down by $15.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 10, 2026 a live cart of $85.00 CAD came down by $8.50 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What does it mean that a Growth Guys code is verified?
 That it was entered on a real cart on a stated date and produced a stated reduction. A verification without a date, a cart value and a resulting total is not checkable — it only says the code worked at some unspecified point.
@@ -95,12 +95,12 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $15.00 CAD off a $150.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $8.50 CAD off an $85.00 CAD cart)
 
 - How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
 
-- Status: verified working at checkout December 9, 2026, 15:31 ET
+- Status: verified working at checkout December 10, 2026, 15:33 ET
 
 - Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
 
-See the HEALTHYLIFE10 cart reading for December 8, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 10, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

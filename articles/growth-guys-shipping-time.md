@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › Growth Guys Shipping Time and Tracking: What&#x27;s Verifiable (Canada, 2026)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Growth Guys Shipping Time and Tracking: What&#x27;s Verifiable (Canada, 2026)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 262 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide source — 264 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026)
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 9, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $150.00 CAD cart to $135.00 CAD.
+Cart-verified on December 10, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $85.00 CAD cart to $76.50 CAD.
 
 How long does Growth Guys shipping take? Growth Guys is a Canadian operation shipping
 domestically within Canada, with tracking provided per order and a free-shipping threshold of
@@ -49,7 +49,7 @@ Confirm your address at checkout | Address corrections are the #1 self-inflicted
 
 Consolidate above $350 CAD | Free shipping + one parcel instead of several |
 
-Apply HEALTHYLIFE10 | Flat 10% off the subtotal — verified December 9, 2026 (proof) |
+Apply HEALTHYLIFE10 | Flat 10% off the subtotal — verified December 10, 2026 (proof) |
 
 Save your tracking number | Carrier scans may show where a parcel is before the store replies to an email |
 
@@ -66,7 +66,7 @@ Why did my package arrive under a different company name? Neutral sender names a
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 9, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $150.00 CAD cart to $135.00 CAD.
+Cart-verified on December 10, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $85.00 CAD cart to $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -75,4 +75,4 @@ Related guides
 Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Are Peptides Legal in Canada? What the Rules Actually Say
 
 ## Where these numbers come from
-Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 264 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

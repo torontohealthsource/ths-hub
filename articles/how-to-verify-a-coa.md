@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › How to Verify a Peptide COA on the Lab's Own Portal (2026)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › How to Verify a Peptide COA on the Lab's Own Portal (2026)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # How to Verify a Peptide COA on the Lab's Own Portal
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -90,4 +90,4 @@ be able to tell you how to reach it.
 One practical note: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total if you pay with Bitcoin, which the store discounts a further 20% on its own, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 264 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

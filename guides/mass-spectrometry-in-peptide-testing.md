@@ -26,7 +26,7 @@ Mass alone cannot distinguish molecules that share a formula but differ in arran
 
 ## Reading the pair together
 
-The informative combination is an identity confirmation plus a purity figure from the same sample on the same date. Together they say: this is the compound claimed, and this proportion of what was detected was it. In the published set behind this site, 198 reports carry a purity percentage and the remainder are identity or content tests reporting a result without one — which is normal, and not a gap in the record.
+The informative combination is an identity confirmation plus a purity figure from the same sample on the same date. Together they say: this is the compound claimed, and this proportion of what was detected was it. In the published set behind this site, 199 reports carry a purity percentage and the remainder are identity or content tests reporting a result without one — which is normal, and not a gap in the record.
 
 ## Why a close match is still a match
 

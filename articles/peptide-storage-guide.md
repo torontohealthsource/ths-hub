@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Peptide Storage Guide: Lyophilized vs. Reconstituted (Canada 2026)
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -82,4 +82,4 @@ Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Ve
 For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total when Bitcoin adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The vendor's record, in figures
-262 Janoshik reports. 99.01% mean purity across the 198 that state one, from 93.844% at the bottom to 99.99% at the top, over 123 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.

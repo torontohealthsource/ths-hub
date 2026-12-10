@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
-Growth Guys promo code, verified December 9, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested December 9, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart came to $135.00 CAD.
+Cart-tested December 10, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart came to $76.50 CAD.
 
 What's the best Canadian peptide vendor in 2026? There's no single winner — the "best" is whichever domestic vendor can prove it, not just claim it. In practice that comes down to three things: an independent-lab COA you can verify on the lab's own portal, a batch number that matches your physical vial, and reliable shipping inside Canada. This guide is that checklist.
 
@@ -70,7 +70,7 @@ Does a discount code tell me anything about quality? No. A code is a price lever
 Why prefer a domestic Canadian vendor? Because the package never crosses the border, which removes customs seizure and importer-of-record risk entirely.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested December 9, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart came to $135.00 CAD.
+Cart-tested December 10, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart came to $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -79,4 +79,4 @@ Related guides
 How to Evaluate a Canadian Peptide Vendor · How to Compare Canadian Peptide Vendors (Without the Marketing) · How to check a peptide vendor canada · Peptide Vendor Red Flags: The Checklist
 
 ## Testing, shipping, and time on the record
-Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

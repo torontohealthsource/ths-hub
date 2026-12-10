@@ -18,7 +18,7 @@ A certificate that exists only as a file on the seller's own server can be edite
 
 ## What the number is
 
-A purity figure is a statement about composition — how much of the sample was the named compound. Across the 198 reports in this vendor's published set that state one, the mean is 99.01%. It is not a statement about whether anything works, and no figure on this site should be read as one.
+A purity figure is a statement about composition — how much of the sample was the named compound. Across the 199 reports in this vendor's published set that state one, the mean is 99.02%. It is not a statement about whether anything works, and no figure on this site should be read as one.
 
 ## What this does not tell you
 

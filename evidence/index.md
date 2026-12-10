@@ -1,4 +1,4 @@
-# The HEALTHYLIFE10 Verification Log — 424 dated cart tests, hash-chained
+# The HEALTHYLIFE10 Verification Log — 430 dated cart tests, hash-chained
 
 -
 # The HEALTHYLIFE10 Verification Log
@@ -7,29 +7,29 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
-The December 9, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
+The December 10, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
 ## Earlier cart tests, posted publicly on the day each was run
-Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-08; today's post appears here once it has published.
+Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-10; today's post appears here once it has published.
 
-2026-12-08 — HEALTHYLIFE10 confirmed active (@growthguys.com)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@thejakeattia)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@thejakeattia)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
-- 2026-12-08 — HEALTHYLIFE10 took $10.00 CAD off a $100.00 CAD cart (@sarahcooperdiary)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
-- 2026-12-08 — HEALTHYLIFE10 took $15.00 CAD off a $150.00 CAD cart (@john.grey.life)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@john.grey.life)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@the.ike.vega)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@henley.heb)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@theharperattia)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
-- 2026-12-08 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+2026-12-10 — HEALTHYLIFE10 took $15.00 CAD off a $150.00 CAD cart (@growthguys.com)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@john.grey.life)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@john.grey.life)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@the.ike.vega)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@the.ike.vega)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@henley.heb)
+- 2026-12-10 — HEALTHYLIFE10 took $5.00 CAD off a $50.00 CAD cart (@theharperattia)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
+- 2026-12-10 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
+- 2026-12-09 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-09 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
 - 2026-12-01 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@unknown)
 - 2026-11-11 — HEALTHYLIFE10 confirmed active (@unknown)
 - 2026-10-25 — HEALTHYLIFE10 confirmed active (@randyhealthboss)
@@ -41,14 +41,14 @@ Today's test is the one at the top of this page. The entries below are earlier t
 Record | What it contains | How it can be checked |
 
 Cart ledger |
-424 tests across 102 days, 2026-08-30 to 2026-12-09. 423 returned the
+430 tests across 103 days, 2026-08-30 to 2026-12-10. 429 returned the
 stated discount. |
 Each entry is hash-chained to the one before it. Recompute any hash yourself from
 the published canonical record. |
 
 Assay reports |
-262 reports, 198 stating a
-purity figure, average 99.01%. |
+264 reports, 199 stating a
+purity figure, average 99.02%. |
 Every report resolves on Janoshik Analytical’s own portal,
 not as a file on a seller’s server. |
 

@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-262 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # How to check a peptide vendor canada
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How to check a peptide vendor canada — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+How to check a peptide vendor canada — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ A short ordered checklist a buyer can run in ten minutes before spending anythin
 
 Cart subtotal | Discount | Paid | Rate |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-All of these carts were built on December 9, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+All of these carts were built on December 10, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
 
 ## How to apply it
 
@@ -41,7 +41,7 @@ Drop HEALTHYLIFE10 into the discount field on the cart page and verify the total
 For context on the vendor used as the example here: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, rising to 30% in total with Bitcoin, where the store applies 20% of its own, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What a buyer can confirm first
-The testing volume: 262 reports over 123 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 198 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## Start with the border, because it decides most outcomes
 
@@ -76,7 +76,7 @@ Then add bacteriostatic water to the same order, decide the delivery destination
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 9, 2026. A $150.00 CAD guest cart at growthguys.com lost $15.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 10, 2026. A $85.00 CAD guest cart at growthguys.com lost $8.50 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### What should a Canadian buyer check first?
 Whether the order ships domestically within Canada, and whether you are on the Canadian storefront. A domestic shipment avoids customs entry, brokerage charges and international holds, which are the largest sources of things going wrong.

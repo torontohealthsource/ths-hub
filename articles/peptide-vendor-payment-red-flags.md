@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › Peptide Vendor Payment Red Flags: What the Checkout Screen Tells YouBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Peptide Vendor Payment Red Flags: What the Checkout Screen Tells YouBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 9, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $150.00 CAD cart into $135.00 CAD.
+Verified December 10, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $85.00 CAD cart into $76.50 CAD.
 
 What payment methods are a red flag when buying peptides in Canada? The biggest red flag is a vendor that only accepts cryptocurrency or e-Transfer with no card option, no refund path, and no verifiable Canadian business registration. A trustworthy domestic vendor gives you at least one reversible or traceable option and a real business behind it. This is a sourcing question, not a health one.
 
@@ -62,7 +62,7 @@ If you want the full checklist in one place — payment, COA, batch matching, an
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 9, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $150.00 CAD cart into $135.00 CAD.
+Verified December 10, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $85.00 CAD cart into $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -71,4 +71,4 @@ Related guides
 Peptide Vendor Red Flags: The Checklist · Vendor Communication Red Flags: The Tell Is How They Answer · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
 ## The evidence behind the vendor
-262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
+264 third-party reports, published rather than described. They come from Janoshik Analytical, cover 124 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 199 reports carrying a figure is 99.02%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

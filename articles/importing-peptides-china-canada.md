@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely WorksBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely WorksBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Importing Peptides From China to Canada: Why the Math Rarely Works
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -84,4 +84,4 @@ a buyer importing directly is at the far end of that chain with no report of the
 Disclosure of the worked example: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and reaches 30% off in total when Bitcoin adds the store's automatic 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Testing, shipping, and time on the record
-Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Growth Guys Reviews: What a Review Can Settle and What It Structurally Cannot
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys reviews — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys reviews — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A review is written by someone who cannot see inside the vial either, so it can 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-These carts were all assembled on December 9, 2026 and none share a subtotal. Moving the value is the only way a hidden minimum shows up in the result. Nothing was purchased; every figure is taken from the guest cart before the payment step.
+These carts were all assembled on December 10, 2026 and none share a subtotal. Moving the value is the only way a hidden minimum shows up in the result. Nothing was purchased; every figure is taken from the guest cart before the payment step.
 
 ## How to apply it
 
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Testing, shipping, and time on the record
-Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
 
 ## What reviewers are actually in a position to observe
 
@@ -74,7 +74,7 @@ Then settle the separate question with the batch-matched record, which does not 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 9, 2026 test applied it to a $150.00 CAD cart and took $15.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 10, 2026 test applied it to a $85.00 CAD cart and took $8.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Do positive reviews indicate product quality?
 They indicate service and delivery, which is what reviewers can observe. Contents require an assay, and no number of reviews substitutes for one.

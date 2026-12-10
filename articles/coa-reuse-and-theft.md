@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 262 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # COA Reuse and Theft, Explained
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -83,4 +83,4 @@ How to Verify a Peptide COA on the Lab's Own Portal · Does a Peptide COA Expire
 On the vendor referenced above: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) whichever way you pay, and 30% off in total with Bitcoin, where a further 20% comes off automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 262 reports from Janoshik Analytical across 123 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 198 that carry a purity figure average 99.01% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 264 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.

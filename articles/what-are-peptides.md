@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # What Are Peptides? A Beginner's Guide (Canada 2026)
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -86,4 +86,4 @@ Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules A
 Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 264 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

@@ -1,14 +1,14 @@
 # How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)
 
-Home › Guides › How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › How to Spot a Fake Peptide Testing Lab (Captive-Lab Red Flags)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # How to Spot a Fake Peptide Testing Lab
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -42,4 +42,4 @@ Growth Guys lab testing · Growth Guys Blend COAs: Why 23 of 24 Show No Purity F
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 264 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

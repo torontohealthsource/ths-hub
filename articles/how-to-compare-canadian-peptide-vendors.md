@@ -1,19 +1,19 @@
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 262 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
+Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
 
 Short answer: Comparing Canadian peptide vendors comes down to three things you can actually verify — independent testing, domestic shipping, and a track record — not the marketing on the homepage.
 
@@ -74,7 +74,7 @@ also told you something, and it cost you nothing to learn it.
 Related: buying peptides in Canada · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 9, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $150.00 CAD cart is paid at $135.00 CAD.
+Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -83,4 +83,4 @@ Related guides
 How to Evaluate a Canadian Peptide Vendor · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist) · Domestic vs Overseas Peptide Vendors: What Actually Differs · Are Peptide Reviews Online Trustworthy?
 
 ## Testing, shipping, and time on the record
-Testing: 262 Janoshik reports across 123 products, 99.01% mean purity over the 198 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

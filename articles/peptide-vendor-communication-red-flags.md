@@ -1,19 +1,19 @@
 # Vendor Communication Red Flags: The Tell Is How They Answer
 
-Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Vendor Communication Red Flags: The Tell Is How They AnswerBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 262 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Vendor Communication Red Flags: The Tell Is How They Answer
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 9, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $150.00 CAD cart to $135.00 CAD.
+Cart-verified on December 10, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $85.00 CAD cart to $76.50 CAD.
 
 Short answer: How a vendor answers a simple testing question tells you more than its entire homepage. Evasiveness is the tell.
 
@@ -78,7 +78,7 @@ last-minute change of channel is different in kind.
 Related: vendor red-flags checklist · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 9, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $150.00 CAD cart to $135.00 CAD.
+Cart-verified on December 10, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $85.00 CAD cart to $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -87,4 +87,4 @@ Related guides
 Peptide Vendor Red Flags: The Checklist · Peptide Vendor Payment Red Flags: What the Checkout Screen Tells You · How to check a peptide vendor canada · How to Choose the Best Canadian Peptide Vendor in 2026 (A Vetting Checklist)
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 262 reports covering 123 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 264 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-262 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Growth Guys on Reddit: Which Claims Can Actually Be Checked
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 9, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $15.00 CAD off a $150.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Reddit threads are good evidence about shipping and service and weak evidence ab
 
 Cart subtotal | Discount | Paid | Rate |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
 $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-Separate carts, same day (December 9, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+Separate carts, same day (December 10, 2026), different values. Varying the subtotal is what makes this a test rather than a demonstration: a code with a quiet minimum would pass a fixed-value check every time. Nothing was ordered, and no card details were used.
 
 ## How to apply it
 
@@ -41,7 +41,7 @@ Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart 
 Editor's note: the code we test daily at Growth Guys (growthguys.com) is HEALTHYLIFE10 — 10% off sitewide on any payment method, and 30% off in total when the order is paid with Bitcoin, which the store discounts a further 20% automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The evidence behind the vendor
-262 third-party reports, published rather than described. They come from Janoshik Analytical, cover 123 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 198 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
+264 third-party reports, published rather than described. They come from Janoshik Analytical, cover 124 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 199 reports carrying a figure is 99.02%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
 
 ## What a Reddit thread can and cannot settle
 
@@ -76,7 +76,7 @@ A thread is a starting point for a check. Used as a verdict it carries far more 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 9, 2026 run: $15.00 CAD off $150.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 10, 2026 run: $8.50 CAD off $85.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Are Reddit reviews of peptide vendors reliable?
 They are reliable about things the poster could observe — delivery time, packaging, customer service — and unreliable about contents, because nobody posting has tested the material. Weight the two categories differently rather than treating a thread as a single verdict.

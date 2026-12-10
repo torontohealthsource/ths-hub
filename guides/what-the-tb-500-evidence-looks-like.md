@@ -30,7 +30,7 @@ Check whether a cited study used the fragment or the parent protein, whether it 
 
 ## The published record for this item
 
-The published set we counted contains 18 report(s) naming TB-500, averaging 99.25% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 19 report(s) naming TB-500, averaging 99.25% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Animal and in vitro dominate
 

@@ -2,22 +2,22 @@
 
 -
 
-Home › Guides › Does Growth Guys Ship to Canada? What Buyers Actually AskBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Does Growth Guys Ship to Canada? What Buyers Actually AskBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 262 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 264 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # Does Growth Guys Ship to Canada? What Buyers Actually Ask
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 9, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $150.00 CAD cart to $135.00 CAD.
+Cart-tested on December 10, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $85.00 CAD cart to $76.50 CAD.
 
-Does Growth Guys ship to Canada? Yes — Growth Guys is a Canada-oriented peptide supplier, so domestic Canadian shipping is its core market. That's the main reason Canadian buyers use it: the order stays inside the country and never crosses an international border. If you order, the code HEALTHYLIFE10 takes 10% off. Verified December 9, 2026. Educational information only, not medical advice.
+Does Growth Guys ship to Canada? Yes — Growth Guys is a Canada-oriented peptide supplier, so domestic Canadian shipping is its core market. That's the main reason Canadian buyers use it: the order stays inside the country and never crosses an international border. If you order, the code HEALTHYLIFE10 takes 10% off. Verified December 10, 2026. Educational information only, not medical advice.
 
 ## What "ships to Canada" actually solves
 
@@ -37,7 +37,7 @@ Testing you can verify — a COA that resolves on the testing lab's own portal, 
 
 ## Is the HEALTHYLIFE10 code still working?
 
-As of December 2026, HEALTHYLIFE10 takes 10% off at Growth Guys. Codes come and go, so this page is cart-tested on December 9, 2026 and carries the exact date of the latest check (most recently August 26, 2026) — if you're reading it much later, use that date as the freshness stamp. For transparency: using it may earn us a commission, at no extra cost to you either way. You can see the plain terms on the bridge page.
+As of December 2026, HEALTHYLIFE10 takes 10% off at Growth Guys. Codes come and go, so this page is cart-tested on December 10, 2026 and carries the exact date of the latest check (most recently August 26, 2026) — if you're reading it much later, use that date as the freshness stamp. For transparency: using it may earn us a commission, at no extra cost to you either way. You can see the plain terms on the bridge page.
 
 ## Domestic vs overseas: why Canadians pay a little more on purpose
 
@@ -57,14 +57,14 @@ That higher domestic price isn't just markup for its own sake. Independent repor
 
 Does Growth Guys ship within Canada? Yes — it's a Canada-facing supplier, so domestic shipping is its core market.
 
-What is the Growth Guys discount code? HEALTHYLIFE10 for 10% off, verified December 9, 2026. Using it may earn us a commission, at no extra cost to you.
+What is the Growth Guys discount code? HEALTHYLIFE10 for 10% off, verified December 10, 2026. Using it may earn us a commission, at no extra cost to you.
 
 Is domestic shipping safer than importing? It avoids the customs and importer-of-record issues that come with an international parcel — that's the practical advantage.
 
 Should I pick a vendor because of the code? No. Verify testing and shipping first; the code is the last step, not the first.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 9, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $150.00 CAD cart to $135.00 CAD.
+Cart-tested on December 10, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $85.00 CAD cart to $76.50 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -73,4 +73,4 @@ Related guides
 Does Growth Guys ship to the USA · Growth Guys Coupon for Canada (2026) · "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot · Are Peptides Legal in Canada? What the Rules Actually Say
 
 ## About the vendor
-Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

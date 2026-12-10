@@ -1,26 +1,26 @@
-# Assay reports — 262 published, 36 below 98% | Toronto Health Source
+# Assay reports — 264 published, 36 below 98% | Toronto Health Source
 
 # The assay record
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-262 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+264 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 262 |
+Reports published | 264 |
 
-Stating a purity figure | 198 |
+Stating a purity figure | 199 |
 
-Average purity | 99.01% |
+Average purity | 99.02% |
 
 Below 98% | 36 |
 
 Lowest on record | 93.844% |
 
-Distinct products covered | 123 |
+Distinct products covered | 124 |
 
 A published set containing only strong results has been filtered, and a filtered set
 tells you about the filter rather than about the products. The
@@ -38,6 +38,10 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+BPC-157 / TB-500 Blend 5mg/5mg | BPCTB13 | None | — |
+
+Cagrilintide 10mg | CAG03 | 99.91% | — |
 
 KPV 10mg | KPV05 | 99.24% | — |
 
@@ -195,9 +199,5 @@ GHK-Cu 70mg | GHK09 | 99.005% | — |
 
 Pinealon 10mg | PIN01 | 99.39% | — |
 
-ARA-290 10mg | ARA01 | 99.87% | — |
-
-AOD-9604 2.5mg | AOD01 | 99.48% | — |
-
-Showing 80 of 262 reports. Last
-harvested 2026-12-09.
+Showing 80 of 264 reports. Last
+harvested 2026-12-10.

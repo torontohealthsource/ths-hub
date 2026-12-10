@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › What Does ISO 17025 Mean for a Peptide Lab?By Toronto Health SourceUpdated December 9, 2026
+Home › Guides › What Does ISO 17025 Mean for a Peptide Lab?By Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # What Does ISO 17025 Mean for a Peptide Lab?
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -91,4 +91,4 @@ that claims the first while having neither.
 Editor's note: the code we test daily at Growth Guys (growthguys.com) is HEALTHYLIFE10 — 10% off sitewide on any payment method, and 30% off in total when the order is paid with Bitcoin, which the store discounts a further 20% automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## About the vendor
-Growth Guys publishes 262 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 198 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

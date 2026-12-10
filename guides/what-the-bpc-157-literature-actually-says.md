@@ -30,7 +30,7 @@ A registered, adequately powered human trial with published results. Until one e
 
 ## The published record for this item
 
-The published set we counted contains 23 report(s) naming BPC-157, averaging 99.6% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 24 report(s) naming BPC-157, averaging 99.6% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## A large preclinical literature, little else
 

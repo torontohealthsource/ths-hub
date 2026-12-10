@@ -10,7 +10,7 @@ A discount code goes in at the cart review stage, before any address or payment 
 
 ## The cart stage is not the payment stage
 
-A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 2534 code-and-cart reads behind this site was taken that way and stopped there.
+A discount code is entered at the cart review stage, before any address or payment step. That ordering is not a detail — it is what makes a code testable without committing to anything. You can watch the discount line appear and then close the tab, and nothing has been bought, no account made, no card entered. Every one of the 2570 code-and-cart reads behind this site was taken that way and stopped there.
 
 ## What you are looking for
 
@@ -26,7 +26,7 @@ Nothing past the cart. A code that applies cleanly says nothing about shipping, 
 
 ## What a failed application looks like
 
-A code that does not apply produces one of three things, and they mean different things. An error naming a minimum means the basket is below a threshold. An error naming an excluded product means the code is fine and the item is not. And a silent non-event — no line, no error — usually means a code is already attached to the cart from an earlier visit or a referral link. Of 2534 reads behind this site, the one that returned nothing was the third kind, and it worked again on the next run hours later without anything changing. A single failure is a reading, not a verdict.
+A code that does not apply produces one of three things, and they mean different things. An error naming a minimum means the basket is below a threshold. An error naming an excluded product means the code is fine and the item is not. And a silent non-event — no line, no error — usually means a code is already attached to the cart from an earlier visit or a referral link. Of 2570 reads behind this site, the one that returned nothing was the third kind, and it worked again on the next run hours later without anything changing. A single failure is a reading, not a verdict.
 
 ## What to do when there is no code field at all
 

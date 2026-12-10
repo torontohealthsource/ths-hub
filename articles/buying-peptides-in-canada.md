@@ -2,15 +2,15 @@
 
 -
 
-Home › Guides › Buying Peptides in Canada (2026): A Practical Sourcing GuideBy Toronto Health SourceUpdated December 9, 2026
+Home › Guides › Buying Peptides in Canada (2026): A Practical Sourcing GuideBy Toronto Health SourceUpdated December 10, 2026
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 262 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # Buying Peptides in Canada (2026): A Practical Sourcing Guide
 
-Growth Guys promo code, verified December 9, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 How do you buy peptides in Canada? Buy from a domestic (Canadian) vendor to avoid customs delays and seizures, and choose one whose purity is confirmed by independent, third-party lab testing — not just a PDF the vendor uploaded. Peptides here are sold for research and educational purposes only; they are not approved for human use.
 
@@ -54,4 +54,4 @@ Are Peptides Legal in Canada? What the Rules Actually Say · Peptides and Canada
 For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total when Bitcoin adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 262 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 198 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 123 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 264 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
