@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated December 10, 2026
+Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated December 11, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canadian research peptides · independently tested
 
 # Peptide Storage Guide: Lyophilized vs. Reconstituted (Canada 2026)
 
-Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -83,3 +83,13 @@ For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off
 
 ## The vendor's record, in figures
 264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+
+## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
+
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+
+Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.

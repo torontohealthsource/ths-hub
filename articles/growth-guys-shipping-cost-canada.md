@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies
 
-Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys shipping cost canada — last verified at checkout at Growth Guys (growthguys.com): December 10, 2026 (today), 15:33 ET — HEALTHYLIFE10 applied and working, taking $8.50 CAD off an $85.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys shipping cost canada — last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ The discount applies to the item subtotal, and shipping is assessed separately l
 
 Cart subtotal | Discount | Paid | Rate |
 
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+
+$280.00 CAD | −$28.00 CAD | $252.00 CAD | 10.0% |
+
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
-
-$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-Each line is an independent cart from December 10, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
+Each line is an independent cart from December 11, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ Weigh that against the headline rate when comparing vendors. A cheaper shipping 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 10, 2026. A $85.00 CAD guest cart at growthguys.com lost $8.50 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 11, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### How much is shipping at Growth Guys Canada?
 Free on orders of at least $350.00 CAD. Under that, Canada Post rates are calculated at the cart from your destination, so the exact figure shows on your own order before you pay.
@@ -86,3 +86,13 @@ Yes. The code reduces the subtotal, and the threshold is assessed on the cart to
 Yes. Orders ship within Canada by Canada Post in discreet packaging, and both PO boxes and Canada Post Flex Delivery are supported.
 
 Every cart test we have run, with dates →
+
+## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
+
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+
+Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.

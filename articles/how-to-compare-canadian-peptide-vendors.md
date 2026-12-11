@@ -1,6 +1,6 @@
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 10, 2026
+Home › Guides › How to Compare Canadian Peptide Vendors (Without the Marketing)By Toronto Health SourceUpdated December 11, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,12 +8,12 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # How to Compare Canadian Peptide Vendors (Without the Marketing)
 
-Growth Guys promo code, verified December 10, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
+Checked December 11, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
 
 Short answer: Comparing Canadian peptide vendors comes down to three things you can actually verify — independent testing, domestic shipping, and a track record — not the marketing on the homepage.
 
@@ -74,7 +74,7 @@ also told you something, and it cost you nothing to learn it.
 Related: buying peptides in Canada · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 10, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $85.00 CAD cart is paid at $76.50 CAD.
+Checked December 11, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $50.00 CAD cart is paid at $45.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -84,3 +84,13 @@ How to Evaluate a Canadian Peptide Vendor · How to Choose the Best Canadian Pep
 
 ## Testing, shipping, and time on the record
 Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+
+## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
+
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+
+Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.

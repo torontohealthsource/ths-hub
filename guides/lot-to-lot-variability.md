@@ -22,7 +22,7 @@ A product name is shared by every lot ever sold under it. Only the lot or batch 
 
 ## Repeat testing is the expensive signal
 
-Testing one lot of a product is cheap and proves little. Testing the same product across several lots costs real money and is the only way a buyer can see whether quality held. In the record behind this site, 264 reports cover 99 distinct products, and a substantial minority of those products appear more than once under different run numbers.
+Testing one lot of a product is cheap and proves little. Testing the same product across several lots costs real money and is the only way a buyer can see whether quality held. In the record behind this site, 264 reports cover 100 distinct products, and a substantial minority of those products appear more than once under different run numbers.
 
 ## What to ask when your lot is missing
 

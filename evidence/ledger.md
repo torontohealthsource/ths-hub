@@ -1,13 +1,98 @@
-# Cart ledger — 430 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 435 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-430 tests across 103 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+435 tests across 104 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-11T15:30:58-05:00
+Product | Sermorelin 10mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-11T15:30:58-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 62b14bd4e5efae0e2c4962920d515109734fd7b6d629b23791817c18a1ac7152 |
+
+This hash | a72412a092bcf55f643644d002ed121e4a3a2029c0af37e2bb0ab3cdda276924 |
+
+### 2026-12-11T00:41:37-05:00
+Product | LL-37 10mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "LL-37 10mg", "run_at": "2026-12-11T00:41:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | ecbefc97a179571a138721516e23754a9f2e3e82cae5b2a15fc614f2d4b10ada |
+
+This hash | 62b14bd4e5efae0e2c4962920d515109734fd7b6d629b23791817c18a1ac7152 |
+
+### 2026-12-11T00:30:51-05:00
+Product | BPC-157 5mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "BPC-157 5mg", "run_at": "2026-12-11T00:30:51-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | fa9650453b110289f38180451b0fd5cd526df6091b236c9d18afd0d7f3e1ef52 |
+
+This hash | ecbefc97a179571a138721516e23754a9f2e3e82cae5b2a15fc614f2d4b10ada |
+
+### 2026-12-11T00:10:28-05:00
+Product | hCG 7,000 IU |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "hCG 7,000 IU", "run_at": "2026-12-11T00:10:28-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 8c85e17df1168d7104e34d335608a164697735bb2e44ad44ff9c78b9effcc709 |
+
+This hash | fa9650453b110289f38180451b0fd5cd526df6091b236c9d18afd0d7f3e1ef52 |
+
+### 2026-12-10T22:16:21-05:00
+Product | Retatrutide 20mg |
+
+Subtotal | $140.00 CAD |
+
+Discount | $14.00 CAD |
+
+Total | $126.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.00 CAD", "product": "Retatrutide 20mg", "run_at": "2026-12-10T22:16:21-05:00", "status": "PASS", "subtotal": "$140.00 CAD", "total": "$126.00 CAD"} |
+
+Previous hash | 43cce5efab1841477715ab3fbc0a9df5cb47cf597cb1551b7e6a8d1dc8632a83 |
+
+This hash | 8c85e17df1168d7104e34d335608a164697735bb2e44ad44ff9c78b9effcc709 |
 
 ### 2026-12-10T15:33:07-05:00
 Product | Retatrutide 10mg |
@@ -944,89 +1029,4 @@ Previous hash | 731ef2cea89195a1a3dcd8568d1bf39f09c449b2f572b20d925d2e4fbc9df6cc
 
 This hash | 0106eddc34fa18986053056914a5dbbd93125c6809d6eb3d1bd2a568bdc3b38d |
 
-### 2026-11-30T22:15:55-05:00
-Product | Retatrutide 10mg |
-
-Subtotal | $64.00 CAD |
-
-Discount | $6.40 CAD |
-
-Total | $57.60 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.40 CAD", "product": "Retatrutide 10mg", "run_at": "2026-11-30T22:15:55-05:00", "status": "PASS", "subtotal": "$64.00 CAD", "total": "$57.60 CAD"} |
-
-Previous hash | 8b70d42db0a7bd79206679a1f8399fba6c749ce433dc8c770dd42e8cb4005823 |
-
-This hash | 731ef2cea89195a1a3dcd8568d1bf39f09c449b2f572b20d925d2e4fbc9df6cc |
-
-### 2026-11-30T15:31:30-05:00
-Product | Sermorelin 10mg |
-
-Subtotal | $60.00 CAD |
-
-Discount | $6.00 CAD |
-
-Total | $54.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Sermorelin 10mg", "run_at": "2026-11-30T15:31:30-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
-
-Previous hash | 763a2583be8eb5790109baa39df3fb170ca2cf0ec585ab3f1f2622d2aca26176 |
-
-This hash | 8b70d42db0a7bd79206679a1f8399fba6c749ce433dc8c770dd42e8cb4005823 |
-
-### 2026-11-30T00:30:47-05:00
-Product | CJC-1295 with DAC 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-11-30T00:30:47-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 3e5a22d79ced2cb47386bc4e3a98b773bd7af4e83e7e6e1458851317a3aa5168 |
-
-This hash | 763a2583be8eb5790109baa39df3fb170ca2cf0ec585ab3f1f2622d2aca26176 |
-
-### 2026-11-30T00:12:21-05:00
-Product | Orforglipron 6mg Tablets |
-
-Subtotal | $140.00 CAD |
-
-Discount | $14.00 CAD |
-
-Total | $126.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.00 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-11-30T00:12:21-05:00", "status": "PASS", "subtotal": "$140.00 CAD", "total": "$126.00 CAD"} |
-
-Previous hash | cd0685320281d081a2c10d0575089f3d8e6e4bd4bacd30c353a15c0e29cba924 |
-
-This hash | 3e5a22d79ced2cb47386bc4e3a98b773bd7af4e83e7e6e1458851317a3aa5168 |
-
-### 2026-11-30T00:10:46-05:00
-Product | MOTS-c 10mg |
-
-Subtotal | $32.00 CAD |
-
-Discount | $3.20 CAD |
-
-Total | $28.80 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.20 CAD", "product": "MOTS-c 10mg", "run_at": "2026-11-30T00:10:46-05:00", "status": "PASS", "subtotal": "$32.00 CAD", "total": "$28.80 CAD"} |
-
-Previous hash | 073220aa4ee319195d68dd1631dd1240368ecf77431983d3484cbe98c96ed30f |
-
-This hash | cd0685320281d081a2c10d0575089f3d8e6e4bd4bacd30c353a15c0e29cba924 |
-
-Showing the most recent 60 of 430 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 435 entries. The chain begins 2026-08-30.
