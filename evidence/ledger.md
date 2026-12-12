@@ -1,13 +1,30 @@
-# Cart ledger — 439 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 440 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-439 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+440 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-12T15:31:00-05:00
+Product | Cagrilintide 10mg |
+
+Subtotal | $90.00 CAD |
+
+Discount | $9.00 CAD |
+
+Total | $81.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Cagrilintide 10mg", "run_at": "2026-12-12T15:31:00-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
+
+Previous hash | 7dfc7e5a1bd69ea15d019c0ded0b6236c69e9270c9f4bcc808910c288e84aa4b |
+
+This hash | 6ace7eea5a71cfbdb0055a3d31e5cf13e4d09dcd6e898217f363ba43974f52d0 |
 
 ### 2026-12-12T00:49:16-05:00
 Product | Cardiogen 20mg |
@@ -1012,21 +1029,4 @@ Previous hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7
 
 This hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d |
 
-### 2026-12-01T15:31:05-05:00
-Product | MOTS-c 40mg |
-
-Subtotal | $120.00 CAD |
-
-Discount | $12.00 CAD |
-
-Total | $108.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-01T15:31:05-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
-
-Previous hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831 |
-
-This hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7 |
-
-Showing the most recent 60 of 439 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 440 entries. The chain begins 2026-08-30.

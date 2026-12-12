@@ -1,4 +1,4 @@
-# The HEALTHYLIFE10 Verification Log — 439 dated cart tests, hash-chained
+# The HEALTHYLIFE10 Verification Log — 440 dated cart tests, hash-chained
 
 -
 # The HEALTHYLIFE10 Verification Log
@@ -7,28 +7,29 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
+The December 12, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
 ## Earlier cart tests, posted publicly on the day each was run
-Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-11; today's post appears here once it has published.
+Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-12; today's post appears here once it has published.
 
-2026-12-11 — HEALTHYLIFE10 confirmed active (@growthguys.com)
+2026-12-12 — HEALTHYLIFE10 took $5.00 CAD off a $50.00 CAD cart (@growthguys.com)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-12 — HEALTHYLIFE10 took $7.00 CAD off a $70.00 CAD cart (@thejakeattia)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@john.grey.life)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@john.grey.life)
+- 2026-12-12 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@the.ike.vega)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@henley.heb)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@theharperattia)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
+- 2026-12-12 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
 - 2026-12-11 — HEALTHYLIFE10 took $5.00 CAD off a $50.00 CAD cart (@jay.growthguys)
 - 2026-12-11 — HEALTHYLIFE10 took $5.00 CAD off a $50.00 CAD cart (@jay.growthguys)
 - 2026-12-11 — HEALTHYLIFE10 confirmed active (@thejakeattia)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@thejakeattia)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@uru.not.a.guru)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@john.grey.life)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@john.grey.life)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@the.ike.vega)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@henley.heb)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@theharperattia)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@thejakeattia)
-- 2026-12-11 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
 - 2026-12-01 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@unknown)
 - 2026-11-11 — HEALTHYLIFE10 confirmed active (@unknown)
 - 2026-10-25 — HEALTHYLIFE10 confirmed active (@randyhealthboss)
@@ -40,7 +41,7 @@ Today's test is the one at the top of this page. The entries below are earlier t
 Record | What it contains | How it can be checked |
 
 Cart ledger |
-439 tests across 105 days, 2026-08-30 to 2026-12-12. 438 returned the
+440 tests across 105 days, 2026-08-30 to 2026-12-12. 439 returned the
 stated discount. |
 Each entry is hash-chained to the one before it. Recompute any hash yourself from
 the published canonical record. |
