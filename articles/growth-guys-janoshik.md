@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # Growth Guys Janoshik Reports: All 244, and Where They Resolve
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 

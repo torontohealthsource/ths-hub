@@ -1,6 +1,6 @@
 # Peptide Vendor Red Flags: The Checklist (2026)
 
-Home › Guides › Peptide Vendor Red Flags: The Checklist (2026)By Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Peptide Vendor Red Flags: The Checklist (2026)By Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -8,7 +8,7 @@ Canadian research peptides · independently tested
 
 # Peptide Vendor Red Flags: The Checklist
 
-Growth Guys promo code, verified December 11, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

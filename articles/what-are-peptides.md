@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ The best-documented peptide source in Canada — 264 independent reports, 93.844
 
 # What Are Peptides? A Beginner's Guide (Canada 2026)
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Peptides and Canada Customs: What Actually Happens at the BorderBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Peptides and Canada Customs: What Actually Happens at the BorderBy Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Independent testing at 264 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # Peptides and Canada Customs: What Actually Happens at the Border
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 11, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+Cart-verified on December 12, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
 
 What happens if peptides get stopped at Canada customs? An international peptide parcel can be held or seized, and you become the "importer of record" of an unapproved product. That's the practical reason many Canadian buyers choose a vendor that ships domestically — when nothing crosses the border, there's nothing for customs to stop. Educational information only, not legal advice.
 
@@ -68,7 +68,7 @@ Am I responsible if customs stops my order? On a personal international order yo
 Is buying direct from overseas cheaper? Per unit it can look cheaper, but seizure risk, bulk minimums, and no buyer protection usually erase the saving for an individual.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 11, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
+Cart-verified on December 12, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $50.00 CAD cart to $45.00 CAD.
 
 Or run the free vendor-check quiz →
 

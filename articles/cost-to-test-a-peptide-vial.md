@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › How Much Does It Cost to Test Your Own Peptide Vial?By Toronto Health SourceUpdated December 11, 2026
+Home › Guides › How Much Does It Cost to Test Your Own Peptide Vial?By Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Documented rather than described: 264 independent lab reports, a purity floor ke
 
 # How Much Does It Cost to Test Your Own Peptide Vial?
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 

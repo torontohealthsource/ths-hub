@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Does a Peptide COA Expire? What the Date Really MeansBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Does a Peptide COA Expire? What the Date Really MeansBy Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Canada’s most documented peptide source — 264 independent lab reports, a pub
 
 # Does a Peptide COA Expire? What the Date Really Means
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 11, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+Verified at checkout December 12, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
 
 Short answer: A COA is a snapshot of one batch tested on one date. It doesn't "expire" like milk — but an old COA tied to a batch you're not actually buying tells you little about the vial in your cart. Batch-matching matters more than the calendar.
 
@@ -77,7 +77,7 @@ the vial's condition; the buyer's own handling is a much better one.
 Related: COA reuse and theft · how to verify a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 11, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+Verified at checkout December 12, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
 
 Or run the free vendor-check quiz →
 

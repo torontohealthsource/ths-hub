@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canadian research peptides · independently tested
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.

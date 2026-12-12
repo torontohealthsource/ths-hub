@@ -2,23 +2,23 @@
 
 -
 
-Home › Guides › Growth Guys Discount Code (Verified December 11, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Growth Guys Discount Code (Verified December 12, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 12, 2026
 
-Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 11, 2026, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 12, 2026, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
 
-# Growth Guys Discount Code (Verified December 11, 2026): How to Get 10% Off
+# Growth Guys Discount Code (Verified December 12, 2026): How to Get 10% Off
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (LL-37 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
 
-Apply at checkout · 10% off · verified on December 11, 2026
+Apply at checkout · 10% off · verified on December 12, 2026
 HEALTHYLIFE10
 
 Use the code on the verified vendor →

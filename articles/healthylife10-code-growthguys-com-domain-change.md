@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn&#x27;t AffectBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn&#x27;t AffectBy Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,14 +10,14 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
 Checked on December 11, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $50.00 CAD cart paid $45.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
-Does HEALTHYLIFE10 still work now that Growth Guys is on growthguys.com? Yes. The code still takes 10% off at checkout on the new domain (verified December 11, 2026). A discount code lives in the store's checkout system, not in the web address, so moving from growthguys.is to growthguys.com left every code untouched.
+Does HEALTHYLIFE10 still work now that Growth Guys is on growthguys.com? Yes. The code still takes 10% off at checkout on the new domain (verified December 12, 2026). A discount code lives in the store's checkout system, not in the web address, so moving from growthguys.is to growthguys.com left every code untouched.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
@@ -63,7 +63,7 @@ One practical note for late July 2026: the store is currently showing a notice t
 
 ## The bottom line
 
-- HEALTHYLIFE10 = 10% off, working on growthguys.com (verified December 11, 2026).
+- HEALTHYLIFE10 = 10% off, working on growthguys.com (verified December 12, 2026).
 
 - The domain change affected nothing about codes, links or the catalogue.
 

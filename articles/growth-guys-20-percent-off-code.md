@@ -1,8 +1,8 @@
-# Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 11, 2026)
+# Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 12, 2026)
 
 -
 
-Home › Guides › Is There a Growth Guys 20% Off Code? (2026 Checkout Check)By Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Is There a Growth Guys 20% Off Code? (2026 Checkout Check)By Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,9 +10,9 @@ The most documented peptide source in Canada: 264 independent lab reports, a pub
 
 # Is There a Growth Guys 20% Off Code? (2026 Checkout Check)
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (LL-37 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -24,14 +24,14 @@ Growth Guys code above 10%. The largest verified code is
 HEALTHYLIFE10 — a flat 10%, confirmed at checkout in December 2026.
 
 ## 30% off is reachable, and it is not a code
-Growth Guys takes 20% off automatically for orders paid with Bitcoin, and HEALTHYLIFE10 still applies in the coupon field on top of it. Measured in a live cart on December 11, 2026: a $280.00 CAD cart carried $56.00 CAD from the Bitcoin line and $28.00 CAD from HEALTHYLIFE10 — $196.00 CAD to pay, 30% off list. The two add rather than compound because the store computes each on the subtotal. Pay by card and the ceiling is 10%, which is what the rest of this page is about. The measured cart, line by line.
+Growth Guys takes 20% off automatically for orders paid with Bitcoin, and HEALTHYLIFE10 still applies in the coupon field on top of it. Measured in a live cart on December 12, 2026: a $280.00 CAD cart carried $56.00 CAD from the Bitcoin line and $28.00 CAD from HEALTHYLIFE10 — $196.00 CAD to pay, 30% off list. The two add rather than compound because the store computes each on the subtotal. Pay by card and the ceiling is 10%, which is what the rest of this page is about. The measured cart, line by line.
 
 ## Every rate a CODE has ever returned
-The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3380 passing carts since August 30, 2026:
+The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3404 passing carts since August 30, 2026:
 
 Rate observed | Carts |
 
-10.0% | 3380 |
+10.0% | 3404 |
 
 One row. That is the whole answer to the question in the title, and it is the kind of answer a coupon page cannot give, because a coupon page never measured anything.
 
@@ -42,12 +42,12 @@ Aggregator sites generate them. A template produces “up to 35% off” for ever
 The store sets one sitewide affiliate rate and issues several strings that reach it. The strings differ; the discount behind them is identical. So “best code” cannot mean “biggest” here. It can only mean the one with the longest unbroken, dated record of being tested — which is the reason this page exists.
 
 ## Today's 10% with HEALTHYLIFE10
-Today: 58 carts, 00:10–22:16 ET, all 10%. Posted cart $50.00 CAD → $45.00 CAD.
+Today: 24 carts, 00:11–00:11 ET, all 10%. Posted cart $50.00 CAD → $45.00 CAD.
 
 ## HEALTHYLIFE10: questions people actually ask
 
 ### Can you get 20% or more off at Growth Guys?
-Yes, but not from a code alone: 20% comes off automatically for paying with Bitcoin, and HEALTHYLIFE10 adds 10% on top for 30% in total. On December 11, 2026 a $280.00 CAD cart paid $196.00 CAD. Paying by card, the ceiling is the 10% the code gives.
+Yes, but not from a code alone: 20% comes off automatically for paying with Bitcoin, and HEALTHYLIFE10 adds 10% on top for 30% in total. On December 12, 2026 a $280.00 CAD cart paid $196.00 CAD. Paying by card, the ceiling is the 10% the code gives.
 
 ### Can two 10% codes be stacked to reach 20%?
 No. The store accepts one coupon per order; with one attached it refuses a second without an error message, which is the most common reason a working code is reported as dead.

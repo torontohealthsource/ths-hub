@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Coupon for Canada (2026): HEALTHYLIFE10 = 10% OffBy Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Growth Guys Coupon for Canada (2026): HEALTHYLIFE10 = 10% OffBy Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,13 +10,13 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # Growth Guys Coupon for Canada (2026)
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (LL-37 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
-The Canadian coupon: use HEALTHYLIFE10 at checkout for 10% off. Growth Guys ships domestically within Canada (no border risk) and uses independent third-party lab testing. Verified December 11, 2026.
+The Canadian coupon: use HEALTHYLIFE10 at checkout for 10% off. Growth Guys ships domestically within Canada (no border risk) and uses independent third-party lab testing. Verified December 12, 2026.
 
-Domestic Canada · 10% off · verified on December 11, 2026
+Domestic Canada · 10% off · verified on December 12, 2026
 HEALTHYLIFE10
 
 Use the coupon →

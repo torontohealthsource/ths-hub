@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)By Toronto Health SourceUpdated December 11, 2026
+Home › Guides › Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)By Toronto Health SourceUpdated December 12, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canada’s most documented peptide supply: 264 independent lab reports, a floor 
 
 # Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
-Growth Guys promo code, verified December 11, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -19,7 +19,7 @@ Checked December 11, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys
 
 Is there a Growth Guys code for HGH? Yes — the sitewide 10% applies to HGH kits like
 everything else. HEALTHYLIFE10 takes a flat 10%
-off at growthguys.com, cart-tested December 11, 2026. Because HGH kits are higher-priced, the
+off at growthguys.com, cart-tested December 12, 2026. Because HGH kits are higher-priced, the
 dollar saving is the largest of any category — 10% off a $430 kit is $43, and the code has no cap.
 
 ## Why the code matters more on HGH than on peptides
@@ -59,7 +59,7 @@ Any of the three — same 10%. Full list with dates: every code that actually wo
 
 ## Common questions
 
-Does HEALTHYLIFE10 work on HGH kits? Yes — flat 10% sitewide including HGH, no exclusions, cart-tested December 11, 2026 (a $430 kit tested to $387).
+Does HEALTHYLIFE10 work on HGH kits? Yes — flat 10% sitewide including HGH, no exclusions, cart-tested December 12, 2026 (a $430 kit tested to $387).
 
 Is there a bigger discount on HGH specifically? No. The flat 10% is the verified rate; because HGH is high-priced, that 10% is already the largest dollar saving of any category.
 

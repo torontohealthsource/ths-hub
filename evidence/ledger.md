@@ -1,13 +1,47 @@
-# Cart ledger — 436 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 438 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-436 tests across 104 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+438 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-12T00:11:32-05:00
+Product | Telmisartan 40mg Tablets |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-12-12T00:11:32-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | cbb796cd0562a1738cdc4c7845071c1b5b52f4176e2dcfce024ac237371ead6a |
+
+This hash | 93dfffaf760b16d1ff35d4352822fca440daf7ef9891715a8b5e9e6b7791889a |
+
+### 2026-12-12T00:11:03-05:00
+Product | Orforglipron 6mg Tablets |
+
+Subtotal | $175.00 CAD |
+
+Discount | $17.50 CAD |
+
+Total | $157.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-12T00:11:03-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
+
+Previous hash | b517f44444325b28909063ba164407046a3a61c87cc8d5a17a04c27226990fc1 |
+
+This hash | cbb796cd0562a1738cdc4c7845071c1b5b52f4176e2dcfce024ac237371ead6a |
 
 ### 2026-12-11T22:16:03-05:00
 Product | MOTS-c 20mg |
@@ -995,38 +1029,4 @@ Previous hash | e0e185dabe20dc1219d7c06f439b06530ee84858bb926e8e6b6f6534b01a0be7
 
 This hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831 |
 
-### 2026-12-01T00:30:52-05:00
-Product | Semaglutide 5mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Semaglutide 5mg", "run_at": "2026-12-01T00:30:52-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 23d53a8cdb5e1f8ff37b7ccd5a18a3ae345e436585d26220e7bfc0502cbc3bc5 |
-
-This hash | e0e185dabe20dc1219d7c06f439b06530ee84858bb926e8e6b6f6534b01a0be7 |
-
-### 2026-12-01T00:10:51-05:00
-Product | Melanotan-1 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Melanotan-1 10mg", "run_at": "2026-12-01T00:10:51-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 0106eddc34fa18986053056914a5dbbd93125c6809d6eb3d1bd2a568bdc3b38d |
-
-This hash | 23d53a8cdb5e1f8ff37b7ccd5a18a3ae345e436585d26220e7bfc0502cbc3bc5 |
-
-Showing the most recent 60 of 436 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 438 entries. The chain begins 2026-08-30.
