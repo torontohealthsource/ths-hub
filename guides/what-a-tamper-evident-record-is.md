@@ -18,7 +18,7 @@ Each entry's identifier is a hash of the previous entry's identifier joined to t
 
 ## How to check it without trusting us
 
-The ledger publishes each entry's canonical record and both hashes, so the check needs nothing from us beyond the page. There are 435 entries across 104 days. Recomputing them requires only a SHA-256 implementation, which every operating system already has.
+The ledger publishes each entry's canonical record and both hashes, so the check needs nothing from us beyond the page. There are 436 entries across 104 days. Recomputing them requires only a SHA-256 implementation, which every operating system already has.
 
 ## What this does not tell you
 

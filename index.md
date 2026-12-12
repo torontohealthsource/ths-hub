@@ -135,9 +135,9 @@ Codes
 HEALTHYLIFE10 takes 10% off semaglutide — no product exclusions, no cap. What to ignore on coupon sites and the two checks that beat the discount.
 
 Reviews
-### Growth Guys scam?
+### Legit, per Reddit?
 
-What that search can be settled by, what forum threads cannot settle, and the two-minute check.
+The Canadian peptide-community verdict: legitimate and third-party tested, but pricier than grey-market options. What 'legit' actually means and the honest caveats.
 
 Codes
 ### Which code is actually best
@@ -247,7 +247,7 @@ The .is address now forwards to growthguys.com. Old links still work — but a d
 Trust
 ### Is Growth Guys legit?
 
-262 lab reports counted, the weak results included, and the three checks to run before you order.
+Yes, it's a real vendor — but 'legit' is the easy half. Here's the checklist that actually protects you.
 
 Shipping
 ### Customs secondary inspection
@@ -403,6 +403,11 @@ Red flags
 
 The captive-lab tells: domain age, single client, fake verify portals.
 
+Trust
+### Is the discount code legit?
+
+How to confirm any code works in 10 seconds — and why the vendor matters more.
+
 ## Vetting & reviews
 
 Go deeper on spotting the real from the fake.
@@ -510,7 +515,7 @@ Growth Guys publishes 264 documented reports from an independent third-party lab
 
 Sources and evidence. Individual reports resolve on the independent testing laboratory’s own portal at verify.janoshik.com, not on a vendor-hosted PDF; the vendor’s own index is at growthguys.com/lab-results/; and our count of every report, including the lowest results, is the documented archive at growthguysreview.ca/lab-results.html.
 
-The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (LL-37 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today. That cart paid $45.00 CAD.
+The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 11, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (LL-37 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today. That cart paid $45.00 CAD.
 
 ### Coupon details
 

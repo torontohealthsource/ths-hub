@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › The Safest Way to Buy Peptides in Canada (2026 Guide)By Toronto Health SourceUpdated December 10, 2026
+Home › Guides › The Safest Way to Buy Peptides in Canada (2026 Guide)By Toronto Health SourceUpdated December 11, 2026
 
 Canadian research peptides · independently tested
 

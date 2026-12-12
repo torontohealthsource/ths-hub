@@ -52,7 +52,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin
 
-- Growth Guys Discount Code (Verified December 11, 2026) — 10% Off, 30% With Bitcoin
+- Growth Guys Discount Code HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
 - Growth Guys First-Order Promo Code: What's Real for New Buyers (Canada, 2026)
 
@@ -64,7 +64,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - HEALTHYLIFE10: 10% Off, 30% Bitcoin — Works on Every Reorder
 
-- Growth Guys Promo Code Reddit — What the Threads Say vs a Dated Test (December 11, 2026)
+- Growth Guys Promo Code Reddit — What the Threads Say vs a Dated Test
 
 - Growth Guys Promo Code Today: HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
@@ -82,7 +82,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect
 
-- Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? (Verified December 11, 2026)
+- Is HEALTHYLIFE10 a Valid Growth Guys Discount Code? Checked Daily
 
 - Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
@@ -472,7 +472,7 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 435 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 436 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-11 | Toronto Health Source
 
