@@ -12,7 +12,7 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 The Canadian coupon: use HEALTHYLIFE10 at checkout for 10% off. Growth Guys ships domestically within Canada (no border risk) and uses independent third-party lab testing. Verified December 12, 2026.
 

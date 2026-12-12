@@ -14,11 +14,11 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $280.00 CAD cart paid $196.00 CAD on December 12, 2026.
 
@@ -26,7 +26,7 @@ Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 sta
 The banner on growthguys.com reads: All orders paid by Bitcoin are now subject to a storewide 15% discount!. In the cart this is an automatic line, “btcpaygf_default”, that attaches the moment Bitcoin is chosen as the payment method. Nothing has to be typed for it, and it applies to the whole catalogue, including the highest-priced kits.
 
 ## What HEALTHYLIFE10 does on top of it
-HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 12, 2026 at 00:13 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two are added rather than compounded because the store computes each on the subtotal; a catalogue sale followed by a code would have landed at 23.5%, and this does not.
+HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 12, 2026 at 00:51 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two are added rather than compounded because the store computes each on the subtotal; a catalogue sale followed by a code would have landed at 23.5%, and this does not.
 
 ## How to get 30% off at Growth Guys
 Add what you need at growthguys.com.

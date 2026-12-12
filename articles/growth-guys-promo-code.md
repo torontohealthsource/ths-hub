@@ -14,11 +14,11 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 

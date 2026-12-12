@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -35,9 +35,9 @@ Three things decide whether a Reddit mention is worth acting on, and none of the
 Across the Growth Guys review threads in the Canadian peptide subreddits, the code that comes up is HEALTHYLIFE10, most often in a one-line confirmation that it applied on someone's order. Nobody in those threads claims a larger rate, because there isn't one: the store's discount is a flat 10%. The threads themselves, quoted briefly and linked, are collected on growthguysreview.ca.
 
 ## HEALTHYLIFE10, the dated alternative
-A thread cannot tell you whether a code works today. A daily test can. On December 12, 2026, HEALTHYLIFE10 was entered in 24 guest carts at growthguys.com; the last confirmation was at 00:11 ET.
+A thread cannot tell you whether a code works today. A daily test can. On December 12, 2026, HEALTHYLIFE10 was entered in 36 guest carts at growthguys.com; the last confirmation was at 00:49 ET.
 
-For comparison with anything you read in a thread: today's machine result is 24 guest carts, 00:11 to 00:11 ET, every one at exactly 10%, the posted cart $50.00 CAD → $45.00 CAD.
+For comparison with anything you read in a thread: today's machine result is 36 guest carts, 00:11 to 00:49 ET, every one at exactly 10%, the posted cart $50.00 CAD → $45.00 CAD.
 
 ## If you are going to post about it
 Say which cart it worked on and when. A comment that names a date and a figure is worth more to the next reader than one that says “still works”, and it is the only kind that stays useful once the thread is a month old. Disclose if you have any relationship to the vendor or the code — Reddit's filters remove undisclosed promotion, and so do most moderators.

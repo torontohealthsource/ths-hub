@@ -474,7 +474,7 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 438 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 439 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-12 | Toronto Health Source
 

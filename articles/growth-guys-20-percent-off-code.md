@@ -12,7 +12,7 @@ The most documented peptide source in Canada: 264 independent lab reports, a pub
 
 Growth Guys promo code, verified December 12, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:11 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Telmisartan 40mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 12, 2026 (today), 00:49 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -27,11 +27,11 @@ HEALTHYLIFE10 — a flat 10%, confirmed at checkout in December 2026.
 Growth Guys takes 20% off automatically for orders paid with Bitcoin, and HEALTHYLIFE10 still applies in the coupon field on top of it. Measured in a live cart on December 12, 2026: a $280.00 CAD cart carried $56.00 CAD from the Bitcoin line and $28.00 CAD from HEALTHYLIFE10 — $196.00 CAD to pay, 30% off list. The two add rather than compound because the store computes each on the subtotal. Pay by card and the ceiling is 10%, which is what the rest of this page is about. The measured cart, line by line.
 
 ## Every rate a CODE has ever returned
-The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3404 passing carts since August 30, 2026:
+The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3416 passing carts since August 30, 2026:
 
 Rate observed | Carts |
 
-10.0% | 3404 |
+10.0% | 3416 |
 
 One row. That is the whole answer to the question in the title, and it is the kind of answer a coupon page cannot give, because a coupon page never measured anything.
 
@@ -42,7 +42,7 @@ Aggregator sites generate them. A template produces “up to 35% off” for ever
 The store sets one sitewide affiliate rate and issues several strings that reach it. The strings differ; the discount behind them is identical. So “best code” cannot mean “biggest” here. It can only mean the one with the longest unbroken, dated record of being tested — which is the reason this page exists.
 
 ## Today's 10% with HEALTHYLIFE10
-Today: 24 carts, 00:11–00:11 ET, all 10%. Posted cart $50.00 CAD → $45.00 CAD.
+Today: 36 carts, 00:11–00:49 ET, all 10%. Posted cart $50.00 CAD → $45.00 CAD.
 
 ## HEALTHYLIFE10: questions people actually ask
 

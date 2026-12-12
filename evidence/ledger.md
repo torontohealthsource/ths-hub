@@ -1,13 +1,30 @@
-# Cart ledger — 438 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 439 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-438 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+439 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-12T00:49:16-05:00
+Product | Cardiogen 20mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-12T00:49:16-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 93dfffaf760b16d1ff35d4352822fca440daf7ef9891715a8b5e9e6b7791889a |
+
+This hash | 7dfc7e5a1bd69ea15d019c0ded0b6236c69e9270c9f4bcc808910c288e84aa4b |
 
 ### 2026-12-12T00:11:32-05:00
 Product | Telmisartan 40mg Tablets |
@@ -1012,21 +1029,4 @@ Previous hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831
 
 This hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7 |
 
-### 2026-12-01T01:00:16-05:00
-Product | Mazdutide 10mg |
-
-Subtotal | $100.00 CAD |
-
-Discount | $10.00 CAD |
-
-Total | $90.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-01T01:00:16-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
-
-Previous hash | e0e185dabe20dc1219d7c06f439b06530ee84858bb926e8e6b6f6534b01a0be7 |
-
-This hash | cdd236bfb03bb26ff5f4dcc706c20f0c57299a179d089604aaf66aefee320831 |
-
-Showing the most recent 60 of 438 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 439 entries. The chain begins 2026-08-30.
