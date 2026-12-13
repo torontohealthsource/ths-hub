@@ -1,13 +1,30 @@
-# Cart ledger — 440 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 441 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-440 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+441 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-12T22:15:55-05:00
+Product | Mazdutide 10mg |
+
+Subtotal | $100.00 CAD |
+
+Discount | $10.00 CAD |
+
+Total | $90.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-12T22:15:55-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
+
+Previous hash | 6ace7eea5a71cfbdb0055a3d31e5cf13e4d09dcd6e898217f363ba43974f52d0 |
+
+This hash | b6b6f12d006d6a7d8c3ec78fcb6e1dfe974ae722cd1f6152cfd1a9be1f8ec16b |
 
 ### 2026-12-12T15:31:00-05:00
 Product | Cagrilintide 10mg |
@@ -1012,21 +1029,4 @@ Previous hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d
 
 This hash | ed395c17184d3e8479a64c4bd7fc68df602d63a03054592758e1748c945ddb7e |
 
-### 2026-12-01T22:15:41-05:00
-Product | Aromasin (Exemestane) Tablets 12.5mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-01T22:15:41-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | f4445a6ad54583a2cc575e325f46cec11dc5ff268b1f50a0d983f1fd7a1992a7 |
-
-This hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d |
-
-Showing the most recent 60 of 440 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 441 entries. The chain begins 2026-08-30.
