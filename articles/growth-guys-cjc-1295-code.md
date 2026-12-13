@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 13, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 13, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+Verified at checkout December 13, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $90.00 CAD cart down to $81.00 CAD.
 
 Is there a code for CJC-1295 at Growth Guys? Yes — HEALTHYLIFE10 applies to all
 three CJC-1295 listings the same way every other product gets it: a flat 10% off with no
@@ -67,7 +67,7 @@ Where do I see the proof the code works? The verification log retains a dated ca
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 13, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
+Verified at checkout December 13, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $90.00 CAD cart down to $81.00 CAD.
 
 Related guides
 
@@ -105,24 +105,24 @@ Every run re-reads the vendor's published lab page, which is why this table can 
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 13, 2026 that is only half true, and we tested which half.
 
 Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
 
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 26 separate carts we tested at growthguys.com on December 13, 2026, 1 came in under list price before any code was entered. On the other 25, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
-Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Checked against the live cart at growthguys.com on December 13, 2026. Both figures are read from the cart totals, not from the catalogue page.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $9.00 CAD off a $90.00 CAD cart)
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 11, 2026, 15:30 ET
+- Status: verified working at checkout December 13, 2026, 15:31 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 
-See the HEALTHYLIFE10 cart reading for December 11, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 13, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

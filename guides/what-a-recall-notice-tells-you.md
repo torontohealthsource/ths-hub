@@ -4,8 +4,6 @@
 
 # Reading a recall for what it establishes
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A recall notice records that a specific product, in specific lots, was withdrawn for a stated reason.
 
 ## A recall is an action, and actions have scopes

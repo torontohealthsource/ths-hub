@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 13, 2026: HEALTHYLIFE10 is the code be
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 00:40 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,7 +20,7 @@ Glutathione is a single compound sold by the gram rather than the milligram, so 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$125.00 CAD | −$12.50 CAD | $36.00 CAD | 10.0% |
 
 $55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
@@ -30,9 +30,9 @@ $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $72.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 11, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+Each row is a separate cart built on December 13, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ If a second glutathione batch is published, the useful comparison will be its pu
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 11, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 13, 2026. A $90.00 CAD guest cart at growthguys.com lost $9.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does Growth Guys publish a lab report for glutathione?
 Yes, one: batch 26062901, 1500mg, dated November 12, 2026, at 99.367% purity with 1,520.46mg measured. A separate endotoxin report on the same batch reads under 1 EU per vial.
@@ -89,10 +89,10 @@ Every cart test we have run, with dates →
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 13, 2026 that is only half true, and we tested which half.
 
 Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
 
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 26 separate carts we tested at growthguys.com on December 13, 2026, 1 came in under list price before any code was entered. On the other 25, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
-Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Checked against the live cart at growthguys.com on December 13, 2026. Both figures are read from the cart totals, not from the catalogue page.

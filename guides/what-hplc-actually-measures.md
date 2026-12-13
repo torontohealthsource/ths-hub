@@ -4,8 +4,6 @@
 
 # What an HPLC purity figure is a measurement of, and what it is not
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 An HPLC purity figure is the main peak's share of total detected peak AREA — a statement about proportions, not about how much material is in the vial.
 
 ## The separation, then the counting

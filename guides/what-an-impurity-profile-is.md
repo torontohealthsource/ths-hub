@@ -4,8 +4,6 @@
 
 # What makes up the non-target fraction, and why its composition matters
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 The non-target fraction is mostly synthesis-related: deletion and truncation sequences, plus residual water and counter-ion. What it is made of matters more than the percentage.
 
 ## The number conceals a composition

@@ -4,8 +4,6 @@
 
 # Ninety-five per cent of what, exactly
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A 95% confidence level means that the method used, applied repeatedly to many samples, would produce intervals containing the true value 95% of the time.
 
 ## It describes a procedure

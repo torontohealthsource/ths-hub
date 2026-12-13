@@ -4,8 +4,6 @@
 
 # A claim without a date cannot be wrong, which is the problem
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A coupon page with no date makes a claim that can never be shown false. A date alone is not enough either — the figures have to move with it.
 
 ## Undated claims are unfalsifiable
@@ -18,7 +16,7 @@ Stamping today's date on an unchanged page is trivial. What distinguishes a page
 
 ## The freshness window that matters
 
-Our record runs 106 days with 444 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
+Our record runs 106 days with 445 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
 
 ## What this does not tell you
 

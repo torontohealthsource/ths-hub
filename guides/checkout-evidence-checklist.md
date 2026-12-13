@@ -4,8 +4,6 @@
 
 # Checking a code yourself, in about two minutes
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 You can check any discount code in about two minutes without buying anything: build a cart, enter the code at the cart stage, and watch whether a discount line appears.
 
 ## The check

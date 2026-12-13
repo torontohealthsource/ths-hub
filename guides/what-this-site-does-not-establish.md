@@ -4,8 +4,6 @@
 
 # The limits of everything published here, in one place
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 What this site cannot tell you: whether anything works, anything past the cart, the laboratory's accreditation tier, or anything a blind test would show — because none exists.
 
 ## Nothing about products working

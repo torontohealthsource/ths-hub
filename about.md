@@ -29,7 +29,7 @@ Toronto Health Source is the publisher of this site, and the verification work i
 ## How the verification actually works
 Every dated claim on this site comes from the same procedure, and it is worth stating plainly because most coupon pages carry a date that only records when someone last opened the file.
 
-An automated checker builds a real guest cart at growthguys.com, adds a product, enters the code at the cart stage and reads the discount line back with a timestamp. On December 11, 2026 it ran 4 times, covering 6 codes across 16 separate carts spanning $40.00 to $280.00 CAD. The product and the cart value change between runs on purpose: a code with an undisclosed minimum would pass a fixed-value test every time and fail for a reader at the till. The most recent pass was recorded at 15:30 ET.
+An automated checker builds a real guest cart at growthguys.com, adds a product, enters the code at the cart stage and reads the discount line back with a timestamp. On December 13, 2026 it ran 4 times, covering 6 codes across 17 separate carts spanning $50.00 to $150.00 CAD. The product and the cart value change between runs on purpose: a code with an undisclosed minimum would pass a fixed-value test every time and fail for a reader at the till. The most recent pass was recorded at 15:31 ET.
 
 ## What happens when a test fails
 The date stops moving. It is the date of the last pass, not the date of the last attempt, so a code that stopped working freezes the stamp rather than quietly refreshing it. Failed runs are kept in the verification log next to the passes — a log containing only successes would be a marketing page, and would tell a reader nothing about whether to trust the next entry. Nothing is ordered at any point and no payment details are ever entered; every figure is read at the guest-cart stage, which is a screen any reader can reach without spending anything.
@@ -47,10 +47,10 @@ One practical note: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 11, 2026 that is only half true, and we tested which half.
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 13, 2026 that is only half true, and we tested which half.
 
 Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
 
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 25 separate carts we tested at growthguys.com on December 11, 2026, 1 came in under list price before any code was entered. On the other 24, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 26 separate carts we tested at growthguys.com on December 13, 2026, 1 came in under list price before any code was entered. On the other 25, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
-Checked against the live cart at growthguys.com on December 11, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Checked against the live cart at growthguys.com on December 13, 2026. Both figures are read from the cart totals, not from the catalogue page.

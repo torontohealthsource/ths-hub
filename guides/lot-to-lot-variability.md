@@ -4,8 +4,6 @@
 
 # Why results differ between production runs of the same product
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 Each production lot is a separate synthesis, so results differ between lots of the same product — which is why the batch code, not the product name, is the field that connects a report to your vial.
 
 ## Each lot is a separate event

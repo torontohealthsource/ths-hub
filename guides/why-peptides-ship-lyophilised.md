@@ -4,8 +4,6 @@
 
 # What freeze-drying does, and what it means for handling
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 Water is what degrades a peptide fastest, so the water is removed before shipping — which is also why a diluent is a separate purchase and why the vial can look empty.
 
 ## Water is what degrades them
