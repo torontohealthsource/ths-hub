@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 13, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 13, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $70.00 CAD cart pays $63.00 CAD.
+Cart-tested on December 13, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $90.00 CAD cart pays $81.00 CAD.
 
 Why isn't growthguys.is loading the way it used to? Because Growth Guys changed its web address. The store now lives at growthguys.com, and the old .is address forwards there automatically. Nothing has been lost — your saved links still arrive at the right storefront, and the HEALTHYLIFE10 code still takes 10% off at checkout.
 
@@ -64,7 +64,7 @@ growthguys.is is not broken — it forwards to growthguys.com.
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 13, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $70.00 CAD cart pays $63.00 CAD.
+Cart-tested on December 13, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $90.00 CAD cart pays $81.00 CAD.
 
 Or run the free vendor-check quiz →
 

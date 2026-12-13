@@ -1,13 +1,30 @@
-# Cart ledger — 443 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 444 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-443 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+444 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-13T00:40:25-05:00
+Product | 5-Amino-1MQ 50mg Tablets |
+
+Subtotal | $90.00 CAD |
+
+Discount | $9.00 CAD |
+
+Total | $81.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "5-Amino-1MQ 50mg Tablets", "run_at": "2026-12-13T00:40:25-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
+
+Previous hash | 8cc701c60ccca20d7724d8e3d7fc6534b6c9009efab5e13e40dba5935fc99173 |
+
+This hash | 500bce5dfa5f2af7b9c4ba753710ec13a08a87b8828b6a6d52a571b9524c1c18 |
 
 ### 2026-12-13T00:02:07-05:00
 Product | Aromasin (Exemestane) Tablets 12.5mg |
@@ -1012,21 +1029,4 @@ Previous hash | 735a9065c271a7bffecd5a2ee1d0a86ccd44af4417da5c247c9a3790bccec602
 
 This hash | 57ac9d2768b3a1eb9992f9a8b150ad76a740daa0a1858b3e824341ebc80c0f6c |
 
-### 2026-12-02T00:12:07-05:00
-Product | Sermorelin 10mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-02T00:12:07-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | f09f20304aff3e05ea8550bc34c1074594b12502517bbb36a328add19cea1bd9 |
-
-This hash | 735a9065c271a7bffecd5a2ee1d0a86ccd44af4417da5c247c9a3790bccec602 |
-
-Showing the most recent 60 of 443 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 444 entries. The chain begins 2026-08-30.

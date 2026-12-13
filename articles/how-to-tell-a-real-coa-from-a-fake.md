@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 13, 2026: at Growth Guys (growthguys.c
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How to tell a real COA from a fake — last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+How to tell a real COA from a fake — last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 00:40 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -74,7 +74,7 @@ Ask for the report for your specific batch code, and watch the shape of the repl
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 13, 2026 and took $7.00 CAD off a $70.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 13, 2026 and took $9.00 CAD off a $90.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How can I tell if a certificate of analysis is real?
 Start with where it is hosted. A report that opens on the testing laboratory's own domain under the lab's reference cannot be edited by the seller; a PDF served from the seller's site can. Then match the batch code, compound and strength, and the client name to what you bought.

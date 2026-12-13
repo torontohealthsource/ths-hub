@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.00 CAD off a $70.00 CAD cart (Aromasin (Exemestane) Tablets 12.5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 00:40 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (5-Amino-1MQ 50mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
 

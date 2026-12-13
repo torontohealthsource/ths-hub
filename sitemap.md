@@ -6,8 +6,6 @@
 
 # Every page on this site, by the question it answers
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 Index rebuilt December 13, 2026
 
 This is every page on this site, filed under the question it answers rather than by date or alphabet. The sections below are ordered the way the questions usually arrive: what the code is, whether the vendor is worth buying from, what an order actually costs from Canada, and how to check any of it without taking our word for it.
@@ -28,7 +26,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 13, 2026
 
-- Growth Guys 20% Off Code? Every Rate Observed in 3450 Carts (December 13, 2026)
+- Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 13, 2026)
 
 - Growth Guys Bitcoin Discount: 20% Off Paying With Bitcoin, 30% Off With HEALTHYLIFE10
 
@@ -474,11 +472,11 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 443 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 444 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-13 | Toronto Health Source
 
-- verification-log
+- Growth Guys Code Verification Log — Every Cart Test Recorded
 
 ## How this desk works
 
