@@ -1,13 +1,47 @@
-# Cart ledger — 441 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 443 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-441 tests across 105 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+443 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-13T00:02:07-05:00
+Product | Aromasin (Exemestane) Tablets 12.5mg |
+
+Subtotal | $70.00 CAD |
+
+Discount | $7.00 CAD |
+
+Total | $63.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-13T00:02:07-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
+
+Previous hash | 271fef4a0f759ea11874d3b4f2a50b41cbba5e6cdfc11234affba35fbe06982f |
+
+This hash | 8cc701c60ccca20d7724d8e3d7fc6534b6c9009efab5e13e40dba5935fc99173 |
+
+### 2026-12-13T00:01:57-05:00
+Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Human Menopausal Gonadotropin (HMG) 75 IU – HMG01", "run_at": "2026-12-13T00:01:57-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | b6b6f12d006d6a7d8c3ec78fcb6e1dfe974ae722cd1f6152cfd1a9be1f8ec16b |
+
+This hash | 271fef4a0f759ea11874d3b4f2a50b41cbba5e6cdfc11234affba35fbe06982f |
 
 ### 2026-12-12T22:15:55-05:00
 Product | Mazdutide 10mg |
@@ -995,38 +1029,4 @@ Previous hash | f09f20304aff3e05ea8550bc34c1074594b12502517bbb36a328add19cea1bd9
 
 This hash | 735a9065c271a7bffecd5a2ee1d0a86ccd44af4417da5c247c9a3790bccec602 |
 
-### 2026-12-02T00:10:39-05:00
-Product | Tirzepatide 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Tirzepatide 10mg", "run_at": "2026-12-02T00:10:39-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | ed395c17184d3e8479a64c4bd7fc68df602d63a03054592758e1748c945ddb7e |
-
-This hash | f09f20304aff3e05ea8550bc34c1074594b12502517bbb36a328add19cea1bd9 |
-
-### 2026-12-02T00:05:37-05:00
-Product | PT-141 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-12-02T00:05:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 64da2e8a7101e194d517b5e4945aac8c6e4f3735b50ca9e4b593df70a1a1310d |
-
-This hash | ed395c17184d3e8479a64c4bd7fc68df602d63a03054592758e1748c945ddb7e |
-
-Showing the most recent 60 of 441 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 443 entries. The chain begins 2026-08-30.
