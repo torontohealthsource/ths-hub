@@ -4,6 +4,8 @@
 
 # The claim you can verify is worth more than the claim stated most firmly
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Stating something firmly costs nothing and carries no risk of being shown wrong, because a general claim has no specific content to contradict.
 
 ## Confidence is free

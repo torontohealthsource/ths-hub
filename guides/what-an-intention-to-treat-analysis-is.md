@@ -4,6 +4,8 @@
 
 # Counting people in the group they were assigned to, even when they left it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 An intention-to-treat analysis counts every participant in the group they were randomised to, regardless of what they actually did.
 
 ## Assignment, not adherence

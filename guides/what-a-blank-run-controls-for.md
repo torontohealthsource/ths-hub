@@ -4,6 +4,8 @@
 
 # The test with nothing in it, and what its absence allows
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A blank is the full analytical procedure carried out on a sample containing none of the material being measured.
 
 ## Running nothing, on purpose

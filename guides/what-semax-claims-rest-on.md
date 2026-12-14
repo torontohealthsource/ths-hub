@@ -4,6 +4,8 @@
 
 # The gap between what is claimed for it and what has been measured is wider than for almost anything else here
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Semax attracts broad cognitive and neuroprotective claims in informal writing. The published work supporting them is considerably narrower in scope, endpoint and population than the claims imply.
 
 ## Claim inflation is the defining issue

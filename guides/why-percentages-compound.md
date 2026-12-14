@@ -4,6 +4,8 @@
 
 # Two reductions do not add, and the difference is real money
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Two percentage discounts usually do not add: the second is normally taken from what the first left, so 7% and 11% come to 17.23% rather than 18%. The exception is a store that computes both against the original subtotal as separate lines, where they do add — which is observable on the order itself.
 
 ## The arithmetic

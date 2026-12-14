@@ -4,6 +4,8 @@
 
 # Why a result in mice is a reason to run a trial, not a conclusion about people
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Animal work is where a plausible mechanism is first demonstrated: that a substance reaches a tissue, binds what it was expected to bind, and produces a measurable change.
 
 ## They answer mechanism questions well

@@ -4,6 +4,8 @@
 
 # Guides: how to check the evidence yourself
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 112 guides on reading the evidence behind a discount code and a lab report, each one showing our own record rather than describing one. Updated December 13, 2026.
 
 ##

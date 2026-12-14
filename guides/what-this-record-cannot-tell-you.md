@@ -4,6 +4,8 @@
 
 # The limits of a dated testing archive, stated plainly
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Every result in a testing record concerns material submitted to a laboratory at a point in time.
 
 ## It describes samples, not shipments

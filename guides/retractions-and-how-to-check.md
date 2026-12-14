@@ -4,6 +4,8 @@
 
 # Withdrawn papers keep being cited for years, and checking takes a minute
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 When a paper is retracted the journal marks it withdrawn, but downloaded copies, secondary coverage and citations in other papers persist unchanged.
 
 ## A retraction removes the claim, not the copies

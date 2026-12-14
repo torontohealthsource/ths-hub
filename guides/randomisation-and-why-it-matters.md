@@ -4,6 +4,8 @@
 
 # What random allocation controls for, including the things nobody thought to measure
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Randomly assigning participants tends to distribute every characteristic evenly between groups, including ones nobody measured or thought of.
 
 ## It balances the unknown

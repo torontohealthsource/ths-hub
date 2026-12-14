@@ -4,6 +4,8 @@
 
 # What a certificate assumes about the sample it describes
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A certificate describes the sample that reached the laboratory. Who selected that sample is the assumption behind every result, and it is almost never stated.
 
 ## A result describes a sample, not a product

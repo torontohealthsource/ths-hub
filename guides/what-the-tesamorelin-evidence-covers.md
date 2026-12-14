@@ -4,6 +4,8 @@
 
 # Approved for one narrow indication, used far outside it, and the gap between those two facts is the whole story
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 This molecule holds regulatory approval for a narrowly defined clinical indication in a specific patient group, supported by registered trials in that group.
 
 ## Approved, but for a specific population

@@ -4,6 +4,8 @@
 
 # How many participants a study had sets a ceiling on what it could possibly show
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Sample size governs precision, not correctness. A small study is compatible with a wide range of true effects, which is why its striking headline figure is weaker evidence than it looks.
 
 ## Small studies cannot detect small effects

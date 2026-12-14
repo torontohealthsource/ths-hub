@@ -4,6 +4,8 @@
 
 # The top of the page carries most of what can be checked
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Who issued it, what sample it describes, when it was analysed, and against what reference.
 
 ## Four fields decide whether the rest matters

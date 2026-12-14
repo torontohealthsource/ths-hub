@@ -4,6 +4,8 @@
 
 # A snapshot of a population, and why sequence is missing from it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A cross-sectional study measures exposure and outcome in the same people at the same time.
 
 ## Everything measured at once

@@ -4,6 +4,8 @@
 
 # The known material every percentage is measured against
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A reference standard is the known material a measurement is compared against. Without one a figure is a reading rather than a measurement, and cross-lab comparison breaks.
 
 ## A percentage needs a comparison

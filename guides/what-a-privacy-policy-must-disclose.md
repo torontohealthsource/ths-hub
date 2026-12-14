@@ -4,6 +4,8 @@
 
 # Reading the document everyone agrees to and nobody opens
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A usable policy enumerates categories rather than asserting that information is collected to improve service.
 
 ## What is collected, specifically

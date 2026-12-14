@@ -4,6 +4,8 @@
 
 # The one field that makes a certificate checkable
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A lot number is the only field that connects a document to a physical run. Without it a certificate is a statement about an unnamed sample.
 
 ## The lot is the join between paper and product

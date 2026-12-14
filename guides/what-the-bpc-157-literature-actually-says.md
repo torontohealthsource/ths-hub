@@ -4,6 +4,8 @@
 
 # Almost all of it is animal work, which is a specific limitation rather than a general dismissal
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 The published work on this peptide is dominated by rodent studies, many from a small number of research groups.
 
 ## The literature is overwhelmingly preclinical

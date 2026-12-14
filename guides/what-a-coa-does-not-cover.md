@@ -4,6 +4,8 @@
 
 # The tests a certificate omits are usually more informative than the ones it includes
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A certificate lists results for specific assays performed on a specific sample. Everything not listed was not tested, and the document does not distinguish between a test that was not run and a question that was not asked.
 
 ## It reports the tests that were run

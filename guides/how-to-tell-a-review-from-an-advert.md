@@ -4,6 +4,8 @@
 
 # What a page is being paid to say, and how to see it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A page that only ever reaches favourable conclusions is not necessarily dishonest, but it has never demonstrated it would publish an unfavourable one.
 
 ## Look for what the page stands to lose

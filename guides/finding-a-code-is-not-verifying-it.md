@@ -4,6 +4,8 @@
 
 # Two different activities that look identical on the page
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Finding that a string exists somewhere -- a forum post, a social caption, an old listing -- establishes that someone once wrote it down.
 
 ## Discovery and confirmation are separate

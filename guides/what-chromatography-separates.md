@@ -4,6 +4,8 @@
 
 # The technique behind most purity figures, in terms a buyer can check
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Chromatography pushes a mixture through a column that different components travel through at different speeds.
 
 ## Separation before measurement

@@ -4,6 +4,8 @@
 
 # Why one well-made review outranks a dozen individual studies
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A systematic review sets out its question, its search strategy and its inclusion rules before looking at any results, then applies them to everything it finds.
 
 ## It is a study of studies, with a protocol

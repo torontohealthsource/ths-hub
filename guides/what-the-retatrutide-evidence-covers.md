@@ -4,6 +4,8 @@
 
 # The most-tested item in our set is also the one with the thinnest independent literature, and those two facts are unrelated
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Retatrutide is an investigational molecule. It has not completed the approval process in Canada, the United States or the European Union, and the published human data comes almost entirely from trials run by the company developing it.
 
 ## Trial-stage, not approved anywhere

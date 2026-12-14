@@ -4,6 +4,8 @@
 
 # Who announces it, who hears, and where the gaps are
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Regulators grade recalls by the likelihood of harm, and the grade determines how urgently and widely it is communicated.
 
 ## Recalls are classified by severity

@@ -4,6 +4,8 @@
 
 # What an approval document says, and the questions it was never asked
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A regulator authorises a product for a stated purpose, population and dose, on evidence submitted for that purpose.
 
 ## Approval is a decision about a specific use

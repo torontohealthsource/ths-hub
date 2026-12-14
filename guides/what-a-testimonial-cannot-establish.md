@@ -4,6 +4,8 @@
 
 # A first-hand account is real evidence of something, and not of what it is used for
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A testimonial is evidence that a person reported an experience. That is a genuine fact and a narrow one, and almost all the weight placed on testimonials rests on inferences well beyond it.
 
 ## It establishes that someone said it

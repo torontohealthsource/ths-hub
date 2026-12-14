@@ -4,6 +4,8 @@
 
 # Growth hormone is the one item in our set reported by fill rather than purity, and its number looks worse because it is a different number
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Across the published set, growth hormone averages a figure several points below every other item we have counted.
 
 ## The number is lower, and that is not a quality finding

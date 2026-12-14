@@ -4,6 +4,8 @@
 
 # Most paywalled papers have a legal free version, and finding it takes a minute
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Funders in many countries require the accepted manuscript to be deposited in a public repository, usually after an embargo.
 
 ## Author manuscripts are widely deposited

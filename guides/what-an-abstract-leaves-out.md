@@ -4,6 +4,8 @@
 
 # The summary most people read is the part the authors had most freedom over
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 An abstract is a few hundred words chosen by the people whose result it describes. Reviewers see it, and it is the least constrained part of a paper, because it has room for conclusions and no room for the qualifications that support them.
 
 ## It is a summary written by the authors

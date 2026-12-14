@@ -4,6 +4,8 @@
 
 # Research published before review, and what that changes about reading it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A preprint is a complete manuscript posted publicly before peer review. It is real research made available early, and it carries no claim of having been checked by anyone other than its authors.
 
 ## Published, but not yet reviewed

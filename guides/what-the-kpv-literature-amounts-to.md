@@ -4,6 +4,8 @@
 
 # A three-amino-acid fragment with a small literature, where the honest answer is that there is not much to report
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 KPV is a three-residue fragment of a naturally occurring hormone, studied for anti-inflammatory signalling.
 
 ## A fragment of a larger hormone

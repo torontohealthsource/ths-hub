@@ -4,6 +4,8 @@
 
 # The claims that are checkable, and the ones that are structurally unverifiable
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Whether a published document exists, whether a link resolves to a laboratory's own portal, whether a stated price appears at checkout, whether a batch number matches a certificate.
 
 ## Some claims are checkable from outside

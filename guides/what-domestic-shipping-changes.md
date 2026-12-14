@@ -4,6 +4,8 @@
 
 # Why the origin of a parcel is a practical question, not a patriotic one
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A parcel crossing a border enters a process that can hold, inspect, levy or return it, and none of those outcomes is predictable from the outside.
 
 ## Customs is the variable, not distance

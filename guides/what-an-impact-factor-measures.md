@@ -4,6 +4,8 @@
 
 # A journal-level average, routinely used to judge individual papers it says nothing about
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A journal's impact factor is roughly the mean number of citations its recent articles received in a given year.
 
 ## It is an average of citations

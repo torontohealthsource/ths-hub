@@ -4,6 +4,8 @@
 
 # What happens between a batch and a bench, and why it belongs on the report
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A laboratory measures what arrives. Everything between the production run and the bench — how the portion was taken, how it travelled, how long it waited and at what temperature — is outside the laboratory's control and inside the result.
 
 ## The sample is not the batch

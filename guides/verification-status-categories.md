@@ -4,6 +4,8 @@
 
 # The word 'verified' does almost no work on its own
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 The word 'verified' on a coupon page can mean four different things, and the page usually does not say which. When, against what, and what happened on failure are the questions that separate them.
 
 ## Four things the word is used for
@@ -16,7 +18,7 @@ When, against what, and what happened when it failed. A page that answers all th
 
 ## What we mean by it here
 
-A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2660 times, 2654 of which returned a discount line. No order was ever submitted.
+A cart was built, the code entered at the cart stage, the discount line read back, and the result recorded whether it passed or not — 2666 times, 2660 of which returned a discount line. No order was ever submitted.
 
 ## What this does not tell you
 

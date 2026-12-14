@@ -4,6 +4,8 @@
 
 # Forum accounts as evidence: where they are strong and where they are not
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 An account with years of unrelated history is expensive to fabricate; one created the week it posted is not.
 
 ## Account age is the cheapest filter

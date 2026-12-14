@@ -4,6 +4,8 @@
 
 # Why identity is measured by mass, and what a mass result settles
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Mass spectrometry answers identity: it weighs the molecule and compares that against the mass calculated for the compound on the label. Purity cannot answer that.
 
 ## Weighing a molecule

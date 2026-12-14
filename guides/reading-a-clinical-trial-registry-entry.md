@@ -4,6 +4,8 @@
 
 # What a registry record tells you before any results exist
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 ClinicalTrials.gov and its international equivalents hold records that trials are required to file before they begin.
 
 ## A registration is a plan, not a result

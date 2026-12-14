@@ -1,10 +1,30 @@
-# Cart ledger — 445 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 446 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-445 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+446 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-13T22:15:56-05:00
+Product | hCG 7,000 IU |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "hCG 7,000 IU", "run_at": "2026-12-13T22:15:56-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | c28b1c710939d44b5fedcf6423c37d6e37a370565ec3bd106254ff4e12106d60 |
+
+This hash | d3d2485da4e64106f0330f6cd6cc13db5f56194bf85df7701f40e9753a31b101 |
 
 ### 2026-12-13T15:31:02-05:00
 Product | TB-500 5mg |
@@ -1009,21 +1029,4 @@ Previous hash | 14a68945bcab3515106271e3631e33fd702286787ee0a1ca14263a6f608e45e7
 
 This hash | 6e0ad631b19b5db4f116338992f381050a00e827f9c65b98a39d7f1fbf2c309f |
 
-### 2026-12-02T15:31:00-05:00
-Product | 5-Amino-1MQ 50mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "5-Amino-1MQ 50mg", "run_at": "2026-12-02T15:31:00-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | 57ac9d2768b3a1eb9992f9a8b150ad76a740daa0a1858b3e824341ebc80c0f6c |
-
-This hash | 14a68945bcab3515106271e3631e33fd702286787ee0a1ca14263a6f608e45e7 |
-
-Showing the most recent 60 of 445 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 446 entries. The chain begins 2026-08-30.

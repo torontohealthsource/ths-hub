@@ -4,6 +4,8 @@
 
 # The difference between a claim that was tested and one that was repeated
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 'Verified at checkout' appears on listing pages that tested something and on listing pages that copied someone who said they did.
 
 ## A phrase that is doing two different jobs

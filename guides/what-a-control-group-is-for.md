@@ -4,6 +4,8 @@
 
 # The comparison that turns a sequence of events into evidence
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 An effect is a difference between what happened and what would have happened otherwise. A study with no control group has measured only the first, and the second is supplied by assumption rather than observation.
 
 ## Without a comparison there is no effect

@@ -4,6 +4,8 @@
 
 # Slicing a trial after the fact, and why the slices so often fail to replicate
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Examining a result separately in several subgroups means several opportunities for a difference to appear by chance.
 
 ## Dividing a sample multiplies the chances

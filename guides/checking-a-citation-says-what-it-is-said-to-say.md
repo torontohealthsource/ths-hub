@@ -4,6 +4,8 @@
 
 # Verifying that a source supports the sentence attached to it
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A footnote establishes that a document exists. It does not establish that the document says what the sentence above it says.
 
 ## Citation presence is not citation support

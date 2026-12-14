@@ -4,6 +4,8 @@
 
 # Deciding between two pages that say different things
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Faced with two pages claiming different reductions, the instinct is to take the larger. The larger number is the one more likely to be wrong, for the ordinary reason that nothing corrects an overstatement.
 
 ## Compare the evidence, not the number

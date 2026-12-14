@@ -4,6 +4,8 @@
 
 # A procedure for when two credible sources disagree
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Most apparent conflicts dissolve here. Different populations, doses, durations or outcome definitions produce different answers to questions that share a summary sentence.
 
 ## Establish they are answering the same question
