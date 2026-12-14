@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code in
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 Does Growth Guys ship to Canada? Yes — Growth Guys is a Canada-oriented peptide supplier, so domestic Canadian shipping is its core market. That's the main reason Canadian buyers use it: the order stays inside the country and never crosses an international border. If you order, the code HEALTHYLIFE10 takes 10% off. Verified December 14, 2026. Educational information only, not medical advice.
 
@@ -64,7 +64,7 @@ Is domestic shipping safer than importing? It avoids the customs and importer-of
 Should I pick a vendor because of the code? No. Verify testing and shipping first; the code is the last step, not the first.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

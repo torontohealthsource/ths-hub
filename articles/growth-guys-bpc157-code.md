@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 14, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
+Verified December 14, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $80.00 CAD cart into $72.00 CAD.
 
 Is there a discount code for BPC-157 at Growth Guys? Yes — HEALTHYLIFE10 gives a
 flat 10% off BPC-157 and everything else in the catalog at growthguys.com. No exclusions, no
@@ -60,7 +60,7 @@ How do I avoid paying shipping on a small BPC-157 order? Consolidate supplies in
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 14, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
+Verified December 14, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $80.00 CAD cart into $72.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -144,7 +144,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 

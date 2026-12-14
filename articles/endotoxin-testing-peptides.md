@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 applies 10% of
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 What does an endotoxin test on a peptide show? It checks for endotoxins — fragments left behind by bacteria — that a purity test (HPLC) does not detect. A peptide can read 99% pure for identity and still carry endotoxins, because the two tests measure completely different things. It matters most for peptides made biosynthetically.
 
@@ -50,7 +50,7 @@ For chemically-synthesized peptides: identity + purity are the core checks; an e
 This builds on the basics in how to read a peptide COA and purity vs identity on a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

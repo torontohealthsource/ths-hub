@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $80.00 CAD cart to $72.00 CAD.
 
 Short answer: A third-party lab is one with no financial stake in the outcome — it didn't make the product and doesn't profit if the result passes. That independence is the entire value.
 
@@ -75,7 +75,7 @@ whose record holds up when you go looking for the rest of it.
 Related: Janoshik vs in-house · spot a fake lab.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $80.00 CAD cart to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $80.00 CAD cart down to $72.00 CAD.
 
 Short answer: A COA is a snapshot of one batch tested on one date. It doesn't "expire" like milk — but an old COA tied to a batch you're not actually buying tells you little about the vial in your cart. Batch-matching matters more than the calendar.
 
@@ -77,7 +77,7 @@ the vial's condition; the buyer's own handling is a much better one.
 Related: COA reuse and theft · how to verify a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $80.00 CAD cart down to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

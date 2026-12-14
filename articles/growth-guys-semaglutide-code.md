@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Is there a Growth Guys code for semaglutide? Yes — the same sitewide 10% applies to
 semaglutide as to everything else. HEALTHYLIFE10 each
@@ -73,7 +73,7 @@ Does the code work on semaglutide bundles? Yes — the 10% comes off the whole s
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -119,7 +119,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 gives 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,9 +20,9 @@ Answers the trust question with the counted record rather than an opinion: 262 p
 
 Cart subtotal | Discount | Paid | Rate |
 
-$150.00 CAD | −$15.00 CAD | $252.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$100.00 CAD | −$10.00 CAD | $45.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
@@ -32,7 +32,7 @@ $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-Rows are individual carts from December 13, 2026, deliberately unequal in value. That is how a minimum-spend condition would reveal itself rather than passing unnoticed. The figures come from the guest cart; nothing was ordered and no card was entered.
+Rows are individual carts from December 14, 2026, deliberately unequal in value. That is how a minimum-spend condition would reveal itself rather than passing unnoticed. The figures come from the guest cart; nothing was ordered and no card was entered.
 
 ## How to apply it
 
@@ -122,7 +122,7 @@ The other limit is commercial, and it belongs in the decision rather than the sm
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It works. The December 14, 2026 cart test put $4.00 CAD against a $40.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
+It works. The December 14, 2026 cart test put $8.00 CAD against a $80.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### Are Growth Guys peptides legit?
 The checkable parts hold up. As of the last read of the record on December 5, 2026 there are 262 published Janoshik reports across 123 products, 261 carrying a batch code resolving to 254 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.

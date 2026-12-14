@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 gives 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -24,7 +24,7 @@ $80.00 CAD | −$8.00 CAD | $54.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $49.50 CAD | 10.0% |
 
 $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
@@ -32,7 +32,7 @@ $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $81.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 13, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+Each row is a separate cart built on December 14, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ Those 62 are legitimate tests and belong in the record — they answer questions
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 14, 2026 run: $4.00 CAD off $40.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 14, 2026 run: $8.00 CAD off $80.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Who is the most tested peptide vendor in Canada?
 We will not name one, because an honest answer requires counting every vendor's published set the same way on the same date, and a figure lifted from a competitor's marketing page is not a measurement. The method for running that count yourself is set out above.

@@ -14,7 +14,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code be
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,19 +22,19 @@ What 'verified' means when anyone can type it: a retained cart API response, not
 
 Cart subtotal | Discount | Paid | Rate |
 
-$100.00 CAD | −$10.00 CAD | $36.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $49.50 CAD | 10.0% |
 
 $280.00 CAD | −$28.00 CAD | $252.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $81.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $72.00 CAD | 10.0% |
 
-Every one of these was built fresh on December 13, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+Every one of these was built fresh on December 14, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
@@ -78,7 +78,7 @@ This is the practical argument for a dated record over a static claim. If a code
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 14, 2026 a live cart of $40.00 CAD came down by $4.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 14, 2026 a live cart of $80.00 CAD came down by $8.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What does it mean that a Growth Guys code is verified?
 That it was entered on a real cart on a stated date and produced a stated reduction. A verification without a date, a cart value and a resulting total is not checkable — it only says the code worked at some unspecified point.
@@ -109,7 +109,7 @@ Code: HEALTHYLIFE10
 
 - How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
 

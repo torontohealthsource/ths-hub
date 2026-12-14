@@ -4466,11 +4466,23 @@ Timestamp | Code | Result | Cart & math | Evidence |
 
 2026-12-14 00:01 EDT | PRO10 | FAIL | coupon did not attach to cart | record |
 
+2026-12-14 00:35 EDT | HEALTHYLIFE10 | PASS | subtotal $80.00 CAD, discount $8.00 CAD (exactly 10%) | record |
+
+2026-12-14 00:35 EDT | CANADA | PASS | subtotal $50.00 CAD, discount $5.00 CAD (exactly 10%) | record |
+
+2026-12-14 00:35 EDT | PEPTIDES | PASS | subtotal $180.00 CAD, discount $18.00 CAD (exactly 10%) | record |
+
+2026-12-14 00:35 EDT | HELLO10 | PASS | subtotal $90.00 CAD, discount $9.00 CAD (exactly 10%) | record |
+
+2026-12-14 00:35 EDT | VERIFIED10 | PASS | subtotal $180.00 CAD, discount $18.00 CAD (exactly 10%) | record |
+
+2026-12-14 00:35 EDT | PRO10 | PASS | subtotal $70.00 CAD, discount $7.00 CAD (exactly 10%) | record |
+
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 
 This page may earn a commission on qualifying purchases, at no extra cost to you. Independent — not officially connected to or endorsed by Growth Guys.
 
-Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 13, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 14, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 

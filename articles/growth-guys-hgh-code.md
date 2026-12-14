@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
+Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart is paid at $72.00 CAD.
 
 Is there a Growth Guys code for HGH? Yes — the sitewide 10% applies to HGH kits like
 everything else. HEALTHYLIFE10 takes a flat 10%
@@ -68,7 +68,7 @@ Do HGH orders get free shipping? A single kit typically clears the $350 CAD free
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
+Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart is paid at $72.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -160,7 +160,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code in
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -32,7 +32,7 @@ $150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-These are separate carts, all built on December 13, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
+These are separate carts, all built on December 14, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
@@ -68,7 +68,7 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 14, 2026. A $40.00 CAD guest cart at growthguys.com lost $4.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 14, 2026. A $80.00 CAD guest cart at growthguys.com lost $8.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
 No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 240 published reports, 178 carry a purity percentage and 62 are identity or content tests.

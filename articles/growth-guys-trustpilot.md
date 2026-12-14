@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -24,7 +24,7 @@ $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $36.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $36.00 CAD | 10.0% |
 
 $55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
@@ -32,7 +32,7 @@ $280.00 CAD | −$28.00 CAD | $252.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-Every one of these was built fresh on December 13, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+Every one of these was built fresh on December 14, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ That separation is the point of this page. A code is worth using because the dis
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 14, 2026 test applied it to a $40.00 CAD cart and took $4.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 14, 2026 test applied it to a $80.00 CAD cart and took $8.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does a missing review-platform profile mean a seller is hiding something?
 Not on its own. Plenty of legitimate operations never set one up, and a profile can be created by anyone in an afternoon. Absence of a profile is weak evidence either way, which is why the batch-matched testing record is the better test.

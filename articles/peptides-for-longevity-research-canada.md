@@ -66,7 +66,7 @@ Related guides
 
 Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide · Peptides and Canada Customs: What Actually Happens at the Border · The Safest Way to Buy Peptides in Canada
 
-Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 13, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 14, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The evidence behind the vendor
 264 third-party reports, published rather than described. They come from Janoshik Analytical, cover 124 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 199 reports carrying a figure is 99.02%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.

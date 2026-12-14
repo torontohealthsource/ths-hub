@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested December 14, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart came to $36.00 CAD.
+Cart-tested December 14, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart came to $72.00 CAD.
 
 What's the best Canadian peptide vendor in 2026? There's no single winner — the "best" is whichever domestic vendor can prove it, not just claim it. In practice that comes down to three things: an independent-lab COA you can verify on the lab's own portal, a batch number that matches your physical vial, and reliable shipping inside Canada. This guide is that checklist.
 
@@ -70,7 +70,7 @@ Does a discount code tell me anything about quality? No. A code is a price lever
 Why prefer a domestic Canadian vendor? Because the package never crosses the border, which removes customs seizure and importer-of-record risk entirely.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested December 14, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart came to $36.00 CAD.
+Cart-tested December 14, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart came to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

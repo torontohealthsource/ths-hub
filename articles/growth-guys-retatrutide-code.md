@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $80.00 CAD cart to $72.00 CAD.
 
 Is there a code for retatrutide at Growth Guys? Yes — HEALTHYLIFE10 applies to
 retatrutide like every other product: a flat 10% off with no exclusions. On the current
@@ -64,7 +64,7 @@ Where do I see the proof the code works? The verified code page keeps a dated ch
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $80.00 CAD cart to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -152,7 +152,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: add HEALTHYLIFE10 in the discount box on the growthguys.com cart page, ahead of entering any delivery or payment details
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: orders shipped within Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; applies on a guest cart and on every order after
 

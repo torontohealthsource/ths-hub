@@ -13,7 +13,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
+Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart is paid at $72.00 CAD.
 
 The core idea: Mass balance asks a simple question — do all the components reported on the COA add up to roughly one hundred percent? A missing chunk is unexplained material.
 
@@ -69,7 +69,7 @@ vendors have chosen to be measured on the whole vial rather than the flattering 
 Related: purity vs identity · how to read a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
+Checked December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $80.00 CAD cart is paid at $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

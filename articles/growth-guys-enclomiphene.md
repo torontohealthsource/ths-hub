@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -32,7 +32,7 @@ $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $150.00 CAD | −$15.00 CAD | $72.00 CAD | 10.0% |
 
-One cart per line, all from December 13, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
+One cart per line, all from December 14, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ Nothing here is medical guidance and no part of this page addresses use. It is a
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 14, 2026 against a real $40.00 CAD cart, where it took $4.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 14, 2026 against a real $80.00 CAD cart, where it took $8.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Do Growth Guys enclomiphene reports show a purity percentage?
 No. All three report content in milligrams instead — 11.11mg, 12.51mg and 13.18mg — because it is a small-molecule tablet, not a peptide, and the peptide-purity method does not apply.

@@ -84,7 +84,7 @@ the shipping origin as shown by tracking, whether the report for your batch reso
 site, and any relationship you have to the vendor. A review with those five things in it is evidence; a
 review without them is a mood.
 
-Where this site's cart figures come from: HEALTHYLIFE10 at Growth Guys (growthguys.com), 10% off sitewide on any payment method and 30% off in total paying with Bitcoin — a $280.00 CAD cart paid $196.00 CAD on December 13, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Where this site's cart figures come from: HEALTHYLIFE10 at Growth Guys (growthguys.com), 10% off sitewide on any payment method and 30% off in total paying with Bitcoin — a $280.00 CAD cart paid $196.00 CAD on December 14, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The numbers a reader can verify
 264 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

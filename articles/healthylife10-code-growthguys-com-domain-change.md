@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked on December 14, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $40.00 CAD cart paid $36.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Checked on December 14, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $80.00 CAD cart paid $72.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Does HEALTHYLIFE10 still work now that Growth Guys is on growthguys.com? Yes. The code still takes 10% off at checkout on the new domain (verified December 14, 2026). A discount code lives in the store's checkout system, not in the web address, so moving from growthguys.is to growthguys.com left every code untouched.
 
@@ -76,7 +76,7 @@ New to the address change? Start with what changed and how to verify the real si
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked on December 14, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $40.00 CAD cart paid $36.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Checked on December 14, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $80.00 CAD cart paid $72.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Or run the free vendor-check quiz →
 
@@ -105,7 +105,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
 

@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Does Growth Guys have free shipping? Yes — orders over $350.00 CAD ship free, shown
 live at checkout (verified December 14, 2026). There's no separate free-shipping code; the flat 10%
@@ -71,7 +71,7 @@ Can I get free shipping and 10% off together? Yes — the threshold and a code s
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

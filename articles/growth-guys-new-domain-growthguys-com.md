@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Has Growth Guys changed its website address? Yes. Growth Guys now operates at growthguys.com. The older growthguys.is address still forwards to it, so old bookmarks and links continue to land in the right place — we confirmed the forward on 27 July 2026. Discount codes are unaffected: HEALTHYLIFE10 still takes 10% off at checkout on the new address.
 
@@ -74,7 +74,7 @@ growthguys.com is the current address. The old .is address forwards there today.
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
+Cart-verified December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $80.00 CAD cart settling at $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

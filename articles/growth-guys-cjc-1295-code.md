@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $80.00 CAD cart down to $72.00 CAD.
 
 Is there a code for CJC-1295 at Growth Guys? Yes — HEALTHYLIFE10 applies to all
 three CJC-1295 listings the same way every other product gets it: a flat 10% off with no
@@ -67,7 +67,7 @@ Where do I see the proof the code works? The verification log retains a dated ca
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $80.00 CAD cart down to $72.00 CAD.
 
 Related guides
 
@@ -121,7 +121,7 @@ Code: HEALTHYLIFE10
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 14, 2026, 00:01 ET
+- Status: verified working at checkout December 14, 2026, 00:35 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

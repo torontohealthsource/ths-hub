@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 236 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
 
@@ -76,7 +76,7 @@ The full vendor-vetting checklist — payment, COA, batch matching, and shipping
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
+Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
 Or run the free vendor-check quiz →
 

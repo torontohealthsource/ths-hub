@@ -13,7 +13,7 @@ Canadian research peptides · independently tested
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
+Cart-tested on December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — an $80.00 CAD cart pays $72.00 CAD.
 
 Why did my peptide order arrive under a different company name? Usually because the vendor
 deliberately separates three names: the brand you ordered from, the legal entity that takes payment,
@@ -154,7 +154,7 @@ HEALTHYLIFE10 takes 10% off (verified December 14, 2026); run the checks first e
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
+Cart-tested on December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — an $80.00 CAD cart pays $72.00 CAD.
 
 Or run the free vendor-check quiz →
 
