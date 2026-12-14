@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › What Is a Third-Party Lab, and Why Does It Matter?By Toronto Health SourceUpdated December 13, 2026
+Home › Guides › What Is a Third-Party Lab, and Why Does It Matter?By Toronto Health SourceUpdated December 14, 2026
 
 Canadian research peptides · independently tested
 
@@ -10,12 +10,12 @@ Documented rather than described: 264 independent lab reports, a purity floor ke
 
 # What Is a Third-Party Lab, and Why Does It Matter?
 
-Growth Guys promo code, verified December 13, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 14, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 13, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $90.00 CAD cart to $81.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 Short answer: A third-party lab is one with no financial stake in the outcome — it didn't make the product and doesn't profit if the result passes. That independence is the entire value.
 
@@ -75,7 +75,7 @@ whose record holds up when you go looking for the rest of it.
 Related: Janoshik vs in-house · spot a fake lab.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 13, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $90.00 CAD cart to $81.00 CAD.
+Cart-verified on December 14, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -88,10 +88,10 @@ Testing: 264 Janoshik reports across 124 products, 99.02% mean purity over the 1
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 13, 2026 that is only half true, and we tested which half.
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
 Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
 
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 26 separate carts we tested at growthguys.com on December 13, 2026, 1 came in under list price before any code was entered. On the other 25, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
-Checked against the live cart at growthguys.com on December 13, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

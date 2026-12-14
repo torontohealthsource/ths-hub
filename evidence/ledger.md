@@ -1,13 +1,47 @@
-# Cart ledger — 446 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 448 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-446 tests across 106 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+448 tests across 107 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-14T00:01:43-05:00
+Product | Epitalon 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-14T00:01:43-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | d0d09f34247783612315b350a97a134750702e8102acab716a7562a640595bbc |
+
+This hash | a73b3874ffdec737c76e02fbf1dd1612be9373e9b292aa172f437c3cbbaa8662 |
+
+### 2026-12-14T00:01:33-05:00
+Product | Telmisartan 40mg Tablets |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-12-14T00:01:33-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | d3d2485da4e64106f0330f6cd6cc13db5f56194bf85df7701f40e9753a31b101 |
+
+This hash | d0d09f34247783612315b350a97a134750702e8102acab716a7562a640595bbc |
 
 ### 2026-12-13T22:15:56-05:00
 Product | hCG 7,000 IU |
@@ -995,38 +1029,4 @@ Previous hash | 88ea984530a0a8c543d75bee8d512db242267b020c0a9bbad97f41575a8df579
 
 This hash | 989b3299a82fc8565cf1cbaada38dd2cb34c49a2182bd3197aca7a2e572b2901 |
 
-### 2026-12-03T00:10:39-05:00
-Product | VIP 10mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "VIP 10mg", "run_at": "2026-12-03T00:10:39-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | 6e0ad631b19b5db4f116338992f381050a00e827f9c65b98a39d7f1fbf2c309f |
-
-This hash | 88ea984530a0a8c543d75bee8d512db242267b020c0a9bbad97f41575a8df579 |
-
-### 2026-12-03T00:05:39-05:00
-Product | GHK-Cu 90mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "GHK-Cu 90mg", "run_at": "2026-12-03T00:05:39-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 14a68945bcab3515106271e3631e33fd702286787ee0a1ca14263a6f608e45e7 |
-
-This hash | 6e0ad631b19b5db4f116338992f381050a00e827f9c65b98a39d7f1fbf2c309f |
-
-Showing the most recent 60 of 446 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 448 entries. The chain begins 2026-08-30.

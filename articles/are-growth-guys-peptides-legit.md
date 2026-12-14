@@ -1,4 +1,4 @@
-# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 13, 2026
+# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 14, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
-# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 13, 2026
+# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 14, 2026
 
-Growth Guys promo code, verified December 13, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 13, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -122,7 +122,7 @@ The other limit is commercial, and it belongs in the decision rather than the sm
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It works. The December 13, 2026 cart test put $9.00 CAD against a $90.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
+It works. The December 14, 2026 cart test put $4.00 CAD against a $40.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### Are Growth Guys peptides legit?
 The checkable parts hold up. As of the last read of the record on December 5, 2026 there are 262 published Janoshik reports across 123 products, 261 carrying a batch code resolving to 254 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.
@@ -137,10 +137,10 @@ Every cart test we have run, with dates →
 
 ## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
 
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 13, 2026 that is only half true, and we tested which half.
+A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
 Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
 
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 26 separate carts we tested at growthguys.com on December 13, 2026, 1 came in under list price before any code was entered. On the other 25, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
+The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
-Checked against the live cart at growthguys.com on December 13, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

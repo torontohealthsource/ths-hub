@@ -14,11 +14,11 @@ A page saying a code is 'verified' with no date makes a claim that can never be 
 
 ## A date alone is not enough either
 
-Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today 5-Amino-1MQ 50mg Tablets at $90.00 CAD — and the entry count advances.
+Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today Epitalon 10mg at $40.00 CAD — and the entry count advances.
 
 ## The freshness window that matters
 
-Our record runs 106 days with 446 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
+Our record runs 107 days with 448 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
 
 ## What this does not tell you
 
