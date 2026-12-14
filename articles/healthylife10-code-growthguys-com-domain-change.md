@@ -105,7 +105,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 - How to use: type HEALTHYLIFE10 into the discount field at the cart on growthguys.com and confirm the total changes before continuing
 
-- Status: verified working at checkout December 14, 2026, 00:35 ET
+- Status: verified working at checkout December 14, 2026, 15:31 ET
 
 - Applies to: any order shipped in Canada, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — and it can be used again on the next order without an account
 

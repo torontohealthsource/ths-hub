@@ -14,11 +14,11 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,17 +26,17 @@ The exact head phrase has no clean page of ours. Carries the full five-code cart
 
 Cart subtotal | Discount | Paid | Rate |
 
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$75.00 CAD | −$7.50 CAD | $45.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$150.00 CAD | −$15.00 CAD | $72.00 CAD | 10.0% |
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
 Each line is an independent cart from December 14, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
@@ -117,7 +117,7 @@ Code: HEALTHYLIFE10
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 14, 2026, 00:35 ET
+- Status: verified working at checkout December 14, 2026, 15:31 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

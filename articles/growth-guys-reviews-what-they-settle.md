@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys customer reviews — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys customer reviews — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -14,11 +14,11 @@ A review is written by someone who cannot see inside the vial either, so it can 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
 $100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $45.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 

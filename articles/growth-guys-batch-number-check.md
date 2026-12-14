@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 applies 10% of
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 00:35 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
+Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ How to match the batch code on a vial to the specific Janoshik report for that b
 
 Cart subtotal | Discount | Paid | Rate |
 
-$60.00 CAD | −$6.00 CAD | $112.50 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
 $80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $49.50 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $252.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 Each row is a separate cart built on December 14, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 

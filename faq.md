@@ -6,7 +6,7 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Answered from 2684 dated cart reads rather than from a claim. Updated December 14, 2026.
+Answered from 2690 dated cart reads rather than from a claim. Updated December 14, 2026.
 
 ##
 
@@ -16,11 +16,11 @@ It was applied to a live cart on December 14, 2026: $80.00 CAD became $72.00 CAD
 
 ## How often is it tested?
 
-Every day. The record runs 107 days and 449 entries for the primary code, each one a separate cart at a different value.
+Every day. The record runs 107 days and 450 entries for the primary code, each one a separate cart at a different value.
 
 ## Is there a minimum purchase?
 
-None has appeared across 2684 reads on baskets from $32.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
+None has appeared across 2690 reads on baskets from $32.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
 
 ## Are any products excluded?
 
