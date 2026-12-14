@@ -21,8 +21,7 @@ Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 
 
 Which Growth Guys codes actually work? The code is cart-tested with retained evidence
 by this site — HEALTHYLIFE10 — a flat 10% off
-sitewide at growthguys.com, no minimum, no expiration. HEALTHYLIFE10 is the most widely
-recognized of the four. All were verified December 14, 2026, with
+sitewide at growthguys.com, no minimum, no expiration. It was verified December 14, 2026, with
 $0.50-$43.00 off (cart size varies). Checkout accepts one code per order.
 
 ## The full list: every code, and what a cart test shows
@@ -61,10 +60,10 @@ https://torontohealthsource.tumblr.com/post/825325262675804160
 
 ## Which code should you actually type?
 
-Whichever you'll remember at checkout — they are interchangeable at the same 10%. If you're
+Type HEALTHYLIFE10: a flat 10% off sitewide. If you're
 vetting the store itself first (the smarter order of operations), start with the
 vendor-vetting quiz and the
-COA guide, then use any tested code above.
+COA guide, then use the tested code above.
 
 ## Answers to the exact questions people search
 
@@ -102,7 +101,7 @@ Watch the cart test on Peptide Code Check →
 
 ### Growth Guys peptides promo code
 
-HEALTHYLIFE10 applies sitewide at Growth Guys (growthguys.com), so it covers peptides, HGH and the rest of the catalogue rather than one category. Cart-tested on December 14, 2026 it took $43.00 off a $430.00 CAD HGH kit; earlier runs applied it to peptide and accessory carts at exactly 10%. The separate PEPTIDES code gives the same flat 10%, not more.
+HEALTHYLIFE10 applies sitewide at Growth Guys (growthguys.com), so it covers peptides, HGH and the rest of the catalogue rather than one category. Cart-tested on December 14, 2026 it took $43.00 off a $430.00 CAD HGH kit; earlier runs applied it to peptide and accessory carts at exactly 10%.
 
 Watch the cart test on Peptide Code Check →
 
@@ -112,9 +111,9 @@ What is the best Growth Guys promo code? HEALTHYLIFE10 is the most widely recogn
 
 Can I stack two codes? No. Checkout accepts one code per order.
 
-Do CANADA and PEPTIDES work outside Canada? Yes — like all sitewide codes here, they apply at checkout regardless of buyer location.
+Does HEALTHYLIFE10 work outside Canada? Yes — it is a sitewide code and applies at checkout regardless of buyer location.
 
-How current is this list? Every code shows its last cart-test date. Latest full test: August 28, 2026.
+How current is this list? Every code shows its last cart-test date. Latest full test: December 14, 2026.
 
 For research and educational purposes only. Not medical advice.
 
