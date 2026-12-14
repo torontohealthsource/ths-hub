@@ -107,7 +107,7 @@ Watch the cart test on Peptide Code Check →
 
 ## Common questions
 
-What is the best Growth Guys promo code? HEALTHYLIFE10 is the most widely recognized of the five codes, which all give the same flat 10% and are cart-tested with retained evidence, retested December 14, 2026. Untested aggregator codes advertising more have never survived a cart test.
+What is the best Growth Guys promo code? HEALTHYLIFE10 gives a flat 10% off sitewide and is cart-tested with retained evidence, retested December 14, 2026. Untested aggregator codes advertising more have never survived a cart test.
 
 Can I stack two codes? No. Checkout accepts one code per order.
 
