@@ -1,13 +1,30 @@
-# Cart ledger — 450 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 451 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-450 tests across 107 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+451 tests across 107 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-14T22:16:00-05:00
+Product | CJC-1295 no DAC 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-12-14T22:16:00-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | fdc0cd949455892e59345d22ea390a749c0791895b2ae5f2fd8425d6b2f1567e |
+
+This hash | 8e4d1934f7b2398eee76026606a9560cc8b4ebacc4244741f7e8e16800b287ba |
 
 ### 2026-12-14T15:31:15-05:00
 Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
@@ -1012,21 +1029,4 @@ Previous hash | 8ed6d351c28bfdf0069b60548434b8e57ed4d954ff12a1283d3805e61e1386b4
 
 This hash | 45846dc38404d242fec6956af3d88ed33bcb93ed25997dbe667befa9cdbfd1c6 |
 
-### 2026-12-03T15:30:53-05:00
-Product | Melanotan-2 10mg |
-
-Subtotal | $55.00 CAD |
-
-Discount | $5.50 CAD |
-
-Total | $49.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "Melanotan-2 10mg", "run_at": "2026-12-03T15:30:53-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
-
-Previous hash | 3a253923c56dce33620239ca97bd699fe25b756db380da471e313c82d194e8a3 |
-
-This hash | 8ed6d351c28bfdf0069b60548434b8e57ed4d954ff12a1283d3805e61e1386b4 |
-
-Showing the most recent 60 of 450 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 451 entries. The chain begins 2026-08-30.
