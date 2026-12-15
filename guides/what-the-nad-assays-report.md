@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 NAD+ is a nucleotide coenzyme present in every cell, not a synthesised peptide. It sits in this index because it is sold alongside peptides, but almost nothing said about peptide testing applies to it unchanged.
 
-## A coenzyme, not a peptide
-
-NAD+ is a nucleotide coenzyme present in every cell, not a synthesised peptide. It sits in this index because it is sold alongside peptides, but almost nothing said about peptide testing applies to it unchanged.
-
 ## Which is why the reports read differently
 
 Our records for this item are not all expressed as a purity percentage in the way a peptide assay is. The analysis answers a different question about a different kind of molecule, and forcing it into the same column would misrepresent both.

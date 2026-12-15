@@ -128,7 +128,7 @@ What they settle: how many third-party reports exist, what the purity distributi
 
 - Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not
 
-- Growth Guys Janoshik Reports: All 244, and Where They Resolve
+- Growth Guys Janoshik Reports: All 264, and Where They Resolve
 
 - Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 14, 2026
 
@@ -455,8 +455,6 @@ These are the pages to read if you intend to disagree with something here. Each 
 - Why IGF-1 LR3 Assays Read Lower
 
 - Why Research Peptides Ship as a Dry Powder
-
-- Why Two Percentage Discounts Compound Instead of Adding
 
 - Why Publishing Failures Matters
 

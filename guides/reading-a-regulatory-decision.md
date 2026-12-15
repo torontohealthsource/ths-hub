@@ -70,5 +70,4 @@ What Number Needed to Treat Means
 - What a Confidence Level Is Not
 - How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart

@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 In vitro means cells or tissue studied outside a living organism. It allows precise control and direct observation of what a substance does to a cell, and removes everything a body would otherwise do to the substance first.
 
-## Cells without a body
-
-In vitro means cells or tissue studied outside a living organism. It allows precise control and direct observation of what a substance does to a cell, and removes everything a body would otherwise do to the substance first.
-
 ## Absorption and metabolism are missing
 
 A compound applied directly to cells has bypassed digestion, the liver and distribution through the bloodstream. A substance that acts powerfully in a dish may never reach the relevant tissue in a person at any realistic dose, which is one of the most common reasons results do not translate.

@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 A testimonial is evidence that a person reported an experience. That is a genuine fact and a narrow one, and almost all the weight placed on testimonials rests on inferences well beyond it.
 
-## It establishes that someone said it
-
-A testimonial is evidence that a person reported an experience. That is a genuine fact and a narrow one, and almost all the weight placed on testimonials rests on inferences well beyond it.
-
 ## No comparison means no attribution
 
 Without knowing what would have happened otherwise, improvement after something cannot be attributed to it. Conditions fluctuate, and people typically act when things are worst, which is also when they are most likely to improve regardless.

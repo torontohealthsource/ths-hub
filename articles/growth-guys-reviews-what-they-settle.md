@@ -55,7 +55,7 @@ This is a structural limit, not a complaint about reviewers being careless. No q
 
 ## The layer reviews cannot reach, and where to find it
 
-Growth Guys publishes 244 reports across 133 distinct products through Janoshik Analytical. They resolve on the laboratory's own portal, and the batch number on the packaging is what connects a particular item to a particular document.
+Growth Guys publishes 264 reports across 124 distinct products (as of December 14, 2026) through Janoshik Analytical. They resolve on the laboratory's own portal, and the batch number on the packaging is what connects a particular item to a particular document.
 
 Read the assay headings before the numbers. A purity figure describes the proportion of stated compound; it is not a statement about sterility, and a report carrying one assay does not carry the others. If an assay is absent, that batch was not tested for it — which is different from passing and different from failing.
 

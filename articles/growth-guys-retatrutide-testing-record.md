@@ -43,7 +43,7 @@ Across 124 distinct products Growth Guys has put 264 Janoshik reports on the rec
 
 ## Why the catalogue-wide number is the wrong number
 
-Published testing records are assembled batch by batch, and a set covering 244 reports across 133 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
+Published testing records are assembled batch by batch, and a set covering 264 reports across 124 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
 
 So the useful question is never what a vendor averages. It is whether the specific batch you are holding has a document, and what that document actually measured. Those are answerable; the average is not an answer to either.
 
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

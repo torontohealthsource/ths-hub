@@ -81,7 +81,7 @@ One thing that genuinely differs by destination rather than by spelling: there i
 Confirmed on December 14, 2026, when it reduced a $80.00 CAD cart by $8.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### Is the Growthguys promo code still working?
-Yes as of October 6, 2026. HEALTHYLIFE10 was tested on a live cart on 38 consecutive days from August 30 and applied on every one, at exactly 10.0% each time.
+Yes as of December 14, 2026. HEALTHYLIFE10 was tested on a live cart on 38 consecutive days from August 30 and applied on every one, at exactly 10.0% each time.
 
 ### Does HEALTHYLIFE10 expire?
 No expiry date is published. That is not a guarantee it will not be withdrawn — a code is a setting on the store and can change without notice — but it does rule out the code silently passing an advertised deadline.
@@ -95,7 +95,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

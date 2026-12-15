@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 A laboratory measures what arrives. Everything between the production run and the bench — how the portion was taken, how it travelled, how long it waited and at what temperature — is outside the laboratory's control and inside the result.
 
-## The sample is not the batch
-
-A laboratory measures what arrives. Everything between the production run and the bench — how the portion was taken, how it travelled, how long it waited and at what temperature — is outside the laboratory's control and inside the result.
-
 ## Degradation is time and temperature
 
 Many materials change measurably with exposure to heat, light or moisture. A sample that spent a week in transit in summer may test differently from one shipped overnight refrigerated, and the report will show the second figure as the property of the batch.

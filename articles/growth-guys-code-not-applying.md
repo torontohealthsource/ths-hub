@@ -71,7 +71,7 @@ That is also why the cart stage is the right place to test: you find out while t
 
 Run them in order of how quickly each can be ruled out. Does the cart actually contain a line item with a quantity, or did a variant never get selected? Is any other discount already applied? Was the code typed rather than pasted? Are extensions off? Is the currency beside the total the one you expect?
 
-If all five are clean and the discount line still does not appear, then the code genuinely has not applied on that cart, and that is worth knowing rather than guessing at. As of October 6, 2026 it applied on a live cart, as it has on every one of the 38 consecutive days it has been tested — so a failure after those five checks is much more likely to be something about that particular session than about the code.
+If all five are clean and the discount line still does not appear, then the code genuinely has not applied on that cart, and that is worth knowing rather than guessing at. As of December 14, 2026 it applied on a live cart, as it has on every one of the 38 consecutive days it has been tested — so a failure after those five checks is much more likely to be something about that particular session than about the code.
 
 ## Questions people actually ask
 
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

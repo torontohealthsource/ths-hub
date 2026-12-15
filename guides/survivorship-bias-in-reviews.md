@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Reviews, testimonials and follow-up surveys collect from people who stayed. Those who stopped, left, or had a bad outcome are disproportionately absent, and the resulting picture is of the survivors rather than of everyone who started.
 
-## The sample is who remained
-
-Reviews, testimonials and follow-up surveys collect from people who stayed. Those who stopped, left, or had a bad outcome are disproportionately absent, and the resulting picture is of the survivors rather than of everyone who started.
-
 ## Why it is invisible
 
 Nothing in the collected data indicates what is missing. A page of positive reports looks identical whether it represents everyone's experience or only the experience of those who had reason to stay, which is why the bias survives scrutiny of the data itself.

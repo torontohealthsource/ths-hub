@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 This compound returns among the highest average purities in our published set. That is worth explaining rather than presenting as a virtue of the supplier: a short, well-established sequence that has been synthesised for decades is simply easier to make cleanly than a long or heavily modified one.
 
-## The cleanest numbers in the index
-
-This compound returns among the highest average purities in our published set. That is worth explaining rather than presenting as a virtue of the supplier: a short, well-established sequence that has been synthesised for decades is simply easier to make cleanly than a long or heavily modified one.
-
 ## Age of the synthesis route matters
 
 Molecules developed long ago have mature, widely published manufacturing routes. Purification is a solved problem, and more facilities can execute it correctly. Newer or structurally awkward compounds have neither advantage, which shows up directly in assay spread.

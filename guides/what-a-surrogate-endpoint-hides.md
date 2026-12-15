@@ -58,6 +58,5 @@ HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), with no mi
 - What a Confidence Level Is Not
 - How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
 - A Checklist for Checking a Discount Code Yourself

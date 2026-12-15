@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Among the peptide items we have counted, this one returns the lowest average purity. That is a real figure and the explanation is structural rather than a verdict on any particular supplier.
 
-## The lowest peptide average in our record
-
-Among the peptide items we have counted, this one returns the lowest average purity. That is a real figure and the explanation is structural rather than a verdict on any particular supplier.
-
 ## A long modified analogue is a harder synthesis
 
 This is not a short peptide. It is a substantially sized, deliberately modified analogue of a natural protein, and both the length and the modifications make clean synthesis and purification harder. More steps means more opportunity for truncated or incorrect sequences.

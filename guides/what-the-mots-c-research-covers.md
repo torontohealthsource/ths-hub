@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Mitochondrial-derived peptides were only described in the last fifteen years. That makes this one of the newest subjects in this index, and newness has a specific consequence: there has not been time for independent replication, long-term observation or human trials at scale.
 
-## A genuinely new class
-
-Mitochondrial-derived peptides were only described in the last fifteen years. That makes this one of the newest subjects in this index, and newness has a specific consequence: there has not been time for independent replication, long-term observation or human trials at scale.
-
 ## Most of the literature is cellular
 
 Published work is dominated by cell-culture and rodent studies examining metabolic signalling. Those establish mechanism, which is a real contribution and a different thing from establishing an outcome in people.

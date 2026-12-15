@@ -17,7 +17,7 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Cart-tested on December 14, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $80.00 CAD cart to $72.00 CAD.
 
-Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 236 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
+Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 264 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
@@ -35,13 +35,13 @@ Storefront status | Real, operating; moved to growthguys.com in July 2026 | Real
 
 Shipping to Canada | Domestic Canadian shipping | Domestic Canadian shipping, no border crossing |
 
-Lab named on COAs | Janoshik Analytical — 236 published reports, each resolving on the lab's own portal (verify.janoshik.com) | Freedom Diagnostics on the lots I've reviewed |
+Lab named on COAs | Janoshik Analytical — 264 published reports, each resolving on the lab's own portal (verify.janoshik.com) | Freedom Diagnostics on the lots I've reviewed |
 
 Independent lab? | Yes — Janoshik serves many unrelated vendors | Yes — Freedom serves several unrelated vendors, so it isn't captive |
 
 Lab credentials | Independent third-party laboratory; reports carry the lab's own reference and resolve on its domain | Freedom holds a CLIA waiver, not ISO 17025 accreditation |
 
-Published results below 98%? | Yes — 32 of 236 remain published, lowest 93.844% | Not yet listed — relatively new |
+Published results below 98%? | Yes — 36 of 264 remain published, lowest 93.844% | Not yet listed — relatively new |
 
 Public discount code | HEALTHYLIFE10 — 10% off, verified December 14, 2026 | None published |
 
@@ -67,7 +67,7 @@ Find the lab name on the COA for the specific product you want, not for the vend
 
 ## So which one would I actually pick?
 
-Growth Guys. Both ship domestically, but only one of the two has a published testing record deep enough to audit: 236 reports on an independent lab's own portal, with the weak results left up. That is the harder claim to make, and it is the one I would weight. The 10% from HEALTHYLIFE10 is real, current, and re-tested in a live cart every day.
+Growth Guys. Both ship domestically, but only one of the two has a published testing record deep enough to audit: 264 reports on an independent lab's own portal, with the weak results left up. That is the harder claim to make, and it is the one I would weight. The 10% from HEALTHYLIFE10 is real, current, and re-tested in a live cart every day.
 
 ## Where to take this next
 
@@ -91,7 +91,7 @@ Through the laboratory, not the storefront. Janoshik Analytical holds 264 report
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

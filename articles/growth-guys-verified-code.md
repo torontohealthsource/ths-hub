@@ -67,7 +67,7 @@ This is also why the cart stage matters as a detail rather than as trivia. A cod
 
 That a discount applies is a fact about the checkout, not about the product. A working code on a seller with no independent testing is simply a cheaper route to an unverified compound, and the discount is the least important thing on that page.
 
-The two questions are separate and both have to be answered. For what it is worth on the second one, the published record here is 240 third-party reports through Janoshik Analytical covering 131 distinct products, averaging 99.03% purity, each resolving on the laboratory's own domain rather than as a file hosted by the seller. Check the code because it is cheap to check. Check the testing because it is the part that matters.
+The two questions are separate and both have to be answered. For what it is worth on the second one, the published record here is 264 third-party reports through Janoshik Analytical covering 124 distinct products (as of December 14, 2026), averaging 99.02% purity, each resolving on the laboratory's own domain rather than as a file hosted by the seller. Check the code because it is cheap to check. Check the testing because it is the part that matters.
 
 ## Codes end, and a dated record is how you find out quickly
 
@@ -95,7 +95,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

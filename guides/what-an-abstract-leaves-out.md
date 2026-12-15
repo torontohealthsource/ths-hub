@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 An abstract is a few hundred words chosen by the people whose result it describes. Reviewers see it, and it is the least constrained part of a paper, because it has room for conclusions and no room for the qualifications that support them.
 
-## It is a summary written by the authors
-
-An abstract is a few hundred words chosen by the people whose result it describes. Reviewers see it, and it is the least constrained part of a paper, because it has room for conclusions and no room for the qualifications that support them.
-
 ## Sample size is frequently absent
 
 A large proportion of abstracts omit the number analysed, which bounds every claim that follows. Where it appears it is often the number enrolled rather than the number completing, and those diverge most in exactly the trials where it matters.

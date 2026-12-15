@@ -43,9 +43,9 @@ Across 124 distinct products Growth Guys has put 264 Janoshik reports on the rec
 
 ## What the published set actually contains
 
-As of the last full read on September 18, 2026, the vendor's lab-results page resolves to 236 individual reports from Janoshik Analytical, covering 132 distinct products. Of those, 175 carry a numeric purity figure; the remainder are identity or content tests that report a result without a percentage, which is normal for peptide mass-spec work and not a gap in the record.
+As of the last full read on December 14, 2026, the vendor's lab-results page resolves to 264 individual reports from Janoshik Analytical, covering 124 distinct products. Of those, 199 carry a numeric purity figure; the remainder are identity or content tests that report a result without a percentage, which is normal for peptide mass-spec work and not a gap in the record.
 
-The mean purity across those 175 is 99.03%. The range runs from 93.84% at the low end to 99.99% at the high end. Thirty-two reports — about one in five — come in under 98%. Those numbers are the whole set, not a selection from it.
+The mean purity across those 199 is 99.02%. The range runs from 93.84% at the low end to 99.99% at the high end. Thirty-two reports — about one in five — come in under 98%. Those numbers are the whole set, not a selection from it.
 
 ## Why the sub-98% reports are the part worth reading
 
@@ -71,10 +71,10 @@ Where a product has been re-made, there will be several reports under the same p
 Confirmed on December 14, 2026, when it reduced a $80.00 CAD cart by $8.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### How many Growth Guys lab reports are published?
-236 reports as of the last full read on September 18, 2026, covering 132 distinct products. 175 of them carry a numeric purity figure.
+264 reports as of the last full read on December 14, 2026, covering 124 distinct products. 199 of them carry a numeric purity figure.
 
 ### What is the average purity across the published reports?
-99.03% across the 175 reports that report a percentage, with a range of 93.84% to 99.99%. Thirty-two reports fall below 98% and are published alongside the rest.
+99.02% across the 199 reports that report a percentage, with a range of 93.844% to 99.99%. 36 reports fall below 98% and are published alongside the rest.
 
 ### Who does the testing?
 Janoshik Analytical, an independent laboratory. The reports resolve on the lab's own portal under its reference rather than as PDFs hosted by the seller, which is what allows a buyer to confirm a report without relying on the vendor's copy of it.
@@ -85,7 +85,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

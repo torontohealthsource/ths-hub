@@ -53,7 +53,6 @@ The standing code is HEALTHYLIFE10: 10% off at growthguys.com, applied at the ca
 ## Related
 
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
 - A Checklist for Checking a Discount Code Yourself
 - Why a Dated Verification Beats an Undated One

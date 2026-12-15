@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 A certificate lists results for specific assays performed on a specific sample. Everything not listed was not tested, and the document does not distinguish between a test that was not run and a question that was not asked.
 
-## It reports the tests that were run
-
-A certificate lists results for specific assays performed on a specific sample. Everything not listed was not tested, and the document does not distinguish between a test that was not run and a question that was not asked.
-
 ## Purity is not sterility
 
 A high purity figure concerns the proportion of the stated compound. Microbiological contamination is a different assay entirely, and a certificate reporting purity alone is silent on it however impressive the percentage.

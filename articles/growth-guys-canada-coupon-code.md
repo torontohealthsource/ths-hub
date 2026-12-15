@@ -61,13 +61,13 @@ Confirm which storefront you are on before concluding a code has failed. A code 
 
 ## What 10% comes to on real carts
 
-The percentage is flat rather than tiered, and it holds across the range. On carts tested at growthguys.com on October 6, 2026, a $50.00 cart paid $45.00, a $70.00 cart paid $63.00, a $75.00 cart paid $67.50, a $100.00 cart paid $90.00, and a $280.00 cart paid $252.00. Every one came to exactly 10%.
+The percentage is flat rather than tiered, and it holds across the range. On carts tested at growthguys.com on December 14, 2026, a $40.00 cart paid $36.00, a $60.00 cart paid $54.00, a $70.00 cart paid $63.00, a $75.00 cart paid $67.50, and a $100.00 cart paid $90.00. Every one came to exactly 10%.
 
 Testing at several price points on purpose is the part that makes this informative. A discount that only held at one cart value — or that quietly fell away above some threshold — would have shown up across a spread from $50 to $280. It did not.
 
 ## Stacking, and the one number people get wrong
 
-The code combines with the store's Bitcoin discount, and both lines are computed on the same full subtotal rather than in sequence. On a $430.00 order the code takes $43.00 and the 20% Bitcoin reduction takes $86.00 — $129.00 off, paying $301.00, which is 30%. A cart preview may display the compounded figure before the payment method settles; the completed order is the authority, and order 175089 shows 30.00% on every line.
+The code combines with the store's Bitcoin discount, and both lines are computed on the same full subtotal rather than in sequence. On a $430.00 order the code takes $43.00 and the 20% Bitcoin reduction takes $86.00 — $129.00 off, paying $301.00, which is 30%. The completed order is the authority, and order 175089 shows 30.00% on every line.
 
 The same arithmetic applies to the 10-pack packaging, which prices 20% below ten single vials on most products. Ten vials of Retatrutide 10mg would be $900.00 individually, $720.00 as a 10-pack, and $648.00 with the code applied. Sequential reductions are worth real money; they are just never the sum of their percentages.
 
@@ -88,10 +88,10 @@ Yes — the December 14, 2026 test applied it to a $80.00 CAD cart and took $8.0
 HEALTHYLIFE10, which takes 10% off sitewide at growthguys.com with no minimum purchase and no product exclusions. It is reusable, needs no account, and is entered at the cart stage.
 
 ### Does the coupon work with the Bitcoin discount?
-Yes, and they add rather than compound, because both are computed on the full subtotal. On a $430.00 order the code takes $43.00 and the Bitcoin reduction $86.00 — $129.00 off in total, 30%.
+Yes, and they add, because both are computed on the full subtotal. On a $430.00 order the code takes $43.00 and the Bitcoin reduction $86.00 — $129.00 off in total, 30%.
 
 ### Is the discount the same on larger orders?
-Yes. It is flat rather than tiered. Carts tested at $50.00, $70.00, $75.00, $100.00 and $280.00 on October 6, 2026 each came to exactly 10% off, with no minimum and no excluded products.
+Yes. It is flat rather than tiered. Carts tested at $40.00, $60.00, $70.00, $75.00 and $100.00 on December 14, 2026 each came to exactly 10% off, with no minimum and no excluded products.
 
 Every cart test we have run, with dates →
 

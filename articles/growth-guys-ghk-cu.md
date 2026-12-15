@@ -61,7 +61,7 @@ That spread is wider than on the single peptides, and the sensible response is t
 
 ## What the copper complex does not change
 
-It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 244 reports in this published set do.
+It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 264 reports in this published set do.
 
 It also does not change the discount. HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase.
 
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

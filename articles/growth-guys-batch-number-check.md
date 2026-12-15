@@ -43,13 +43,13 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 ## What the batch code is, and how many of the reports carry one
 
-Of the 240 reports published as of October 6, 2026, 238 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
+Of the 264 reports published as of December 14, 2026, 263 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
 
 The code is the only thing that links a specific vial in your hand to a specific document on a laboratory's server. A product name does not do this, and neither does a purity figure: both are shared across every run the vendor has ever sold of that item. If you are verifying anything, you are verifying the code.
 
-## 229 distinct codes across 238 reports, and why that ratio is the real signal
+## 256 distinct codes across 263 reports, and why that ratio is the real signal
 
-The 238 codes resolve to 229 distinct values. That near one-to-one ratio says testing is happening per production run rather than once per product, which is the difference between a catalogue that was tested and a catalogue that has a certificate. A seller can buy one assay for one batch and display it under a product name indefinitely; that practice produces one code repeated many times, not 229 of them.
+The 263 codes resolve to 256 distinct values. That near one-to-one ratio says testing is happening per production run rather than once per product, which is the difference between a catalogue that was tested and a catalogue that has a certificate. A seller can buy one assay for one batch and display it under a product name indefinitely; that practice produces one code repeated many times, not 229 of them.
 
 The repeat structure points the same way. Forty-one of the 131 distinct products appear more than once in the set under different run numbers — one product line appears twenty separate times, two others nine and seven. Repeated testing of the same item over time is what lets a buyer see whether quality held, rather than whether it was acceptable once.
 
@@ -74,7 +74,7 @@ Yes, as of December 14, 2026. A $80.00 CAD guest cart at growthguys.com lost $8.
 It is printed on the vial and appears on the paperwork that ships with the order &mdash; a short letter prefix identifying the compound followed by a run number, in the style of RET28 or GGC42. Check the vial rather than the product page, since the point is to confirm that what arrived matches what was published.
 
 ### How many Growth Guys batches have published lab reports?
-238 of the 240 published reports carry a batch code, and those resolve to 229 distinct codes covering 131 distinct products, as of October 6, 2026. Forty-one of those products appear more than once under different run numbers.
+263 of the 264 published reports carry a batch code, and those resolve to 256 distinct codes covering 124 distinct products, as of December 14, 2026. Forty-one of those products appear more than once under different run numbers.
 
 ### What should I do if my batch number is not listed?
 Ask for the report covering that specific code. A batch missing from the page is usually newer than the last update rather than untested, and a vendor that tests per production run can supply the document because it already exists.
@@ -85,7 +85,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

@@ -27,8 +27,6 @@ Retatrutide — 26 report(s), 99.44% mean purity
 - IGF-1 LR3 — 4 report(s), 98.91% mean purity
 - SS-31 — 4 report(s), 99.82% mean purityEach compound below carries its own batch table: the batch identifier, the labelled strength, the purity figure, the measured mass, and a link that resolves on the testing laboratory's own portal rather than on a file hosted by the seller or by us. That last column is the one worth using.
 
-##
-
 ## Retatrutide
 
 ### The published record for this compound
@@ -101,7 +99,7 @@ Each link resolves on the testing laboratory's own portal, not on a file hosted 
 
 ### The published record for this compound
 
-BPC-157 appears in 24 of the 264 third-party reports this vendor publishes, across 23 distinct batch identifiers. The 12 results run from 98.51% to 99.93%, a spread of 1.42 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+BPC-157 appears in 24 of the 264 third-party reports this vendor publishes, across 23 distinct batch identifiers. The 12 results run from 98.51% to 99.93%, a spread of 1.42 points.
 
 ### Every report, batch by batch
 
@@ -155,17 +153,15 @@ BPCTB10 | 10 mg | — | 20.39 mg | report |
 
 BPCTB13 | 5 mg | — | 10.31 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-20 of the BPC-157 reports state a measured mass against a labelled strength. 20 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+20 of the BPC-157 reports state a measured mass against a labelled strength. 20 measured at or above the label and 0 below it.
 
 ## Tesamorelin
 
 ### The published record for this compound
 
-Tesamorelin appears in 10 of the 264 third-party reports this vendor publishes, across 10 distinct batch identifiers. The 10 results run from 97.74% to 99.89%, a spread of 2.15 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning. One of them falls below 98%, published alongside the rest rather than dropped.
+Tesamorelin appears in 10 of the 264 third-party reports this vendor publishes, across 10 distinct batch identifiers. The 10 results run from 97.74% to 99.89%, a spread of 2.15 points. One of them falls below 98%, published alongside the rest rather than dropped.
 
 ### Every report, batch by batch
 
@@ -191,17 +187,15 @@ TES08 | 20 mg | 97.74 | 22.47 mg | report |
 
 TES09 | 10 mg | 98.17 | 11.01 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-10 of the Tesamorelin reports state a measured mass against a labelled strength. 10 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+10 of the Tesamorelin reports state a measured mass against a labelled strength. 10 measured at or above the label and 0 below it.
 
 ## GHK-Cu
 
 ### The published record for this compound
 
-GHK-Cu appears in 12 of the 264 third-party reports this vendor publishes, across 12 distinct batch identifiers. The 12 results run from 99.005% to 99.98%, a spread of 0.98 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+GHK-Cu appears in 12 of the 264 third-party reports this vendor publishes, across 12 distinct batch identifiers. The 12 results run from 99.005% to 99.98%, a spread of 0.98 points.
 
 ### Every report, batch by batch
 
@@ -231,17 +225,15 @@ GHK14 | 50 mg | 99.53 | 56.78 mg | report |
 
 GHK15 | 100 mg | 99.52 | 110.16 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-12 of the GHK-Cu reports state a measured mass against a labelled strength. 8 measured at or above the label and 4 below it, the lowest at 94.7% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+12 of the GHK-Cu reports state a measured mass against a labelled strength. 8 measured at or above the label and 4 below it, the lowest at 94.7% of its labelled strength.
 
 ## Tirzepatide
 
 ### The published record for this compound
 
-Tirzepatide appears in 8 of the 264 third-party reports this vendor publishes, across 6 distinct batch identifiers. The 8 results run from 99.19% to 99.88%, a spread of 0.69 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+Tirzepatide appears in 8 of the 264 third-party reports this vendor publishes, across 6 distinct batch identifiers. The 8 results run from 99.19% to 99.88%, a spread of 0.69 points.
 
 ### Every report, batch by batch
 
@@ -263,17 +255,15 @@ TZ07 | 10 mg | 99.51 | 10.62 mg | report |
 
 TZ07 | 30 mg | 99.81 | 35.30 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-8 of the Tirzepatide reports state a measured mass against a labelled strength. 8 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+8 of the Tirzepatide reports state a measured mass against a labelled strength. 8 measured at or above the label and 0 below it.
 
 ## TB-500
 
 ### The published record for this compound
 
-TB-500 appears in 19 of the 264 third-party reports this vendor publishes, across 19 distinct batch identifiers. The 8 results run from 97.66% to 99.87%, a spread of 2.21 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning. One of them falls below 98%, published alongside the rest rather than dropped.
+TB-500 appears in 19 of the 264 third-party reports this vendor publishes, across 19 distinct batch identifiers. The 8 results run from 97.66% to 99.87%, a spread of 2.21 points. One of them falls below 98%, published alongside the rest rather than dropped.
 
 ### Every report, batch by batch
 
@@ -317,17 +307,15 @@ TB08 | 5 mg | 99.87 | 5.82 mg | report |
 
 TB09 | 10 mg | 97.66 | 9.95 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-15 of the TB-500 reports state a measured mass against a labelled strength. 13 measured at or above the label and 2 below it, the lowest at 97.4% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+15 of the TB-500 reports state a measured mass against a labelled strength. 13 measured at or above the label and 2 below it, the lowest at 97.4% of its labelled strength.
 
 ## MOTS-C
 
 ### The published record for this compound
 
-MOTS-C appears in 12 of the 264 third-party reports this vendor publishes, across 12 distinct batch identifiers. The 12 results run from 97.21% to 99.84%, a spread of 2.63 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning. One of them falls below 98%, published alongside the rest rather than dropped.
+MOTS-C appears in 12 of the 264 third-party reports this vendor publishes, across 12 distinct batch identifiers. The 12 results run from 97.21% to 99.84%, a spread of 2.63 points. One of them falls below 98%, published alongside the rest rather than dropped.
 
 ### Every report, batch by batch
 
@@ -357,11 +345,9 @@ MOTS14 | 20 mg | 98.36 | 19.94 mg | report |
 
 MOTS15 | 40 mg | 98.77 | 39.18 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-12 of the MOTS-C reports state a measured mass against a labelled strength. 10 measured at or above the label and 2 below it, the lowest at 98.0% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+12 of the MOTS-C reports state a measured mass against a labelled strength. 10 measured at or above the label and 2 below it, the lowest at 98.0% of its labelled strength.
 
 ## Semaglutide
 
@@ -383,11 +369,9 @@ SG04 | 10 mg | 99.64 | 10.85 mg | report |
 
 SG05 | 5 mg | 99.39 | 5.03 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-5 of the Semaglutide reports state a measured mass against a labelled strength. 5 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+5 of the Semaglutide reports state a measured mass against a labelled strength. 5 measured at or above the label and 0 below it.
 
 ## NAD+
 
@@ -409,17 +393,15 @@ NAD04 | 350 mg | — | 345.80 mg | report |
 
 NAD05 | 600 mg | — | 602.01 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-5 of the NAD+ reports state a measured mass against a labelled strength. 2 measured at or above the label and 3 below it, the lowest at 98.8% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+5 of the NAD+ reports state a measured mass against a labelled strength. 2 measured at or above the label and 3 below it, the lowest at 98.8% of its labelled strength.
 
 ## KPV
 
 ### The published record for this compound
 
-KPV appears in 5 of the 264 third-party reports this vendor publishes, across 5 distinct batch identifiers. The 5 results run from 99.24% to 99.87%, a spread of 0.63 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+KPV appears in 5 of the 264 third-party reports this vendor publishes, across 5 distinct batch identifiers. The 5 results run from 99.24% to 99.87%, a spread of 0.63 points.
 
 ### Every report, batch by batch
 
@@ -435,17 +417,15 @@ KPV04 | 10 mg | 99.55 | 10.82 mg | report |
 
 KPV05 | 10 mg | 99.24 | 11.58 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-5 of the KPV reports state a measured mass against a labelled strength. 4 measured at or above the label and 1 below it, the lowest at 97.0% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+5 of the KPV reports state a measured mass against a labelled strength. 4 measured at or above the label and 1 below it, the lowest at 97.0% of its labelled strength.
 
 ## Ipamorelin
 
 ### The published record for this compound
 
-Ipamorelin appears in 8 of the 264 third-party reports this vendor publishes, across 8 distinct batch identifiers. The 4 results sit in a band 0.07 percentage points wide, from 99.82% to 99.89%. A tight band across separate batches is the more interesting observation here — it says the process repeated, which a single high number cannot.
+Ipamorelin appears in 8 of the 264 third-party reports this vendor publishes, across 8 distinct batch identifiers. The 4 results sit in a band 0.07 percentage points wide, from 99.82% to 99.89%.
 
 ### Every report, batch by batch
 
@@ -467,17 +447,15 @@ IPA03 | 10 mg | 99.82 | 11.72 mg | report |
 
 IPA04 | 10 mg | 99.88 | 11.06 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-8 of the Ipamorelin reports state a measured mass against a labelled strength. 7 measured at or above the label and 1 below it, the lowest at 98.1% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+8 of the Ipamorelin reports state a measured mass against a labelled strength. 7 measured at or above the label and 1 below it, the lowest at 98.1% of its labelled strength.
 
 ## Selank
 
 ### The published record for this compound
 
-Selank appears in 6 of the 264 third-party reports this vendor publishes, across 6 distinct batch identifiers. The 4 results sit in a band 0.35 percentage points wide, from 99.57% to 99.92%. A tight band across separate batches is the more interesting observation here — it says the process repeated, which a single high number cannot.
+Selank appears in 6 of the 264 third-party reports this vendor publishes, across 6 distinct batch identifiers. The 4 results sit in a band 0.35 percentage points wide, from 99.57% to 99.92%.
 
 ### Every report, batch by batch
 
@@ -495,17 +473,15 @@ SEL03 | 12.5 mg | 99.57 | 13.78 mg | report |
 
 SEL04 | 10 mg | 99.85 | 11.21 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-6 of the Selank reports state a measured mass against a labelled strength. 6 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+6 of the Selank reports state a measured mass against a labelled strength. 6 measured at or above the label and 0 below it.
 
 ## Semax
 
 ### The published record for this compound
 
-Semax appears in 7 of the 264 third-party reports this vendor publishes, across 7 distinct batch identifiers. The 5 results run from 98.9% to 99.78%, a spread of 0.88 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+Semax appears in 7 of the 264 third-party reports this vendor publishes, across 7 distinct batch identifiers. The 5 results run from 98.9% to 99.78%, a spread of 0.88 points.
 
 ### Every report, batch by batch
 
@@ -525,17 +501,15 @@ SEM04 | 10 mg | 99.317 | 12.11 mg | report |
 
 SEM05 | 10 mg | 99.27 | 10.48 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-7 of the Semax reports state a measured mass against a labelled strength. 7 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+7 of the Semax reports state a measured mass against a labelled strength. 7 measured at or above the label and 0 below it.
 
 ## PT-141
 
 ### The published record for this compound
 
-PT-141 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results sit in a band 0.41 percentage points wide, from 99.48% to 99.89%. A tight band across separate batches is the more interesting observation here — it says the process repeated, which a single high number cannot.
+PT-141 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results sit in a band 0.41 percentage points wide, from 99.48% to 99.89%.
 
 ### Every report, batch by batch
 
@@ -549,17 +523,15 @@ PT03 | 10 mg | 99.89 | 10.77 mg | report |
 
 PT04 | 10 mg | 99.48 | 11.30 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-4 of the PT-141 reports state a measured mass against a labelled strength. 4 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+4 of the PT-141 reports state a measured mass against a labelled strength. 4 measured at or above the label and 0 below it.
 
 ## IGF-1 LR3
 
 ### The published record for this compound
 
-IGF-1 LR3 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results run from 98.38% to 99.51%, a spread of 1.13 points. A spread is not a fault; it is what separate batches actually look like, and a set with no spread at all would be the thing worth questioning.
+IGF-1 LR3 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results run from 98.38% to 99.51%, a spread of 1.13 points.
 
 ### Every report, batch by batch
 
@@ -573,17 +545,15 @@ IGF04 | 1 mg | 98.38 | 1.02 mg | report |
 
 IGF1 | — | 99.354 | 1.03 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-3 of the IGF-1 LR3 reports state a measured mass against a labelled strength. 3 measured at or above the label and 0 below it. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+3 of the IGF-1 LR3 reports state a measured mass against a labelled strength. 3 measured at or above the label and 0 below it.
 
 ## SS-31
 
 ### The published record for this compound
 
-SS-31 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results sit in a band 0.14 percentage points wide, from 99.746% to 99.89%. A tight band across separate batches is the more interesting observation here — it says the process repeated, which a single high number cannot.
+SS-31 appears in 4 of the 264 third-party reports this vendor publishes, across 4 distinct batch identifiers. The 4 results sit in a band 0.14 percentage points wide, from 99.746% to 99.89%.
 
 ### Every report, batch by batch
 
@@ -597,11 +567,9 @@ SS03 | 50 mg | 99.89 | 52.49 mg | report |
 
 SS04 | 50 mg | 99.746 | 48.32 mg | report |
 
-Each link resolves on the testing laboratory's own portal, not on a file hosted here or by the seller. That is the check worth making before any number in the table means anything.
-
 ### Labelled strength against measured mass
 
-4 of the SS-31 reports state a measured mass against a labelled strength. 3 measured at or above the label and 1 below it, the lowest at 96.6% of its labelled strength. This is a separate question from purity and the one most readers skip: a vial can be highly pure and still contain less than the label claims, because purity describes the fraction of what is there and mass describes how much of it there is.
+4 of the SS-31 reports state a measured mass against a labelled strength. 3 measured at or above the label and 1 below it, the lowest at 96.6% of its labelled strength.
 
 ## What none of this establishes
 

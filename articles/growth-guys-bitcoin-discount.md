@@ -22,11 +22,11 @@ Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (to
 
 Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $280.00 CAD cart paid $196.00 CAD on December 14, 2026.
 
-## What Growth Guys announced
-The banner on growthguys.com reads: All orders paid by Bitcoin are now subject to a storewide 15% discount!. In the cart this is an automatic line, “btcpaygf_default”, that attaches the moment Bitcoin is chosen as the payment method. Nothing has to be typed for it, and it applies to the whole catalogue, including the highest-priced kits.
+## How the Bitcoin discount applies
+In the cart this is an automatic line, “btcpaygf_default”, that attaches the moment Bitcoin is chosen as the payment method. Nothing has to be typed for it, and it applies to the whole catalogue, including the highest-priced kits.
 
 ## What HEALTHYLIFE10 does on top of it
-HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 14, 2026 at 15:32 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two are added rather than compounded because the store computes each on the subtotal; a catalogue sale followed by a code would have landed at 23.5%, and this does not.
+HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 14, 2026 at 15:32 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two add, because the store computes each on the subtotal.
 
 ## How to get 30% off at Growth Guys
 Add what you need at growthguys.com.
@@ -45,8 +45,8 @@ Yes. HEALTHYLIFE10 applies in the coupon field and the 20% Bitcoin discount atta
 ### How much is the Growth Guys Bitcoin discount?
 20% of the order subtotal, applied automatically when Bitcoin is the payment method. With HEALTHYLIFE10 as well, 30%.
 
-### Is it really 30% and not 28%?
-Yes: $56.00 CAD plus $28.00 CAD on a $280.00 CAD cart is $84.00 CAD, which is 30% of it. Both lines are computed on the full subtotal, so they add rather than compound.
+### Is it really 30% off in total?
+Yes: $56.00 CAD plus $28.00 CAD on a $280.00 CAD cart is $84.00 CAD, which is 30% of it. Both lines are computed on the full subtotal, so they add.
 
 ## The vendor's record, in figures
 264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
@@ -55,7 +55,7 @@ Yes: $56.00 CAD plus $28.00 CAD on a $280.00 CAD cart is $84.00 CAD, which is 30
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

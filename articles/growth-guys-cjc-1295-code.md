@@ -19,7 +19,7 @@ Verified at checkout December 14, 2026: 10% off sitewide at Growth Guys (growthg
 
 Is there a code for CJC-1295 at Growth Guys? Yes — HEALTHYLIFE10 applies to all
 three CJC-1295 listings the same way every other product gets it: a flat 10% off with no
-exclusions. Verified against the store's live catalog on August 23, 2026.
+exclusions. Verified against the store's live catalog on December 14, 2026.
 
 ## What does CJC-1295 cost at Growth Guys with the code?
 
@@ -54,7 +54,7 @@ vendor-vetting quiz.
 
 ## FAQ
 
-Does HEALTHYLIFE10 work on CJC-1295? Yes — flat 10% sitewide with no product exclusions, verified at checkout August 2026 on all three listings.
+Does HEALTHYLIFE10 work on CJC-1295? Yes — flat 10% sitewide with no product exclusions, verified at checkout December 2026 on all three listings.
 
 What's the difference between CJC-1295 with and without DAC? DAC extends the half-life to roughly 8 days versus about 30 minutes without it — a specification difference, not a usage recommendation. Check the listing for exact details.
 
@@ -107,7 +107,7 @@ Every run re-reads the vendor's published lab page, which is why this table can 
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

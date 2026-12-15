@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Selank was developed in Russia and has clinical status there. This is unusual in this index: the evidence is not absent, it sits in a regulatory and publication system separate from the one most readers can check.
 
-## Developed and used in one country
-
-Selank was developed in Russia and has clinical status there. This is unusual in this index: the evidence is not absent, it sits in a regulatory and publication system separate from the one most readers can check.
-
 ## Why that is a real limitation and not a dismissal
 
 Trials conducted elsewhere are not thereby invalid. The practical problem is verification: many reports are not indexed in the databases a reader would search, are published in Russian, and were reviewed under a process whose standards are harder to assess from outside. 'Clinically used' is accurate and unverifiable at the same time.

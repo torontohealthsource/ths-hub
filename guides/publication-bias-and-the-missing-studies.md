@@ -55,7 +55,6 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 
 ## Related
 
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
 - A Checklist for Checking a Discount Code Yourself
 - Why a Dated Verification Beats an Undated One

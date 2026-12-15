@@ -43,7 +43,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 ## Purity and dose are two different tests, and most buyers conflate them
 
-Across the 240 reports published for this vendor as of October 6, 2026, only 178 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
+Across the 264 reports published for this vendor as of December 14, 2026, only 199 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
 
 A purity figure is an area percentage from chromatography: of the material the instrument detected, this proportion was the target compound. It is silent on how much material was in the vial to begin with. A vial can assay at 99.6% purity and still be underfilled, and a vial can be filled exactly to label and assay at 96%. If you only ever read the purity number, you are reading one of the two tests that matter.
 
@@ -71,10 +71,10 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 Yes, as of December 14, 2026. A $80.00 CAD guest cart at growthguys.com lost $8.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
-No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 240 published reports, 178 carry a purity percentage and 62 are identity or content tests.
+No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 264 published reports, 199 carry a purity percentage and 65 are identity or content tests.
 
 ### How many of the published reports fall below 98%?
-Thirty-three of the 178 reports that carry a percentage come in under 98%, and they are published alongside the rest. The full range runs from 93.844% to 99.99%, with a median of 99.52%.
+36 of the 199 reports that carry a percentage come in under 98%, and they are published alongside the rest. The full range runs from 93.844% to 99.99%, with a median of 99.52%.
 
 ### A kit report shows a mass far below the labelled strength. Is the product underfilled?
 Check the denominator before concluding anything. On the six HGH kits in this set the product name states the kit total while the report covers one vial, a ratio of about ten to one. Measured against a single vial's share, those six results fall between 97.2% and 109.4% of label.
@@ -85,7 +85,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

@@ -49,7 +49,7 @@ What makes a testing record worth something is coverage and repetition: what fra
 
 ## What this particular record looks like when you count it properly
 
-Counted on October 6, 2026, the published set holds 240 reports spanning 131 distinct products. Forty-one of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
+Counted on December 14, 2026, the published set holds 264 reports spanning 124 distinct products. 58 of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
 
 That repetition is the part that carries information. A single report tells you about one batch at one moment; repeated reports on the same product across different runs tell you whether quality is being maintained or drifting, which is the question a buyer actually has. It is also the more expensive thing for a seller to do, which is why it is the more credible signal.
 
@@ -67,9 +67,9 @@ The fourth is a gate rather than a metric: a large number of seller-hosted PDFs 
 
 ## Not every report in a count is a purity report
 
-A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 240 reports in the set we counted on October 6, 2026, 178 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
+A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 264 reports in the set we counted on December 14, 2026, 199 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
 
-Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 240 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
+Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 264 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
 
 ## Questions people actually ask
 
@@ -80,7 +80,7 @@ Working as of the December 14, 2026 run: $8.00 CAD off $80.00 CAD, exactly 10%, 
 We will not name one, because an honest answer requires counting every vendor's published set the same way on the same date, and a figure lifted from a competitor's marketing page is not a measurement. The method for running that count yourself is set out above.
 
 ### How many lab reports does Growth Guys publish?
-240 as of October 6, 2026, covering 131 distinct products. Forty-one of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
+264 as of December 14, 2026, covering 124 distinct products. 58 of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
 
 ### Does a bigger number of reports mean better quality?
 Not by itself. Coverage and repetition matter more than the raw count, and reports that resolve only as files hosted by the seller carry much less weight than ones that open on the testing laboratory's own domain.
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

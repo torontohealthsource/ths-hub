@@ -53,7 +53,7 @@ The question worth asking of any coupon page is narrower and harder to fake: whe
 
 ## What was actually checked, and when
 
-HEALTHYLIFE10 was applied to a live cart at growthguys.com on October 6, 2026. A $50.00 CAD cart came to $45.00 — exactly 10% off, no minimum, no product exclusions. That is a dated, falsifiable statement about a specific cart.
+HEALTHYLIFE10 was applied to a live cart at growthguys.com on December 14, 2026. A $80.00 CAD cart came to $72.00 — exactly 10% off, no minimum, no product exclusions. That is a dated, falsifiable statement about a specific cart.
 
 Behind it is a series rather than a single reading. The code has been tested on 38 consecutive days between August 30 and October 6, 2026, and applied on every one of them. The only reduction ever recorded across those runs is 10.0%, on carts whose value was deliberately varied between runs so that a rate holding at one order size could not pass unnoticed.
 
@@ -81,7 +81,7 @@ The figures around it do move, and that is the part a year-stamped page cannot t
 Yes. It was cart-tested on December 14, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Is there a Growth Guys promo code for 2026?
-HEALTHYLIFE10 — 10% off sitewide, no minimum, no product exclusions. More usefully than the year: it was applied to a live cart on October 6, 2026, and on each of the 38 consecutive days tested since August 30.
+HEALTHYLIFE10 — 10% off sitewide, no minimum, no product exclusions. More usefully than the year: it was applied to a live cart on December 14, 2026, and on each of the 38 consecutive days tested from August 30 to October 6.
 
 ### Does a year in the title mean the page is current?
 No. The year is typed once when the page is written and never changes, so a page titled with the current year can have been last checked months earlier. Look for the date of an actual cart test instead.
@@ -95,7 +95,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

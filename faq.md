@@ -8,8 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Answered from 2690 dated cart reads rather than from a claim. Updated December 14, 2026.
 
-##
-
 ## Does the code actually work right now?
 
 It was applied to a live cart on December 14, 2026: $80.00 CAD became $72.00 CAD, exactly $8.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.

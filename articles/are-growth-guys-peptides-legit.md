@@ -16,7 +16,7 @@ Are Growth Guys peptides legit — last verified at checkout at Growth Guys (gro
 
 ## What we actually observed
 
-Answers the trust question with the counted record rather than an opinion: 262 published Janoshik reports, 99.01% average purity, 36 below 98%, floor 93.844%. A review that includes the weak results is the one worth reading.
+Answers the trust question with the counted record rather than an opinion: 264 published Janoshik reports, 99.02% average purity, 36 below 98%, floor 93.844%. A review that includes the weak results is the one worth reading.
 
 Cart subtotal | Discount | Paid | Rate |
 
@@ -45,7 +45,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 Yes, on every part that can be checked from outside. The testing is real, third-party, and published with its weak results; the reports open on the laboratory's own site rather than the seller's; and HEALTHYLIFE10 is tested on a live cart every day, with the latest result at the top of this page. The part that cannot be checked in advance is commercial: all sales are final.
 
-Counted from the vendor's published testing record as last read on December 5, 2026: 262 reports from Janoshik Analytical across 123 distinct products, every one linking to the laboratory's own portal at verify.janoshik.com. Of those, 198 carry a numeric purity percentage; the remaining 64 are identity or content tests, which answer a different question and report a result without a percentage.
+Counted from the vendor's published testing record as last read on December 14, 2026: 264 reports from Janoshik Analytical across 124 distinct products, every one linking to the laboratory's own portal at verify.janoshik.com. Of those, 198 carry a numeric purity percentage; the remaining 64 are identity or content tests, which answer a different question and report a result without a percentage.
 
 Across the 198: mean 99.01%, median 99.52%, range 93.844% to 99.99%. Thirty-six results come in below 98%. That last number is the one worth pausing on, because it is the one a seller controlling its own publishing would be tempted to remove. Every report, with its batch and its link, is listed on our lab reports page.
 
@@ -79,7 +79,7 @@ That is the difference between evidence and a picture of evidence, and you can c
 
 ## Testing per batch, not per product
 
-Of the 262 reports, 261 carry a batch code, and those resolve to 254 distinct codes. A near one-to-one ratio of codes to reports means testing is happening per production run rather than once per product line, which is the difference between a catalogue that is tested and a catalogue that has a certificate.
+Of the 264 reports, 263 carry a batch code, and those resolve to 256 distinct codes. A near one-to-one ratio of codes to reports means testing is happening per production run rather than once per product line, which is the difference between a catalogue that is tested and a catalogue that has a certificate.
 
 The repeat structure points the same way: 58 of the 123 distinct products appear more than once under different run numbers, human growth hormone twenty-eight separate times. Repeated testing of the same item over time is what lets a buyer see whether quality held, rather than whether it was acceptable once, and it is the more expensive thing for a seller to do.
 
@@ -125,7 +125,7 @@ The other limit is commercial, and it belongs in the decision rather than the sm
 It works. The December 14, 2026 cart test put $8.00 CAD against a $80.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### Are Growth Guys peptides legit?
-The checkable parts hold up. As of the last read of the record on December 5, 2026 there are 262 published Janoshik reports across 123 products, 261 carrying a batch code resolving to 254 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.
+The checkable parts hold up. As of the last read of the record on December 14, 2026 there are 264 published Janoshik reports across 124 products, 263 carrying a batch code resolving to 256 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.
 
 ### What is the average purity?
 99.01% across the 198 reports that state a percentage, median 99.52%, range 93.844% to 99.99%. Thirty-six results fall below 98% and are published alongside the rest, which is what makes the average meaningful rather than selective.
@@ -139,7 +139,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

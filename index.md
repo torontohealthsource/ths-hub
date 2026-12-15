@@ -54,7 +54,7 @@ discount applied on a given day at a given subtotal. It is silent on purity, on 
 and on whether the contents match the label. Anyone who runs the two claims together is
 selling you the second on the strength of the first.
 
-## Growth Guys publishes 262 third-party reports across 123 products.
+## Growth Guys publishes 264 third-party reports across 124 products (as of December 14, 2026).
 
 They resolve on Janoshik Analytical's own portal rather than as files hosted by the
 seller, and the batch number printed on the packaging is what ties the item in your hand to
@@ -495,13 +495,6 @@ Accredited vs. "ISO-aligned" weasel wording — and how to check.
 Red flag
 ### Do vendors test every batch?
 Mostly no. How to tell if YOUR vial was actually tested.
-
-## Get the COA Checklist (free)
-
-The 1-page printable list to run on any vendor before you spend a dollar. No spam.
-
-Send it →
-✅ On its way — check your inbox.
 
 Verified elsewhere
 

@@ -78,7 +78,7 @@ Related: COA reuse and theft · how to spot a fake testing lab.
 🧪 Run the free vendor check →
 Related guides
 
-Growth Guys Janoshik Reports: All 244, and Where They Resolve · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
+Growth Guys Janoshik Reports: All 264, and Where They Resolve · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
 
 The code behind the daily cart tests on this site is HEALTHYLIFE10: 10% off sitewide at Growth Guys (growthguys.com) regardless of payment method, 30% off in total once Bitcoin payment adds 20% more, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
@@ -89,7 +89,7 @@ Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, a
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

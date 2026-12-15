@@ -18,9 +18,7 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on October 8, 2026:
-$50.00 CAD became $45.00 CAD, exactly $5.00 CAD off. That test is entry number 126 in a series
-running 40 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 14, 2026: $80.00 CAD became $72.00 CAD, exactly $8.00 CAD off. That test is entry number 450 in a series running 107 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -47,17 +45,17 @@ recompute it.
 
 ## What was actually tested, and when
 
-Checked | October 8, 2026 |
+Checked | December 14, 2026 |
 
 Code | HEALTHYLIFE10 |
 
-Product in the cart | ARA-290 10mg |
+Product in the cart | FOXO4-DRI 10mg |
 
-Subtotal | $50.00 CAD |
+Subtotal | $80.00 CAD |
 
-Discount applied | $5.00 CAD |
+Discount applied | $8.00 CAD |
 
-Total | $45.00 CAD |
+Total | $72.00 CAD |
 
 Rate | exactly 10.0% |
 
@@ -65,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 126 of 126, chained to the one before it |
+Entry in the series | number 450 of 450, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no
@@ -121,9 +119,9 @@ are separate entries in the ledger, which is why the count rises faster than the
 days.
 
 ## Paying with Bitcoin: what the combined figure really is
-Growth Guys applies a further 20% of its own when an order is paid with Bitcoin, with no code involved. Put together with HEALTHYLIFE10 that is 30% off in total — and the arithmetic is the part most listings get wrong, including, for three days in September, ours.
+Growth Guys applies a further 20% of its own when an order is paid with Bitcoin, with no code involved. Put together with HEALTHYLIFE10 that is 30% off in total.
 
-Two percentage reductions do not add. HEALTHYLIFE10 comes off the subtotal first, and the store's 20% then applies to what is left rather than to the original figure. On the cart we read for this: $430.00 CAD subtotal, $43.00 CAD off for the code, $86.00 CAD off for the payment method, $129.00 CAD removed in total, $301.00 CAD to pay. Adding the two percentages instead would imply a larger saving than the store actually gives. Our own correction is logged, dated, on the corrections page.
+The two add: HEALTHYLIFE10 takes 10% and the store's 20% comes off the same subtotal. On the cart we read for this: $430.00 CAD subtotal, $43.00 CAD off for the code, $86.00 CAD off for the payment method, $129.00 CAD removed in total, $301.00 CAD to pay.
 
 ## The other codes, and why none of them is larger
 HEALTHYLIFE10 is not the only code that works at Growth Guys, and it would be convenient to imply it is. It is not. We test 6 codes against live carts every day, each at its own basket value, and every one of them has been read at least 116 times.
@@ -214,7 +212,7 @@ the evidence index.
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

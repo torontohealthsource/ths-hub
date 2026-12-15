@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 Finding that two things move together is how most causal questions begin. The observation is real and the inference is the hard part, because several quite different situations produce identical correlations.
 
-## Association is a starting point
-
-Finding that two things move together is how most causal questions begin. The observation is real and the inference is the hard part, because several quite different situations produce identical correlations.
-
 ## Reverse causation
 
 The arrow may point the other way. People who are already unwell may change behaviour in response, producing an association between the behaviour and the illness that is entirely backwards. Longitudinal data help and do not settle it.

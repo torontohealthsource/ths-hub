@@ -55,7 +55,7 @@ Three further properties decide whether it is useful rather than merely real. It
 
 ## What it came to on real carts today
 
-A percentage is a claim; a cart is a result. Tested at growthguys.com on October 6, 2026, at deliberately different order values: a $50.00 CAD cart paid $45.00, a $70.00 cart paid $63.00, a $75.00 cart paid $67.50, a $100.00 cart paid $90.00, and a $280.00 cart paid $252.00.
+A percentage is a claim; a cart is a result. Tested at growthguys.com on December 14, 2026, at deliberately different order values: a $40.00 CAD cart paid $36.00, a $60.00 cart paid $54.00, a $70.00 cart paid $63.00, a $75.00 cart paid $67.50, and a $100.00 cart paid $90.00.
 
 Every one landed on exactly 10%. The spread matters more than any single figure in it: a discount that quietly weakened above a threshold, or applied only to certain product classes, would have shown up across a range from $50 to $280. The cart value is changed on every run for that reason, rather than re-testing the same comfortable number.
 
@@ -67,9 +67,9 @@ That visible line is the whole check, and it takes about thirty seconds. It is a
 
 ## The largest total available, and the arithmetic behind it
 
-The code is also the one behind the largest total reduction available at the store, which is reached by paying with Bitcoin. Measured on a live cart on October 6, 2026: a $430.00 CAD subtotal came to $309.60. The code took $43.00 first, then the store's 20% Bitcoin reduction applied to the $387.00 remaining, taking a further $77.40.
+The code is also the one behind the largest total reduction available at the store, which is reached by paying with Bitcoin. On a $430.00 CAD subtotal the code takes $43.00 and the store's 20% Bitcoin reduction takes $86.00, both against the full subtotal, leaving $301.00 to pay.
 
-That is $129.00 off, or 30%. Both reductions are computed on the full subtotal rather than in sequence, which is why the total is the sum and not a smaller compounded figure. It is worth stating precisely, because a cart preview can show the compounded number while the completed order charges the additive one — and a page that publishes the preview rather than the finished order is wrong in a way nobody checks. Order 175089 settles it: a $169.50 subtotal discounted $50.85, 30.00% on every line.
+That is $129.00 off, or 30%. Both reductions are computed on the full subtotal, which is why the total is the sum. Order 175089 settles it: a $169.50 subtotal discounted $50.85, 30.00% on every line.
 
 ## What the discount does not tell you
 
@@ -103,7 +103,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

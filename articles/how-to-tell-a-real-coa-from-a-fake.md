@@ -61,7 +61,7 @@ The second is misdirection — a real report from a real laboratory for a real p
 
 ## Reading the result once you trust the document
 
-Check which test you are looking at before you react to a number. A purity assay and a mass or content test answer different questions, and a set will usually contain both — in the published record we counted on October 6, 2026, 178 of 240 reports carried a purity percentage and 62 were identity or content tests reporting a result without one. A missing percentage is often a different test, not a withheld figure.
+Check which test you are looking at before you react to a number. A purity assay and a mass or content test answer different questions, and a set will usually contain both — in the published record we counted on December 14, 2026, 199 of 264 reports carried a purity percentage and 65 were identity or content tests reporting a result without one. A missing percentage is often a different test, not a withheld figure.
 
 Then match the unit to the label before doing arithmetic. Where a report covers one vial of a multi-vial kit, dividing its mass by the kit total understates the result by the number of vials — a reading that produces alarming percentages out of entirely ordinary products. Confirm what the figure covers first; a striking number is a reason to check the denominator, not to repeat it.
 
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

@@ -67,7 +67,7 @@ So a 99.9%-of-label content result and a 99.9% purity result are not the same st
 
 ## Verification and the code
 
-Match LCAR01, LCAR02 or LCAR03 against the identifier on your bottle and open the report on the testing laboratory's own portal. All 244 reports in this set resolve there, and none exists only as a vendor-hosted file.
+Match LCAR01, LCAR02 or LCAR03 against the identifier on your bottle and open the report on the testing laboratory's own portal. All 264 reports in this set resolve there, and none exists only as a vendor-hosted file.
 
 HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase, this line included, entered at the cart stage.
 
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

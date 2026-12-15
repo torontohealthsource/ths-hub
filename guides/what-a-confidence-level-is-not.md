@@ -54,7 +54,6 @@ For completeness: HEALTHYLIFE10 applies 10% off at growthguys.com with no thresh
 
 How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding
 - Minimums, Exclusions and Why a Code Can Fail on One Cart
 - A Checklist for Checking a Discount Code Yourself
 - Why a Dated Verification Beats an Undated One

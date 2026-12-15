@@ -34,7 +34,7 @@ A purity percentage is an area ratio from chromatography: of the material the in
 
 ## Why mass is the other half, and where to find it
 
-The companion measurement is mass or content: how much of the compound is present, against what the label claims. In a published set these often appear as separate reports rather than two lines on one document — in the record behind this site, 178 of 240 reports carry a purity percentage and the remaining 62 are identity or content tests reporting a result without one. A missing percentage is frequently a different test rather than a withheld figure, and reading the set as though every report should carry a purity number will make an ordinary record look incomplete.
+The companion measurement is mass or content: how much of the compound is present, against what the label claims. In a published set these often appear as separate reports rather than two lines on one document — in the record behind this site, 199 of 264 reports carry a purity percentage and the remaining 65 are identity or content tests reporting a result without one. A missing percentage is frequently a different test rather than a withheld figure, and reading the set as though every report should carry a purity number will make an ordinary record look incomplete.
 
 ## The practical consequence for a buyer
 

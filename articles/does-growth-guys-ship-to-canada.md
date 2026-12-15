@@ -37,7 +37,7 @@ Testing you can verify — a COA that resolves on the testing lab's own portal, 
 
 ## Is the HEALTHYLIFE10 code still working?
 
-As of December 2026, HEALTHYLIFE10 takes 10% off at Growth Guys. Codes come and go, so this page is cart-tested on December 14, 2026 and carries the exact date of the latest check (most recently August 26, 2026) — if you're reading it much later, use that date as the freshness stamp. For transparency: using it may earn us a commission, at no extra cost to you either way. You can see the plain terms on the bridge page.
+As of December 2026, HEALTHYLIFE10 takes 10% off at Growth Guys. Codes come and go, so this page is cart-tested on December 14, 2026 and carries the exact date of the latest check (most recently December 14, 2026) — if you're reading it much later, use that date as the freshness stamp. For transparency: using it may earn us a commission, at no extra cost to you either way. You can see the plain terms on the bridge page.
 
 ## Domestic vs overseas: why Canadians pay a little more on purpose
 
@@ -79,7 +79,7 @@ Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, a
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

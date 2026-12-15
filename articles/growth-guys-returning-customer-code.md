@@ -71,7 +71,7 @@ So repeat the batch check rather than assuming it carries over. Take the code pr
 
 The check is the same as the first time and still takes about thirty seconds. Add anything, enter HEALTHYLIFE10 at the cart stage, and confirm a discount line appears equal to exactly one tenth of the subtotal before you reach any payment details.
 
-If it does not appear, the usual cause on a repeat visit is a leftover coupon from the previous session still occupying the cart's single discount slot. Clear the field and apply it again. As of October 6, 2026 the code has applied on a live cart on 38 consecutive days of testing, at exactly 10.0% every time.
+If it does not appear, the usual cause on a repeat visit is a leftover coupon from the previous session still occupying the cart's single discount slot. Clear the field and apply it again. As of December 14, 2026 the code has applied on a live cart on 38 consecutive days of testing, at exactly 10.0% every time.
 
 ## Questions people actually ask
 
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

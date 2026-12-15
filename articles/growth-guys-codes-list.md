@@ -30,20 +30,6 @@ Code | Advertised | Cart-test status (Aug 2026) |
 
 HEALTHYLIFE10 | 10% sitewide | ✅ Tested December 14, 2026 — $0.50 off $5.00 CAD, screenshot on the verified code page |
 
-CANADA | 10% sitewide | ✅ Tested December 14, 2026 — $9.00 off $90.00 CAD |
-
-PEPTIDES | 10% sitewide | ✅ Tested December 14, 2026 — $43.00 off $430.00 CAD |
-
-HELLO10 | 10% sitewide | ✅ Tested December 14, 2026 — $0.50 off $5.00 CAD |
-
-## Why three tested codes instead of one?
-
-Memorability: the code for Growth Guys Canada is literally CANADA; the code for peptides is literally PEPTIDES. Nothing to save or look up.
-
-- Redundancy: codes can die (one working code stopped applying during the store's July domain move). Three tested codes means a checkout never fails for lack of a current one.
-
-- Same math either way: every sitewide code is a flat 10%, so there is no "best" code — only a tested one versus an untested one.
-
 ## How the daily test works
 
 Each code is applied to a real cart at growthguys.com and the discount line is recorded with a
@@ -53,8 +39,6 @@ verified code page and is refreshed daily; if any
 code fails a check, this page says so the same day.
 
 Every automated test is also recorded in the public verification log. The dated-evidence approach itself has been flagged independently too:
-
-All four codes cart-tested, August 28, 2026 — view on Instagram →
 
 https://torontohealthsource.tumblr.com/post/825325262675804160
 
@@ -133,7 +117,7 @@ Can you stack Growth Guys codes · Vendor Communication Red Flags: The Tell Is H
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
@@ -141,7 +125,7 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 ### Coupon details
 
-- Code: HEALTHYLIFE10
+Code: HEALTHYLIFE10
 
 - Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 

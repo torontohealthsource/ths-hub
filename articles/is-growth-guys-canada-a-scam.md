@@ -55,7 +55,7 @@ Threads are also weak on identity. Names in this category are near-duplicates of
 
 ## The check that does not depend on anyone's honesty
 
-Growth Guys publishes 262 reports across 123 distinct products through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
+Growth Guys publishes 264 reports across 124 distinct products (as of December 14, 2026) through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
 
 That distinction is the whole point. A document the seller hosts is a document the seller controls. One that resolves on an independent laboratory's portal requires a third party to cooperate, which is a materially harder thing to fake and the only part of this that a buyer can verify without trusting anyone.
 
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

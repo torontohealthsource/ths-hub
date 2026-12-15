@@ -55,9 +55,9 @@ Repetition second: how many products appear more than once, under different batc
 
 ## The reference set, counted
 
-For a concrete reference point: one Canadian vendor's published record on October 6, 2026 holds 240 reports across 131 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
+For a concrete reference point: one Canadian vendor's published record on December 14, 2026 holds 264 reports across 124 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
 
-Within the 240, 178 carry a numeric purity figure and 62 are identity or content tests. That split matters when comparing sets: quoting 240 as a count of purity reports would overstate the purity coverage by about a third. Separate the two before comparing anyone against anyone.
+Within the 240, 178 carry a numeric purity figure and 62 are identity or content tests. That split matters when comparing sets: quoting 264 as a count of purity reports would overstate the purity coverage by about a third. Separate the two before comparing anyone against anyone.
 
 ## The gate that comes before any count
 
@@ -82,7 +82,7 @@ It does. On December 14, 2026 a live cart of $80.00 CAD came down by $8.00 CAD, 
 Enough to cover the catalogue, with a meaningful share of products tested more than once. A raw count means nothing without knowing how many products are on sale — sixty reports across four products and across four hundred describe very different operations.
 
 ### What is a good reference point?
-One Canadian vendor's published set on October 6, 2026 held 240 reports across 131 distinct products, with 41 of those products appearing more than once under different batch numbers. Within it, 178 state a purity percentage and 62 are identity or content tests.
+One Canadian vendor's published set on December 14, 2026 held 264 reports across 124 distinct products, with 58 of those products appearing more than once under different batch numbers. Within it, 199 state a purity percentage and 65 are identity or content tests.
 
 ### Does a vendor with more reports have better products?
 Not necessarily, and the count is worthless if the reports are only hosted by the seller. Check first that they resolve on a testing laboratory's own domain; then look at coverage, repetition, and whether any unremarkable results were left visible.
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

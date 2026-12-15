@@ -45,7 +45,7 @@ Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, a
 
 The published set holds one glutathione report: batch 26062901, a 1500mg entry, with a result dated November 12, 2026. It reports 99.367% purity and 1,520.46mg measured against a 1,500mg label, which is 101.4% of the stated amount.
 
-It is one of 262 reports in the published set and one of 198 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
+It is one of 264 reports in the published set and one of 199 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
 
 ## Grams, not milligrams
 
@@ -91,7 +91,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

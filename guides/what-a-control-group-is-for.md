@@ -8,10 +8,6 @@ We are an affiliate: if you order from Growth Guys using this code we earn a com
 
 An effect is a difference between what happened and what would have happened otherwise. A study with no control group has measured only the first, and the second is supplied by assumption rather than observation.
 
-## Without a comparison there is no effect
-
-An effect is a difference between what happened and what would have happened otherwise. A study with no control group has measured only the first, and the second is supplied by assumption rather than observation.
-
 ## Things improve on their own
 
 Many conditions fluctuate, and people typically seek intervention when they are at their worst. Measuring again later finds improvement whether or not anything was done, which is why uncontrolled before-and-after comparisons systematically overstate effects.

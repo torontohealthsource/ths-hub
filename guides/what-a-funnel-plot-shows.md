@@ -68,4 +68,3 @@ HEALTHYLIFE10 — 10% off everything at growthguys.com, no minimum purchase, no 
 - What a Confidence Level Is Not
 - How a Discount Code Is Applied at the Cart Stage
 - Reading a Cart Total: Subtotal, Discount, Tax and Shipping
-- Why Two Percentage Discounts Compound Instead of Adding

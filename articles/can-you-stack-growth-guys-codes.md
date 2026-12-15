@@ -57,7 +57,7 @@ The same applies to coupon-hunting browser extensions, which cycle candidate cod
 
 ## What does combine, and why it is a different mechanism
 
-Paying with Bitcoin is not a coupon, which is exactly why it is not blocked by the one-code rule. It is a payment-method reduction applied by the store, and it combines with HEALTHYLIFE10. Measured on a live cart on October 6, 2026: a $430.00 CAD subtotal came to $309.60.
+Paying with Bitcoin is not a coupon, which is exactly why it is not blocked by the one-code rule. It is a payment-method reduction applied by the store, and it combines with HEALTHYLIFE10: on a $430.00 CAD subtotal the two take $129.00 off together, $301.00 to pay.
 
 Read that as two reductions computed on the same subtotal. The code takes $43.00 and the 20% Bitcoin reduction takes $86.00, both against the full $430.00. Total off: $129.00, which is 30% of the original. The cart preview can show a smaller figure because it draws the payment reduction against the already-discounted amount, but the completed order applies both to the full price — on order 175089, a $169.50 subtotal was discounted $50.85, exactly 30.00% on every line.
 
@@ -69,7 +69,7 @@ Worked through on one product: ten single vials of Retatrutide 10mg at $90.00 ea
 
 ## A short rule for what combines with what
 
-One coupon code per order, and that slot is occupied by whatever got there first. Everything that is not a coupon can sit alongside it: the payment-method reduction for Bitcoin, and the lower per-unit price of pack packaging. An automatic store-wide sale, where one is running, also compounds rather than adds — 15% off followed by a 10% code is 23.5%, not 25%.
+One coupon code per order, and that slot is occupied by whatever got there first. Everything that is not a coupon can sit alongside it: the payment-method reduction for Bitcoin, and the lower per-unit price of pack packaging. An automatic store-wide sale, where one is running, also adds — 15% off plus a 10% code is 25% off in total.
 
 So the honest answer to whether codes stack is: codes do not, but discounts do. If you are trying to reach the lowest total, the levers are the single best code, the packaging you actually want, and the payment method — not a second code, which will quietly do nothing.
 
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 

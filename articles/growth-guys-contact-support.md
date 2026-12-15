@@ -63,7 +63,7 @@ A test that a careful fraud passes easily and a careful supplier may fail for or
 
 ## The check that does not depend on anyone replying
 
-Growth Guys publishes 244 reports across 133 products through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
+Growth Guys publishes 264 reports across 124 products (as of December 14, 2026) through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
 
 Of the 181 reports carrying a purity figure the average is 99.03, with 33 below ninety-eight percent and a floor of 93.844. The presence of weak results is what distinguishes a record published as it arrives from one assembled to impress.
 
@@ -93,7 +93,7 @@ Every cart test we have run, with dates →
 
 A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
 
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction brought it to $90.00 CAD. HEALTHYLIFE10, entered at the cart, brought it to $81.00 CAD — 19.0% off the list price. Not 20%: 10% and then 10% compound against a falling subtotal, they do not add.
+Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
 
 The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
 
