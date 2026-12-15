@@ -6,7 +6,7 @@ Home › Guides › Growth Guys HGH Code: The Biggest Dollar Saving the 10% Deli
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $75.00 CAD cart is paid at $67.50 CAD.
+Checked December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $300.00 CAD cart is paid at $270.00 CAD.
 
 Is there a Growth Guys code for HGH? Yes — the sitewide 10% applies to HGH kits like
 everything else. HEALTHYLIFE10 takes a flat 10%
@@ -68,7 +68,7 @@ Do HGH orders get free shipping? A single kit typically clears the $350 CAD free
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $75.00 CAD cart is paid at $67.50 CAD.
+Checked December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $300.00 CAD cart is paid at $270.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -77,7 +77,7 @@ Related guides
 Growth Guys HGH: What the Kit Reports Measure Per Vial, Not Per Kit · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code
 
 ## Every HGH test Growth Guys has published
-28 of the 264 Janoshik reports on the vendor's lab page cover HGH, across 13 distinct product listings. 28 of them state a purity figure; those average 96.59%, from 93.844% at the lowest to 97.85% at the highest. That sits below the 99.02% average across all 264 reports the vendor publishes — the lower results are left up rather than pruned, which is the only reason an average means anything. Every report below resolves on the laboratory's domain, not the vendor's — a seller cannot edit a document it does not host.
+28 of the 265 Janoshik reports on the vendor's lab page cover HGH, across 13 distinct product listings. 28 of them state a purity figure; those average 96.59%, from 93.844% at the lowest to 97.85% at the highest. That sits below the 99.02% average across all 265 reports the vendor publishes — the lower results are left up rather than pruned, which is the only reason an average means anything. Every report below resolves on the laboratory's domain, not the vendor's — a seller cannot edit a document it does not host.
 
 Product | Batch | Purity | Mass | Tested | Lab record |
 
@@ -137,31 +137,21 @@ HGH (430iu Kit) - Cloudtropin | GGC34 | 96.65% | 43.15 mg | 2026-03-24 | report 
 
 120iu HGH Kit | GGC16 | 97.33% | 3.98 mg | 2024-04-19 | report |
 
-Rebuilt on each run against the vendor's lab page, so a withdrawn report disappears from here and a new one arrives without anyone editing this page. Nothing above is an interpretation: purity, mass, batch, date. All 264 reports, every compound.
+Rebuilt on each run against the vendor's lab page, so a withdrawn report disappears from here and a new one arrives without anyone editing this page. Nothing above is an interpretation: purity, mass, batch, date. All 265 reports, every compound.
 
 ## What a buyer can confirm first
-The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+The testing volume: 265 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $30.00 CAD off a $300.00 CAD cart)
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 15, 2026, 00:01 ET
+- Status: verified working at checkout December 15, 2026, 15:31 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 
-See the HEALTHYLIFE10 cart reading for December 14, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 15, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

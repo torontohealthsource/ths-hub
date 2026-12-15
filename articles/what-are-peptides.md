@@ -6,7 +6,7 @@ Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health Sourc
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 265 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # What Are Peptides? A Beginner's Guide (Canada 2026)
 
@@ -86,14 +86,4 @@ Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules A
 Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 264 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Three things, none of which require trusting anyone. The testing: 265 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

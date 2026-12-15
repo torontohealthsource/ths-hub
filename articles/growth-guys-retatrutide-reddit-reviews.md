@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Retatrutide Reviews on Reddit: What Buyers Actua
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Growth Guys Retatrutide Reviews on Reddit: What Buyers Actually Say (2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code in
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $75.00 CAD cart came to $67.50 CAD.
+Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $300.00 CAD cart came to $270.00 CAD.
 
 What does Reddit say about Growth Guys retatrutide specifically? The pattern across
 Canadian peptide communities: batch testing checks out, the sitewide 10% code applies with no
@@ -79,14 +79,4 @@ Related guides
 Growth Guys on Reddit: Which Claims Can Actually Be Checked · Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026) · Are Peptide Reviews Online Trustworthy? · Growth Guys Promo Code on Reddit: What Gets Shared, and What's Actually Real
 
 ## Before spending anything, this is checkable
-The report count: 264, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

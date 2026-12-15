@@ -67,14 +67,4 @@ Is this an official Growth Guys statement? No — independent research resource,
 
 See the full verification log → · The Growth Guys discount code →
 
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
-
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 15, 2026, $4.00 CAD off a $40.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 14, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 15, 2026, $30.00 CAD off a $300.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 15, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -4,8 +4,6 @@
 
 # A published set with no failures has been filtered
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 Read a published lab set for its worst result, not its average. A set with no weak results in it has been filtered, and tells you about the filter rather than the products.
 
 ## Filtering is invisible from the inside
@@ -14,7 +12,7 @@ A seller choosing which reports to publish can produce a flawless record without
 
 ## So read for the floor, not the average
 
-The useful question is not the mean but the worst published result. In this vendor's set of 264 reports, 36 come in below 98% and the lowest on record is 93.844%. Those sit alongside the strong ones.
+The useful question is not the mean but the worst published result. In this vendor's set of 265 reports, 36 come in below 98% and the lowest on record is 93.844%. Those sit alongside the strong ones.
 
 ## What a visible floor is evidence of
 

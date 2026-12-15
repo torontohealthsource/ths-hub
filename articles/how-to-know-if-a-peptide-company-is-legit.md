@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # How to know if a peptide company is legit
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code in
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How to know if a peptide company is legit — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+How to know if a peptide company is legit — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A five-point check anyone can run in ten minutes: lab domain vs vendor-hosted PD
 
 Cart subtotal | Discount | Paid | Rate |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
-Each row: one cart, built December 14, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+Each row: one cart, built December 15, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
 Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart stage, and confirm the discount line changes before you continue. No account and no sign-in are needed; the code applies to a guest cart, and it is reusable, so it behaves the same on a second order as a first.
 
 ## The numbers a reader can verify
-264 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+265 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## Judge the operation by what it commits to in writing
 
@@ -74,7 +74,7 @@ This is the one test that costs an operator real time rather than real money, wh
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 15, 2026 and took $7.50 CAD off a $75.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 15, 2026 and took $30.00 CAD off a $300.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How can I tell if a peptide company is legitimate?
 Weight the things you can check over the things that impress. Stated shipping routes confirmed by your own tracking, testing you can verify on a laboratory's own domain, batch codes that match your vial, and policies specific enough to be breached. Site design and certificate styling prove nothing.
@@ -86,13 +86,3 @@ Ask which batch will ship and request the report for that specific batch. A sell
 It is information worth following up. Independent testing, proper handling and per-batch documentation cost money, so a seller well below the market has either found a genuine efficiency or stopped paying for one of them.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

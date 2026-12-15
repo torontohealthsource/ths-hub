@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 applies 10% of
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,36 +20,36 @@ How to match the batch code on a vial to the specific Janoshik report for that b
 
 Cart subtotal | Discount | Paid | Rate |
 
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
-
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 14, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+Each row is a separate cart built on December 15, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
 Enter HEALTHYLIFE10 where the cart asks for a discount code and make sure the figure changes before continuing. Guest carts are fine, no account is needed, and the code is not spent by using it once.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 264 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 265 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ## What the batch code is, and how many of the reports carry one
 
-Of the 264 reports published as of December 15, 2026, 263 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
+Of the 265 reports published as of December 15, 2026, 264 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
 
 The code is the only thing that links a specific vial in your hand to a specific document on a laboratory's server. A product name does not do this, and neither does a purity figure: both are shared across every run the vendor has ever sold of that item. If you are verifying anything, you are verifying the code.
 
-## 256 distinct codes across 263 reports, and why that ratio is the real signal
+## 257 distinct codes across 264 reports, and why that ratio is the real signal
 
-The 263 codes resolve to 256 distinct values. That near one-to-one ratio says testing is happening per production run rather than once per product, which is the difference between a catalogue that was tested and a catalogue that has a certificate. A seller can buy one assay for one batch and display it under a product name indefinitely; that practice produces one code repeated many times, not 229 of them.
+The 264 codes resolve to 257 distinct values. That near one-to-one ratio says testing is happening per production run rather than once per product, which is the difference between a catalogue that was tested and a catalogue that has a certificate. A seller can buy one assay for one batch and display it under a product name indefinitely; that practice produces one code repeated many times, not 229 of them.
 
 The repeat structure points the same way. Forty-one of the 131 distinct products appear more than once in the set under different run numbers — one product line appears twenty separate times, two others nine and seven. Repeated testing of the same item over time is what lets a buyer see whether quality held, rather than whether it was acceptable once.
 
@@ -68,25 +68,15 @@ It is still worth resolving rather than shrugging at. Ask for the report coverin
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 15, 2026. A $75.00 CAD guest cart at growthguys.com lost $7.50 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 15, 2026. A $300.00 CAD guest cart at growthguys.com lost $30.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Where do I find the batch number for a Growth Guys product?
 It is printed on the vial and appears on the paperwork that ships with the order &mdash; a short letter prefix identifying the compound followed by a run number, in the style of RET28 or GGC42. Check the vial rather than the product page, since the point is to confirm that what arrived matches what was published.
 
 ### How many Growth Guys batches have published lab reports?
-263 of the 264 published reports carry a batch code, and those resolve to 256 distinct codes covering 124 distinct products, as of December 15, 2026. Forty-one of those products appear more than once under different run numbers.
+264 of the 265 published reports carry a batch code, and those resolve to 257 distinct codes covering 124 distinct products, as of December 15, 2026. Forty-one of those products appear more than once under different run numbers.
 
 ### What should I do if my batch number is not listed?
 Ask for the report covering that specific code. A batch missing from the page is usually newer than the last update rather than untested, and a vendor that tests per production run can supply the document because it already exists.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

@@ -6,7 +6,7 @@ Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated Decembe
 
 Canadian research peptides · independently tested
 
-264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Peptide Storage Guide: Lyophilized vs. Reconstituted (Canada 2026)
 
@@ -82,14 +82,4 @@ Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Ve
 For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total when Bitcoin adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The vendor's record, in figures
-264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+265 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.

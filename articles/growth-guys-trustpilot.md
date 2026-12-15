@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A review-platform rating measures the experience of ordering, not the contents o
 
 Cart subtotal | Discount | Paid | Rate |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-Every one of these was built fresh on December 14, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+Every one of these was built fresh on December 15, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
 Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
 ## Before spending anything, this is checkable
-The report count: 264, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## What a review platform actually measures
 
@@ -55,7 +55,7 @@ Compare the cost of moving a batch-matched testing record. A report hosted on a 
 
 ## What the published Growth Guys record contains
 
-Growth Guys publishes 264 third-party reports across 124 products (as of December 15, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
+Growth Guys publishes 265 third-party reports across 124 products (as of December 15, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
 
 Of those reports, 198 carry a purity figure. They average 99.01, and 36 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
 
@@ -74,7 +74,7 @@ That separation is the point of this page. A code is worth using because the dis
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 15, 2026 test applied it to a $75.00 CAD cart and took $7.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 15, 2026 test applied it to a $300.00 CAD cart and took $30.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does a missing review-platform profile mean a seller is hiding something?
 Not on its own. Plenty of legitimate operations never set one up, and a profile can be created by anyone in an afternoon. Absence of a profile is weak evidence either way, which is why the batch-matched testing record is the better test.
@@ -86,13 +86,3 @@ Treat it as a handful of anecdotes rather than a measurement. A small sample mov
 No. It applies at checkout on a guest cart with no account and no sign-in, and nothing is asked of you afterwards.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

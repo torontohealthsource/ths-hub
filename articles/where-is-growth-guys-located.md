@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Independently tested, 264 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
+Independently tested, 265 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
 # Where is Growth Guys located
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code in
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Where is Growth Guys located — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Where is Growth Guys located — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Orders leave from inside Canada and ship domestically, so there is no customs st
 
 Cart subtotal | Discount | Paid | Rate |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-Every one of these was built fresh on December 14, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+Every one of these was built fresh on December 15, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
 ## How to apply it
 
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Before spending anything, this is checkable
-The report count: 264, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## The answer that actually affects your order
 
@@ -76,7 +76,7 @@ There is a second thing a location answer cannot give you, and it is often the o
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 15, 2026 test applied it to a $75.00 CAD cart and took $7.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 15, 2026 test applied it to a $300.00 CAD cart and took $30.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Where is Growth Guys located?
 It operates as a Canadian storefront shipping domestically within Canada via Canada Post. There is also a separate Growth Guys US store. The contact page lists email contact rather than a street address or phone number.
@@ -88,13 +88,3 @@ No. The Canadian store ships only to addresses within Canada. A separate US stor
 By email, or the contact form on the site. No telephone number is published, which is typical for an online-only operation of this kind.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

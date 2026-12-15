@@ -1,16 +1,16 @@
-# Assay reports — 264 published, 36 below 98% | Toronto Health Source
+# Assay reports — 265 published, 36 below 98% | Toronto Health Source
 
 # The assay record
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-264 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+265 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 264 |
+Reports published | 265 |
 
 Stating a purity figure | 199 |
 
@@ -38,6 +38,8 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+KLOW Blend 80mg | KLOW08 | not stated | 2026-12-15 |
 
 BPC-157 / TB-500 Blend 5mg/5mg | BPCTB13 | not stated | 2026-12-02 |
 
@@ -197,7 +199,5 @@ BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | not stated | 2026-04-16 |
 
 GHK-Cu 70mg | GHK09 | 99.005% | 2026-04-28 |
 
-Pinealon 10mg | PIN01 | 99.39% | 2026-03-30 |
-
-Showing 80 of 264 reports. Last
+Showing 80 of 265 reports. Last
 harvested 2026-12-15.

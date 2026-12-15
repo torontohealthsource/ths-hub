@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 265 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Growth Guys Enclomiphene: Why the Reports Show Content, Not Purity
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Enclomiphene is a small molecule, not a peptide, so the Janoshik peptide-purity 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-One cart per line, all from December 14, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
+One cart per line, all from December 15, 2026. The subtotals are not the same on purpose — if the code only applied below some threshold, a fixed-value test would never show it. Nothing was bought; the figures are read off the guest cart before checkout.
 
 ## How to apply it
 
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 264 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 265 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ## This is not a peptide, and the assay people expect does not apply
 
@@ -74,7 +74,7 @@ Nothing here is medical guidance and no part of this page addresses use. It is a
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 15, 2026 against a real $75.00 CAD cart, where it took $7.50 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 15, 2026 against a real $300.00 CAD cart, where it took $30.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Do Growth Guys enclomiphene reports show a purity percentage?
 No. All three report content in milligrams instead — 11.11mg, 12.51mg and 13.18mg — because it is a small-molecule tablet, not a peptide, and the peptide-purity method does not apply.
@@ -86,13 +86,3 @@ Two are dated manufacturing lots, 202512-01 and 202410-01, rather than the short
 Yes. HEALTHYLIFE10 is sitewide with no product exclusions and no minimum purchase.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

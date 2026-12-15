@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 264 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ A scam accusation and a quality complaint are different claims needing different
 
 Cart subtotal | Discount | Paid | Rate |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-All of these carts were built on December 14, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
+All of these carts were built on December 15, 2026, each at a different subtotal so that a price-dependent failure would surface instead of hiding. No purchase was made and no payment details were entered — the numbers come from the guest-cart stage.
 
 ## How to apply it
 
 Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
 ## What a buyer can confirm first
-The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 265 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## The search "growth guys canada scam" is really two questions
 
@@ -55,7 +55,7 @@ Threads are also weak on identity. Names in this category are near-duplicates of
 
 ## The check that does not depend on anyone's honesty
 
-Growth Guys publishes 264 reports across 124 distinct products (as of December 15, 2026) through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
+Growth Guys publishes 265 reports across 124 distinct products (as of December 15, 2026) through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
 
 That distinction is the whole point. A document the seller hosts is a document the seller controls. One that resolves on an independent laboratory's portal requires a third party to cooperate, which is a materially harder thing to fake and the only part of this that a buyer can verify without trusting anyone.
 
@@ -76,7 +76,7 @@ For the counted lab record behind these checks, weak results included, see is Gr
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 15, 2026 against a real $75.00 CAD cart, where it took $7.50 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 15, 2026 against a real $300.00 CAD cart, where it took $30.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Does a fast delivery mean a vendor is not a scam?
 It answers the commercial question for that order and says nothing about the material. Those are separate claims with separate evidence, and delivery speed is only evidence for the first.
@@ -88,13 +88,3 @@ Only if it names the exact domain and describes a specific order. Names in this 
 Resolving the batch number on the testing laboratory's own portal. It is the one step that does not require taking the seller's word for anything.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

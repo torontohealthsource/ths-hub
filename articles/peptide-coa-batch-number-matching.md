@@ -4,7 +4,7 @@ Home › Guides › COA Batch Numbers: Why They Have to Match Your VialBy Toront
 
 Canadian research peptides · independently tested
 
-264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+265 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # COA Batch Numbers: Why They Have to Match Your Vial
 
@@ -13,7 +13,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 15, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $75.00 CAD cart into $67.50 CAD.
+Verified December 15, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $300.00 CAD cart into $270.00 CAD.
 
 The core idea: A COA only describes the specific batch it was run on. If the batch number on the certificate doesn't match the number on your vial, the report isn't about your product.
 
@@ -72,7 +72,7 @@ covers, and check whether the item you are buying is among them.
 Related: COA reuse and theft · how to verify a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 15, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $75.00 CAD cart into $67.50 CAD.
+Verified December 15, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $300.00 CAD cart into $270.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -81,14 +81,4 @@ Related guides
 Does a Peptide COA Expire? What the Date Really Means · Growth Guys batch number check · How to Read a Peptide COA (And Spot a Fake One) · How to Verify a Peptide COA on the Lab's Own Portal
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 264 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

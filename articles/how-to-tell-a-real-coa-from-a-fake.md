@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-264 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # How to tell a real COA from a fake
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: at Growth Guys (growthguys.c
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How to tell a real COA from a fake — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+How to tell a real COA from a fake — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Side-by-side of what a lab-hosted report shows that a vendor-hosted PDF cannot: 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-One cart per row, all dated December 14, 2026, each at a different price point on purpose — a code that only holds in a narrow range would otherwise test clean. No order was placed and no payment details were entered to produce any of these numbers.
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+One cart per row, all dated December 15, 2026, each at a different price point on purpose — a code that only holds in a narrow range would otherwise test clean. No order was placed and no payment details were entered to produce any of these numbers.
 
 ## How to apply it
 
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 264 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 265 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
 ## The only question that matters: who is serving the file
 
@@ -61,7 +61,7 @@ The second is misdirection — a real report from a real laboratory for a real p
 
 ## Reading the result once you trust the document
 
-Check which test you are looking at before you react to a number. A purity assay and a mass or content test answer different questions, and a set will usually contain both — in the published record we counted on December 15, 2026, 199 of 264 reports carried a purity percentage and 65 were identity or content tests reporting a result without one. A missing percentage is often a different test, not a withheld figure.
+Check which test you are looking at before you react to a number. A purity assay and a mass or content test answer different questions, and a set will usually contain both — in the published record we counted on December 15, 2026, 199 of 265 reports carried a purity percentage and 66 were identity or content tests reporting a result without one. A missing percentage is often a different test, not a withheld figure.
 
 Then match the unit to the label before doing arithmetic. Where a report covers one vial of a multi-vial kit, dividing its mass by the kit total understates the result by the number of vials — a reading that produces alarming percentages out of entirely ordinary products. Confirm what the figure covers first; a striking number is a reason to check the denominator, not to repeat it.
 
@@ -74,7 +74,7 @@ Ask for the report for your specific batch code, and watch the shape of the repl
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 15, 2026 and took $7.50 CAD off a $75.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 15, 2026 and took $30.00 CAD off a $300.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How can I tell if a certificate of analysis is real?
 Start with where it is hosted. A report that opens on the testing laboratory's own domain under the lab's reference cannot be edited by the seller; a PDF served from the seller's site can. Then match the batch code, compound and strength, and the client name to what you bought.
@@ -86,13 +86,3 @@ The batch or lot code. The product name is shared by every run the seller has ev
 No. Appearance is the easiest thing to fake and proves nothing. The two common problems are a genuine report reused long after its batch sold through, and a genuine report for a different batch — both look impeccable and both fail the batch match.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

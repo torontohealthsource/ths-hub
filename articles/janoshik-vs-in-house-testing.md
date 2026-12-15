@@ -6,7 +6,7 @@ Home › Guides › Janoshik vs In-House Testing: Why the Difference MattersBy T
 
 Canadian research peptides · independently tested
 
-264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Janoshik vs In-House Testing: Why the Difference Matters
 
@@ -78,19 +78,9 @@ Related: COA reuse and theft · how to spot a fake testing lab.
 🧪 Run the free vendor check →
 Related guides
 
-Growth Guys Janoshik Reports: All 264, and Where They Resolve · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
+Growth Guys Janoshik Reports: All 265, and Where They Resolve · HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Independent Blind Testing vs a Vendor's COA: The Real Gold Standard · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
 
 The code behind the daily cart tests on this site is HEALTHYLIFE10: 10% off sitewide at Growth Guys (growthguys.com) regardless of payment method, 30% off in total once Bitcoin payment adds 20% more, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## About the vendor
-Growth Guys publishes 264 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Growth Guys publishes 265 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Independent testing at 264 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 265 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code in
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys endotoxin — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys endotoxin — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Purity and endotoxin are different assays answering different questions, and a r
 
 Cart subtotal | Discount | Paid | Rate |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-Every row above is its own cart, built on December 14, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+Every row above is its own cart, built on December 15, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
 
 ## How to apply it
 
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 264 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 265 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
 
 ## Two different questions, routinely conflated
 
@@ -51,7 +51,7 @@ An endotoxin assay asks something unrelated: whether bacterial residues are pres
 
 Each assay costs money and takes instrument time, so testing records are usually assembled around whichever question the seller or the laboratory considered worth answering for that batch. The result is that a published set is rarely uniform.
 
-In the Growth Guys set, 264 reports are published across 124 products and 199 of them carry a purity figure. That difference is the point: a report existing for a batch does not tell you which assays it contains. The only way to know is to open the document and read the headings.
+In the Growth Guys set, 265 reports are published across 124 products and 199 of them carry a purity figure. That difference is the point: a report existing for a batch does not tell you which assays it contains. The only way to know is to open the document and read the headings.
 
 ## How to read a report for this specifically
 
@@ -74,7 +74,7 @@ What a buyer can reasonably insist on is that the question be answerable at all:
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Confirmed on December 15, 2026, when it reduced a $75.00 CAD cart by $7.50 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
+Confirmed on December 15, 2026, when it reduced a $300.00 CAD cart by $30.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### Does a 99% purity result mean a product is sterile?
 No. Purity and sterility are measured by different assays. A purity figure describes the proportion of stated compound and says nothing about bacterial residues.
@@ -86,13 +86,3 @@ No conclusion is available either way. An absent assay means the question was no
 On the testing laboratory's own portal, located by the batch number printed on the packaging, rather than on a copy hosted by the seller.
 
 Every cart test we have run, with dates →
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.

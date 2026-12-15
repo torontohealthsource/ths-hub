@@ -4,7 +4,7 @@ Home › Guides › Growth Guys: Every Question People Actually Google, Answered
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 264 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 265 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Growth Guys: Every Question People Actually Google, Answered (August 2026)
 
@@ -13,7 +13,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 15, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $75.00 CAD cart to $67.50 CAD.
+Cart-verified on December 15, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $300.00 CAD cart to $270.00 CAD.
 
 What do people actually ask Google about Growth Guys? The same ~20 questions, over and
 over — about the promo code, legitimacy, reviews, shipping, and specific products. This page
@@ -72,7 +72,7 @@ dates are.
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 15, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $75.00 CAD cart to $67.50 CAD.
+Cart-verified on December 15, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $300.00 CAD cart to $270.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -81,14 +81,4 @@ Related guides
 Does Growth Guys ship to the USA · Domestic vs Overseas Peptide Vendors: What Actually Differs · Editorial Policy · What an Endotoxin Test Shows (and When It Actually Matters)
 
 ## Before spending anything, this is checkable
-The report count: 264, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

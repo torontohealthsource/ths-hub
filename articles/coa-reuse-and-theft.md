@@ -6,7 +6,7 @@ Home › Guides › COA Reuse and Theft, Explained (2026)By Toronto Health Sourc
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 264 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # COA Reuse and Theft, Explained
 
@@ -83,14 +83,4 @@ How to Verify a Peptide COA on the Lab's Own Portal · Does a Peptide COA Expire
 On the vendor referenced above: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) whichever way you pay, and 30% off in total with Bitcoin, where a further 20% comes off automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 264 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Not the storefront's word for it. 265 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.

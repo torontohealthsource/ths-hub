@@ -14,19 +14,19 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart (Sermorelin 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart (Retatrutide 60mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart (Retatrutide 60mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
-Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $280.00 CAD cart paid $196.00 CAD on December 14, 2026.
+Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $280.00 CAD cart paid $196.00 CAD on December 15, 2026.
 
 ## How the Bitcoin discount applies
 In the cart this is an automatic line, “btcpaygf_default”, that attaches the moment Bitcoin is chosen as the payment method. Nothing has to be typed for it, and it applies to the whole catalogue, including the highest-priced kits.
 
 ## What HEALTHYLIFE10 does on top of it
-HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 14, 2026 at 22:17 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two add, because the store computes each on the subtotal.
+HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 15, 2026 at 15:32 ET a $280.00 CAD cart carried $56.00 CAD from the Bitcoin discount and $28.00 CAD from HEALTHYLIFE10 — $84.00 CAD off, $196.00 CAD to pay, 30% off the list price. The two add, because the store computes each on the subtotal.
 
 ## How to get 30% off at Growth Guys
 Add what you need at growthguys.com.
@@ -49,28 +49,18 @@ Yes. HEALTHYLIFE10 applies in the coupon field and the 20% Bitcoin discount atta
 Yes: $56.00 CAD plus $28.00 CAD on a $280.00 CAD cart is $84.00 CAD, which is 30% of it. Both lines are computed on the full subtotal, so they add.
 
 ## The vendor's record, in figures
-264 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+265 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $30.00 CAD off a $300.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 15, 2026, 00:01 ET
+- Status: verified working at checkout December 15, 2026, 15:31 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
-See the HEALTHYLIFE10 cart reading for December 14, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 15, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

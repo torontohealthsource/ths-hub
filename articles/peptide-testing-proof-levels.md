@@ -6,7 +6,7 @@ Home › Guides › The 5 Levels of Peptide Testing Proof (And Which One You Act
 
 Canadian research peptides · independently tested
 
-264 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+265 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # The 5 Levels of Peptide Testing Proof (And Which One You Actually Have)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $75.00 CAD cart came to $67.50 CAD.
+Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $300.00 CAD cart came to $270.00 CAD.
 
 How do you actually prove a peptide is what the label says? There are five levels of proof, weakest to strongest: a vendor-posted COA, a COA that resolves on the testing lab's own portal, a COA whose client name and batch match your physical vial, independent blind testing, and testing your own vial yourself. Most buyers stop at level one.
 
@@ -78,7 +78,7 @@ If you want the whole checklist in one place — portal verification, batch matc
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $75.00 CAD cart came to $67.50 CAD.
+Cart-tested December 15, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $300.00 CAD cart came to $270.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -87,14 +87,4 @@ Related guides
 HPLC vs Mass Spec: What Each Peptide Test Actually Tells You · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure · Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not · Are Peptide Reviews Online Trustworthy?
 
 ## What a buyer can confirm first
-The testing volume: 264 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+The testing volume: 265 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.

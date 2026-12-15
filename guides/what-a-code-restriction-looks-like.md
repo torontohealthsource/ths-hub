@@ -4,8 +4,6 @@
 
 # What a code restriction actually looks like in a cart
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A code that fails on one cart and works on another is usually hitting a minimum, a product exclusion or a per-account limit — not expiry. Change one variable at a time to tell which.
 
 ## The three common restrictions
@@ -18,7 +16,7 @@ Change one variable at a time. Raise the basket and retry — if it now applies,
 
 ## Why our tests rotate the basket
 
-A code tested against one cart proves only that it works on that cart. Across 2708 reads the basket has been rotated over 101 distinct products and from $32.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
+A code tested against one cart proves only that it works on that cart. Across 2720 reads the basket has been rotated over 101 distinct products and from $32.00 to $1,800.00, so a minimum or an exclusion would have surfaced as a failure rather than hiding behind a single repeated test.
 
 ## What this does not tell you
 

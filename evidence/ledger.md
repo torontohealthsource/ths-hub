@@ -1,13 +1,47 @@
-# Cart ledger — 453 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 455 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-453 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+455 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-15T15:31:05-05:00
+Product | MOTS-c 40mg |
+
+Subtotal | $120.00 CAD |
+
+Discount | $12.00 CAD |
+
+Total | $108.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-15T15:31:05-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
+
+Previous hash | e4061d11515149e00bd56681be6fc565b69c3a1bf6c820f501a77401228573d2 |
+
+This hash | 330b5e2286c6cbbb0eb2836347b78aba0d124434fe4f967841460327abf2a830 |
+
+### 2026-12-15T00:53:23-05:00
+Product | Retatrutide 60mg |
+
+Subtotal | $300.00 CAD |
+
+Discount | $30.00 CAD |
+
+Total | $270.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$30.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-12-15T00:53:23-05:00", "status": "PASS", "subtotal": "$300.00 CAD", "total": "$270.00 CAD"} |
+
+Previous hash | 94e7efe364a57cf666ee0799c382e688161d300d436520f39e6529fc94e87faa |
+
+This hash | e4061d11515149e00bd56681be6fc565b69c3a1bf6c820f501a77401228573d2 |
 
 ### 2026-12-15T00:01:47-05:00
 Product | Sermorelin 10mg |
@@ -995,38 +1029,4 @@ Previous hash | 353960092875037f1b6e3c6dc6c1b634977c93c07e04753b697b4fa5e4b32b01
 
 This hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb |
 
-### 2026-12-04T00:30:43-05:00
-Product | 5-Amino-1MQ 50mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "5-Amino-1MQ 50mg", "run_at": "2026-12-04T00:30:43-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | d63d0931153f2aa3b50d12f9641ab918cbe33d751c4694f7f753dc1abe353d65 |
-
-This hash | 353960092875037f1b6e3c6dc6c1b634977c93c07e04753b697b4fa5e4b32b01 |
-
-### 2026-12-04T00:10:36-05:00
-Product | HGH – Batch GGC43 280IU Kit |
-
-Subtotal | $280.00 CAD |
-
-Discount | $28.00 CAD |
-
-Total | $252.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$28.00 CAD", "product": "HGH – Batch GGC43 280IU Kit", "run_at": "2026-12-04T00:10:36-05:00", "status": "PASS", "subtotal": "$280.00 CAD", "total": "$252.00 CAD"} |
-
-Previous hash | 363e29baf7bf3168dc19df5f7ef3b7d107044bccbd70c70d0be3fdca567afd81 |
-
-This hash | d63d0931153f2aa3b50d12f9641ab918cbe33d751c4694f7f753dc1abe353d65 |
-
-Showing the most recent 60 of 453 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 455 entries. The chain begins 2026-08-30.

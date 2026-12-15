@@ -4,7 +4,7 @@ Home › Guides › Why Peptide Prices Vary So Much (and Why Cheapest Is a Warni
 
 Canadian research peptides · independently tested
 
-264 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
@@ -13,7 +13,7 @@ Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 15, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $75.00 CAD cart to $67.50 CAD.
+Cart-tested on December 15, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $300.00 CAD cart to $270.00 CAD.
 
 Short answer: Price gaps between vendors usually reflect testing, sourcing, and shipping — not a deal. The cheapest vial is often the untested one.
 
@@ -72,7 +72,7 @@ not change with the size of the discount.
 Related: cost to test a vial · comparing Canadian vendors.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 15, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $75.00 CAD cart to $67.50 CAD.
+Cart-tested on December 15, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $300.00 CAD cart to $270.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -81,14 +81,4 @@ Related guides
 Your Peptide Package Arrived Under a Different Company Name — Is That a Scam? · Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Vendor · Does a Peptide COA Expire? What the Date Really Means
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 264 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
-
-## Growth Guys has an automatic sale running. HEALTHYLIFE10 still applies on top of it.
-
-A sale price blocks a discount code outright at most vendors, and a shopper told the reduction is automatic reasonably concludes there is nothing left to enter. At Growth Guys on December 14, 2026 that is only half true, and we tested which half.
-
-Cagrilintide 10mg lists at $100.00 CAD. The automatic reduction took 10% off; HEALTHYLIFE10 took another 10% at the cart: 20% off in total.
-
-The automatic reduction does not reach the whole catalogue — the vendor’s own banner scopes it, and our carts agree. Of the 2 separate carts we tested at growthguys.com on December 14, 2026, 1 came in under list price before any code was entered. On the other 1, HEALTHYLIFE10 was the only discount applied, and it took 10% off every one.
-
-Checked against the live cart at growthguys.com on December 14, 2026. Both figures are read from the cart totals, not from the catalogue page.
+Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
