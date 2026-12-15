@@ -34,7 +34,7 @@ Usually one of three things: a code already attached to the cart from an earlier
 
 ## Do the Bitcoin discount and the code add up?
 
-No — they compound. The code comes off the subtotal first and the payment-method reduction applies to what remains, so the total is 30%, not the sum of the two rates.
+Yes — they add. The code and the payment-method reduction are each taken from the full subtotal, so the total is 30%.
 
 ## Who runs this site and how is it funded?
 

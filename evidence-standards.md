@@ -30,7 +30,7 @@ Each entry's identifier is a SHA-256 hash of the previous entry's hash joined to
 
 ## What happens when we get something wrong
 
-It goes on the corrections page with its date and what was wrong, and the incorrect version is not quietly swapped out. We have used it: the combined Bitcoin figure was published as the sum of two rates for three days in September when the correct arithmetic is compounding.
+It goes on the corrections page with its date and what was wrong, and the incorrect version is not quietly swapped out. We have used it: the combined Bitcoin figure was briefly lowered below 30% in October and corrected back to 30%, because the two rates add.
 
 ## What this standard does not cover
 

@@ -18,7 +18,7 @@ A page that gives a subtotal, a reduction and a total has given you enough to ch
 
 ## Check how two reductions were combined
 
-Where a claim involves two reductions, the combined figure is either their sum or their compounded value, and which one is correct depends entirely on how the store computes them. A page asserting the combined figure without saying which mechanism applies has not done the work. A completed order resolves it; a cart preview may not.
+Where a claim involves two reductions, check that each was taken from the full subtotal; then the combined figure is their sum. A page asserting the combined figure without showing each reduction against the subtotal has not done the work. A completed order resolves it; a cart preview may not.
 
 ## Check who is making the claim about whom
 

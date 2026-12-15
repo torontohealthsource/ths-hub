@@ -272,7 +272,7 @@ What they settle: the shipping threshold, the carrier, the delivery window, and 
 
 ## Reading the evidence yourself
 
-Short method pages, written so that the checks on this site can be repeated without us. How to read a laboratory report, what a purity figure does and does not measure, why two discounts applied in sequence compound rather than add, and what makes a record tamper-evident rather than merely published.
+Short method pages, written so that the checks on this site can be repeated without us. How to read a laboratory report, what a purity figure does and does not measure, how two discounts on one order add up, and what makes a record tamper-evident rather than merely published.
 
 These are the pages to read if you intend to disagree with something here. Each one is a method rather than a conclusion, which means it applies equally to any vendor you want to put through the same test.
 
