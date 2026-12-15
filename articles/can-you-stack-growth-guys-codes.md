@@ -61,6 +61,8 @@ Paying with Bitcoin is not a coupon, which is exactly why it is not blocked by t
 
 Read that as two reductions computed on the same subtotal. The code takes $43.00 and the 20% Bitcoin reduction takes $86.00, both against the full $430.00. Total off: $129.00, which is 30% of the original. The cart preview can show a smaller figure because it draws the payment reduction against the already-discounted amount, but the completed order applies both to the full price — on order 175089, a $169.50 subtotal was discounted $50.85, exactly 30.00% on every line.
 
+Interac e-Transfer adds the same way: the store takes 10% for paying by e-Transfer and HEALTHYLIFE10 takes 10%, both from the full subtotal, so the total is 20% off — on a $175.00 CAD cart, $35.00 off and $140.00 to pay.
+
 ## Pack pricing is a third thing again, and it also combines
 
 Multi-vial packaging is not a discount at all in the checkout's sense — it is a different product at a different price. Most peptides are sold as a single vial or a 10-pack, and the 10-pack is priced 20% below ten single vials across almost the whole catalogue. Because it is the listed price rather than a coupon, the code applies on top of it.
