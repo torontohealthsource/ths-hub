@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # Growth Guys Janoshik Reports: All 264, and Where They Resolve
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -74,7 +74,7 @@ The batch is the only thing tying a document to a physical object. Two hundred s
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 14, 2026 test applied it to a $80.00 CAD cart and took $8.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 15, 2026 test applied it to a $75.00 CAD cart and took $7.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### How many of this vendor's lab reports are hosted by the lab itself?
 All 264. Every report we counted resolves on verify.janoshik.com, the testing laboratory's own portal, and none exists only as a vendor-hosted PDF.

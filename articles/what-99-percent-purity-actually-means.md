@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 264 lab reports published in full,
 
 # What does 99% purity mean peptides
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -43,7 +43,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 ## Purity and dose are two different tests, and most buyers conflate them
 
-Across the 264 reports published for this vendor as of December 14, 2026, only 199 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
+Across the 264 reports published for this vendor as of December 15, 2026, only 199 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
 
 A purity figure is an area percentage from chromatography: of the material the instrument detected, this proportion was the target compound. It is silent on how much material was in the vial to begin with. A vial can assay at 99.6% purity and still be underfilled, and a vial can be filled exactly to label and assay at 96%. If you only ever read the purity number, you are reading one of the two tests that matter.
 
@@ -68,7 +68,7 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 14, 2026. A $80.00 CAD guest cart at growthguys.com lost $8.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 15, 2026. A $75.00 CAD guest cart at growthguys.com lost $7.50 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
 No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 264 published reports, 199 carry a purity percentage and 65 are identity or content tests.

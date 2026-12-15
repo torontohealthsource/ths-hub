@@ -8,11 +8,11 @@ Canada’s most documented peptide supply: 264 independent lab reports, a floor 
 
 # Growth Guys Epitalon: 2 Lab Reports and 17 Dated Cart Tests
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -74,7 +74,7 @@ None of the testing material above affects it, and it affects none of the testin
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. The most recent check was December 14, 2026: $8.00 CAD off a $80.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
+Yes. The most recent check was December 15, 2026: $7.50 CAD off a $75.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
 ### What do Growth Guys epitalon lab reports show?
 Two reports: batch EPI01 at 99.84% purity and 11.82mg, and batch EPI03 at 99.44% and 12.59mg. Both are above their labelled masses.

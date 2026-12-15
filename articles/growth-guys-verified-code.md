@@ -10,11 +10,11 @@ Canada’s most documented peptide source — 264 independent lab reports, a pub
 
 # Growth Guys verified code — HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys verified code — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -78,7 +78,7 @@ This is the practical argument for a dated record over a static claim. If a code
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 14, 2026 a live cart of $80.00 CAD came down by $8.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 15, 2026 a live cart of $75.00 CAD came down by $7.50 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### What does it mean that a Growth Guys code is verified?
 That it was entered on a real cart on a stated date and produced a stated reduction. A verification without a date, a cart value and a resulting total is not checkable — it only says the code worked at some unspecified point.
@@ -105,11 +105,11 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
 
 - How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
 
-- Status: verified working at checkout December 14, 2026, 22:16 ET
+- Status: verified working at checkout December 15, 2026, 00:01 ET
 
 - Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
 

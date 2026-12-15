@@ -8,11 +8,11 @@ Canada’s most documented peptide supply: 264 independent lab reports, a floor 
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -55,7 +55,7 @@ Compare the cost of moving a batch-matched testing record. A report hosted on a 
 
 ## What the published Growth Guys record contains
 
-Growth Guys publishes 264 third-party reports across 124 products (as of December 14, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
+Growth Guys publishes 264 third-party reports across 124 products (as of December 15, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
 
 Of those reports, 198 carry a purity figure. They average 99.01, and 36 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
 
@@ -74,7 +74,7 @@ That separation is the point of this page. A code is worth using because the dis
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 14, 2026 test applied it to a $80.00 CAD cart and took $8.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 15, 2026 test applied it to a $75.00 CAD cart and took $7.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does a missing review-platform profile mean a seller is hiding something?
 Not on its own. Plenty of legitimate operations never set one up, and a profile can be created by anyone in an afternoon. Absence of a profile is weak evidence either way, which is why the batch-matched testing record is the better test.

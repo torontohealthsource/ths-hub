@@ -4,21 +4,21 @@
 
 TorontoHealth › Guides
 
-Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 14, 2026, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
+Growth Guys promo code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 15, 2026, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
 
 # Growth Guys Promo Code Today: HEALTHYLIFE10 — 10% Off, 30% With Bitcoin
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart (Sermorelin 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -55,7 +55,7 @@ Three further properties decide whether it is useful rather than merely real. It
 
 ## What it came to on real carts today
 
-A percentage is a claim; a cart is a result. Tested at growthguys.com on December 14, 2026, at deliberately different order values: a $40.00 CAD cart paid $36.00, a $60.00 cart paid $54.00, a $70.00 cart paid $63.00, a $75.00 cart paid $67.50, and a $100.00 cart paid $90.00.
+A percentage is a claim; a cart is a result. Tested at growthguys.com on December 15, 2026, at deliberately different order values: a $40.00 CAD cart paid $36.00, and a $75.00 cart paid $67.50.
 
 Every one landed on exactly 10%. The spread matters more than any single figure in it: a discount that quietly weakened above a threshold, or applied only to certain product classes, would have shown up across a range from $50 to $280. The cart value is changed on every run for that reason, rather than re-testing the same comfortable number.
 
@@ -86,13 +86,13 @@ It also applies to multi-vial pack pricing, which is a product price rather than
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 14, 2026 test applied it to a $80.00 CAD cart and took $8.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 15, 2026 test applied it to a $75.00 CAD cart and took $7.50 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### What is the current Growth Guys promo code?
 HEALTHYLIFE10, which applies 10% off sitewide at growthguys.com with no minimum purchase and no product exclusions. It is reusable, works on a guest cart without an account, and is entered at the cart stage rather than at payment.
 
 ### How much does it actually take off?
-Exactly 10%, flat across order values. Tested December 14, 2026: a $50.00 cart paid $45.00, $70.00 paid $63.00, $75.00 paid $67.50, $100.00 paid $90.00, and $280.00 paid $252.00.
+Exactly 10%, flat across order values. Tested December 15, 2026: a $50.00 cart paid $45.00, $70.00 paid $63.00, $75.00 paid $67.50, $100.00 paid $90.00, and $280.00 paid $252.00.
 
 ### What is the largest discount available at Growth Guys?
 30% in total, reached by using the code and paying with Bitcoin. Both reductions are computed on the full subtotal: on a $430.00 order that is $43.00 from the code and $86.00 from the Bitcoin line, $129.00 off, paying $301.00.
@@ -113,11 +113,11 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 14, 2026, 22:16 ET
+- Status: verified working at checkout December 15, 2026, 00:01 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

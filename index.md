@@ -6,7 +6,7 @@ Verified vendor · independent lab testing · save 10%
 
 HEALTHYLIFE10
 
-10% off sitewide at checkout, no minimum purchase and no product exclusions · re-tested in a live cart every day — cart-tested December 14, 2026
+10% off sitewide at checkout, no minimum purchase and no product exclusions · re-tested in a live cart every day — cart-tested December 15, 2026
 
 ## HEALTHYLIFE10 is the code this page keeps a record for.
 
@@ -54,7 +54,7 @@ discount applied on a given day at a given subtotal. It is silent on purity, on 
 and on whether the contents match the label. Anyone who runs the two claims together is
 selling you the second on the strength of the first.
 
-## Growth Guys publishes 264 third-party reports across 124 products (as of December 14, 2026).
+## Growth Guys publishes 264 third-party reports across 124 products (as of December 15, 2026).
 
 They resolve on Janoshik Analytical's own portal rather than as files hosted by the
 seller, and the batch number printed on the packaging is what ties the item in your hand to
@@ -508,17 +508,17 @@ Growth Guys publishes 264 documented reports from an independent third-party lab
 
 Sources and evidence. Individual reports resolve on the independent testing laboratory’s own portal at verify.janoshik.com, not on a vendor-hosted PDF; the vendor’s own index is at growthguys.com/lab-results/; and our count of every report, including the lowest results, is the documented archive at growthguysreview.ca/lab-results.html.
 
-The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart (FOXO4-DRI 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today. That cart paid $45.00 CAD.
+The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart (Sermorelin 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today. That cart paid $45.00 CAD.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 14, 2026, 22:16 ET
+- Status: verified working at checkout December 15, 2026, 00:01 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

@@ -6,7 +6,7 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-111 guides on reading the evidence behind a discount code and a lab report, each one showing our own record rather than describing one. Updated December 14, 2026.
+111 guides on reading the evidence behind a discount code and a lab report, each one showing our own record rather than describing one. Updated December 15, 2026.
 
 ## Where a discount code is actually applied, and why the stage matters
 Where do you enter a discount code?

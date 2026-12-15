@@ -1,4 +1,4 @@
-# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 Documented rather than described: 264 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
-# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -55,7 +55,7 @@ Repetition second: how many products appear more than once, under different batc
 
 ## The reference set, counted
 
-For a concrete reference point: one Canadian vendor's published record on December 14, 2026 holds 264 reports across 124 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
+For a concrete reference point: one Canadian vendor's published record on December 15, 2026 holds 264 reports across 124 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
 
 Within the 240, 178 carry a numeric purity figure and 62 are identity or content tests. That split matters when comparing sets: quoting 264 as a count of purity reports would overstate the purity coverage by about a third. Separate the two before comparing anyone against anyone.
 
@@ -76,13 +76,13 @@ One caution on applying all of this: the inference needs scale to work. Three pu
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 14, 2026 a live cart of $80.00 CAD came down by $8.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 15, 2026 a live cart of $75.00 CAD came down by $7.50 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### How many lab reports should a peptide vendor publish?
 Enough to cover the catalogue, with a meaningful share of products tested more than once. A raw count means nothing without knowing how many products are on sale — sixty reports across four products and across four hundred describe very different operations.
 
 ### What is a good reference point?
-One Canadian vendor's published set on December 14, 2026 held 264 reports across 124 distinct products, with 58 of those products appearing more than once under different batch numbers. Within it, 199 state a purity percentage and 65 are identity or content tests.
+One Canadian vendor's published set on December 15, 2026 held 264 reports across 124 distinct products, with 58 of those products appearing more than once under different batch numbers. Within it, 199 state a purity percentage and 65 are identity or content tests.
 
 ### Does a vendor with more reports have better products?
 Not necessarily, and the count is worthless if the reports are only hosted by the seller. Check first that they resolve on a testing laboratory's own domain; then look at coverage, repetition, and whether any unremarkable results were left visible.

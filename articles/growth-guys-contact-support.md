@@ -8,11 +8,11 @@ Independently tested, 264 reports deep, with the 93.844% floor published rather 
 
 # How to Contact Growth Guys, and What Contacting Them Can Actually Settle
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys email — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys email — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -63,7 +63,7 @@ A test that a careful fraud passes easily and a careful supplier may fail for or
 
 ## The check that does not depend on anyone replying
 
-Growth Guys publishes 264 reports across 124 products (as of December 14, 2026) through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
+Growth Guys publishes 264 reports across 124 products (as of December 15, 2026) through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
 
 Of the 181 reports carrying a purity figure the average is 99.03, with 33 below ninety-eight percent and a floor of 93.844. The presence of weak results is what distinguishes a record published as it arrives from one assembled to impress.
 
@@ -76,7 +76,7 @@ What it is not is a signal about the product. Keep the two ledgers separate, and
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 14, 2026 against a real $80.00 CAD cart, where it took $8.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 15, 2026 against a real $75.00 CAD cart, where it took $7.50 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Will support confirm what is in a specific vial?
 They can tell you what was shipped, but any assurance about contents is the seller describing its own material. The batch number on the laboratory's portal is the independent version of that answer.

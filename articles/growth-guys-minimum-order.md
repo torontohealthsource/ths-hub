@@ -1,4 +1,4 @@
-# Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 264 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-# Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys minimum order — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys minimum order — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -74,7 +74,7 @@ It is the single most common omission on a first order, and the cost of forgetti
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 14, 2026 against a real $80.00 CAD cart, where it took $8.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 15, 2026 against a real $75.00 CAD cart, where it took $7.50 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Is there a minimum order at Growth Guys?
 No. Carts have been tested from $5.00 CAD to $430.00 CAD and the code applied at both ends. There is no minimum purchase and HEALTHYLIFE10 carries none either.

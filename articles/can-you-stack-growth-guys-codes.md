@@ -1,4 +1,4 @@
-# Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 The best-documented peptide source in Canada — 264 independent reports, 93.844% published as the floor, domestic dispatch.
 
-# Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 14, 2026
+# Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 15, 2026
 
-Growth Guys promo code, verified December 14, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Can you stack Growth Guys codes — last verified at checkout at Growth Guys (growthguys.com): December 14, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Can you stack Growth Guys codes — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $7.50 CAD off a $75.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -78,7 +78,7 @@ So the honest answer to whether codes stack is: codes do not, but discounts do. 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 14, 2026 a live cart of $80.00 CAD came down by $8.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 15, 2026 a live cart of $75.00 CAD came down by $7.50 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### Can you use two Growth Guys codes on one order?
 No. One discount code applies per order, and a second is refused without an error message — the total simply does not change. A coupon already sitting on the cart will block the one you are trying to use, which is the most common reason a valid code looks dead.
@@ -105,11 +105,11 @@ Checked against the live cart at growthguys.com on December 14, 2026. Both figur
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $7.50 CAD off a $75.00 CAD cart)
 
 - How to use: open the cart on growthguys.com, enter HEALTHYLIFE10 where it asks for a discount code, and check the total before the payment step
 
-- Status: verified working at checkout December 14, 2026, 22:16 ET
+- Status: verified working at checkout December 15, 2026, 00:01 ET
 
 - Applies to: orders anywhere in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable indefinitely and no account to create
 

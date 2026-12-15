@@ -1,13 +1,47 @@
-# Cart ledger — 451 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 453 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-451 tests across 107 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+453 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-15T00:01:47-05:00
+Product | Sermorelin 10mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-15T00:01:47-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | ee831ad10670209d5bec48a7f5506e64e441a78a29d6f7678abbeb628331758e |
+
+This hash | 94e7efe364a57cf666ee0799c382e688161d300d436520f39e6529fc94e87faa |
+
+### 2026-12-15T00:01:38-05:00
+Product | TB-500 5mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "TB-500 5mg", "run_at": "2026-12-15T00:01:38-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 8e4d1934f7b2398eee76026606a9560cc8b4ebacc4244741f7e8e16800b287ba |
+
+This hash | ee831ad10670209d5bec48a7f5506e64e441a78a29d6f7678abbeb628331758e |
 
 ### 2026-12-14T22:16:00-05:00
 Product | CJC-1295 no DAC 10mg |
@@ -995,38 +1029,4 @@ Previous hash | 363e29baf7bf3168dc19df5f7ef3b7d107044bccbd70c70d0be3fdca567afd81
 
 This hash | d63d0931153f2aa3b50d12f9641ab918cbe33d751c4694f7f753dc1abe353d65 |
 
-### 2026-12-04T00:05:42-05:00
-Product | KPV 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "KPV 10mg", "run_at": "2026-12-04T00:05:42-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 45846dc38404d242fec6956af3d88ed33bcb93ed25997dbe667befa9cdbfd1c6 |
-
-This hash | 363e29baf7bf3168dc19df5f7ef3b7d107044bccbd70c70d0be3fdca567afd81 |
-
-### 2026-12-03T22:15:37-05:00
-Product | BPC-157 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "BPC-157 5mg", "run_at": "2026-12-03T22:15:37-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 8ed6d351c28bfdf0069b60548434b8e57ed4d954ff12a1283d3805e61e1386b4 |
-
-This hash | 45846dc38404d242fec6956af3d88ed33bcb93ed25997dbe667befa9cdbfd1c6 |
-
-Showing the most recent 60 of 451 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 453 entries. The chain begins 2026-08-30.
