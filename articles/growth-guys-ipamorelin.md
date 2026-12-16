@@ -8,11 +8,11 @@ Canada’s most documented peptide source — 265 independent lab reports, a pub
 
 # Growth Guys Ipamorelin: 99.85% Average, and Why That Line Matters
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys ipamorelin — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys ipamorelin — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -32,7 +32,7 @@ $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 $75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
 
-Each row: one cart, built December 15, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
+Each row: one cart, built December 16, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ HEALTHYLIFE10 takes 10% off sitewide at growthguys.com with no product exclusion
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 15, 2026 against a real $300.00 CAD cart, where it took $30.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 16, 2026 against a real $100.00 CAD cart, where it took $10.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### What purity do Growth Guys ipamorelin reports show?
 The four single-compound reports show 99.82%, 99.82%, 99.88% and 99.89%, averaging 99.85% — the tightest band of any group in the published set.

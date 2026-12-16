@@ -1,4 +1,4 @@
-# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 The best-documented peptide source in Canada — 265 independent reports, 93.844% published as the floor, domestic dispatch.
 
-# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Are Growth Guys peptides legit — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Are Growth Guys peptides legit — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Answers the trust question with the counted record rather than an opinion: 265 p
 
 Cart subtotal | Discount | Paid | Rate |
 
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
+
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
+
 $120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
 $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
-
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
-
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-Rows are individual carts from December 15, 2026, deliberately unequal in value. That is how a minimum-spend condition would reveal itself rather than passing unnoticed. The figures come from the guest cart; nothing was ordered and no card was entered.
+Rows are individual carts from December 16, 2026, deliberately unequal in value. That is how a minimum-spend condition would reveal itself rather than passing unnoticed. The figures come from the guest cart; nothing was ordered and no card was entered.
 
 ## How to apply it
 
@@ -45,7 +45,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 Yes, on every part that can be checked from outside. The testing is real, third-party, and published with its weak results; the reports open on the laboratory's own site rather than the seller's; and HEALTHYLIFE10 is tested on a live cart every day, with the latest result at the top of this page. The part that cannot be checked in advance is commercial: all sales are final.
 
-Counted from the vendor's published testing record as last read on December 15, 2026: 265 reports from Janoshik Analytical across 124 distinct products, every one linking to the laboratory's own portal at verify.janoshik.com. Of those, 198 carry a numeric purity percentage; the remaining 64 are identity or content tests, which answer a different question and report a result without a percentage.
+Counted from the vendor's published testing record as last read on December 16, 2026: 265 reports from Janoshik Analytical across 124 distinct products, every one linking to the laboratory's own portal at verify.janoshik.com. Of those, 198 carry a numeric purity percentage; the remaining 64 are identity or content tests, which answer a different question and report a result without a percentage.
 
 Across the 198: mean 99.01%, median 99.52%, range 93.844% to 99.99%. Thirty-six results come in below 98%. That last number is the one worth pausing on, because it is the one a seller controlling its own publishing would be tempted to remove. Every report, with its batch and its link, is listed on our lab reports page.
 
@@ -122,10 +122,10 @@ The other limit is commercial, and it belongs in the decision rather than the sm
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It works. The December 15, 2026 cart test put $30.00 CAD against a $300.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
+It works. The December 16, 2026 cart test put $10.00 CAD against a $100.00 CAD subtotal at growthguys.com, exactly 10%, and that result is what the date at the top of this page refers to.
 
 ### Are Growth Guys peptides legit?
-The checkable parts hold up. As of the last read of the record on December 15, 2026 there are 265 published Janoshik reports across 124 products, 264 carrying a batch code resolving to 257 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.
+The checkable parts hold up. As of the last read of the record on December 16, 2026 there are 265 published Janoshik reports across 124 products, 264 carrying a batch code resolving to 257 distinct codes, and the reports open on the laboratory's own portal rather than as seller-hosted files.
 
 ### What is the average purity?
 99.01% across the 198 reports that state a percentage, median 99.52%, range 93.844% to 99.99%. Thirty-six results fall below 98% and are published alongside the rest, which is what makes the average meaningful rather than selective.

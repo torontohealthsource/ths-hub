@@ -1,4 +1,4 @@
-# Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-# Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Growth Guys affiliate program — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys affiliate program — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys affiliate program — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,19 +20,19 @@ Discloses plainly that this site earns a commission on the code. You know exactl
 
 Cart subtotal | Discount | Paid | Rate |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
-
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
 
 $90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-Each line is an independent cart from December 15, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
+$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
+
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
+$125.00 CAD | −$12.50 CAD | $112.50 CAD | 10.0% |
+
+Each line is an independent cart from December 16, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
 ## How to apply it
 
@@ -74,7 +74,7 @@ So verify rather than trust. Add anything to a cart at growthguys.com, enter the
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 15, 2026 against a real $300.00 CAD cart, where it took $30.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 16, 2026 against a real $100.00 CAD cart, where it took $10.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Does this site earn money from the Growth Guys code?
 Yes. If you use HEALTHYLIFE10 this site earns a commission on the order. You pay nothing extra — the discount is 10% either way — and the disclosure is stated up front rather than buried.

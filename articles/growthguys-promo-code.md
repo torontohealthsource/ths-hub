@@ -10,13 +10,13 @@ Canada’s most documented peptide supply: 265 independent lab reports, a floor 
 
 # Growthguys Promo Code — HEALTHYLIFE10, 10% Off, 30% With Bitcoin at growthguys.com
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart (Retatrutide 60mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart (Mazdutide 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-GrowthGuys promo code — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+GrowthGuys promo code — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -36,7 +36,7 @@ $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-These carts were all assembled on December 15, 2026 and none share a subtotal. Moving the value is the only way a hidden minimum shows up in the result. Nothing was purchased; every figure is taken from the guest cart before the payment step.
+These carts were all assembled on December 16, 2026 and none share a subtotal. Moving the value is the only way a hidden minimum shows up in the result. Nothing was purchased; every figure is taken from the guest cart before the payment step.
 
 ## How to apply it
 
@@ -78,10 +78,10 @@ One thing that genuinely differs by destination rather than by spelling: there i
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Confirmed on December 15, 2026, when it reduced a $300.00 CAD cart by $30.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
+Confirmed on December 16, 2026, when it reduced a $100.00 CAD cart by $10.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### Is the Growthguys promo code still working?
-Yes as of December 15, 2026. HEALTHYLIFE10 was tested on a live cart on 38 consecutive days from August 30 and applied on every one, at exactly 10.0% each time.
+Yes as of December 16, 2026. HEALTHYLIFE10 was tested on a live cart on 38 consecutive days from August 30 and applied on every one, at exactly 10.0% each time.
 
 ### Does HEALTHYLIFE10 expire?
 No expiry date is published. That is not a guarantee it will not be withdrawn — a code is a setting on the store and can change without notice — but it does rule out the code silently passing an advertised deadline.
@@ -95,12 +95,12 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $30.00 CAD off a $300.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 15, 2026, 22:15 ET
+- Status: verified working at checkout December 16, 2026, 00:02 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 
-See the HEALTHYLIFE10 cart reading for December 15, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 16, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys customer reviews — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys customer reviews — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -55,7 +55,7 @@ This is a structural limit, not a complaint about reviewers being careless. No q
 
 ## The layer reviews cannot reach, and where to find it
 
-Growth Guys publishes 265 reports across 124 distinct products (as of December 15, 2026) through Janoshik Analytical. They resolve on the laboratory's own portal, and the batch number on the packaging is what connects a particular item to a particular document.
+Growth Guys publishes 265 reports across 124 distinct products (as of December 16, 2026) through Janoshik Analytical. They resolve on the laboratory's own portal, and the batch number on the packaging is what connects a particular item to a particular document.
 
 Read the assay headings before the numbers. A purity figure describes the proportion of stated compound; it is not a statement about sterility, and a report carrying one assay does not carry the others. If an assay is absent, that batch was not tested for it — which is different from passing and different from failing.
 
@@ -74,7 +74,7 @@ Then settle the separate question with the batch-matched record, which does not 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 15, 2026 and took $30.00 CAD off a $300.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 16, 2026 and took $10.00 CAD off a $100.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Do positive reviews indicate product quality?
 They indicate service and delivery, which is what reviewers can observe. Contents require an assay, and no number of reviews substitutes for one.

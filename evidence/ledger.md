@@ -1,13 +1,47 @@
-# Cart ledger — 456 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 458 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-456 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+458 tests across 109 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-16T00:02:06-05:00
+Product | Mazdutide 10mg |
+
+Subtotal | $100.00 CAD |
+
+Discount | $10.00 CAD |
+
+Total | $90.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-16T00:02:06-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
+
+Previous hash | 2aa7da51d1d99a9bc7edb72c49aa0bc41c8276d1a7378892d7b050a07415b6c7 |
+
+This hash | 117c52fc805b318a614059a22ac6200d785b32f43e8a9d703b6b648452437cff |
+
+### 2026-12-16T00:01:38-05:00
+Product | Thymulin 15mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Thymulin 15mg", "run_at": "2026-12-16T00:01:38-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 45626e6277ba83dcc58d43531f9a4bce04484717574067de16e673806f426664 |
+
+This hash | 2aa7da51d1d99a9bc7edb72c49aa0bc41c8276d1a7378892d7b050a07415b6c7 |
 
 ### 2026-12-15T22:15:59-05:00
 Product | MOTS-c 40mg |
@@ -995,38 +1029,4 @@ Previous hash | cc0ec2ac30d189e9e91791c82fb835a3ee9e311419c8f47fa08ee1d789736517
 
 This hash | 0f4c0ab26eb4cf9a812dfca50791de31c676b7905fa3f7985245fa6b5a4f60c2 |
 
-### 2026-12-04T22:15:41-05:00
-Product | Ipamorelin 10mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Ipamorelin 10mg", "run_at": "2026-12-04T22:15:41-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | e643750344c2b42327d652f7f6e802743f103f0f3296ff3f886f5e52a58b6d01 |
-
-This hash | cc0ec2ac30d189e9e91791c82fb835a3ee9e311419c8f47fa08ee1d789736517 |
-
-### 2026-12-04T15:37:06-05:00
-Product | Chonluten 30mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Chonluten 30mg", "run_at": "2026-12-04T15:37:06-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb |
-
-This hash | e643750344c2b42327d652f7f6e802743f103f0f3296ff3f886f5e52a58b6d01 |
-
-Showing the most recent 60 of 456 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 458 entries. The chain begins 2026-08-30.

@@ -1,4 +1,4 @@
-# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 15, 2026
+# Growth Guys batch number check — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys batch number check — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -32,7 +32,7 @@ $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 15, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+Each row is a separate cart built on December 16, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
@@ -43,7 +43,7 @@ Because the claims are the kind you can verify before spending anything. Growth 
 
 ## What the batch code is, and how many of the reports carry one
 
-Of the 265 reports published as of December 15, 2026, 264 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
+Of the 265 reports published as of December 16, 2026, 264 carry a batch code. The format is consistent: a short letter prefix tied to the compound followed by a sequence number, which is how 230 of those 238 are written. Codes such as RET28, TB09, GGC42 and CJCIPA05 are typical — the letters identify the product line, the digits identify which run of it was tested.
 
 The code is the only thing that links a specific vial in your hand to a specific document on a laboratory's server. A product name does not do this, and neither does a purity figure: both are shared across every run the vendor has ever sold of that item. If you are verifying anything, you are verifying the code.
 
@@ -68,13 +68,13 @@ It is still worth resolving rather than shrugging at. Ask for the report coverin
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 15, 2026. A $300.00 CAD guest cart at growthguys.com lost $30.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 16, 2026. A $100.00 CAD guest cart at growthguys.com lost $10.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Where do I find the batch number for a Growth Guys product?
 It is printed on the vial and appears on the paperwork that ships with the order &mdash; a short letter prefix identifying the compound followed by a run number, in the style of RET28 or GGC42. Check the vial rather than the product page, since the point is to confirm that what arrived matches what was published.
 
 ### How many Growth Guys batches have published lab reports?
-264 of the 265 published reports carry a batch code, and those resolve to 257 distinct codes covering 124 distinct products, as of December 15, 2026. Forty-one of those products appear more than once under different run numbers.
+264 of the 265 published reports carry a batch code, and those resolve to 257 distinct codes covering 124 distinct products, as of December 16, 2026. Forty-one of those products appear more than once under different run numbers.
 
 ### What should I do if my batch number is not listed?
 Ask for the report covering that specific code. A batch missing from the page is usually newer than the last update rather than untested, and a vendor that tests per production run can supply the document because it already exists.

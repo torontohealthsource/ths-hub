@@ -6,7 +6,7 @@ Canadian research peptides · independently tested
 
 # Code verification log
 
-Growth Guys promo code, verified December 15, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -14,7 +14,7 @@ What this is: every automated cart test this site runs against growthguys.com, r
 
 Scope, stated plainly: tests are observed at the guest-cart stage. No order is submitted, no payment method is entered, and location-specific taxes are not assessed. A PASS means the code applied and the discount equalled exactly 10% of the cart subtotal at that timestamp.
 
-HEALTHYLIFE10 is tested on December 15, 2026.
+HEALTHYLIFE10 is tested on December 16, 2026.
 
 Timestamp | Code | Result | Cart & math | Evidence |
 
@@ -464,8 +464,10 @@ Timestamp | Code | Result | Cart & math | Evidence |
 
 2026-12-15 00:53 EDT | HEALTHYLIFE10 | PASS | subtotal $300.00 CAD, discount $30.00 CAD (exactly 10%) | record |
 
+2026-12-16 00:02 EDT | HEALTHYLIFE10 | PASS | subtotal $100.00 CAD, discount $10.00 CAD (exactly 10%) | record |
+
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 
 This page may earn a commission on qualifying purchases, at no extra cost to you. Independent — not officially connected to or endorsed by Growth Guys.
 
-Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 15, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 16, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.

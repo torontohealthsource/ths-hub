@@ -6,19 +6,19 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Answered from 2726 dated cart reads rather than from a claim. Updated December 15, 2026.
+Answered from 2738 dated cart reads rather than from a claim. Updated December 16, 2026.
 
 ## Does the code actually work right now?
 
-It was applied to a live cart on December 15, 2026: $300.00 CAD became $270.00 CAD, exactly $30.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
+It was applied to a live cart on December 16, 2026: $100.00 CAD became $90.00 CAD, exactly $10.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
 
 ## How often is it tested?
 
-Every day. The record runs 108 days and 456 entries for the primary code, each one a separate cart at a different value.
+Every day. The record runs 109 days and 458 entries for the primary code, each one a separate cart at a different value.
 
 ## Is there a minimum purchase?
 
-None has appeared across 2726 reads on baskets from $32.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
+None has appeared across 2738 reads on baskets from $32.00 to $1,800.00. That is not the same as proving none exists — it means none has surfaced across the range we have tested.
 
 ## Are any products excluded?
 
