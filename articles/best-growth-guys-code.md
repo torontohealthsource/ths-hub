@@ -16,9 +16,9 @@ Documented rather than described: 265 independent lab reports, a purity floor ke
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart (Retatrutide 60mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 15, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $30.00 CAD off a $300.00 CAD cart (Retatrutide 60mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 15, 2026: $300.00 CAD became $270.00 CAD, exactly $30.00 CAD off. That test is entry number 455 in a series running 108 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 15, 2026: $300.00 CAD became $270.00 CAD, exactly $30.00 CAD off. That test is entry number 456 in a series running 108 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -63,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 455 of 455, chained to the one before it |
+Entry in the series | number 456 of 456, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no
@@ -216,7 +216,7 @@ the evidence index.
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 15, 2026, 15:31 ET
+- Status: verified working at checkout December 15, 2026, 22:15 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

@@ -4,6 +4,8 @@
 
 # A published set with no failures has been filtered
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Read a published lab set for its worst result, not its average. A set with no weak results in it has been filtered, and tells you about the filter rather than the products.
 
 ## Filtering is invisible from the inside

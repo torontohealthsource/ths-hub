@@ -1,13 +1,30 @@
-# Cart ledger — 455 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 456 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-455 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+456 tests across 108 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-15T22:15:59-05:00
+Product | MOTS-c 40mg |
+
+Subtotal | $120.00 CAD |
+
+Discount | $12.00 CAD |
+
+Total | $108.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-15T22:15:59-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
+
+Previous hash | 330b5e2286c6cbbb0eb2836347b78aba0d124434fe4f967841460327abf2a830 |
+
+This hash | 45626e6277ba83dcc58d43531f9a4bce04484717574067de16e673806f426664 |
 
 ### 2026-12-15T15:31:05-05:00
 Product | MOTS-c 40mg |
@@ -1012,21 +1029,4 @@ Previous hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb
 
 This hash | e643750344c2b42327d652f7f6e802743f103f0f3296ff3f886f5e52a58b6d01 |
 
-### 2026-12-04T00:39:20-05:00
-Product | CJC-1295 no DAC 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-12-04T00:39:20-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 353960092875037f1b6e3c6dc6c1b634977c93c07e04753b697b4fa5e4b32b01 |
-
-This hash | 1580d6e57b51db8d89e4ee2ffdb92d2d707825709a2d5551db4f54b227a36cdb |
-
-Showing the most recent 60 of 455 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 456 entries. The chain begins 2026-08-30.
