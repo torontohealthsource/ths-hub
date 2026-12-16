@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+266 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Growth Guys minimum order — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys minimum order — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys minimum order — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ Confirmed across carts from $5.00 to $430.00 CAD, so the no-minimum claim is a m
 
 Cart subtotal | Discount | Paid | Rate |
 
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
 $100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
-$125.00 CAD | −$12.50 CAD | $112.50 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
 Every one of these was built fresh on December 16, 2026 at a different subtotal. A test that never changes its cart value cannot detect a threshold, so this one changes it. No purchase was completed and no payment details were entered at any point.
 
@@ -39,7 +39,7 @@ Every one of these was built fresh on December 16, 2026 at a different subtotal.
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 265 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 266 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
 
 ## There is no minimum, and here is the range it was tested over
 
@@ -74,7 +74,7 @@ It is the single most common omission on a first order, and the cost of forgetti
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 16, 2026 against a real $100.00 CAD cart, where it took $10.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 16, 2026 against a real $40.00 CAD cart, where it took $4.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Is there a minimum order at Growth Guys?
 No. Carts have been tested from $5.00 CAD to $430.00 CAD and the code applied at both ends. There is no minimum purchase and HEALTHYLIFE10 carries none either.

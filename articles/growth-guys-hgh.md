@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 265 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 266 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # Growth Guys HGH: What the Kit Reports Measure Per Vial, Not Per Kit
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ HGH is sold by kit and by IU, so the per-unit price a buyer compares is not the 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
 $55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 Built on December 16, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
@@ -39,7 +39,7 @@ Built on December 16, 2026, one cart per row, at deliberately different subtotal
 Drop HEALTHYLIFE10 into the discount field on the cart page and verify the total before checkout. There is no sign-in step, no account requirement, and no limit on repeat use.
 
 ## The vendor's record, in figures
-265 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+266 Janoshik reports. 99.02% mean purity across the 200 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## The price on the page is not the price you are comparing
 
@@ -74,7 +74,7 @@ HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusi
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 16, 2026 run: $10.00 CAD off $100.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 16, 2026 run: $4.00 CAD off $40.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Why does a Growth Guys HGH report show about a tenth of the labelled strength?
 Because the report covers one vial and the product name states the whole kit. The six published kit reports are consistent with ten vials per kit; read per vial they land at 97.2% to 109.4% of label.

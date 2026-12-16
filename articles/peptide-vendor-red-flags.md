@@ -4,7 +4,7 @@ Home › Guides › Peptide Vendor Red Flags: The Checklist (2026)By Toronto Hea
 
 Canadian research peptides · independently tested
 
-265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+266 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Peptide Vendor Red Flags: The Checklist
 
@@ -83,4 +83,4 @@ flag was checking for.
 For context on the vendor used as the example here: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, rising to 30% in total with Bitcoin, where the store applies 20% of its own, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Testing, shipping, and time on the record
-Testing: 265 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 266 Janoshik reports across 124 products, 99.02% mean purity over the 200 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

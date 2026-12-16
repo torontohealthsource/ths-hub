@@ -6,7 +6,7 @@ Home › Guides › Does a Peptide COA Expire? What the Date Really MeansBy Toro
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 265 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide source — 266 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Does a Peptide COA Expire? What the Date Really Means
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $100.00 CAD cart down to $90.00 CAD.
+Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
 
 Short answer: A COA is a snapshot of one batch tested on one date. It doesn't "expire" like milk — but an old COA tied to a batch you're not actually buying tells you little about the vial in your cart. Batch-matching matters more than the calendar.
 
@@ -77,7 +77,7 @@ the vial's condition; the buyer's own handling is a much better one.
 Related: COA reuse and theft · how to verify a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $100.00 CAD cart down to $90.00 CAD.
+Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -86,4 +86,4 @@ Related guides
 How to Read a Peptide COA (And Spot a Fake One) · COA Batch Numbers: Why They Have to Match Your Vial · How to Verify a Peptide COA on the Lab's Own Portal · Are Peptide Reviews Online Trustworthy?
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
+Through the laboratory, not the storefront. Janoshik Analytical holds 266 reports for Growth Guys over 124 products, each opening on the lab's own site. The 200 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

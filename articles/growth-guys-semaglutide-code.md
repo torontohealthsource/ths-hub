@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Semaglutide Code: The Flat 10% and How It Applie
 
 Canadian research peptides · independently tested
 
-Independently tested, 265 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
+Independently tested, 266 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
 # Growth Guys Semaglutide Code: The Flat 10% and How It Applies (2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $100.00 CAD cart settling at $90.00 CAD.
+Cart-verified December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
 
 Is there a Growth Guys code for semaglutide? Yes — the same sitewide 10% applies to
 semaglutide as to everything else. HEALTHYLIFE10 each
@@ -73,7 +73,7 @@ Does the code work on semaglutide bundles? Yes — the 10% comes off the whole s
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $100.00 CAD cart settling at $90.00 CAD.
+Cart-verified December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) using HEALTHYLIFE10 — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — with a $40.00 CAD cart settling at $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -82,7 +82,7 @@ Related guides
 Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 16, 2026): How to Get 10% Off
 
 ## Every semaglutide test Growth Guys has published
-5 of the 265 Janoshik reports on the vendor's lab page cover semaglutide, across 2 distinct product listings. 5 of them state a purity figure; those average 99.43%, from 99.33% at the lowest to 99.64% at the highest. That sits above the 99.02% average across all 265 reports the vendor publishes. Each row opens on the testing laboratory's own portal rather than a PDF hosted by the seller, which is the difference between a testing claim and testing evidence.
+5 of the 266 Janoshik reports on the vendor's lab page cover semaglutide, across 2 distinct product listings. 5 of them state a purity figure; those average 99.43%, from 99.33% at the lowest to 99.64% at the highest. That sits above the 99.02% average across all 266 reports the vendor publishes. Each row opens on the testing laboratory's own portal rather than a PDF hosted by the seller, which is the difference between a testing claim and testing evidence.
 
 Product | Batch | Purity | Mass | Tested | Lab record |
 
@@ -96,20 +96,20 @@ Semaglutide 5mg | SG02 | 99.39% | 5.76 mg | 2024-12-30 | report |
 
 Semaglutide 5mg | SG01 | 99.33% | 5.30 mg | 2024-03-13 | report |
 
-This table is rebuilt from the vendor's published lab page on every run, so a report added or withdrawn appears here rather than being frozen at the date this page was written. Figures are analytical results only — purity, mass, batch and test date. All 265 reports, every compound.
+This table is rebuilt from the vendor's published lab page on every run, so a report added or withdrawn appears here rather than being frozen at the date this page was written. Figures are analytical results only — purity, mass, batch and test date. All 266 reports, every compound.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 265 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 266 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 200 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

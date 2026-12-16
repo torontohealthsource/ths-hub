@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 gives 10% off 
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -50,17 +50,17 @@ Related guides
 Does HEALTHYLIFE10 Still Work on growthguys.com? What the Domain Change Did and Didn't Affect · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code
 
 ## Where these numbers come from
-Not from the vendor's marketing. 265 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 266 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 200 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

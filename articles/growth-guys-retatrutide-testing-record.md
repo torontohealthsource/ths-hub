@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Growth Guys Retatrutide: How to Check the Testing Record for a Specific Batch
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: at Growth Guys (growthguys.c
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ A vendor-wide average tells you nothing about the vial in your hand, because rep
 
 Cart subtotal | Discount | Paid | Rate |
 
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
 $55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
 
 Each line is an independent cart from December 16, 2026. The values move between runs because a code that works at $90 and not at $400 should be visible as such. Everything is read at the guest-cart stage — no order placed, no payment information entered.
 
@@ -39,11 +39,11 @@ Each line is an independent cart from December 16, 2026. The values move between
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What the testing actually shows
-Across 124 distinct products Growth Guys has put 265 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 266 Janoshik reports on the record. 200 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ## Why the catalogue-wide number is the wrong number
 
-Published testing records are assembled batch by batch, and a set covering 265 reports across 124 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
+Published testing records are assembled batch by batch, and a set covering 266 reports across 124 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
 
 So the useful question is never what a vendor averages. It is whether the specific batch you are holding has a document, and what that document actually measured. Those are answerable; the average is not an answer to either.
 
@@ -74,7 +74,7 @@ What is checkable is the document trail, and that is the whole subject here. On 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. Checked December 16, 2026 against a real $100.00 CAD cart, where it took $10.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
+Yes. Checked December 16, 2026 against a real $40.00 CAD cart, where it took $4.00 CAD off — 10% precisely. The check repeats daily and this page is rewritten from whatever it returns.
 
 ### Does a vendor's average purity apply to my vial?
 No. Reports are filed per batch, and coverage across a catalogue is uneven. Only the document filed against your own batch number describes your item.

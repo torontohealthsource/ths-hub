@@ -6,7 +6,7 @@ Home › Guides › Are Peptides Legal in Canada? What the Rules Actually Say (2
 
 Canadian research peptides · independently tested
 
-265 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+266 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Are Peptides Legal in Canada? What the Rules Actually Say
 
@@ -43,4 +43,4 @@ Buying Peptides in Canada (2026): A Practical Sourcing Guide · Peptides and Can
 On the vendor referenced above: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) whichever way you pay, and 30% off in total with Bitcoin, where a further 20% comes off automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Before spending anything, this is checkable
-The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 266, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 200 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

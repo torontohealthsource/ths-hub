@@ -6,7 +6,7 @@ Home › Guides › What Is a Third-Party Lab, and Why Does It Matter?By Toronto
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 265 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 266 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # What Is a Third-Party Lab, and Why Does It Matter?
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: at Growth Guys (growthguys.c
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $100.00 CAD cart to $90.00 CAD.
+Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 Short answer: A third-party lab is one with no financial stake in the outcome — it didn't make the product and doesn't profit if the result passes. That independence is the entire value.
 
@@ -75,7 +75,7 @@ whose record holds up when you go looking for the rest of it.
 Related: Janoshik vs in-house · spot a fake lab.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $100.00 CAD cart to $90.00 CAD.
+Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -84,4 +84,4 @@ Related guides
 What Is a Captive Lab? · Growth Guys lab testing · What Is a CLIA Waiver — and Does It Qualify a Peptide Lab? · How to Spot a Fake Peptide Testing Lab
 
 ## Testing, shipping, and time on the record
-Testing: 265 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 266 Janoshik reports across 124 products, 99.02% mean purity over the 200 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

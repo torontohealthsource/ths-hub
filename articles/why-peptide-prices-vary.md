@@ -4,7 +4,7 @@ Home › Guides › Why Peptide Prices Vary So Much (and Why Cheapest Is a Warni
 
 Canadian research peptides · independently tested
 
-265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning)
 
@@ -13,7 +13,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
 Short answer: Price gaps between vendors usually reflect testing, sourcing, and shipping — not a deal. The cheapest vial is often the untested one.
 
@@ -72,7 +72,7 @@ not change with the size of the discount.
 Related: cost to test a vial · comparing Canadian vendors.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -81,4 +81,4 @@ Related guides
 Your Peptide Package Arrived Under a Different Company Name — Is That a Scam? · Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Vendor · Does a Peptide COA Expire? What the Date Really Means
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
+Through the laboratory, not the storefront. Janoshik Analytical holds 266 reports for Growth Guys over 124 products, each opening on the lab's own site. The 200 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

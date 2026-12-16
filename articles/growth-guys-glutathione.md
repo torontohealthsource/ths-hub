@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 265 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 266 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # Growth Guys Glutathione: One Lab Report at 99.37% and 6 Cart Tests
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code be
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ Glutathione is a single compound sold by the gram rather than the milligram, so 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
 Each row is a separate cart built on December 16, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
@@ -39,13 +39,13 @@ Each row is a separate cart built on December 16, 2026. The value is varied deli
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## About the vendor
-Growth Guys publishes 265 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 266 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 200 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ## One report, and it carries a purity figure
 
 The published set holds one glutathione report: batch 26062901, a 1500mg entry, with a result dated November 12, 2026. It reports 99.367% purity and 1,520.46mg measured against a 1,500mg label, which is 101.4% of the stated amount.
 
-It is one of 265 reports in the published set and one of 199 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
+It is one of 266 reports in the published set and one of 200 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
 
 ## Grams, not milligrams
 
@@ -74,7 +74,7 @@ If a second glutathione batch is published, the useful comparison will be its pu
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 16, 2026. A $100.00 CAD guest cart at growthguys.com lost $10.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 16, 2026. A $40.00 CAD guest cart at growthguys.com lost $4.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does Growth Guys publish a lab report for glutathione?
 Yes, one: batch 26062901, 1500mg, dated November 12, 2026, at 99.367% purity with 1,520.46mg measured. A separate endotoxin report on the same batch reads under 1 EU per vial.

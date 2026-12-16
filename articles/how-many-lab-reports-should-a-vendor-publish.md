@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 265 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 266 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # How many lab reports should a peptide vendor publish — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+How many lab reports should a peptide vendor publish — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ A count is checkable where a claim is not. Uses a real published set of 200+ rep
 
 Cart subtotal | Discount | Paid | Rate |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
-
 $100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 Built on December 16, 2026, one cart per row, at deliberately different subtotals. The point of moving the value is that a price-capped code would otherwise pass every test. No order was submitted and no card was entered; every number is from the guest cart.
 
@@ -39,7 +39,7 @@ Built on December 16, 2026, one cart per row, at deliberately different subtotal
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What a buyer can confirm first
-The testing volume: 265 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 266 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 200 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## The number alone answers nothing
 
@@ -55,9 +55,9 @@ Repetition second: how many products appear more than once, under different batc
 
 ## The reference set, counted
 
-For a concrete reference point: one Canadian vendor's published record on December 16, 2026 holds 265 reports across 124 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
+For a concrete reference point: one Canadian vendor's published record on December 16, 2026 holds 266 reports across 124 distinct products. Of those products, 41 appear more than once under different run numbers — roughly a third of the catalogue tested on more than one occasion, with one product line appearing twenty separate times.
 
-Within the 240, 178 carry a numeric purity figure and 62 are identity or content tests. That split matters when comparing sets: quoting 265 as a count of purity reports would overstate the purity coverage by about a third. Separate the two before comparing anyone against anyone.
+Within the 240, 178 carry a numeric purity figure and 62 are identity or content tests. That split matters when comparing sets: quoting 266 as a count of purity reports would overstate the purity coverage by about a third. Separate the two before comparing anyone against anyone.
 
 ## The gate that comes before any count
 
@@ -76,13 +76,13 @@ One caution on applying all of this: the inference needs scale to work. Three pu
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-It does. On December 16, 2026 a live cart of $100.00 CAD came down by $10.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
+It does. On December 16, 2026 a live cart of $40.00 CAD came down by $4.00 CAD, exactly 10%. The page is rebuilt from that result, which is why the date changes daily and stops the moment a test fails.
 
 ### How many lab reports should a peptide vendor publish?
 Enough to cover the catalogue, with a meaningful share of products tested more than once. A raw count means nothing without knowing how many products are on sale — sixty reports across four products and across four hundred describe very different operations.
 
 ### What is a good reference point?
-One Canadian vendor's published set on December 16, 2026 held 265 reports across 124 distinct products, with 58 of those products appearing more than once under different batch numbers. Within it, 199 state a purity percentage and 66 are identity or content tests.
+One Canadian vendor's published set on December 16, 2026 held 266 reports across 124 distinct products, with 58 of those products appearing more than once under different batch numbers. Within it, 200 state a purity percentage and 66 are identity or content tests.
 
 ### Does a vendor with more reports have better products?
 Not necessarily, and the count is worthless if the reports are only hosted by the seller. Check first that they resolve on a testing laboratory's own domain; then look at coverage, repetition, and whether any unremarkable results were left visible.

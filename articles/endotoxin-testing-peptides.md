@@ -6,7 +6,7 @@ Home › Guides › What an Endotoxin Test Shows (and When It Actually Matters)B
 
 Canadian research peptides · independently tested
 
-265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+266 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # What an Endotoxin Test Shows (and When It Actually Matters)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% of
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
 What does an endotoxin test on a peptide show? It checks for endotoxins — fragments left behind by bacteria — that a purity test (HPLC) does not detect. A peptide can read 99% pure for identity and still carry endotoxins, because the two tests measure completely different things. It matters most for peptides made biosynthetically.
 
@@ -50,7 +50,7 @@ For chemically-synthesized peptides: identity + purity are the core checks; an e
 This builds on the basics in how to read a peptide COA and purity vs identity on a COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -59,4 +59,4 @@ Related guides
 Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not · What Are Peptides? A Beginner's Guide (Canada 2026) · Are Growth Guys peptides legit · Growth Guys Blend COAs: Why 23 of 24 Show No Purity Figure
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 265 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 266 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.

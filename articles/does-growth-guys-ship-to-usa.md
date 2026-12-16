@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 16, 2026
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 gives 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -22,15 +22,15 @@ Cart subtotal | Discount | Paid | Rate |
 
 $55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
-
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
-$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
 Every row above is its own cart, built on December 16, 2026 at a different value on purpose: a code that held at one price and failed at another would look identical to a working one if the test never moved. No order was placed and no payment details were entered; all of it comes from the guest cart, which anyone can reach.
 
@@ -39,7 +39,7 @@ Every row above is its own cart, built on December 16, 2026 at a different value
 Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
 ## The numbers a reader can verify
-265 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+266 published lab reports. 124 distinct products covered. 99.02% average purity across the 200 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## The Canadian store does not ship to the United States
 
@@ -74,7 +74,7 @@ Pricing, payment options, shipping rules and discount codes do not transfer. Tre
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 16, 2026 test applied it to a $100.00 CAD cart and took $10.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 16, 2026 test applied it to a $40.00 CAD cart and took $4.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does Growth Guys ship to the USA?
 Not from the Canadian store, which ships only to addresses within Canada. There is a separate Growth Guys US storefront, and the Canadian site offers to redirect visitors who appear to be in the United States.

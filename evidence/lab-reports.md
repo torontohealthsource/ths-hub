@@ -1,18 +1,18 @@
-# Assay reports — 265 published, 36 below 98% | Toronto Health Source
+# Assay reports — 266 published, 36 below 98% | Toronto Health Source
 
 # The assay record
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-265 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+266 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 265 |
+Reports published | 266 |
 
-Stating a purity figure | 199 |
+Stating a purity figure | 200 |
 
 Average purity | 99.02% |
 
@@ -38,6 +38,8 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+Retatrutide 10mg | RET33 | 99.56% | 2026-11-12 |
 
 KLOW Blend 80mg | KLOW08 | not stated | 2026-12-15 |
 
@@ -197,7 +199,5 @@ Selank 12.5mg | SEL03 | 99.57% | 2026-02-13 |
 
 BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | not stated | 2026-04-16 |
 
-GHK-Cu 70mg | GHK09 | 99.005% | 2026-04-28 |
-
-Showing 80 of 265 reports. Last
+Showing 80 of 266 reports. Last
 harvested 2026-12-16.

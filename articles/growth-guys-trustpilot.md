@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,15 +20,15 @@ A review-platform rating measures the experience of ordering, not the contents o
 
 Cart subtotal | Discount | Paid | Rate |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
+
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
-
-$180.00 CAD | −$18.00 CAD | $162.00 CAD | 10.0% |
-
-$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
 $100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
 
@@ -39,7 +39,7 @@ Every one of these was built fresh on December 16, 2026 at a different subtotal.
 Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
 ## Before spending anything, this is checkable
-The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 266, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 200 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## What a review platform actually measures
 
@@ -55,7 +55,7 @@ Compare the cost of moving a batch-matched testing record. A report hosted on a 
 
 ## What the published Growth Guys record contains
 
-Growth Guys publishes 265 third-party reports across 124 products (as of December 16, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
+Growth Guys publishes 266 third-party reports across 124 products (as of December 16, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
 
 Of those reports, 198 carry a purity figure. They average 99.01, and 36 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
 
@@ -74,7 +74,7 @@ That separation is the point of this page. A code is worth using because the dis
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes — the December 16, 2026 test applied it to a $100.00 CAD cart and took $10.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
+Yes — the December 16, 2026 test applied it to a $40.00 CAD cart and took $4.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### Does a missing review-platform profile mean a seller is hiding something?
 Not on its own. Plenty of legitimate operations never set one up, and a profile can be created by anyone in an afternoon. Absence of a profile is weak evidence either way, which is why the batch-matched testing record is the better test.

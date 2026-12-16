@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys alberta — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys alberta — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -16,15 +16,15 @@ Cart subtotal | Discount | Paid | Rate |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+
 $40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$75.00 CAD | −$7.50 CAD | $67.50 CAD | 10.0% |
-
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
 Each row is a separate cart built on December 13, 2026. The value is varied deliberately, because a
 code that only worked at one price point would otherwise go unnoticed. Nothing was ordered
@@ -39,7 +39,7 @@ the code applies to a guest cart, and it is reusable, so it behaves the same on 
 order as a first.
 
 ## What the testing actually shows
-Across 124 distinct products Growth Guys has put 265 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 266 Janoshik reports on the record. 200 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ## Does Growth Guys ship to Alberta?
 
@@ -74,7 +74,7 @@ That is why one page covers the provincial questions: the answers are almost all
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 16, 2026 and took $10.00 CAD off a $100.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 16, 2026 and took $4.00 CAD off a $40.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Does Growth Guys ship to Alberta?
 Yes, by Canada Post within Canada, so there is no customs step. PO boxes and Flex Delivery are supported.

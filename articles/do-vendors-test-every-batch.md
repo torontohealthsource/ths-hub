@@ -6,7 +6,7 @@ Home › Guides › Do Peptide Companies Test Every Batch? (The Honest Answer)By
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Do Peptide Companies Test Every Batch?
 
@@ -83,4 +83,4 @@ same size that does not.
 Editor's note: the code we test daily at Growth Guys (growthguys.com) is HEALTHYLIFE10 — 10% off sitewide on any payment method, and 30% off in total when the order is paid with Bitcoin, which the store discounts a further 20% automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The numbers a reader can verify
-265 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+266 published lab reports. 124 distinct products covered. 99.02% average purity across the 200 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

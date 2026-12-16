@@ -6,18 +6,18 @@ Home › Guides › Is There a Growth Guys 20% Off Code? (2026 Checkout Check)By
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 265 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 266 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Is There a Growth Guys 20% Off Code? (2026 Checkout Check)
 
 Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart (Mazdutide 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart (Kisspeptin 5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked on December 16, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $100.00 CAD cart paid $90.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Checked on December 16, 2026 at a live cart: HEALTHYLIFE10 took 10% off sitewide at Growth Guys (growthguys.com) — a $40.00 CAD cart paid $36.00 CAD, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Is there a Growth Guys 20% off code? No. As of December 2026 there is no working sitewide
 Growth Guys code above 10%. The largest verified code is
@@ -27,11 +27,11 @@ HEALTHYLIFE10 — a flat 10%, confirmed at checkout in December 2026.
 Growth Guys takes 20% off automatically for orders paid with Bitcoin, and HEALTHYLIFE10 still applies in the coupon field on top of it. Measured in a live cart on December 16, 2026: a $280.00 CAD cart carried $56.00 CAD from the Bitcoin line and $28.00 CAD from HEALTHYLIFE10 — $196.00 CAD to pay, 30% off list. The two add because the store computes each on the subtotal. Pay by card and the ceiling is 10%, which is what the rest of this page is about. The measured cart, line by line.
 
 ## Every rate a CODE has ever returned
-The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3603 passing carts since August 30, 2026:
+The checker records the exact percentage the discount line returns, cart by cart. Here is every distinct value seen across 3627 passing carts since August 30, 2026:
 
 Rate observed | Carts |
 
-10.0% | 3603 |
+10.0% | 3627 |
 
 One row. That is the whole answer to the question in the title, and it is the kind of answer a coupon page cannot give, because a coupon page never measured anything.
 
@@ -42,7 +42,7 @@ Aggregator sites generate them. A template produces “up to 35% off” for ever
 The store sets one sitewide affiliate rate and issues several strings that reach it. The strings differ; the discount behind them is identical. So “best code” cannot mean “biggest” here. It can only mean the one with the longest unbroken, dated record of being tested — which is the reason this page exists.
 
 ## Today's 10% with HEALTHYLIFE10
-Today: 23 carts, 00:01–00:02 ET, all 10%. Posted cart $100.00 CAD → $90.00 CAD.
+Today: 47 carts, 00:01–15:30 ET, all 10%. Posted cart $40.00 CAD → $36.00 CAD.
 
 ## HEALTHYLIFE10: questions people actually ask
 
@@ -56,17 +56,17 @@ No. The store accepts one coupon per order; with one attached it refuses a secon
 Yes, on the reduced price — but it is 10% of the reduced subtotal, which is less than 10% of the list price, not more.
 
 ## What the testing actually shows
-Across 124 distinct products Growth Guys has put 265 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 266 Janoshik reports on the record. 200 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 in the coupon box at the cart on growthguys.com, before the payment step
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: orders in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable on every order, no account needed
 

@@ -2,7 +2,7 @@
 
 Canadian research peptides · independently tested
 
-265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+266 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Code verification log
 
@@ -465,6 +465,8 @@ Timestamp | Code | Result | Cart & math | Evidence |
 2026-12-15 00:53 EDT | HEALTHYLIFE10 | PASS | subtotal $300.00 CAD, discount $30.00 CAD (exactly 10%) | record |
 
 2026-12-16 00:02 EDT | HEALTHYLIFE10 | PASS | subtotal $100.00 CAD, discount $10.00 CAD (exactly 10%) | record |
+
+2026-12-16 00:54 EDT | HEALTHYLIFE10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
 
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 

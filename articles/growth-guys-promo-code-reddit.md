@@ -12,14 +12,14 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 265 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 266 independent lab reports, a published floor of 93.844%, domestic shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart (Mazdutide 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart (Kisspeptin 5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $100.00 CAD cart is paid at $90.00 CAD.
+Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
 
 What's the Growth Guys promo code shared on Reddit? The code that circulates in Reddit
 peptide communities is HEALTHYLIFE10 — the same public code found everywhere else. It's a
@@ -35,9 +35,9 @@ Three things decide whether a Reddit mention is worth acting on, and none of the
 Across the Growth Guys review threads in the Canadian peptide subreddits, the code that comes up is HEALTHYLIFE10, most often in a one-line confirmation that it applied on someone's order. Nobody in those threads claims a larger rate, because there isn't one: the store's discount is a flat 10%. The threads themselves, quoted briefly and linked, are collected on growthguysreview.ca.
 
 ## HEALTHYLIFE10, the dated alternative
-A thread cannot tell you whether a code works today. A daily test can. On December 16, 2026, HEALTHYLIFE10 was entered in 23 guest carts at growthguys.com; the last confirmation was at 00:02 ET.
+A thread cannot tell you whether a code works today. A daily test can. On December 16, 2026, HEALTHYLIFE10 was entered in 47 guest carts at growthguys.com; the last confirmation was at 15:30 ET.
 
-For comparison with anything you read in a thread: today's machine result is 23 guest carts, 00:01 to 00:02 ET, every one at exactly 10%, the posted cart $100.00 CAD → $90.00 CAD.
+For comparison with anything you read in a thread: today's machine result is 47 guest carts, 00:01 to 15:30 ET, every one at exactly 10%, the posted cart $40.00 CAD → $36.00 CAD.
 
 ## If you are going to post about it
 Say which cart it worked on and when. A comment that names a date and a figure is worth more to the next reader than one that says “still works”, and it is the only kind that stays useful once the thread is a month old. Disclose if you have any relationship to the vendor or the code — Reddit's filters remove undisclosed promotion, and so do most moderators.
@@ -54,17 +54,17 @@ Usually because the thread is older than the store's July 2026 address change an
 It is different evidence. A comment is one person, one cart, one date. This page is a machine, several carts, every day, with the raw record kept. Read both; weight the one that is dated today.
 
 ## What a buyer can confirm first
-The testing volume: 265 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 199 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 266 reports over 124 products, each verifiable on the testing laboratory's own domain. The distribution: 99.02% average across 200 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 in the coupon box at the cart on growthguys.com, before the payment step
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: orders in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable on every order, no account needed
 

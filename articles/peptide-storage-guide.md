@@ -6,7 +6,7 @@ Home › Guides › Peptide Storage GuideBy Toronto Health SourceUpdated Decembe
 
 Canadian research peptides · independently tested
 
-265 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
+266 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
 # Peptide Storage Guide: Lyophilized vs. Reconstituted (Canada 2026)
 
@@ -82,4 +82,4 @@ Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Ve
 For readers arriving from a search for the code: it is HEALTHYLIFE10 — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total when Bitcoin adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The vendor's record, in figures
-265 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+266 Janoshik reports. 99.02% mean purity across the 200 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.

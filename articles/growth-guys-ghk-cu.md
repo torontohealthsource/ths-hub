@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 266 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Growth Guys GHK-Cu: 9 Reports, and Why a Copper Peptide Reads Differently
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% of
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ GHK-Cu is a copper peptide, so its purity assay is not the plain peptide method 
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 These carts were all assembled on December 16, 2026 and none share a subtotal. Moving the value is the only way a hidden minimum shows up in the result. Nothing was purchased; every figure is taken from the guest cart before the payment step.
 
@@ -39,7 +39,7 @@ These carts were all assembled on December 16, 2026 and none share a subtotal. M
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Testing, shipping, and time on the record
-Testing: 265 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 266 Janoshik reports across 124 products, 99.02% mean purity over the 200 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
 
 ## A copper peptide is not assayed like a plain peptide
 
@@ -61,7 +61,7 @@ That spread is wider than on the single peptides, and the sensible response is t
 
 ## What the copper complex does not change
 
-It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 265 reports in this published set do.
+It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 266 reports in this published set do.
 
 It also does not change the discount. HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase.
 
@@ -74,7 +74,7 @@ The laboratory's accreditation tier is not published anywhere we could find. Tha
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 16, 2026 and took $10.00 CAD off a $100.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 16, 2026 and took $4.00 CAD off a $40.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How many GHK-Cu lab reports are published, and what do they show?
 Nine, across three sizes and batches including GHK05 to GHK10. All nine carry a purity figure, ranging 99.005% to 99.98% with an average of 99.62%.

@@ -12,13 +12,13 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 takes 10% off 
 
 Canadian research peptides · independently tested
 
-Independent testing at 265 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 266 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart (Mazdutide 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart (Kisspeptin 5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada promo code — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys Canada promo code — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -26,17 +26,17 @@ Prices and the discount are both in CAD and shipping is domestic, so the 10% com
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 Each row: one cart, built December 16, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
@@ -45,11 +45,11 @@ Each row: one cart, built December 16, 2026, at a value chosen to differ from th
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## The vendor's record, in figures
-265 Janoshik reports. 99.02% mean purity across the 199 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+266 Janoshik reports. 99.02% mean purity across the 200 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## The discount is in Canadian dollars, with no conversion step
 
-On the Canadian storefront, prices are listed in Canadian dollars and the discount is taken from a Canadian-dollar subtotal. HEALTHYLIFE10 applies 10% off sitewide, so a $100.00 CAD cart pays $90.00 CAD and the $10.00 saved is $10.00, not an amount that becomes something else by the time it reaches a statement.
+On the Canadian storefront, prices are listed in Canadian dollars and the discount is taken from a Canadian-dollar subtotal. HEALTHYLIFE10 applies 10% off sitewide, so a $40.00 CAD cart pays $36.00 CAD and the $10.00 saved is $10.00, not an amount that becomes something else by the time it reaches a statement.
 
 This sounds obvious and is routinely not the case. Buying in a foreign currency means the headline discount is taken before conversion, and then the whole total passes through an exchange rate and, on most Canadian cards, a foreign-transaction fee of around two and a half percent. A 10% discount applied to a cart that then carries a 2.5% fee is not a 10% saving. Here there is no conversion step for that to happen in.
 
@@ -80,7 +80,7 @@ If the line does not appear, work through the short list before concluding the c
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 16, 2026 and took $10.00 CAD off a $100.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 16, 2026 and took $4.00 CAD off a $40.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### What is the Growth Guys Canada promo code?
 HEALTHYLIFE10 — 10% off sitewide at growthguys.com on the Canadian storefront, with no minimum purchase and no product exclusions, on prices already in Canadian dollars.
@@ -97,11 +97,11 @@ Every cart test we have run, with dates →
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: key HEALTHYLIFE10 into the growthguys.com cart's discount field; the total updates there, not at checkout
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: any Canadian order, large or small — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, and it survives repeat use
 

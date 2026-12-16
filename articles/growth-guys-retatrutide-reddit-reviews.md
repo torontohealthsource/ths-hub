@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Retatrutide Reviews on Reddit: What Buyers Actua
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 266 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # Growth Guys Retatrutide Reviews on Reddit: What Buyers Actually Say (2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code in
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested December 16, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $100.00 CAD cart came to $90.00 CAD.
+Cart-tested December 16, 2026, on a real guest cart: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart came to $36.00 CAD.
 
 What does Reddit say about Growth Guys retatrutide specifically? The pattern across
 Canadian peptide communities: batch testing checks out, the sitewide 10% code applies with no
@@ -79,4 +79,4 @@ Related guides
 Growth Guys on Reddit: Which Claims Can Actually Be Checked · Growth Guys Retatrutide Code: Real Price Math With HEALTHYLIFE10 (August 2026) · Are Peptide Reviews Online Trustworthy? · Growth Guys Promo Code on Reddit: What Gets Shared, and What's Actually Real
 
 ## Before spending anything, this is checkable
-The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 266, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 200 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.

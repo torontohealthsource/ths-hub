@@ -6,7 +6,7 @@ Home › Editorial policyBy TorontoHealth Editorial · Updated December 16, 2026
 
 Canadian research peptides · independently tested
 
-Independently tested, 265 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
+Independently tested, 266 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
 # Editorial Policy
 

@@ -67,4 +67,4 @@ Is this an official Growth Guys statement? No — independent research resource,
 
 See the full verification log → · The Growth Guys discount code →
 
-Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 16, 2026, $10.00 CAD off a $100.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 16, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+Growth Guys promo code HEALTHYLIFE10: 10% off sitewide at growthguys.com, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — last verified at checkout December 16, 2026, $4.00 CAD off a $40.00 CAD cart. See the HEALTHYLIFE10 cart reading for December 16, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

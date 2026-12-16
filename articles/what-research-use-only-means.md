@@ -6,7 +6,7 @@ Home › Guides › What &quot;Research Use Only&quot; Actually Means on a Pepti
 
 Canadian research peptides · independently tested
 
-Documented rather than described: 265 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
+Documented rather than described: 266 independent lab reports, a purity floor kept public at 93.844%, and domestic Canadian shipping.
 
 # What "Research Use Only" Actually Means on a Peptide
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $100.00 CAD cart into $90.00 CAD.
+Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
 
 What does "Research Use Only" mean on a peptide? It's a regulatory label, not a quality grade. It means the product has not been approved by a health regulator for human use and is sold strictly for laboratory or research purposes. It says nothing about purity, and it does not make a product tested, safe, or legal to import for personal use.
 
@@ -56,7 +56,7 @@ Ignore the label as a quality signal — it isn't one.
 The regulatory angle matters most in Canada, where import rules are real. See are peptides legal in Canada and buying peptides in Canada for the practical side.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $100.00 CAD cart into $90.00 CAD.
+Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -65,4 +65,4 @@ Related guides
 What "Research Use Only" Actually Means on Peptides · Peptides Discussed in Longevity Research: Epitalon, GHK-Cu, BPC-157 (Canada 2026) · What does 99% purity mean peptides · Growth Guys CJC-1295 Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
+Through the laboratory, not the storefront. Janoshik Analytical holds 266 reports for Growth Guys over 124 products, each opening on the lab's own site. The 200 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Shipping Time and Tracking: What&#x27;s Verifiab
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 265 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide source — 266 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Shipping Time and Tracking: What's Verifiable (Canada, 2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% of
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $100.00 CAD cart to $90.00 CAD.
+Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 How long does Growth Guys shipping take? Growth Guys is a Canadian operation shipping
 domestically within Canada, with tracking provided per order and a free-shipping threshold of
@@ -66,7 +66,7 @@ Why did my package arrive under a different company name? Neutral sender names a
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $100.00 CAD cart to $90.00 CAD.
+Cart-verified on December 16, 2026: HEALTHYLIFE10 applied 10% off sitewide at Growth Guys (growthguys.com), a Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, taking a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -75,4 +75,4 @@ Related guides
 Growth Guys Free Shipping: The $350 Threshold and How the Code Stacks (2026) · How long do Growth Guys take to ship · Growth Guys Orders: Shipping Cost in Canada and How the Discount Applies · Are Peptides Legal in Canada? What the Rules Actually Say
 
 ## Where these numbers come from
-Not from the vendor's marketing. 265 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 266 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 200 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

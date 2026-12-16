@@ -6,7 +6,7 @@ Home › Guides › How to Verify a Peptide COA on the Lab's Own Portal (2026)By
 
 Canadian research peptides · independently tested
 
-265 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+266 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # How to Verify a Peptide COA on the Lab's Own Portal
 
@@ -90,4 +90,4 @@ be able to tell you how to reach it.
 One practical note: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and 30% off in total if you pay with Bitcoin, which the store discounts a further 20% on its own, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 265 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 199 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 266 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 200 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 124 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.

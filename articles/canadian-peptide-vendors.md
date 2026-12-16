@@ -4,7 +4,7 @@ Home › Guides › How to Evaluate a Canadian Peptide Vendor (2026)By Toronto H
 
 Canadian research peptides · independently tested
 
-Independent testing at 265 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 266 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # How to Evaluate a Canadian Peptide Vendor
 
@@ -79,4 +79,4 @@ go stale, which is why they are the thing worth keeping rather than any particul
 On the vendor referenced above: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) whichever way you pay, and 30% off in total with Bitcoin, where a further 20% comes off automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 265 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 266 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.

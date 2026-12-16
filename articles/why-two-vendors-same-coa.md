@@ -6,7 +6,7 @@ Home › Guides › Why Do Two Peptide Vendors Have the Same COA? (2026)By Toron
 
 Canadian research peptides · independently tested
 
-265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Why Do Two Peptide Vendors Have the Same COA?
 
@@ -91,4 +91,4 @@ for the difference, because the difference is a real cost the vendor chose to be
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## About the vendor
-Growth Guys publishes 265 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 199 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 266 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 200 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.

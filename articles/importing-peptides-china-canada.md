@@ -6,7 +6,7 @@ Home › Guides › Importing Peptides From China to Canada: Why the Math Rarely
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 265 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Importing Peptides From China to Canada: Why the Math Rarely Works
 
@@ -84,4 +84,4 @@ a buyer importing directly is at the far end of that chain with no report of the
 Disclosure of the worked example: HEALTHYLIFE10 is 10% off sitewide at Growth Guys (growthguys.com) on every payment method, and reaches 30% off in total when Bitcoin adds the store's automatic 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Testing, shipping, and time on the record
-Testing: 265 Janoshik reports across 124 products, 99.02% mean purity over the 199 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 266 Janoshik reports across 124 products, 99.02% mean purity over the 200 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

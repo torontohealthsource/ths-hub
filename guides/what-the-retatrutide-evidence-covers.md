@@ -30,7 +30,7 @@ Well-tested material and well-evidenced molecule are different claims. Our recor
 
 ## The published record for this item
 
-The published set we counted contains 26 report(s) naming retatrutide, averaging 99.44% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
+The published set we counted contains 27 report(s) naming retatrutide, averaging 99.45% purity. Each resolves on the testing laboratory's own portal rather than as a file hosted by the seller.
 
 ## Where to check this independently
 

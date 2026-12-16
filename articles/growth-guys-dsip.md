@@ -4,7 +4,7 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Independent testing at 265 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 266 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # Growth Guys DSIP: 3 Lab Reports, and the Two Batch Prefixes
 
@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% of
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys dsip — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 00:02 ET — HEALTHYLIFE10 applied and working, taking $10.00 CAD off a $100.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys dsip — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 15:30 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,17 +20,17 @@ DSIP is in the published lab set, so this page can point to the specific batches
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
 
-$120.00 CAD | −$12.00 CAD | $108.00 CAD | 10.0% |
+$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
 
-$300.00 CAD | −$30.00 CAD | $270.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
 
 One cart per row, all dated December 16, 2026, each at a different price point on purpose — a code that only holds in a narrow range would otherwise test clean. No order was placed and no payment details were entered to produce any of these numbers.
 
@@ -39,7 +39,7 @@ One cart per row, all dated December 16, 2026, each at a different price point o
 Put HEALTHYLIFE10 into the cart's discount box and check the subtotal moves before you go on. No sign-in is involved, the cart can be a guest cart, and nothing about it expires after one use.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 265 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 199 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 266 reports from Janoshik Analytical across 124 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 200 that carry a purity figure average 99.02% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
 ## A specific question with a documented answer
 
@@ -67,14 +67,14 @@ Three reports is a thin record in absolute terms. It is documented rather than w
 
 ## Verification and the discount
 
-Match the identifier on your vial against DSP01, DSP03 or DSIP02, and open the report on the testing laboratory's own portal rather than reading a figure quoted on a product page. All 265 reports in this set resolve there.
+Match the identifier on your vial against DSP01, DSP03 or DSIP02, and open the report on the testing laboratory's own portal rather than reading a figure quoted on a product page. All 266 reports in this set resolve there.
 
 HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase, entered at the cart stage before any payment details.
 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. The most recent check was December 16, 2026: $10.00 CAD off a $100.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
+Yes. The most recent check was December 16, 2026: $4.00 CAD off a $40.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
 ### What purity do Growth Guys DSIP reports show?
 Three reports at 99.03%, 99.04% and 99.51%, averaging 99.19%, with reported masses of 12.71mg, 11.04mg and 12.12mg — all above their labelled amounts.

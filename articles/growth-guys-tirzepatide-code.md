@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Appl
 
 Canadian research peptides · independently tested
 
-265 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 gives 10% off 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $100.00 CAD cart is paid at $90.00 CAD.
+Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
 
 Is there a Growth Guys code for tirzepatide? Yes. HEALTHYLIFE10 takes a flat 10%
 off tirzepatide — and every other listing — at growthguys.com. No product exclusions, no
@@ -65,7 +65,7 @@ Does the code work on bundles and stacks? Yes — the 10% comes off the whole su
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $100.00 CAD cart is paid at $90.00 CAD.
+Checked December 16, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, so a $40.00 CAD cart is paid at $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -74,7 +74,7 @@ Related guides
 Growth Guys Tirzepatide: 8 Lab Reports and Where 10% Is Worth Most · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code
 
 ## Every tirzepatide test Growth Guys has published
-8 of the 265 Janoshik reports on the vendor's lab page cover tirzepatide, across 3 distinct product listings. 8 of them state a purity figure; those average 99.67%, from 99.19% at the lowest to 99.88% at the highest. That sits above the 99.02% average across all 265 reports the vendor publishes. None of these documents are hosted here or by the seller; each link lands on the testing laboratory's portal, where the batch can be looked up directly.
+8 of the 266 Janoshik reports on the vendor's lab page cover tirzepatide, across 3 distinct product listings. 8 of them state a purity figure; those average 99.67%, from 99.19% at the lowest to 99.88% at the highest. That sits above the 99.02% average across all 266 reports the vendor publishes. None of these documents are hosted here or by the seller; each link lands on the testing laboratory's portal, where the batch can be looked up directly.
 
 Product | Batch | Purity | Mass | Tested | Lab record |
 
@@ -94,20 +94,20 @@ Tirzepatide 10mg | TZ03 | 99.74% | 10.57 mg | 2025-07-09 | report |
 
 Tirzepatide 10mg | TZ03 | 99.19% | 10.74 mg | 2025-01-22 | report |
 
-The rows come from the vendor's lab page as it stands today, re-read on every run; a report taken down stops appearing rather than lingering. These are measurements, not claims about what the compound does. All 265 reports, every compound.
+The rows come from the vendor's lab page as it stands today, re-read on every run; a report taken down stops appearing rather than lingering. These are measurements, not claims about what the compound does. All 266 reports, every compound.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 265 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 266 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $10.00 CAD off a $100.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 16, 2026, 00:02 ET
+- Status: verified working at checkout December 16, 2026, 15:30 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 

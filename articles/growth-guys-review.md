@@ -6,7 +6,7 @@ Home › Guides › Growth Guys Review (2026): Honest Take + Discount CodeBy Tor
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide source — 265 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
+Canada’s most documented peptide source — 266 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
 # Growth Guys Review (2026): An Honest Take
 
@@ -57,6 +57,6 @@ Growth Guys Reviews on Reddit: The Honest Consensus (Canada, 2026) · Where is G
 Background on the figures here: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, with the store adding 20% automatically for Bitcoin, 30% off in total, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Before spending anything, this is checkable
-The report count: 265, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 199 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 266, through Janoshik Analytical, spanning 124 products. The purity: 99.02% mean over the 200 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 The complete Growth Guys review, with the scoring and every source behind it.

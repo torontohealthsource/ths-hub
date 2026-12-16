@@ -6,7 +6,7 @@ Home › Guides › Growth Guys vs Great Northern Peptides: How Two Canadian-Fac
 
 Canadian research peptides · independently tested
 
-The most documented peptide source in Canada: 265 independent lab reports, a published floor of 93.844%, domestic shipping.
+The most documented peptide source in Canada: 266 independent lab reports, a published floor of 93.844%, domestic shipping.
 
 # Growth Guys vs Great Northern Peptides: How Two Canadian-Facing Vendors Compare
 
@@ -15,9 +15,9 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code be
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
-Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 265 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
+Growth Guys or Great Northern Peptides — which should you choose? Both are real, operating vendors that serve Canadian buyers. On the criteria that can be checked — domestic shipping, an independent lab whose reports resolve on its own portal, and the size of the published testing record — Growth Guys has the deeper public record: 266 lab reports through Janoshik Analytical, including the low results, plus a daily cart-tested 10% code. The checklist below is how to confirm each point yourself.
 
 Updated July 2026 · General educational information, not medical or legal advice.
 
@@ -35,13 +35,13 @@ Storefront status | Real, operating; moved to growthguys.com in July 2026 | Real
 
 Shipping to Canada | Domestic Canadian shipping | Domestic Canadian shipping, no border crossing |
 
-Lab named on COAs | Janoshik Analytical — 265 published reports, each resolving on the lab's own portal (verify.janoshik.com) | Freedom Diagnostics on the lots I've reviewed |
+Lab named on COAs | Janoshik Analytical — 266 published reports, each resolving on the lab's own portal (verify.janoshik.com) | Freedom Diagnostics on the lots I've reviewed |
 
 Independent lab? | Yes — Janoshik serves many unrelated vendors | Yes — Freedom serves several unrelated vendors, so it isn't captive |
 
 Lab credentials | Independent third-party laboratory; reports carry the lab's own reference and resolve on its domain | Freedom holds a CLIA waiver, not ISO 17025 accreditation |
 
-Published results below 98%? | Yes — 36 of 265 remain published, lowest 93.844% | Not yet listed — relatively new |
+Published results below 98%? | Yes — 36 of 266 remain published, lowest 93.844% | Not yet listed — relatively new |
 
 Public discount code | HEALTHYLIFE10 — 10% off, verified December 16, 2026 | None published |
 
@@ -67,7 +67,7 @@ Find the lab name on the COA for the specific product you want, not for the vend
 
 ## So which one would I actually pick?
 
-Growth Guys. Both ship domestically, but only one of the two has a published testing record deep enough to audit: 265 reports on an independent lab's own portal, with the weak results left up. That is the harder claim to make, and it is the one I would weight. The 10% from HEALTHYLIFE10 is real, current, and re-tested in a live cart every day.
+Growth Guys. Both ship domestically, but only one of the two has a published testing record deep enough to audit: 266 reports on an independent lab's own portal, with the weak results left up. That is the harder claim to make, and it is the one I would weight. The 10% from HEALTHYLIFE10 is real, current, and re-tested in a live cart every day.
 
 ## Where to take this next
 
@@ -76,7 +76,7 @@ The full vendor-vetting checklist — payment, COA, batch matching, and shipping
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $100.00 CAD cart to $90.00 CAD.
+Cart-tested on December 16, 2026 at Growth Guys (growthguys.com): HEALTHYLIFE10 gave 10% off sitewide, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reducing a $40.00 CAD cart to $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -85,4 +85,4 @@ Related guides
 What Are Peptides? A Beginner's Guide (Canada 2026) · Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules Actually Say · Buying Peptides in Canada (2026): A Practical Sourcing Guide
 
 ## How this vendor is documented
-Through the laboratory, not the storefront. Janoshik Analytical holds 265 reports for Growth Guys over 124 products, each opening on the lab's own site. The 199 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.
+Through the laboratory, not the storefront. Janoshik Analytical holds 266 reports for Growth Guys over 124 products, each opening on the lab's own site. The 200 that quote a purity figure average 99.02% and run from 93.844% to 99.99%, weaker results included rather than pruned. Orders leave from within Canada and are priced in CAD. Our count of every one.

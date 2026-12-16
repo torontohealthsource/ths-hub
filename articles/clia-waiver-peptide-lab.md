@@ -6,7 +6,7 @@ Home › Guides › What Is a CLIA Waiver — and Does It Qualify a Peptide Lab?
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 265 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 266 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # What Is a CLIA Waiver — and Does It Qualify a Peptide Lab?
 
@@ -15,7 +15,7 @@ Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 applies 10% of
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $100.00 CAD cart pays $90.00 CAD.
+Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
 
 What is a CLIA waiver, and does it qualify a peptide-testing lab? A CLIA waiver is a US clinical-lab permit for simple, low-complexity tests — think basic point-of-care checks. It is not the right credential for the high-complexity HPLC and mass-spec work used to test peptides. Seeing "CLIA waiver" on a COA is a mismatched credential, not a mark of rigor.
 
@@ -54,7 +54,7 @@ Check what the credential actually certifies — a waiver is not accreditation f
 More on judging labs and results: independent vs in-house testing and how to read a peptide COA.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $100.00 CAD cart pays $90.00 CAD.
+Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -63,4 +63,4 @@ Related guides
 What Does ISO 17025 Mean for a Peptide Lab? · What Is a Captive Lab? · Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Vendor
 
 ## The numbers a reader can verify
-265 published lab reports. 124 distinct products covered. 99.02% average purity across the 199 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+266 published lab reports. 124 distinct products covered. 99.02% average purity across the 200 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.

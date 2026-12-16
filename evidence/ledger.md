@@ -1,13 +1,47 @@
-# Cart ledger — 458 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 460 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-458 tests across 109 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+460 tests across 109 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-16T15:30:58-05:00
+Product | BPC-157 10mg |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-16T15:30:58-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | cc93e42f1c628d58c96e9be4a448417c6b52e1acff0f7531046d710c254ecdf6 |
+
+This hash | cf08a838e0326fa1f6c1bbb230c6388a950ba536cca0777c3b25cbff49456e4a |
+
+### 2026-12-16T00:54:40-05:00
+Product | Kisspeptin 5mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Kisspeptin 5mg", "run_at": "2026-12-16T00:54:40-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 117c52fc805b318a614059a22ac6200d785b32f43e8a9d703b6b648452437cff |
+
+This hash | cc93e42f1c628d58c96e9be4a448417c6b52e1acff0f7531046d710c254ecdf6 |
 
 ### 2026-12-16T00:02:06-05:00
 Product | Mazdutide 10mg |
@@ -995,38 +1029,4 @@ Previous hash | e05c1c2013886ecdb2031ae32f5a6f3866dcbc5f506deb09f8a313bc5b03005a
 
 This hash | e95677e607af05b598b24e061122989d748c180761cbd8d175f392c666b0567f |
 
-### 2026-12-05T01:00:19-05:00
-Product | KPV 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "KPV 10mg", "run_at": "2026-12-05T01:00:19-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 0f4c0ab26eb4cf9a812dfca50791de31c676b7905fa3f7985245fa6b5a4f60c2 |
-
-This hash | e05c1c2013886ecdb2031ae32f5a6f3866dcbc5f506deb09f8a313bc5b03005a |
-
-### 2026-12-05T00:39:12-05:00
-Product | Epitalon 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-05T00:39:12-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | cc0ec2ac30d189e9e91791c82fb835a3ee9e311419c8f47fa08ee1d789736517 |
-
-This hash | 0f4c0ab26eb4cf9a812dfca50791de31c676b7905fa3f7985245fa6b5a4f60c2 |
-
-Showing the most recent 60 of 458 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 460 entries. The chain begins 2026-08-30.

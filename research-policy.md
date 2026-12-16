@@ -18,7 +18,7 @@ A page that attaches a benefit to an unapproved compound is the fastest way for 
 
 ## What a purity figure is
 
-A statement about what proportion of an analysed sample was the named compound. Across the 199 reports in this vendor's published set that state one, the mean is 99.02%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
+A statement about what proportion of an analysed sample was the named compound. Across the 200 reports in this vendor's published set that state one, the mean is 99.02%. It is not a measure of effect, of dose delivered, of stability, or of sterility.
 
 ## What a measured mass is
 

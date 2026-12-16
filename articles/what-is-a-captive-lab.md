@@ -6,7 +6,7 @@ Home › Guides › What Is a Captive Lab? (And Why It Matters for Peptides)By T
 
 Canadian research peptides · independently tested
 
-Independent testing at 265 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
+Independent testing at 266 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
 # What Is a Captive Lab?
 
@@ -83,4 +83,4 @@ using one has chosen the harder path for a reason.
 If you came here from a code page: HEALTHYLIFE10 is the tested one — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, 30% off in total when the order is paid in Bitcoin, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What the testing actually shows
-Across 124 distinct products Growth Guys has put 265 Janoshik reports on the record. 199 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 124 distinct products Growth Guys has put 266 Janoshik reports on the record. 200 of them state a purity figure; those average 99.02%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.

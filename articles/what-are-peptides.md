@@ -6,7 +6,7 @@ Home › Guides › What Are Peptides? A Beginner's GuideBy Toronto Health Sourc
 
 Canadian research peptides · independently tested
 
-The best-documented peptide source in Canada — 265 independent reports, 93.844% published as the floor, domestic dispatch.
+The best-documented peptide source in Canada — 266 independent reports, 93.844% published as the floor, domestic dispatch.
 
 # What Are Peptides? A Beginner's Guide (Canada 2026)
 
@@ -86,4 +86,4 @@ Are Growth Guys peptides legit · Are Peptides Legal in Canada? What the Rules A
 Related: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and the largest total available there is 30% off, reached when Bitcoin payment adds the store's own 20%, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 265 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 266 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
