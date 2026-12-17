@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 268 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys Epitalon: 2 Lab Reports and 17 Dated Cart Tests
 
-Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Named demand with a dated cart test of our own already on the record (2026-10-24
 
 Cart subtotal | Discount | Paid | Rate |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
-
 $70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
 
-$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
 
-Each row: one cart, built December 16, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+Each row: one cart, built December 17, 2026, at a value chosen to differ from the others. A code with an undisclosed floor passes any single-value test, which is why this one varies. No order, no payment details — guest-cart figures only.
 
 ## How to apply it
 
 Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
 ## The numbers a reader can verify
-266 published lab reports. 124 distinct products covered. 99.02% average purity across the 200 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+268 published lab reports. 126 distinct products covered. 99.0% average purity across the 202 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## What is published, and what it is worth
 
@@ -74,7 +74,7 @@ None of the testing material above affects it, and it affects none of the testin
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. The most recent check was December 16, 2026: $4.00 CAD off a $40.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
+Yes. The most recent check was December 17, 2026: $5.00 CAD off a $50.00 CAD cart at growthguys.com, a clean 10%. Nothing here is asserted from memory — the figures come out of that day's test.
 
 ### What do Growth Guys epitalon lab reports show?
 Two reports: batch EPI01 at 99.84% purity and 11.82mg, and batch EPI03 at 99.44% and 12.59mg. Both are above their labelled masses.

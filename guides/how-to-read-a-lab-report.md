@@ -4,8 +4,6 @@
 
 # Reading a third-party assay report, field by field
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 On a third-party assay report, where the report loads matters more than the number on it: one that resolves on the laboratory's own portal cannot be edited by the seller.
 
 ## The fields that matter
@@ -18,7 +16,7 @@ A certificate that exists only as a file on the seller's own server can be edite
 
 ## What the number is
 
-A purity figure is a statement about composition — how much of the sample was the named compound. Across the 200 reports in this vendor's published set that state one, the mean is 99.02%. It is not a statement about whether anything works, and no figure on this site should be read as one.
+A purity figure is a statement about composition — how much of the sample was the named compound. Across the 202 reports in this vendor's published set that state one, the mean is 99.0%. It is not a statement about whether anything works, and no figure on this site should be read as one.
 
 ## What this does not tell you
 

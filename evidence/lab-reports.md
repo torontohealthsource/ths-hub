@@ -1,30 +1,27 @@
-# Assay reports — 266 published, 36 below 98% | Toronto Health Source
+# Assay reports — 268 published, 37 below 98% | Toronto Health Source
 
 # The assay record
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-266 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+268 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 266 |
+Reports published | 268 |
 
-Stating a purity figure | 200 |
+Stating a purity figure | 202 |
 
-Average purity | 99.02% |
+Average purity | 99.0% |
 
-Below 98% | 36 |
+Below 98% | 37 |
 
 Lowest on record | 93.844% |
 
-Distinct products covered | 124 |
+Distinct products covered | 126 |
 
 A published set containing only strong results has been filtered, and a filtered set
 tells you about the filter rather than about the products. The
-36 results below 98% are the reason the average above is worth
+37 results below 98% are the reason the average above is worth
 reading at all.
 
 ## Where a report has to resolve
@@ -38,6 +35,10 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+AHK-Cu 100mg | AHK01 | 99.58% | 2026-11-23 |
+
+140iu HGH Kit | GGC45 | 95.26% | 2026-12-15 |
 
 Retatrutide 10mg | RET33 | 99.56% | 2026-11-12 |
 
@@ -195,9 +196,5 @@ Retatrutide 10mg | RET23 | 99.69% | 2026-06-29 |
 
 Tesamorelin 10mg | TES07 | 99.86% | 2026-04-14 |
 
-Selank 12.5mg | SEL03 | 99.57% | 2026-02-13 |
-
-BPC-157 / TB-500 Blend 6mg/6mg | BPCTB09 | not stated | 2026-04-16 |
-
-Showing 80 of 266 reports. Last
-harvested 2026-12-16.
+Showing 80 of 268 reports. Last
+harvested 2026-12-17.

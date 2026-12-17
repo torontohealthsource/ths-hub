@@ -6,7 +6,7 @@ Home › Guides › The Safest Way to Buy Peptides in Canada (2026 Guide)By Toro
 
 Canadian research peptides · independently tested
 
-266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+268 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # The Safest Way to Buy Peptides in Canada
 
@@ -91,4 +91,4 @@ this category most often stop. Nothing on this page is medical or legal advice.
 If you came here from a code page: HEALTHYLIFE10 is the tested one — 10% off sitewide at Growth Guys (growthguys.com) on any payment method, 30% off in total when the order is paid in Bitcoin, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## Testing, shipping, and time on the record
-Testing: 266 Janoshik reports across 124 products, 99.02% mean purity over the 200 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 268 Janoshik reports across 126 products, 99.0% mean purity over the 202 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.

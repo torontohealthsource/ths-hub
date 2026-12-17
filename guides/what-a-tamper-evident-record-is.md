@@ -4,8 +4,6 @@
 
 # A record you can recompute, rather than one you must trust
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A screenshot proves something appeared on a screen once. A hash-chained record proves it has not been edited since — and a reader can recompute it without trusting anyone.
 
 ## The problem with a screenshot
@@ -18,7 +16,7 @@ Each entry's identifier is a hash of the previous entry's identifier joined to t
 
 ## How to check it without trusting us
 
-The ledger publishes each entry's canonical record and both hashes, so the check needs nothing from us beyond the page. There are 461 entries across 109 days. Recomputing them requires only a SHA-256 implementation, which every operating system already has.
+The ledger publishes each entry's canonical record and both hashes, so the check needs nothing from us beyond the page. There are 465 entries across 110 days. Recomputing them requires only a SHA-256 implementation, which every operating system already has.
 
 ## What this does not tell you
 

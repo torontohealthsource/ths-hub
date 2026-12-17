@@ -2,24 +2,24 @@
 
 -
 
-Home › Guides › Growth Guys CJC-1295 Code: Real Price Math With HEALTHYLIFE10 (August 2026)By Toronto Health SourceUpdated December 16, 2026
+Home › Guides › Growth Guys CJC-1295 Code: Real Price Math With HEALTHYLIFE10 (August 2026)By Toronto Health SourceUpdated December 17, 2026
 
 Canadian research peptides · independently tested
 
-Canada’s most documented peptide supply: 266 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
+Canada’s most documented peptide supply: 268 independent lab reports, a floor of 93.844% left on the record, and domestic shipping.
 
 # Growth Guys CJC-1295 Code: Real Price Math With HEALTHYLIFE10 (August 2026)
 
-Growth Guys promo code, verified December 16, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 17, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 17, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
 
 Is there a code for CJC-1295 at Growth Guys? Yes — HEALTHYLIFE10 applies to all
 three CJC-1295 listings the same way every other product gets it: a flat 10% off with no
-exclusions. Verified against the store's live catalog on December 16, 2026.
+exclusions. Verified against the store's live catalog on December 17, 2026.
 
 ## What does CJC-1295 cost at Growth Guys with the code?
 
@@ -67,14 +67,14 @@ Where do I see the proof the code works? The verification log retains a dated ca
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified at checkout December 16, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $40.00 CAD cart down to $36.00 CAD.
+Verified at checkout December 17, 2026: 10% off sitewide at Growth Guys (growthguys.com) with HEALTHYLIFE10, no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, bringing a $50.00 CAD cart down to $45.00 CAD.
 
 Related guides
 
-Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 16, 2026): How to Get 10% Off
+Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap · Growth Guys coupon code · Growth Guys Discount Code (Verified December 17, 2026): How to Get 10% Off
 
 ## Every CJC-1295 test Growth Guys has published
-10 of the 266 Janoshik reports on the vendor's lab page cover CJC-1295, across 6 distinct product listings. 6 of them state a purity figure; those average 98.68%, from 95.31% at the lowest to 99.77% at the highest. That sits below the 99.02% average across all 266 reports the vendor publishes — the lower results are left up rather than pruned, which is the only reason an average means anything. The report link on each row goes to Janoshik's own site. That is what makes these figures checkable rather than quotable.
+10 of the 268 Janoshik reports on the vendor's lab page cover CJC-1295, across 6 distinct product listings. 6 of them state a purity figure; those average 98.68%, from 95.31% at the lowest to 99.77% at the highest. That sits below the 99.0% average across all 268 reports the vendor publishes — the lower results are left up rather than pruned, which is the only reason an average means anything. The report link on each row goes to Janoshik's own site. That is what makes these figures checkable rather than quotable.
 
 Product | Batch | Purity | Mass | Tested | Lab record |
 
@@ -98,20 +98,20 @@ CJC-1295 with DAC 10mg | CJC01 | 95.31% | 10.51 mg | 2025-01-22 | report |
 
 CJC-1295 No DAC + Ipamorelin 10mg | CJCIPA01 | — | 9.81 mg | 2025-01-15 | report |
 
-Every run re-reads the vendor's published lab page, which is why this table can shrink as well as grow. What it contains is analysis — mass, purity, batch identifier, test date — and nothing else. All 266 reports, every compound.
+Every run re-reads the vendor's published lab page, which is why this table can shrink as well as grow. What it contains is analysis — mass, purity, batch identifier, test date — and nothing else. All 268 reports, every compound.
 
 ## The vendor's record, in figures
-266 Janoshik reports. 99.02% mean purity across the 200 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+268 Janoshik reports. 99.0% mean purity across the 202 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 16, 2026, 22:16 ET
+- Status: verified working at checkout December 17, 2026, 15:31 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 

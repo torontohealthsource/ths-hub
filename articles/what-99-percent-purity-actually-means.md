@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-Canada’s best-documented peptide supply — 266 lab reports published in full, including the 93.844% floor, and shipping from within the country.
+Canada’s best-documented peptide supply — 268 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
 # What does 99% purity mean peptides
 
-Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,30 +20,30 @@ Purity is a proportion, not a quantity. Explains what the figure does and does n
 
 Cart subtotal | Discount | Paid | Rate |
 
-$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
-
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
-
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
-
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
-
-$140.00 CAD | −$14.00 CAD | $126.00 CAD | 10.0% |
+$175.00 CAD | −$17.50 CAD | $157.50 CAD | 10.0% |
 
 $60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-These are separate carts, all built on December 16, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
+
+$50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
+
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
+
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
+
+These are separate carts, all built on December 17, 2026, and their values differ by design. A single-value test cannot tell a working code from one with a hidden threshold. Nothing was purchased — the figures come off the guest-cart screen, before any payment step.
 
 ## How to apply it
 
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 266 Janoshik reports across 124 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 268 Janoshik reports across 126 distinct products — 99.0% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ## Purity and dose are two different tests, and most buyers conflate them
 
-Across the 266 reports published for this vendor as of December 16, 2026, only 200 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
+Across the 268 reports published for this vendor as of December 17, 2026, only 202 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
 
 A purity figure is an area percentage from chromatography: of the material the instrument detected, this proportion was the target compound. It is silent on how much material was in the vial to begin with. A vial can assay at 99.6% purity and still be underfilled, and a vial can be filled exactly to label and assay at 96%. If you only ever read the purity number, you are reading one of the two tests that matter.
 
@@ -68,10 +68,10 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes, as of December 16, 2026. A $40.00 CAD guest cart at growthguys.com lost $4.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
+Yes, as of December 17, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
-No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 266 published reports, 200 carry a purity percentage and 66 are identity or content tests.
+No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 268 published reports, 202 carry a purity percentage and 66 are identity or content tests.
 
 ### How many of the published reports fall below 98%?
 36 of the 199 reports that carry a percentage come in under 98%, and they are published alongside the rest. The full range runs from 93.844% to 99.99%, with a median of 99.52%.

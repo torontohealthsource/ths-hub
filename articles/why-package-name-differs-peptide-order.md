@@ -2,18 +2,18 @@
 
 -
 
-Home › Guides › Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?By Toronto Health SourceUpdated December 16, 2026
+Home › Guides › Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?By Toronto Health SourceUpdated December 17, 2026
 
 Canadian research peptides · independently tested
 
-266 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+268 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Your Peptide Package Arrived Under a Different Company Name — Is That a Scam?
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
+Cart-tested on December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $50.00 CAD cart pays $45.00 CAD.
 
 Why did my peptide order arrive under a different company name? Usually because the vendor
 deliberately separates three names: the brand you ordered from, the legal entity that takes payment,
@@ -149,12 +149,12 @@ nothing else connects either.
 
 The full vendor-vetting checklist — including the order-chain questions above — is free on
 the resource page. If you're ordering from Growth Guys,
-HEALTHYLIFE10 takes 10% off (verified December 16, 2026); run the checks first either way.
+HEALTHYLIFE10 takes 10% off (verified December 17, 2026); run the checks first either way.
 
 Note: For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Cart-tested on December 16, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $40.00 CAD cart pays $36.00 CAD.
+Cart-tested on December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), the Canadian peptide vendor with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items — a $50.00 CAD cart pays $45.00 CAD.
 
 Or run the free vendor-check quiz →
 
@@ -163,4 +163,4 @@ Related guides
 Why Peptide Prices Vary So Much (and Why Cheapest Is a Warning) · Growth Guys minimum order · Are Peptide Reviews Online Trustworthy? · How to Evaluate a Canadian Peptide Vendor
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 266 reports covering 124 products, each hosted on the lab's own domain rather than the seller's, averaging 99.02% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 268 reports covering 126 products, each hosted on the lab's own domain rather than the seller's, averaging 99.0% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.

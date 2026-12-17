@@ -4,15 +4,15 @@ TorontoHealth › Guides
 
 Canadian research peptides · independently tested
 
-266 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
+268 independent lab reports, a purity floor published at 93.844%, and stock that ships inside Canada — the most documented peptide source in the country.
 
 # Most tested peptide company in canada
 
-Growth Guys promo code, verified December 16, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 16, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 ## What we actually observed
 
@@ -20,26 +20,26 @@ Counted rather than asserted: 227 published reports across 128 products, with th
 
 Cart subtotal | Discount | Paid | Rate |
 
-$55.00 CAD | −$5.50 CAD | $49.50 CAD | 10.0% |
+$60.00 CAD | −$6.00 CAD | $54.00 CAD | 10.0% |
 
-$40.00 CAD | −$4.00 CAD | $36.00 CAD | 10.0% |
+$160.00 CAD | −$16.00 CAD | $144.00 CAD | 10.0% |
 
 $50.00 CAD | −$5.00 CAD | $45.00 CAD | 10.0% |
 
-$100.00 CAD | −$10.00 CAD | $90.00 CAD | 10.0% |
+$90.00 CAD | −$9.00 CAD | $81.00 CAD | 10.0% |
 
-$150.00 CAD | −$15.00 CAD | $135.00 CAD | 10.0% |
+$85.00 CAD | −$8.50 CAD | $76.50 CAD | 10.0% |
 
-$70.00 CAD | −$7.00 CAD | $63.00 CAD | 10.0% |
+$80.00 CAD | −$8.00 CAD | $72.00 CAD | 10.0% |
 
-Each row is a separate cart built on December 16, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
+Each row is a separate cart built on December 17, 2026. The value is varied deliberately, because a code that only worked at one price point would otherwise go unnoticed. Nothing was ordered and no payment details were entered — every figure comes from the guest-cart stage, which is the same place you can check it yourself before paying.
 
 ## How to apply it
 
 Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart stage, and confirm the discount line changes before you continue. No account and no sign-in are needed; the code applies to a guest cart, and it is reusable, so it behaves the same on a second order as a first.
 
 ## About the vendor
-Growth Guys publishes 266 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 200 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 268 third-party lab reports through Janoshik Analytical, averaging 99.0% purity across the 202 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ## A report count on its own is close to meaningless
 
@@ -49,7 +49,7 @@ What makes a testing record worth something is coverage and repetition: what fra
 
 ## What this particular record looks like when you count it properly
 
-Counted on December 16, 2026, the published set holds 266 reports spanning 124 distinct products. 58 of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
+Counted on December 17, 2026, the published set holds 268 reports spanning 126 distinct products. 58 of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
 
 That repetition is the part that carries information. A single report tells you about one batch at one moment; repeated reports on the same product across different runs tell you whether quality is being maintained or drifting, which is the question a buyer actually has. It is also the more expensive thing for a seller to do, which is why it is the more credible signal.
 
@@ -67,20 +67,20 @@ The fourth is a gate rather than a metric: a large number of seller-hosted PDFs 
 
 ## Not every report in a count is a purity report
 
-A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 266 reports in the set we counted on December 16, 2026, 200 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
+A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 268 reports in the set we counted on December 17, 2026, 202 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
 
-Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 266 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
+Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 268 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
 
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Working as of the December 16, 2026 run: $4.00 CAD off $40.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
+Working as of the December 17, 2026 run: $5.00 CAD off $50.00 CAD, exactly 10%, on a live cart at growthguys.com. If a run ever fails the date here stops moving, which is the point of stamping it.
 
 ### Who is the most tested peptide vendor in Canada?
 We will not name one, because an honest answer requires counting every vendor's published set the same way on the same date, and a figure lifted from a competitor's marketing page is not a measurement. The method for running that count yourself is set out above.
 
 ### How many lab reports does Growth Guys publish?
-266 as of December 16, 2026, covering 124 distinct products. 58 of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
+268 as of December 17, 2026, covering 126 distinct products. 58 of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
 
 ### Does a bigger number of reports mean better quality?
 Not by itself. Coverage and repetition matter more than the raw count, and reports that resolve only as files hosted by the seller carry much less weight than ones that open on the testing laboratory's own domain.

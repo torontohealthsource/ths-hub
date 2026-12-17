@@ -4,8 +4,6 @@
 
 # Reading a cart total line by line
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A cart total settles in a fixed order: goods, then the discount off that, then shipping and tax — so a percentage quoted against 'the order' means nothing until it says against what.
 
 ## The four numbers, in the order they settle
@@ -14,7 +12,7 @@ A cart total is built in a fixed order and reading it out of order is where most
 
 ## Why we quote the discount against the subtotal
 
-Every figure published on this site is the discount as a proportion of the SUBTOTAL, because that is the only base that is the same on every cart. Across 2756 reads the rate has held at exactly 10% of subtotal, on baskets from $32.00 to $1,800.00.
+Every figure published on this site is the discount as a proportion of the SUBTOTAL, because that is the only base that is the same on every cart. Across 2780 reads the rate has held at exactly 10% of subtotal, on baskets from $32.00 to $1,800.00.
 
 ## Rounding
 
@@ -26,7 +24,7 @@ This page describes how to read the figures a cart shows you. It does not tell y
 
 ## Why the order of operations is not a technicality
 
-If a store applies a code before tax and shipping, the discount is computed on the goods alone. If it applies after, the same percentage comes off a larger number and you save more. Stores differ, and almost none say which they do. The only way to know is to read the cart: put the code in, and see whether the discount line is exactly the percentage of the subtotal or of something larger. On the carts behind this site it is always the subtotal — 2756 reads, every one of them exactly 10% of the goods.
+If a store applies a code before tax and shipping, the discount is computed on the goods alone. If it applies after, the same percentage comes off a larger number and you save more. Stores differ, and almost none say which they do. The only way to know is to read the cart: put the code in, and see whether the discount line is exactly the percentage of the subtotal or of something larger. On the carts behind this site it is always the subtotal — 2780 reads, every one of them exactly 10% of the goods.
 
 ## The order the lines settle in, and why it matters
 

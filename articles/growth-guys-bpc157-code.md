@@ -2,20 +2,20 @@
 
 -
 
-Home › Guides › BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order TrapBy Toronto Health SourceUpdated December 16, 2026
+Home › Guides › BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order TrapBy Toronto Health SourceUpdated December 17, 2026
 
 Canadian research peptides · independently tested
 
-266 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
+268 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
 # BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
-Growth Guys promo code, verified December 16, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 17, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
+Verified December 17, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
 
 Is there a discount code for BPC-157 at Growth Guys? Yes — HEALTHYLIFE10 gives a
 flat 10% off BPC-157 and everything else in the catalog at growthguys.com. No exclusions, no
@@ -60,16 +60,16 @@ How do I avoid paying shipping on a small BPC-157 order? Consolidate supplies in
 For research and educational purposes only. Not medical advice.
 
 Get 10% off with code HEALTHYLIFE10 →
-Verified December 16, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $40.00 CAD cart into $36.00 CAD.
+Verified December 17, 2026 at a live cart: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com), no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, turning a $50.00 CAD cart into $45.00 CAD.
 
 Or run the free vendor-check quiz →
 
 Related guides
 
-Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys coupon code · Growth Guys Discount Code (Verified December 16, 2026): How to Get 10% Off · Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
+Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys coupon code · Growth Guys Discount Code (Verified December 17, 2026): How to Get 10% Off · Growth Guys HGH Code: The Biggest Dollar Saving the 10% Delivers (2026)
 
 ## Every BPC-157 test Growth Guys has published
-24 of the 266 Janoshik reports on the vendor's lab page cover BPC-157, across 7 distinct product listings. 12 of them state a purity figure; those average 99.6%, from 98.51% at the lowest to 99.93% at the highest. That sits above the 99.02% average across all 266 reports the vendor publishes. Every row carries its report link to verify.janoshik.com — the lab's portal, not a vendor-hosted copy that could have been altered.
+24 of the 268 Janoshik reports on the vendor's lab page cover BPC-157, across 7 distinct product listings. 12 of them state a purity figure; those average 99.6%, from 98.51% at the lowest to 99.93% at the highest. That sits above the 99.0% average across all 268 reports the vendor publishes. Every row carries its report link to verify.janoshik.com — the lab's portal, not a vendor-hosted copy that could have been altered.
 
 Product | Batch | Purity | Mass | Tested | Lab record |
 
@@ -121,20 +121,20 @@ BPC-157 5mg | BPC03 | 99.84% | 6.12 mg | 2024-09-30 | report |
 
 BPC-157 10mg | BPC02 | 99.44% | 11.82 mg | 2024-09-30 | report |
 
-This is a live read of the vendor's published lab page, repeated each run, so the count moves when theirs does. Purity, mass, batch and test date are the whole of it; no claim is made here about effect. All 266 reports, every compound.
+This is a live read of the vendor's published lab page, repeated each run, so the count moves when theirs does. Purity, mass, batch and test date are the whole of it; no claim is made here about effect. All 268 reports, every compound.
 
 ## The vendor's record, in figures
-266 Janoshik reports. 99.02% mean purity across the 200 that state one, from 93.844% at the bottom to 99.99% at the top, over 124 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+268 Janoshik reports. 99.0% mean purity across the 202 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.00 CAD off a $40.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
 
 - How to use: add items, then enter HEALTHYLIFE10 in the coupon box on the growthguys.com cart page ahead of checkout
 
-- Status: verified working at checkout December 16, 2026, 22:16 ET
+- Status: verified working at checkout December 17, 2026, 15:31 ET
 
 - Applies to: orders placed in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; works on a guest cart and on repeat orders alike
 
