@@ -150,7 +150,7 @@ The testing volume: 266 reports over 124 products, each verifiable on the testin
 
 - How to use: put HEALTHYLIFE10 in the coupon field at the growthguys.com cart before moving to payment
 
-- Status: verified working at checkout December 16, 2026, 15:30 ET
+- Status: verified working at checkout December 16, 2026, 22:16 ET
 
 - Applies to: all orders in Canada, whatever the basket: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, usable on every order rather than once per customer
 
