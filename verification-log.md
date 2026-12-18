@@ -474,6 +474,8 @@ Timestamp | Code | Result | Cart & math | Evidence |
 
 2026-12-18 00:01 EDT | HEALTHYLIFE10 | PASS | subtotal $150.00 CAD, discount $15.00 CAD (exactly 10%) | record |
 
+2026-12-18 00:43 EDT | HEALTHYLIFE10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
+
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 
 This page may earn a commission on qualifying purchases, at no extra cost to you. Independent — not officially connected to or endorsed by Growth Guys.

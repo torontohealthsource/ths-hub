@@ -1,10 +1,47 @@
-# Cart ledger — 468 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 470 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-468 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+470 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-18T15:31:04-05:00
+Product | Orforglipron 6mg Tablets |
+
+Subtotal | $175.00 CAD |
+
+Discount | $17.50 CAD |
+
+Total | $157.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-18T15:31:04-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
+
+Previous hash | fd8cdfe7cba6c286047c990c1a0ac5b5ff8dd3d096d2d28145b5cd4c1cbf8dac |
+
+This hash | a7ea561fc059ee1b1d9b70f32535ad32b5bc6a22a398788faa8b0d60b7c1a6e1 |
+
+### 2026-12-18T00:43:09-05:00
+Product | Epitalon 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-18T00:43:09-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | c2055547ba6d04a74b766f0c9873f33f3e74453031c17f446df431c471c88128 |
+
+This hash | fd8cdfe7cba6c286047c990c1a0ac5b5ff8dd3d096d2d28145b5cd4c1cbf8dac |
 
 ### 2026-12-18T00:01:47-05:00
 Product | Eloralintide 10mg |
@@ -992,38 +1029,4 @@ Previous hash | bca876312ce7e3d266336d0e43fe395b2512bf86f9ea406dd1962a56f1a7afe3
 
 This hash | 039cf8fe13109659821fffc1a56e12f3df49eeb7ca3d2ee44395a41076b0b7d1 |
 
-### 2026-12-07T00:10:42-05:00
-Product | Retatrutide 30mg |
-
-Subtotal | $180.00 CAD |
-
-Discount | $18.00 CAD |
-
-Total | $162.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$18.00 CAD", "product": "Retatrutide 30mg", "run_at": "2026-12-07T00:10:42-05:00", "status": "PASS", "subtotal": "$180.00 CAD", "total": "$162.00 CAD"} |
-
-Previous hash | 1dd8475728a166e59f22c37629fdfa83c539d6222fe01a627be21a225fa71c90 |
-
-This hash | bca876312ce7e3d266336d0e43fe395b2512bf86f9ea406dd1962a56f1a7afe3 |
-
-### 2026-12-07T00:05:41-05:00
-Product | BAM15 70mg Tablets |
-
-Subtotal | $160.00 CAD |
-
-Discount | $16.00 CAD |
-
-Total | $144.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$16.00 CAD", "product": "BAM15 70mg Tablets", "run_at": "2026-12-07T00:05:41-05:00", "status": "PASS", "subtotal": "$160.00 CAD", "total": "$144.00 CAD"} |
-
-Previous hash | 683c6601a287d380c5f8c9fedec1091c95e69bf27876f6eaea678da028a1b1e8 |
-
-This hash | 1dd8475728a166e59f22c37629fdfa83c539d6222fe01a627be21a225fa71c90 |
-
-Showing the most recent 60 of 468 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 470 entries. The chain begins 2026-08-30.
