@@ -4,6 +4,8 @@
 
 # Reading a cart total line by line
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A cart total settles in a fixed order: goods, then the discount off that, then shipping and tax — so a percentage quoted against 'the order' means nothing until it says against what.
 
 ## The four numbers, in the order they settle

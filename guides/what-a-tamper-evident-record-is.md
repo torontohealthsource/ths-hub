@@ -4,6 +4,8 @@
 
 # A record you can recompute, rather than one you must trust
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A screenshot proves something appeared on a screen once. A hash-chained record proves it has not been edited since — and a reader can recompute it without trusting anyone.
 
 ## The problem with a screenshot

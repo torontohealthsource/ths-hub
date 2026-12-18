@@ -4,6 +4,8 @@
 
 # Reading a third-party assay report, field by field
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 On a third-party assay report, where the report loads matters more than the number on it: one that resolves on the laboratory's own portal cannot be edited by the seller.
 
 ## The fields that matter

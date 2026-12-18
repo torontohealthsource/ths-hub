@@ -6,6 +6,8 @@
 
 # Every page on this site, by the question it answers
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 Index rebuilt December 17, 2026
 
 This is every page on this site, filed under the question it answers rather than by date or alphabet. The sections below are ordered the way the questions usually arrive: what the code is, whether the vendor is worth buying from, what an order actually costs from Canada, and how to check any of it without taking our word for it.

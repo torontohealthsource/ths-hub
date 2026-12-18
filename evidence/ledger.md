@@ -1,10 +1,27 @@
-# Cart ledger — 465 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 466 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-465 tests across 110 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+466 tests across 110 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-17T22:16:02-05:00
+Product | MOTS-c 40mg |
+
+Subtotal | $120.00 CAD |
+
+Discount | $12.00 CAD |
+
+Total | $108.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-17T22:16:02-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
+
+Previous hash | 5914516d78859c1dea36e34e496680383a1b2eb134a7612530fc2775a17bf75f |
+
+This hash | ca1524969603a8177909f667d2d4f793aeb53113264a6dae1e96388e4c49947d |
 
 ### 2026-12-17T15:31:07-05:00
 Product | Epitalon 10mg |
@@ -1009,21 +1026,4 @@ Previous hash | 417c181c9a0638ce2e14c0cdf54fd1b6e21a925ac9313b99d34246c49cb17f86
 
 This hash | 8dbe9b5169c20feeedadf8898de134aeaa7d44d3e9cb362fe54436da46b9016a |
 
-### 2026-12-06T00:30:42-05:00
-Product | Survodutide 10mg |
-
-Subtotal | $100.00 CAD |
-
-Discount | $10.00 CAD |
-
-Total | $90.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Survodutide 10mg", "run_at": "2026-12-06T00:30:42-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
-
-Previous hash | a998a9ccc1674bb223a499a3c34d5a21825b40973272fd1244260a31bfcbbb55 |
-
-This hash | 417c181c9a0638ce2e14c0cdf54fd1b6e21a925ac9313b99d34246c49cb17f86 |
-
-Showing the most recent 60 of 465 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 466 entries. The chain begins 2026-08-30.

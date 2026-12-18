@@ -4,6 +4,8 @@
 
 # Where a discount code is actually applied, and why the stage matters
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A discount code goes in at the cart review stage, before any address or payment step — which is what makes it testable without buying anything.
 
 ## The cart stage is not the payment stage
