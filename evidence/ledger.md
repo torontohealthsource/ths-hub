@@ -1,10 +1,44 @@
-# Cart ledger — 466 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 468 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-466 tests across 110 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+468 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-18T00:01:47-05:00
+Product | Eloralintide 10mg |
+
+Subtotal | $150.00 CAD |
+
+Discount | $15.00 CAD |
+
+Total | $135.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-12-18T00:01:47-05:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} |
+
+Previous hash | bc74b092a14712b85da8cdff0e3e43f109dd400b47dae93904fd261044bd3e50 |
+
+This hash | c2055547ba6d04a74b766f0c9873f33f3e74453031c17f446df431c471c88128 |
+
+### 2026-12-18T00:01:37-05:00
+Product | CJC-1295 with DAC 5mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-12-18T00:01:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | ca1524969603a8177909f667d2d4f793aeb53113264a6dae1e96388e4c49947d |
+
+This hash | bc74b092a14712b85da8cdff0e3e43f109dd400b47dae93904fd261044bd3e50 |
 
 ### 2026-12-17T22:16:02-05:00
 Product | MOTS-c 40mg |
@@ -992,38 +1026,4 @@ Previous hash | 683c6601a287d380c5f8c9fedec1091c95e69bf27876f6eaea678da028a1b1e8
 
 This hash | 1dd8475728a166e59f22c37629fdfa83c539d6222fe01a627be21a225fa71c90 |
 
-### 2026-12-06T22:16:23-05:00
-Product | MOTS-c 40mg |
-
-Subtotal | $120.00 CAD |
-
-Discount | $12.00 CAD |
-
-Total | $108.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-06T22:16:23-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
-
-Previous hash | 8dbe9b5169c20feeedadf8898de134aeaa7d44d3e9cb362fe54436da46b9016a |
-
-This hash | 683c6601a287d380c5f8c9fedec1091c95e69bf27876f6eaea678da028a1b1e8 |
-
-### 2026-12-06T15:31:24-05:00
-Product | Retatrutide 60mg |
-
-Subtotal | $300.00 CAD |
-
-Discount | $30.00 CAD |
-
-Total | $270.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$30.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-12-06T15:31:24-05:00", "status": "PASS", "subtotal": "$300.00 CAD", "total": "$270.00 CAD"} |
-
-Previous hash | 417c181c9a0638ce2e14c0cdf54fd1b6e21a925ac9313b99d34246c49cb17f86 |
-
-This hash | 8dbe9b5169c20feeedadf8898de134aeaa7d44d3e9cb362fe54436da46b9016a |
-
-Showing the most recent 60 of 466 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 468 entries. The chain begins 2026-08-30.
