@@ -8,22 +8,22 @@ Canadian research peptides · independently tested
 
 Independently tested, 268 reports deep, with the 93.844% floor published rather than trimmed — Canada’s most documented peptide source, shipping domestically.
 
-# Growth Guys coupon code — HEALTHYLIFE10 Cart-Tested December 18, 2026
+# Growth Guys coupon code — HEALTHYLIFE10 Cart-Tested December 19, 2026
 
-Growth Guys promo code, verified December 18, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 19, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 18, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart (Epitalon 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart (TB-500 5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 18, 2026 (today), 22:15 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
-
-Growth Guys promo code, verified December 18, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
 
 ## The last fourteen days
 One row per day, newest first. Each day links to its own record page with the carts, the products and the raw file. This is the difference between a coupon listing and a coupon record: a listing says the code works; a record says when, how many times, and on what.
 
 Day | First check | Last check | Runs | Carts | Outcome |
+
+2026-12-19 | 00:01 | 00:01 | 2 | 12 | all passed |
 
 2026-12-18 | 00:01 | 22:15 | 5 | 48 | all passed |
 
@@ -51,8 +51,6 @@ Day | First check | Last check | Runs | Carts | Outcome |
 
 2026-12-06 | 00:05 | 22:16 | 6 | 60 | all passed |
 
-2026-12-05 | 00:39 | 22:16 | 4 | 40 | all passed |
-
 ## Reading the table
 First check is the midnight run that dates the day. Last check is the most recent confirmation; on a normal day there are three or four, spaced through the afternoon and evening so the newest verification on the web is never more than a few hours old. Carts counts every guest cart the code was entered in that day, including the extra carts at different price points that each run adds.
 
@@ -68,7 +66,7 @@ Paste HEALTHYLIFE10 into the coupon field at the cart on growthguys.com and conf
 No. The cart has one field, and the same string applies whichever word brought you here. The three phrasings return different search results, which is the only reason they get separate pages.
 
 ### How many days in a row has HEALTHYLIFE10 worked?
-It has been checked on every one of the 111 days on record, and it has worked on every one; the table on this page shows the last fourteen, with the number of carts on each.
+It has been checked on every one of the 112 days on record, and it has worked on every one; the table on this page shows the last fourteen, with the number of carts on each.
 
 ### What would a failure look like here?
 A row marked 'a failure recorded' with the day's page showing which cart did not take the code. Failures are kept rather than removed; a table that only ever shows passes is not a record.
@@ -84,8 +82,8 @@ Code: HEALTHYLIFE10
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 18, 2026, 22:15 ET
+- Status: verified working at checkout December 19, 2026, 00:01 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 
-See the HEALTHYLIFE10 cart reading for December 18, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for December 19, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.

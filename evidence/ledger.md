@@ -1,10 +1,47 @@
-# Cart ledger — 471 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 473 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-471 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+473 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-19T00:01:51-05:00
+Product | TB-500 5mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "TB-500 5mg", "run_at": "2026-12-19T00:01:51-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 4dfc80c19b4d27af14ae7cf4c25c31d1a835c4490fa006a7d5c5737b92bc7e25 |
+
+This hash | 8b8f7ad5f37e7e429dc2dc7c8834e2f59f0f98f454581234c7f5a3a3a6234507 |
+
+### 2026-12-19T00:01:40-05:00
+Product | MOTS-c 40mg |
+
+Subtotal | $120.00 CAD |
+
+Discount | $12.00 CAD |
+
+Total | $108.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-19T00:01:40-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
+
+Previous hash | 1f4c2724f0d87c46852d34e9bbd551532c1f16df89a1863c74fa0f1d1124935f |
+
+This hash | 4dfc80c19b4d27af14ae7cf4c25c31d1a835c4490fa006a7d5c5737b92bc7e25 |
 
 ### 2026-12-18T22:15:59-05:00
 Product | BPC-157 10mg |
@@ -992,38 +1029,4 @@ Previous hash | e671d86adf06939e0aa8f1c532becab204688ce9af63a50f2dc8c285d68b4c19
 
 This hash | fda57935a39774dda737b5b4d5ab870943154f980e529095260c3a8c264bdb14 |
 
-### 2026-12-07T15:31:16-05:00
-Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-07T15:31:16-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | ed3149ae90d5b83ccd8b7848f8d5963e16a6e946b8d9a3ebc4b704b7b54012ad |
-
-This hash | e671d86adf06939e0aa8f1c532becab204688ce9af63a50f2dc8c285d68b4c19 |
-
-### 2026-12-07T00:30:41-05:00
-Product | Orforglipron 6mg Tablets |
-
-Subtotal | $175.00 CAD |
-
-Discount | $17.50 CAD |
-
-Total | $157.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-07T00:30:41-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
-
-Previous hash | 039cf8fe13109659821fffc1a56e12f3df49eeb7ca3d2ee44395a41076b0b7d1 |
-
-This hash | ed3149ae90d5b83ccd8b7848f8d5963e16a6e946b8d9a3ebc4b704b7b54012ad |
-
-Showing the most recent 60 of 471 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 473 entries. The chain begins 2026-08-30.
