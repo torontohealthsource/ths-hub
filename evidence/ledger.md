@@ -1,13 +1,47 @@
-# Cart ledger — 473 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 475 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-473 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+475 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-19T15:31:05-05:00
+Product | Orforglipron 6mg Tablets |
+
+Subtotal | $175.00 CAD |
+
+Discount | $17.50 CAD |
+
+Total | $157.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-19T15:31:05-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
+
+Previous hash | e121a8b9dde3ff49d603cb39e6c2f596911becabe6265015e960aa3c0dd234c5 |
+
+This hash | 024ee2ad84b7c80a062e54769dc292270a661c56233402540e9f6c538076fdef |
+
+### 2026-12-19T00:27:01-05:00
+Product | Enclomiphene 12.5mg Tablets |
+
+Subtotal | $90.00 CAD |
+
+Discount | $9.00 CAD |
+
+Total | $81.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Enclomiphene 12.5mg Tablets", "run_at": "2026-12-19T00:27:01-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
+
+Previous hash | 8b8f7ad5f37e7e429dc2dc7c8834e2f59f0f98f454581234c7f5a3a3a6234507 |
+
+This hash | e121a8b9dde3ff49d603cb39e6c2f596911becabe6265015e960aa3c0dd234c5 |
 
 ### 2026-12-19T00:01:51-05:00
 Product | TB-500 5mg |
@@ -995,38 +1029,4 @@ Previous hash | 211653766c344943eb94cbe2ba2821661090a3b6a9a13375e053bd40d4a9f47a
 
 This hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd |
 
-### 2026-12-08T00:09:41-05:00
-Product | Telmisartan 40mg Tablets |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-12-08T00:09:41-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | fda57935a39774dda737b5b4d5ab870943154f980e529095260c3a8c264bdb14 |
-
-This hash | 211653766c344943eb94cbe2ba2821661090a3b6a9a13375e053bd40d4a9f47a |
-
-### 2026-12-07T22:17:01-05:00
-Product | PT-141 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "PT-141 10mg", "run_at": "2026-12-07T22:17:01-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | e671d86adf06939e0aa8f1c532becab204688ce9af63a50f2dc8c285d68b4c19 |
-
-This hash | fda57935a39774dda737b5b4d5ab870943154f980e529095260c3a8c264bdb14 |
-
-Showing the most recent 60 of 473 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 475 entries. The chain begins 2026-08-30.
