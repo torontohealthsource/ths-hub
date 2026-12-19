@@ -1,13 +1,27 @@
-# Cart ledger — 470 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 471 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-470 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+471 tests across 111 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-18T22:15:59-05:00
+Product | BPC-157 10mg |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-18T22:15:59-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | a7ea561fc059ee1b1d9b70f32535ad32b5bc6a22a398788faa8b0d60b7c1a6e1 |
+
+This hash | 1f4c2724f0d87c46852d34e9bbd551532c1f16df89a1863c74fa0f1d1124935f |
 
 ### 2026-12-18T15:31:04-05:00
 Product | Orforglipron 6mg Tablets |
@@ -1012,21 +1026,4 @@ Previous hash | 039cf8fe13109659821fffc1a56e12f3df49eeb7ca3d2ee44395a41076b0b7d1
 
 This hash | ed3149ae90d5b83ccd8b7848f8d5963e16a6e946b8d9a3ebc4b704b7b54012ad |
 
-### 2026-12-07T00:11:14-05:00
-Product | BPC-157 10mg |
-
-Subtotal | $60.00 CAD |
-
-Discount | $6.00 CAD |
-
-Total | $54.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-07T00:11:14-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
-
-Previous hash | bca876312ce7e3d266336d0e43fe395b2512bf86f9ea406dd1962a56f1a7afe3 |
-
-This hash | 039cf8fe13109659821fffc1a56e12f3df49eeb7ca3d2ee44395a41076b0b7d1 |
-
-Showing the most recent 60 of 470 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 471 entries. The chain begins 2026-08-30.
