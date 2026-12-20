@@ -28,7 +28,7 @@ Growth Guys Coupon Code: HEALTHYLIFE10 — 10% Off, 30% Bitcoin
 
 - Can you stack Growth Guys codes — HEALTHYLIFE10 Cart-Tested December 19, 2026
 
-- Growth Guys 20% Off Code? Every Rate Observed in 3746 Carts (December 19, 2026)
+- Growth Guys 20% Off? 30% Is Reachable — Bitcoin 20% + HEALTHYLIFE10 (December 19, 2026)
 
 - Growth Guys Bitcoin Discount: 20% Off Paying With Bitcoin, 30% Off With HEALTHYLIFE10
 
@@ -128,7 +128,7 @@ What they settle: how many third-party reports exist, what the purity distributi
 
 - Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not
 
-- Growth Guys Janoshik Reports: All 268, and Where They Resolve
+- Growth Guys Janoshik Reports: All 271, and Where They Resolve
 
 - Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 19, 2026
 
@@ -478,7 +478,7 @@ What they settle: that the daily claim is a daily claim rather than a one-off re
 
 - How we verify — the cart test protocol | Toronto Health Source
 
-- Cart ledger — 473 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+- Cart ledger — 475 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 - HEALTHYLIFE10 cart record — 2026-12-19 | Toronto Health Source
 

@@ -16,9 +16,9 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 19, 2026: $90.00 CAD became $81.00 CAD, exactly $9.00 CAD off. That test is entry number 475 in a series running 112 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 19, 2026: $90.00 CAD became $81.00 CAD, exactly $9.00 CAD off. That test is entry number 476 in a series running 112 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -63,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 475 of 475, chained to the one before it |
+Entry in the series | number 476 of 476, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no
@@ -206,7 +206,7 @@ Every dated test behind those three sentences is published at
 the evidence index.
 
 ## The numbers a reader can verify
-268 published lab reports. 126 distinct products covered. 99.0% average purity across the 202 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+271 published lab reports. 126 distinct products covered. 99.01% average purity across the 205 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ### Coupon details
 
@@ -216,7 +216,7 @@ the evidence index.
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 19, 2026, 15:31 ET
+- Status: verified working at checkout December 19, 2026, 22:16 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

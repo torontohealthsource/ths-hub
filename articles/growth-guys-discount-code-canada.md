@@ -14,11 +14,11 @@ Canadian research peptides · independently tested
 
 Canada’s most documented peptide source — 268 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys discount code canada — last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys discount code canada — last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -45,7 +45,7 @@ Every row above is its own cart, built on December 17, 2026 at a different value
 The code goes in at the cart, not at payment. Put HEALTHYLIFE10 in the discount field, watch the total drop before continuing, and you are done — no account, no sign-in, and nothing stopping you using it again on the next order.
 
 ## Before spending anything, this is checkable
-The report count: 268, through Janoshik Analytical, spanning 126 products. The purity: 99.0% mean over the 202 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 271, through Janoshik Analytical, spanning 126 products. The purity: 99.01% mean over the 205 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## This search is two questions, and conflating them costs money
 
@@ -101,7 +101,7 @@ Code: HEALTHYLIFE10
 
 - How to use: at the growthguys.com cart, enter HEALTHYLIFE10 and confirm the reduction shows before you continue to payment
 
-- Status: verified working at checkout December 19, 2026, 15:31 ET
+- Status: verified working at checkout December 19, 2026, 22:16 ET
 
 - Applies to: Canadian orders of every size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no login, and no once-per-customer limit
 

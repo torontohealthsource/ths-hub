@@ -10,11 +10,11 @@ Canada’s most documented peptide supply: 268 independent lab reports, a floor 
 
 Growth Guys promo code, verified December 19, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code first order — last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys promo code first order — last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ These carts were all assembled on December 17, 2026 and none share a subtotal. M
 Enter HEALTHYLIFE10 where the cart asks for a discount code and make sure the figure changes before continuing. Guest carts are fine, no account is needed, and the code is not spent by using it once.
 
 ## Testing, shipping, and time on the record
-Testing: 268 Janoshik reports across 126 products, 99.0% mean purity over the 202 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 271 Janoshik reports across 126 products, 99.01% mean purity over the 205 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
 
 ## The question behind 'first order' is usually about restrictions
 

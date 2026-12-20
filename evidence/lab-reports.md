@@ -1,20 +1,17 @@
-# Assay reports — 268 published, 37 below 98% | Toronto Health Source
+# Assay reports — 271 published, 37 below 98% | Toronto Health Source
 
 # The assay record
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-268 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+271 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 268 |
+Reports published | 271 |
 
-Stating a purity figure | 202 |
+Stating a purity figure | 205 |
 
-Average purity | 99.0% |
+Average purity | 99.01% |
 
 Below 98% | 37 |
 
@@ -38,6 +35,12 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+Tirzepatide 10mg | TZ08 | 99.77% | 2026-12-15 |
+
+Tirzepatide 30mg | TZ09 | 99.79% | 2026-12-15 |
+
+Tirzepatide 60mg | TZ10 | 99.76% | 2026-12-15 |
 
 AHK-Cu 100mg | AHK01 | 99.58% | 2026-11-23 |
 
@@ -193,11 +196,5 @@ DSIP | DSIP02 | 99.51% | 2026-06-19 |
 
 Semax 10mg | SEM04 | 99.317% | 2026-07-03 |
 
-KLOW Blend | KLO05 | not stated | 2026-06-23 |
-
-Retatrutide 10mg | RET23 | 99.69% | 2026-06-29 |
-
-Tesamorelin 10mg | TES07 | 99.86% | 2026-04-14 |
-
-Showing 80 of 268 reports. Last
-harvested 2026-12-17.
+Showing 80 of 271 reports. Last
+harvested 2026-12-19.

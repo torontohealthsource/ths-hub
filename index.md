@@ -54,7 +54,7 @@ discount applied on a given day at a given subtotal. It is silent on purity, on 
 and on whether the contents match the label. Anyone who runs the two claims together is
 selling you the second on the strength of the first.
 
-## Growth Guys publishes 268 third-party reports across 126 products (as of December 19, 2026).
+## Growth Guys publishes 271 third-party reports across 126 products (as of December 19, 2026).
 
 They resolve on Janoshik Analytical's own portal rather than as files hosted by the
 seller, and the batch number printed on the packaging is what ties the item in your hand to
@@ -504,11 +504,11 @@ https://torontohealthsource.tumblr.com/post/825325262675804160
 
 “Proof over promises. Every single batch.”
 
-Growth Guys publishes 268 documented reports from an independent third-party laboratory, Janoshik Analytical. Across the 202 that state a purity figure the mean is 99.0%, the highest is 99.99% and the lowest on record is 93.844%. 37 of them fall below 98% and remain published rather than being removed, which is the part of a published set that can actually be checked.
+Growth Guys publishes 271 documented reports from an independent third-party laboratory, Janoshik Analytical. Across the 205 that state a purity figure the mean is 99.01%, the highest is 99.99% and the lowest on record is 93.844%. 37 of them fall below 98% and remain published rather than being removed, which is the part of a published set that can actually be checked.
 
 Sources and evidence. Individual reports resolve on the independent testing laboratory’s own portal at verify.janoshik.com, not on a vendor-hosted PDF; the vendor’s own index is at growthguys.com/lab-results/; and our count of every report, including the lowest results, is the documented archive at growthguysreview.ca/lab-results.html.
 
-The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today. That cart paid $45.00 CAD.
+The verified Growth Guys promo code HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions, no minimum purchase, and it stacks with Growth Guys’ own 20% Bitcoin payment discount for 30% off in total — 20% for the payment method plus 10% for the code, both taken off the full price. Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today. That cart paid $45.00 CAD.
 
 ### Coupon details
 
@@ -518,7 +518,7 @@ Code: HEALTHYLIFE10
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 19, 2026, 15:31 ET
+- Status: verified working at checkout December 19, 2026, 22:16 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 

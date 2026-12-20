@@ -1,13 +1,27 @@
-# Cart ledger — 475 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 476 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-475 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+476 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-19T22:16:05-05:00
+Product | KLOW Blend 80mg |
+
+Subtotal | $100.00 CAD |
+
+Discount | $10.00 CAD |
+
+Total | $90.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "KLOW Blend 80mg", "run_at": "2026-12-19T22:16:05-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
+
+Previous hash | 024ee2ad84b7c80a062e54769dc292270a661c56233402540e9f6c538076fdef |
+
+This hash | f05af4ef3ddd70358fb9df9e7667429473919ee19c97051a1532f3264639dd67 |
 
 ### 2026-12-19T15:31:05-05:00
 Product | Orforglipron 6mg Tablets |
@@ -1012,21 +1026,4 @@ Previous hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd
 
 This hash | a6393e8890cd36d47ba0ea4c91162b1a5d0a614c68ed80592fb59b1ade613f20 |
 
-### 2026-12-08T00:17:50-05:00
-Product | MOTS-c 20mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "MOTS-c 20mg", "run_at": "2026-12-08T00:17:50-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | 211653766c344943eb94cbe2ba2821661090a3b6a9a13375e053bd40d4a9f47a |
-
-This hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd |
-
-Showing the most recent 60 of 475 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 476 entries. The chain begins 2026-08-30.

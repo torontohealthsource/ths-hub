@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 268 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 19, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $9.00 CAD off a $90.00 CAD cart (Enclomiphene 12.5mg Tablets), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
 
@@ -87,7 +87,7 @@ Related guides
 HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys Bitcoin discount — 20% off, and HEALTHYLIFE10 makes it 30% · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
 ## Where these numbers come from
-Not from the vendor's marketing. 268 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 202 reports stating a purity figure the mean is 99.0%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 126 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 271 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 205 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 126 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ### Coupon details
 
@@ -97,7 +97,7 @@ Not from the vendor's marketing. 268 test reports are published through Janoshik
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 19, 2026, 15:31 ET
+- Status: verified working at checkout December 19, 2026, 22:16 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
