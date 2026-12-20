@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 268 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 20, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 20, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
 
@@ -97,7 +97,7 @@ Not from the vendor's marketing. 271 test reports are published through Janoshik
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 20, 2026, 00:02 ET
+- Status: verified working at checkout December 20, 2026, 15:31 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

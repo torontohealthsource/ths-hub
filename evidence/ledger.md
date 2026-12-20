@@ -1,10 +1,44 @@
-# Cart ledger — 478 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 480 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-478 tests across 113 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+480 tests across 113 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-20T15:31:01-05:00
+Product | Melanotan-2 10mg |
+
+Subtotal | $55.00 CAD |
+
+Discount | $5.50 CAD |
+
+Total | $49.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "Melanotan-2 10mg", "run_at": "2026-12-20T15:31:01-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
+
+Previous hash | 3651f4249eae9d16f05ed8fcb972635d2bd60c3d9ca470e430b1aff2f05951e6 |
+
+This hash | e7d67452895bf3724ed774ce1a832dacb24d0d11c58eff1672e57fd3c76619a1 |
+
+### 2026-12-20T00:27:50-05:00
+Product | Cardiogen 20mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-20T00:27:50-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 8fd511d943a508d0d629d8a4966432f07a5bd70b57b84adf51505532daf4b799 |
+
+This hash | 3651f4249eae9d16f05ed8fcb972635d2bd60c3d9ca470e430b1aff2f05951e6 |
 
 ### 2026-12-20T00:02:12-05:00
 Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
@@ -992,38 +1026,4 @@ Previous hash | 548e100f04b94aea41e1685a830f45ef71c8cc41bfee65ac86d795680e92609d
 
 This hash | d47484803612686edc7cbcb4795e730e805c907e02196c5f9e55ad3465df18dd |
 
-### 2026-12-08T22:16:24-05:00
-Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-08T22:16:24-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | 45d69fae8257b04119871b5429b929cacda96eca87eb661b7bcdb45416c12d36 |
-
-This hash | 548e100f04b94aea41e1685a830f45ef71c8cc41bfee65ac86d795680e92609d |
-
-### 2026-12-08T15:57:33-05:00
-Product | NAD+ 600mg |
-
-Subtotal | $55.00 CAD |
-
-Discount | $5.50 CAD |
-
-Total | $49.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "NAD+ 600mg", "run_at": "2026-12-08T15:57:33-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
-
-Previous hash | f02b19f41b291250c23193d7f1db119bbf3f12ddff1408062385d7102c577a69 |
-
-This hash | 45d69fae8257b04119871b5429b929cacda96eca87eb661b7bcdb45416c12d36 |
-
-Showing the most recent 60 of 478 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 480 entries. The chain begins 2026-08-30.
