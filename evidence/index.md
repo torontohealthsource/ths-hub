@@ -1,10 +1,9 @@
-# The HEALTHYLIFE10 Verification Log — 476 dated cart tests, hash-chained
+# The HEALTHYLIFE10 Verification Log — 478 dated cart tests, hash-chained
 
 -
 # The HEALTHYLIFE10 Verification Log
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
-The December 19, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
 ## Earlier cart tests, posted publicly on the day each was run
 Today's test is the one at the top of this page. The entries below are earlier tests, each dated by the day it was run and linked to the public post made that day — a timestamped record that cannot be quietly edited later. Most recent entry: 2026-12-19; today's post appears here once it has published.
 
@@ -38,7 +37,7 @@ Today's test is the one at the top of this page. The entries below are earlier t
 Record | What it contains | How it can be checked |
 
 Cart ledger |
-476 tests across 112 days, 2026-08-30 to 2026-12-19. 475 returned the
+478 tests across 113 days, 2026-08-30 to 2026-12-20. 477 returned the
 stated discount. |
 Each entry is hash-chained to the one before it. Recompute any hash yourself from
 the published canonical record. |

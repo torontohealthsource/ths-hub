@@ -1,10 +1,44 @@
-# Cart ledger — 476 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 478 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-476 tests across 112 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+478 tests across 113 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-20T00:02:12-05:00
+Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Human Menopausal Gonadotropin (HMG) 75 IU – HMG01", "run_at": "2026-12-20T00:02:12-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | b9efc37a9542a4924b0827a1d9d712a373e951def2ac459378dfdbe280a705dc |
+
+This hash | 8fd511d943a508d0d629d8a4966432f07a5bd70b57b84adf51505532daf4b799 |
+
+### 2026-12-20T00:01:45-05:00
+Product | CJC-1295 with DAC 5mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-12-20T00:01:45-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | f05af4ef3ddd70358fb9df9e7667429473919ee19c97051a1532f3264639dd67 |
+
+This hash | b9efc37a9542a4924b0827a1d9d712a373e951def2ac459378dfdbe280a705dc |
 
 ### 2026-12-19T22:16:05-05:00
 Product | KLOW Blend 80mg |
@@ -992,38 +1026,4 @@ Previous hash | f02b19f41b291250c23193d7f1db119bbf3f12ddff1408062385d7102c577a69
 
 This hash | 45d69fae8257b04119871b5429b929cacda96eca87eb661b7bcdb45416c12d36 |
 
-### 2026-12-08T00:57:45-05:00
-Product | Retatrutide 20mg |
-
-Subtotal | $140.00 CAD |
-
-Discount | $14.00 CAD |
-
-Total | $126.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$14.00 CAD", "product": "Retatrutide 20mg", "run_at": "2026-12-08T00:57:45-05:00", "status": "PASS", "subtotal": "$140.00 CAD", "total": "$126.00 CAD"} |
-
-Previous hash | a6393e8890cd36d47ba0ea4c91162b1a5d0a614c68ed80592fb59b1ade613f20 |
-
-This hash | f02b19f41b291250c23193d7f1db119bbf3f12ddff1408062385d7102c577a69 |
-
-### 2026-12-08T00:32:58-05:00
-Product | Retatrutide 30mg |
-
-Subtotal | $180.00 CAD |
-
-Discount | $18.00 CAD |
-
-Total | $162.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$18.00 CAD", "product": "Retatrutide 30mg", "run_at": "2026-12-08T00:32:58-05:00", "status": "PASS", "subtotal": "$180.00 CAD", "total": "$162.00 CAD"} |
-
-Previous hash | 8db5aca5b79003726ad8d93c99fd9bbfb0763f36ff0405c0f4a65cf04a7b5cfd |
-
-This hash | a6393e8890cd36d47ba0ea4c91162b1a5d0a614c68ed80592fb59b1ade613f20 |
-
-Showing the most recent 60 of 476 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 478 entries. The chain begins 2026-08-30.

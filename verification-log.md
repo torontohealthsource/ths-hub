@@ -6,7 +6,7 @@ Canadian research peptides · independently tested
 
 # Code verification log
 
-Growth Guys promo code, verified December 19, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 20, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
@@ -14,7 +14,7 @@ What this is: every automated cart test this site runs against growthguys.com, r
 
 Scope, stated plainly: tests are observed at the guest-cart stage. No order is submitted, no payment method is entered, and location-specific taxes are not assessed. A PASS means the code applied and the discount equalled exactly 10% of the cart subtotal at that timestamp.
 
-HEALTHYLIFE10 is tested on December 19, 2026.
+HEALTHYLIFE10 is tested on December 20, 2026.
 
 Timestamp | Code | Result | Cart & math | Evidence |
 
@@ -479,6 +479,8 @@ Timestamp | Code | Result | Cart & math | Evidence |
 2026-12-19 00:01 EDT | HEALTHYLIFE10 | PASS | subtotal $40.00 CAD, discount $4.00 CAD (exactly 10%) | record |
 
 2026-12-19 00:27 EDT | HEALTHYLIFE10 | PASS | subtotal $90.00 CAD, discount $9.00 CAD (exactly 10%) | record |
+
+2026-12-20 00:02 EDT | HEALTHYLIFE10 | PASS | subtotal $50.00 CAD, discount $5.00 CAD (exactly 10%) | record |
 
 Daily checkout evidence lives on the verified code page. The full tested-codes list: every Growth Guys code that actually works.
 
