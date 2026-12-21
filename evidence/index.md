@@ -2,6 +2,9 @@
 
 -
 # The HEALTHYLIFE10 Verification Log
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
 ## Earlier cart tests, posted publicly on the day each was run

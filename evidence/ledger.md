@@ -1,10 +1,27 @@
-# Cart ledger — 483 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 484 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-483 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+484 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-21T00:29:43-05:00
+Product | GHK-Cu 90mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "GHK-Cu 90mg", "run_at": "2026-12-21T00:29:43-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 9c6c9fab8bdaa1dcbedeb02ab32f66b4ab717aab51162eb22b4ac62415a900d5 |
+
+This hash | c4b632cc8bfe0941336869b05549b45863237237e23ad66de2c78e3c31be7c4c |
 
 ### 2026-12-21T00:02:09-05:00
 Product | Mazdutide 10mg |
@@ -1009,21 +1026,4 @@ Previous hash | 1f93cca1878558a5b73d444a91ffc45a3c0b5977d45df417ffa8ffec0613d9b7
 
 This hash | 77ee59e19c4ff2c1b01a744b527af0ab727e016a41b06d4f3e4102778049c206 |
 
-### 2026-12-09T15:31:27-05:00
-Product | Epitalon 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-09T15:31:27-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | b4b372b9ffc2e401ae8c859f35fe1a987ec73bb50875d5192b3cb6913de6f35f |
-
-This hash | 1f93cca1878558a5b73d444a91ffc45a3c0b5977d45df417ffa8ffec0613d9b7 |
-
-Showing the most recent 60 of 483 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 484 entries. The chain begins 2026-08-30.
