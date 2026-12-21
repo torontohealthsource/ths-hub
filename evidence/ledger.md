@@ -1,10 +1,30 @@
-# Cart ledger — 484 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 485 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-484 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+485 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-21T15:31:02-05:00
+Product | Epitalon 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-21T15:31:02-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | c4b632cc8bfe0941336869b05549b45863237237e23ad66de2c78e3c31be7c4c |
+
+This hash | f6baace06dde94431487f45bfe7aa0ced4a5d1f23175ed43cbc50886600e74fc |
 
 ### 2026-12-21T00:29:43-05:00
 Product | GHK-Cu 90mg |
@@ -1009,21 +1029,4 @@ Previous hash | 77ee59e19c4ff2c1b01a744b527af0ab727e016a41b06d4f3e4102778049c206
 
 This hash | 8792eac5af1f49ad1bc04f31d0bf8224dbb59ea201dc2377b4688a92cf42ed79 |
 
-### 2026-12-09T22:16:59-05:00
-Product | BPC-157 10mg |
-
-Subtotal | $60.00 CAD |
-
-Discount | $6.00 CAD |
-
-Total | $54.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-09T22:16:59-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
-
-Previous hash | 1f93cca1878558a5b73d444a91ffc45a3c0b5977d45df417ffa8ffec0613d9b7 |
-
-This hash | 77ee59e19c4ff2c1b01a744b527af0ab727e016a41b06d4f3e4102778049c206 |
-
-Showing the most recent 60 of 484 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 485 entries. The chain begins 2026-08-30.
