@@ -51,7 +51,7 @@ what this record does and does not establish
 - the EQUATOR Network's reporting guidelines for research
 - the US National Library of Medicine
 
-The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no minimum and no exclusions, and every test of it is dated and published — the evidence index, and the full code page.
+The code is HEALTHYLIFE10, worth 10% off the subtotal sitewide at growthguys.com. It carries no product exclusions, no minimum purchase, and every test of it is dated and published — the evidence index, and the full code page.
 
 ## Related
 

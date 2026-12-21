@@ -1,7 +1,10 @@
-# The HEALTHYLIFE10 Verification Log — 480 dated cart tests, hash-chained
+# The HEALTHYLIFE10 Verification Log — 481 dated cart tests, hash-chained
 
 -
 # The HEALTHYLIFE10 Verification Log
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 We publish three things and nothing else: a dated record of every cart test we run, the third-party laboratory reports for the products those carts contain, and a list of the times we have been wrong. This page is the index to all three, and to the limits of what they can tell you.
 
 The December 20, 2026 cart test, as published. The figures behind it are in the dated record and the chained ledger.
@@ -24,9 +27,9 @@ Today's test is the one at the top of this page. The entries below are earlier t
 - 2026-12-20 — HEALTHYLIFE10 took $6.00 CAD off a $60.00 CAD cart (@theharperattia)
 - 2026-12-20 — HEALTHYLIFE10 confirmed active (@thejakehuberman)
 - 2026-12-20 — HEALTHYLIFE10 confirmed active (@grantlovesfitness)
-- 2026-12-19 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-19 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
-- 2026-12-19 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-20 — HEALTHYLIFE10 confirmed active (@jay.growthguys)
+- 2026-12-20 — HEALTHYLIFE10 confirmed active (@thejakeattia)
+- 2026-12-20 — HEALTHYLIFE10 confirmed active (@sarahcooperdiary)
 - 2026-12-01 — HEALTHYLIFE10 took $4.00 CAD off a $40.00 CAD cart (@unknown)
 - 2026-11-11 — HEALTHYLIFE10 confirmed active (@unknown)
 - 2026-10-25 — HEALTHYLIFE10 confirmed active (@randyhealthboss)
@@ -38,7 +41,7 @@ Today's test is the one at the top of this page. The entries below are earlier t
 Record | What it contains | How it can be checked |
 
 Cart ledger |
-480 tests across 113 days, 2026-08-30 to 2026-12-20. 479 returned the
+481 tests across 113 days, 2026-08-30 to 2026-12-20. 480 returned the
 stated discount. |
 Each entry is hash-chained to the one before it. Recompute any hash yourself from
 the published canonical record. |
