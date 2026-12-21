@@ -1,13 +1,44 @@
-# Cart ledger — 481 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 483 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-481 tests across 113 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+483 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-21T00:02:09-05:00
+Product | Mazdutide 10mg |
+
+Subtotal | $100.00 CAD |
+
+Discount | $10.00 CAD |
+
+Total | $90.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-21T00:02:09-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
+
+Previous hash | 4f596cbed231ab6dde073bebf0775f2b59d7385750f8b2d52c2946d13cce126b |
+
+This hash | 9c6c9fab8bdaa1dcbedeb02ab32f66b4ab717aab51162eb22b4ac62415a900d5 |
+
+### 2026-12-21T00:01:41-05:00
+Product | Tesamorelin 10mg |
+
+Subtotal | $90.00 CAD |
+
+Discount | $9.00 CAD |
+
+Total | $81.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Tesamorelin 10mg", "run_at": "2026-12-21T00:01:41-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
+
+Previous hash | dbf9cd4338acc3443c14fc173e5a024d68f6a73bd3fa23ee10b4169e43b02c71 |
+
+This hash | 4f596cbed231ab6dde073bebf0775f2b59d7385750f8b2d52c2946d13cce126b |
 
 ### 2026-12-20T22:16:02-05:00
 Product | 5-Amino-1MQ 50mg Tablets |
@@ -995,38 +1026,4 @@ Previous hash | b4b372b9ffc2e401ae8c859f35fe1a987ec73bb50875d5192b3cb6913de6f35f
 
 This hash | 1f93cca1878558a5b73d444a91ffc45a3c0b5977d45df417ffa8ffec0613d9b7 |
 
-### 2026-12-09T13:04:32-05:00
-Product | Eloralintide 10mg |
-
-Subtotal | $150.00 CAD |
-
-Discount | $15.00 CAD |
-
-Total | $135.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-12-09T13:04:32-05:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} |
-
-Previous hash | 9c7b6e15a452afe08300dceddc586597973618e019db198f76e19f7b0f290974 |
-
-This hash | b4b372b9ffc2e401ae8c859f35fe1a987ec73bb50875d5192b3cb6913de6f35f |
-
-### 2026-12-09T00:11:04-05:00
-Product | Glutathione 1500mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Glutathione 1500mg", "run_at": "2026-12-09T00:11:04-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | d47484803612686edc7cbcb4795e730e805c907e02196c5f9e55ad3465df18dd |
-
-This hash | 9c7b6e15a452afe08300dceddc586597973618e019db198f76e19f7b0f290974 |
-
-Showing the most recent 60 of 481 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 483 entries. The chain begins 2026-08-30.
