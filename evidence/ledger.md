@@ -1,13 +1,30 @@
-# Cart ledger — 489 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 490 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-489 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+490 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-22T15:30:59-05:00
+Product | Cardiogen 20mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-22T15:30:59-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 3b45925d7182e3fdd9448b9381a802b2493bf1dcaacca5d0a3f1da97bb4bb4ba |
+
+This hash | 41f8fdc4460f6264a846dbf630c38cf9df289efaa1fc2ffb66d551a0450759ce |
 
 ### 2026-12-22T00:47:06-05:00
 Product | Tirzepatide 10mg |
@@ -1012,21 +1029,4 @@ Previous hash | 43cce5efab1841477715ab3fbc0a9df5cb47cf597cb1551b7e6a8d1dc8632a83
 
 This hash | 8c85e17df1168d7104e34d335608a164697735bb2e44ad44ff9c78b9effcc709 |
 
-### 2026-12-10T15:33:07-05:00
-Product | Retatrutide 10mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Retatrutide 10mg", "run_at": "2026-12-10T15:33:07-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | f9249398c35406d2fb087fa55927a030c8e491dd95679a2af522432f2a5a7b07 |
-
-This hash | 43cce5efab1841477715ab3fbc0a9df5cb47cf597cb1551b7e6a8d1dc8632a83 |
-
-Showing the most recent 60 of 489 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 490 entries. The chain begins 2026-08-30.
