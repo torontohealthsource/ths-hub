@@ -1,13 +1,30 @@
-# Cart ledger — 488 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 489 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-488 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+489 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-22T00:47:06-05:00
+Product | Tirzepatide 10mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Tirzepatide 10mg", "run_at": "2026-12-22T00:47:06-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 0206edec3bf37098b188b9b0bebebdca1a4b9e9b3a8f111cd7639120d9f45967 |
+
+This hash | 3b45925d7182e3fdd9448b9381a802b2493bf1dcaacca5d0a3f1da97bb4bb4ba |
 
 ### 2026-12-22T00:01:45-05:00
 Product | NAD+ 600mg |
@@ -1012,21 +1029,4 @@ Previous hash | f9249398c35406d2fb087fa55927a030c8e491dd95679a2af522432f2a5a7b07
 
 This hash | 43cce5efab1841477715ab3fbc0a9df5cb47cf597cb1551b7e6a8d1dc8632a83 |
 
-### 2026-12-10T00:34:07-05:00
-Product | GLOW Blend 70mg |
-
-Subtotal | $85.00 CAD |
-
-Discount | $8.50 CAD |
-
-Total | $76.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.50 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-12-10T00:34:07-05:00", "status": "PASS", "subtotal": "$85.00 CAD", "total": "$76.50 CAD"} |
-
-Previous hash | 37a3a12e7eb79d2e9c7335eee6ab7b1fd47cb2293655dfdc630d09c1e2da7a04 |
-
-This hash | f9249398c35406d2fb087fa55927a030c8e491dd95679a2af522432f2a5a7b07 |
-
-Showing the most recent 60 of 488 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 489 entries. The chain begins 2026-08-30.
