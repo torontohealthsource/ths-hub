@@ -1,13 +1,47 @@
-# Cart ledger — 486 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 488 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-486 tests across 114 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+488 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-22T00:01:45-05:00
+Product | NAD+ 600mg |
+
+Subtotal | $55.00 CAD |
+
+Discount | $5.50 CAD |
+
+Total | $49.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "NAD+ 600mg", "run_at": "2026-12-22T00:01:45-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
+
+Previous hash | 1827fab48e1bd2a06062c7aa6d19ce6f92a727e9985dbec4a347d09d85ed63fa |
+
+This hash | 0206edec3bf37098b188b9b0bebebdca1a4b9e9b3a8f111cd7639120d9f45967 |
+
+### 2026-12-22T00:01:34-05:00
+Product | Sermorelin 10mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-22T00:01:34-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 8632e7b23dbeb267a4aabb7d19de709d308b4862c2e1552953261a6a33d5f343 |
+
+This hash | 1827fab48e1bd2a06062c7aa6d19ce6f92a727e9985dbec4a347d09d85ed63fa |
 
 ### 2026-12-21T22:15:59-05:00
 Product | KPV 10mg |
@@ -995,38 +1029,4 @@ Previous hash | 37a3a12e7eb79d2e9c7335eee6ab7b1fd47cb2293655dfdc630d09c1e2da7a04
 
 This hash | f9249398c35406d2fb087fa55927a030c8e491dd95679a2af522432f2a5a7b07 |
 
-### 2026-12-10T00:31:26-05:00
-Product | GLOW Blend 70mg |
-
-Subtotal | $85.00 CAD |
-
-Discount | $8.50 CAD |
-
-Total | $76.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.50 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-12-10T00:31:26-05:00", "status": "PASS", "subtotal": "$85.00 CAD", "total": "$76.50 CAD"} |
-
-Previous hash | 7a00161a77e01ed4b32736e6d4008430d753ce4ebb9421d0384c0d5c42db105a |
-
-This hash | 37a3a12e7eb79d2e9c7335eee6ab7b1fd47cb2293655dfdc630d09c1e2da7a04 |
-
-### 2026-12-10T00:11:07-05:00
-Product | NAD+ 600mg |
-
-Subtotal | $55.00 CAD |
-
-Discount | $5.50 CAD |
-
-Total | $49.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "NAD+ 600mg", "run_at": "2026-12-10T00:11:07-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
-
-Previous hash | 8792eac5af1f49ad1bc04f31d0bf8224dbb59ea201dc2377b4688a92cf42ed79 |
-
-This hash | 7a00161a77e01ed4b32736e6d4008430d753ce4ebb9421d0384c0d5c42db105a |
-
-Showing the most recent 60 of 486 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 488 entries. The chain begins 2026-08-30.
