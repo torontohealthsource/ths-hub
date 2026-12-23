@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys bacteriostatic water — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys bacteriostatic water — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 

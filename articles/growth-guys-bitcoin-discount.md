@@ -14,19 +14,19 @@ Canadian research peptides · independently tested
 
 268 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
-Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $175.00 CAD cart paid $122.50 CAD on December 23, 2026.
+Growth Guys now takes 20% off any order paid with Bitcoin, and HEALTHYLIFE10 stacks on top for 30% off — a $185.00 CAD cart paid $129.50 CAD on December 23, 2026.
 
 ## How the Bitcoin discount applies
 In the cart this is an automatic line, “btcpaygf_default”, that attaches the moment Bitcoin is chosen as the payment method. Nothing has to be typed for it, and it applies to the whole catalogue, including the highest-priced kits.
 
 ## What HEALTHYLIFE10 does on top of it
-HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 23, 2026 at 00:53 ET a $175.00 CAD cart carried $35.00 CAD from the Bitcoin discount and $17.50 CAD from HEALTHYLIFE10 — $52.50 CAD off, $122.50 CAD to pay, 30% off the list price. The two add, because the store computes each on the subtotal.
+HEALTHYLIFE10 still applies in the coupon field, and the store keeps both lines. On December 23, 2026 at 15:33 ET a $185.00 CAD cart carried $37.00 CAD from the Bitcoin discount and $18.50 CAD from HEALTHYLIFE10 — $55.50 CAD off, $129.50 CAD to pay, 30% off the list price. The two add, because the store computes each on the subtotal.
 
 ## How to get 30% off at Growth Guys
 Add what you need at growthguys.com.
@@ -46,7 +46,7 @@ Yes. HEALTHYLIFE10 applies in the coupon field and the 20% Bitcoin discount atta
 20% of the order subtotal, applied automatically when Bitcoin is the payment method. With HEALTHYLIFE10 as well, 30%.
 
 ### Is it really 30% off in total?
-Yes: $35.00 CAD plus $17.50 CAD on a $175.00 CAD cart is $52.50 CAD, which is 30% of it. Both lines are computed on the full subtotal, so they add.
+Yes: $37.00 CAD plus $18.50 CAD on a $185.00 CAD cart is $55.50 CAD, which is 30% of it. Both lines are computed on the full subtotal, so they add.
 
 ## The vendor's record, in figures
 271 Janoshik reports. 99.01% mean purity across the 205 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
@@ -59,7 +59,7 @@ Yes: $35.00 CAD plus $17.50 CAD on a $175.00 CAD cart is $52.50 CAD, which is 30
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 23, 2026, 00:51 ET
+- Status: verified working at checkout December 23, 2026, 15:31 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

@@ -4,6 +4,8 @@
 
 # A claim without a date cannot be wrong, which is the problem
 
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 A coupon page with no date makes a claim that can never be shown false. A date alone is not enough either — the figures have to move with it.
 
 ## Undated claims are unfalsifiable

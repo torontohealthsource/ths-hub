@@ -1,10 +1,30 @@
-# Cart ledger — 494 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 495 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-494 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+495 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-23T15:31:04-05:00
+Product | Tirzepatide 30mg |
+
+Subtotal | $100.00 CAD |
+
+Discount | $10.00 CAD |
+
+Total | $90.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Tirzepatide 30mg", "run_at": "2026-12-23T15:31:04-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
+
+Previous hash | d23a51a22f5acadeadc6055534497f65cd8fd1c40ebb009f6a11c17aa2e61a97 |
+
+This hash | 226f61143b73607787eb2f837eb22b79e8df294566195bba8f600c0028fa6644 |
 
 ### 2026-12-23T00:51:25-05:00
 Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
@@ -1009,21 +1029,4 @@ Previous hash | a72412a092bcf55f643644d002ed121e4a3a2029c0af37e2bb0ab3cdda276924
 
 This hash | b517f44444325b28909063ba164407046a3a61c87cc8d5a17a04c27226990fc1 |
 
-### 2026-12-11T15:30:58-05:00
-Product | Sermorelin 10mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-11T15:30:58-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | 62b14bd4e5efae0e2c4962920d515109734fd7b6d629b23791817c18a1ac7152 |
-
-This hash | a72412a092bcf55f643644d002ed121e4a3a2029c0af37e2bb0ab3cdda276924 |
-
-Showing the most recent 60 of 494 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 495 entries. The chain begins 2026-08-30.
