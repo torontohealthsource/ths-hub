@@ -8,11 +8,11 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 # Growth Guys Kisspeptin: Both Published Reports, Read Honestly
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys kisspeptin — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys kisspeptin — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ These are separate carts, all built on December 17, 2026, and their values diffe
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 268 Janoshik reports across 126 distinct products — 99.0% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 271 Janoshik reports across 126 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ## A named compound with almost no Canadian coverage
 

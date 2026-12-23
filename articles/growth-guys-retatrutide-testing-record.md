@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys Retatrutide: How to Check the Testing Record for a Specific Batch
 
-Growth Guys promo code, verified December 17, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys retatrutide — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,11 +39,11 @@ Each line is an independent cart from December 17, 2026. The values move between
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What the testing actually shows
-Across 126 distinct products Growth Guys has put 268 Janoshik reports on the record. 202 of them state a purity figure; those average 99.0%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 126 distinct products Growth Guys has put 271 Janoshik reports on the record. 205 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ## Why the catalogue-wide number is the wrong number
 
-Published testing records are assembled batch by batch, and a set covering 268 reports across 126 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
+Published testing records are assembled batch by batch, and a set covering 271 reports across 126 distinct products is not uniform across those products. A headline average is a property of the set, not of any particular item in it.
 
 So the useful question is never what a vendor averages. It is whether the specific batch you are holding has a document, and what that document actually measured. Those are answerable; the average is not an answer to either.
 

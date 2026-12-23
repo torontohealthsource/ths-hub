@@ -1,4 +1,4 @@
-# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 268 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
-# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Does Growth Guys ship to the USA — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Does Growth Guys ship to the USA — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ Every row above is its own cart, built on December 17, 2026 at a different value
 Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
 ## The numbers a reader can verify
-268 published lab reports. 126 distinct products covered. 99.0% average purity across the 202 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+271 published lab reports. 126 distinct products covered. 99.01% average purity across the 205 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## The Canadian store does not ship to the United States
 

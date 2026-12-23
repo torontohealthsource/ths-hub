@@ -8,11 +8,11 @@ Independently tested, 268 reports deep, with the 93.844% floor published rather 
 
 # How to Contact Growth Guys, and What Contacting Them Can Actually Settle
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys email — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys email — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the to
 Code used in the worked examples: HEALTHYLIFE10. It takes 10% off sitewide at Growth Guys (growthguys.com) whatever the payment method, and 30% off in total on a Bitcoin-paid order — $280.00 CAD became $196.00 CAD on December 17, 2026, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What a buyer can confirm first
-The testing volume: 268 reports over 126 products, each verifiable on the testing laboratory's own domain. The distribution: 99.0% average across 202 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 271 reports over 126 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 205 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## Two kinds of question, two different places to ask
 
@@ -63,7 +63,7 @@ A test that a careful fraud passes easily and a careful supplier may fail for or
 
 ## The check that does not depend on anyone replying
 
-Growth Guys publishes 268 reports across 126 products (as of December 17, 2026) through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
+Growth Guys publishes 271 reports across 126 products (as of December 23, 2026) through Janoshik Analytical, resolving on that laboratory's own portal, with the batch number on the packaging tying the item to the document. That check runs whether or not an email is ever answered.
 
 Of the 181 reports carrying a purity figure the average is 99.03, with 33 below ninety-eight percent and a floor of 93.844. The presence of weak results is what distinguishes a record published as it arrives from one assembled to impress.
 

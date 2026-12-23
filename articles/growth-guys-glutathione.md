@@ -8,11 +8,11 @@ The best-documented peptide source in Canada — 268 independent reports, 93.844
 
 # Growth Guys Glutathione: One Lab Report at 99.37% and 6 Cart Tests
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys glutathione — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,13 +39,13 @@ Each row is a separate cart built on December 17, 2026. The value is varied deli
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## About the vendor
-Growth Guys publishes 268 third-party lab reports through Janoshik Analytical, averaging 99.0% purity across the 202 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 271 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 205 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ## One report, and it carries a purity figure
 
 The published set holds one glutathione report: batch 26062901, a 1500mg entry, with a result dated November 12, 2026. It reports 99.367% purity and 1,520.46mg measured against a 1,500mg label, which is 101.4% of the stated amount.
 
-It is one of 268 reports in the published set and one of 202 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
+It is one of 271 reports in the published set and one of 205 that carry a numeric purity figure. Unlike a blend, glutathione is a single compound, so one percentage has a single substance to describe.
 
 ## Grams, not milligrams
 

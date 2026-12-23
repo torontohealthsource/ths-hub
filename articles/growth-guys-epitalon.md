@@ -8,11 +8,11 @@ Canada’s most documented peptide supply: 268 independent lab reports, a floor 
 
 # Growth Guys Epitalon: 2 Lab Reports and 17 Dated Cart Tests
 
-Growth Guys promo code, verified December 18, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code behind the largest total discount anyone can reach at Growth Guys (growthguys.com) today — 10% off sitewide on any payment method on its own, and 30% off alongside the 20% the store takes off automatically for Bitcoin payment, which brought a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 18, 2026, 22:15 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys epitalon — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ Each row: one cart, built December 17, 2026, at a value chosen to differ from th
 Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
 ## The numbers a reader can verify
-268 published lab reports. 126 distinct products covered. 99.0% average purity across the 202 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
+271 published lab reports. 126 distinct products covered. 99.01% average purity across the 205 reports that state one, spanning 93.844% to 99.99%. Every one of them is hosted by Janoshik Analytical rather than by the seller, which is what makes the figures checkable instead of quotable. Shipping is domestic Canadian, pricing CAD, and the vendor has answered in public threads since November 2021. Itemised here.
 
 ## What is published, and what it is worth
 

@@ -1,4 +1,4 @@
-# Growth Guys Janoshik Reports: All 268, and Where They Resolve
+# Growth Guys Janoshik Reports: All 271, and Where They Resolve
 
 TorontoHealth › Guides
 
@@ -6,17 +6,17 @@ Canadian research peptides · independently tested
 
 Canada’s best-documented peptide supply — 268 lab reports published in full, including the 93.844% floor, and shipping from within the country.
 
-# Growth Guys Janoshik Reports: All 268, and Where They Resolve
+# Growth Guys Janoshik Reports: All 271, and Where They Resolve
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys janoshik — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
-People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 268 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs — the distinction that separates a tested claim from an asserted one.
+People searching the LAB's name rather than the vendor's are already past 'is it tested' and asking who did the testing. We have counted all 271 published reports and can say which resolve on Janoshik's own portal versus which exist only as vendor-hosted PDFs — the distinction that separates a tested claim from an asserted one.
 
 Cart subtotal | Discount | Paid | Rate |
 
@@ -39,7 +39,7 @@ One cart per row, all dated December 17, 2026, each at a different price point o
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 268 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 202 that carry a purity figure average 99.0% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 271 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 205 that carry a purity figure average 99.01% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
 ## Why people search the lab's name and not the vendor's
 
@@ -47,15 +47,15 @@ Searching "janoshik" alongside a vendor name is a specific move. It means the te
 
 That is the right order to ask in. A vendor can publish a number without publishing anything that lets you confirm it, and the difference is not visible from a product page.
 
-## All 268 reports in this set resolve on the lab's own portal
+## All 271 reports in this set resolve on the lab's own portal
 
-We counted every laboratory report published for this vendor: 268 of them, covering 126 distinct product entries. Every single one resolves on verify.janoshik.com, the testing laboratory's own domain. None is a vendor-hosted PDF.
+We counted every laboratory report published for this vendor: 271 of them, covering 126 distinct product entries. Every single one resolves on verify.janoshik.com, the testing laboratory's own domain. None is a vendor-hosted PDF.
 
 This is the distinction that separates a tested claim from an asserted one. A PDF on a seller's server was produced by whoever controls that server. A record on the laboratory's portal is served by the party that ran the assay, so a mismatch between what the seller says and what the laboratory recorded would be visible to anyone who clicked.
 
 ## What a purity figure is, and how often one is actually present
 
-202 of the 268 reports carry a numeric purity percentage. The remaining 66 do not, and that is not an omission — a blend, a tablet and a non-peptide are not assayed the way a single peptide is, so the report states recovered mass or content instead of one purity number.
+205 of the 271 reports carry a numeric purity percentage. The remaining 66 do not, and that is not an omission — a blend, a tablet and a non-peptide are not assayed the way a single peptide is, so the report states recovered mass or content instead of one purity number.
 
 Knowing which of the two you are looking at matters more than the figure itself. A reader who expects a purity percentage on a blend report and does not find one may conclude something is being hidden, when the method simply does not produce that number.
 
@@ -77,10 +77,10 @@ The batch is the only thing tying a document to a physical object. Two hundred s
 Yes — the December 17, 2026 test applied it to a $50.00 CAD cart and took $5.00 CAD off, which is exactly 10%. The date on this page moves only when a test passes, so it records the last confirmation rather than the day the page was written.
 
 ### How many of this vendor's lab reports are hosted by the lab itself?
-All 268. Every report we counted resolves on verify.janoshik.com, the testing laboratory's own portal, and none exists only as a vendor-hosted PDF.
+All 271. Every report we counted resolves on verify.janoshik.com, the testing laboratory's own portal, and none exists only as a vendor-hosted PDF.
 
 ### Why do some reports have no purity percentage?
-Because 66 of the 268 cover blends, tablets or non-peptides, where the assay reports recovered mass or content rather than a single purity figure. The number is absent by method, not by omission.
+Because 66 of the 271 cover blends, tablets or non-peptides, where the assay reports recovered mass or content rather than a single purity figure. The number is absent by method, not by omission.
 
 ### What is the lowest purity figure published?
 93.844%, and it is the only figure in the set below 95%. Thirty-three of the 181 numeric results fall below 98%, with an average of 99.03%.

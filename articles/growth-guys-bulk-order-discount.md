@@ -1,4 +1,4 @@
-# Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 Independent testing at 268 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-# Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys bulk order discount — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
-Growth Guys promo code, verified December 17, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ Each row is a separate cart built on December 17, 2026. The value is varied deli
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## About the vendor
-Growth Guys publishes 268 third-party lab reports through Janoshik Analytical, averaging 99.0% purity across the 202 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 271 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 205 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ## The bulk discount is the 10-pack, and it is a flat 20%
 
@@ -76,7 +76,7 @@ Retatrutide 10mg works as the example. Singles are $90.00 each, or $81.00 with t
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 17, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Does Growth Guys offer a bulk discount?
 Yes, through 10-pack packaging rather than a volume code. Measured across the catalogue on October 6, 2026, the 10-pack prices at exactly 20% below ten single vials on twelve of the thirteen products offering both.

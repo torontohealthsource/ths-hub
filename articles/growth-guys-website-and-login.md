@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys login — last verified at checkout at Growth Guys (growthguys.com): December 18, 2026, 22:15 ET — HEALTHYLIFE10 applied and working, taking $4.00 CAD off a $40.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys login — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -29,7 +29,7 @@ the code applies to a guest cart, and it is reusable, so it behaves the same on 
 order as a first.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 268 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 202 that carry a purity figure average 99.0% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 271 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 205 that carry a purity figure average 99.01% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
 ## Is an account needed?
 
@@ -64,7 +64,7 @@ Shipping is free from $350.00 CAD after the discount; below that, postage is cal
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 18, 2026 and took $4.00 CAD off a $40.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Do I need a Growth Guys account to order?
 Not to build a cart, apply HEALTHYLIFE10 or reach the payment step. Our daily cart checks run as a guest with no sign-in.

@@ -8,11 +8,11 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 # Growth Guys HGH: What the Kit Reports Measure Per Vial, Not Per Kit
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and the biggest total saving available there is built on it — 30% off once the store adds 20% automatically for Bitcoin payment, a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys HGH — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ Built on December 17, 2026, one cart per row, at deliberately different subtotal
 Drop HEALTHYLIFE10 into the discount field on the cart page and verify the total before checkout. There is no sign-in step, no account requirement, and no limit on repeat use.
 
 ## The vendor's record, in figures
-268 Janoshik reports. 99.0% mean purity across the 202 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+271 Janoshik reports. 99.01% mean purity across the 205 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## The price on the page is not the price you are comparing
 

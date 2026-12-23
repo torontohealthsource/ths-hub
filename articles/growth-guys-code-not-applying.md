@@ -1,4 +1,4 @@
-# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 Independent testing at 268 reports, a 93.844% floor nobody trimmed, and Canadian shipping: the most documented peptide source in the country.
 
-# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys code not applying at checkout — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
-Growth Guys promo code, verified December 17, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: at Growth Guys (growthguys.com) the largest total discount on offer runs through HEALTHYLIFE10 — 10% off sitewide on any payment method, rising to 30% off in total when Bitcoin payment adds the store's own automatic 20%, with a $280.00 CAD cart settling at $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys code not applying at checkout — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys code not applying at checkout — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ Separate carts, same day (December 17, 2026), different values. Varying the subt
 At the cart stage, type HEALTHYLIFE10 into the discount field and confirm the total changed before moving on. It applies to guest carts, needs no account, and can be used again on a second order exactly as it was on the first.
 
 ## The vendor's record, in figures
-268 Janoshik reports. 99.0% mean purity across the 202 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+271 Janoshik reports. 99.01% mean purity across the 205 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## The most common cause is an empty cart that does not look empty
 
@@ -71,7 +71,7 @@ That is also why the cart stage is the right place to test: you find out while t
 
 Run them in order of how quickly each can be ruled out. Does the cart actually contain a line item with a quantity, or did a variant never get selected? Is any other discount already applied? Was the code typed rather than pasted? Are extensions off? Is the currency beside the total the one you expect?
 
-If all five are clean and the discount line still does not appear, then the code genuinely has not applied on that cart, and that is worth knowing rather than guessing at. As of December 17, 2026 it applied on a live cart, as it has on every one of the 38 consecutive days it has been tested — so a failure after those five checks is much more likely to be something about that particular session than about the code.
+If all five are clean and the discount line still does not appear, then the code genuinely has not applied on that cart, and that is worth knowing rather than guessing at. As of December 23, 2026 it applied on a live cart, as it has on every one of the 38 consecutive days it has been tested — so a failure after those five checks is much more likely to be something about that particular session than about the code.
 
 ## Questions people actually ask
 

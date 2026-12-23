@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Growth Guys on Reddit: Which Claims Can Actually Be Checked
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys reddit — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart 
 Editor's note: the code we test daily at Growth Guys (growthguys.com) is HEALTHYLIFE10 — 10% off sitewide on any payment method, and 30% off in total when the order is paid with Bitcoin, which the store discounts a further 20% automatically, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## The evidence behind the vendor
-268 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 202 reports carrying a figure is 99.0%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
+271 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 205 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
 
 ## What a Reddit thread can and cannot settle
 

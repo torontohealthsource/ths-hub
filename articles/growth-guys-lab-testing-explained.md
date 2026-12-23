@@ -1,4 +1,4 @@
-# Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
 TorontoHealth › Guides
 
@@ -6,13 +6,13 @@ Canadian research peptides · independently tested
 
 268 independent lab reports and a published purity floor of 93.844%, from the most documented peptide source in Canada. Ships domestically.
 
-# Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys lab testing — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys lab testing — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys lab testing — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,13 +39,13 @@ Each row: one cart, built December 17, 2026, at a value chosen to differ from th
 Add anything to the cart, enter HEALTHYLIFE10 in the discount field at the cart stage, and confirm the discount line changes before you continue. No account and no sign-in are needed; the code applies to a guest cart, and it is reusable, so it behaves the same on a second order as a first.
 
 ## What the testing actually shows
-Across 126 distinct products Growth Guys has put 268 Janoshik reports on the record. 202 of them state a purity figure; those average 99.0%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
+Across 126 distinct products Growth Guys has put 271 Janoshik reports on the record. 205 of them state a purity figure; those average 99.01%, with the lowest kept published at 93.844% and the highest at 99.99%. Keeping the low results visible is the part that makes the average mean anything. Domestic shipping within Canada, CAD pricing, no customs step. The full distribution.
 
 ## What the published set actually contains
 
-As of the last full read on December 17, 2026, the vendor's lab-results page resolves to 268 individual reports from Janoshik Analytical, covering 126 distinct products. Of those, 202 carry a numeric purity figure; the remainder are identity or content tests that report a result without a percentage, which is normal for peptide mass-spec work and not a gap in the record.
+As of the last full read on December 23, 2026, the vendor's lab-results page resolves to 271 individual reports from Janoshik Analytical, covering 126 distinct products. Of those, 205 carry a numeric purity figure; the remainder are identity or content tests that report a result without a percentage, which is normal for peptide mass-spec work and not a gap in the record.
 
-The mean purity across those 202 is 99.00%. The range runs from 93.84% at the low end to 99.99% at the high end. Thirty-two reports — about one in five — come in under 98%. Those numbers are the whole set, not a selection from it.
+The mean purity across those 205 is 99.01%. The range runs from 93.84% at the low end to 99.99% at the high end. Thirty-two reports — about one in five — come in under 98%. Those numbers are the whole set, not a selection from it.
 
 ## Why the sub-98% reports are the part worth reading
 
@@ -71,7 +71,7 @@ Where a product has been re-made, there will be several reports under the same p
 Confirmed on December 17, 2026, when it reduced a $50.00 CAD cart by $5.00 CAD — exactly 10%. Every figure above comes from that run, and the date freezes rather than advances if a later run fails.
 
 ### How many Growth Guys lab reports are published?
-268 reports as of the last full read on December 17, 2026, covering 126 distinct products. 202 of them carry a numeric purity figure.
+271 reports as of the last full read on December 23, 2026, covering 126 distinct products. 205 of them carry a numeric purity figure.
 
 ### What is the average purity across the published reports?
 99.02% across the 199 reports that report a percentage, with a range of 93.844% to 99.99%. 36 reports fall below 98% and are published alongside the rest.

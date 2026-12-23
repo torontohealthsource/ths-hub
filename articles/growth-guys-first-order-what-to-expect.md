@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada promo code first order — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys Canada promo code first order — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ the code applies to a guest cart, and it is reusable, so it behaves the same on 
 order as a first.
 
 ## The vendor's record, in figures
-268 Janoshik reports. 99.0% mean purity across the 202 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
+271 Janoshik reports. 99.01% mean purity across the 205 that state one, from 93.844% at the bottom to 99.99% at the top, over 126 distinct products. Every report resolves on the laboratory's domain, not the seller's. Orders ship from within Canada and are billed in Canadian dollars. The vendor has been answering in public forum threads since November 2021. Every figure above, itemised.
 
 ## Step one: the cart and the code
 
@@ -74,7 +74,7 @@ Neither changes the code. HEALTHYLIFE10 is not used up by the first order, so th
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 17, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Is there a first-order code for Growth Guys Canada?
 HEALTHYLIFE10 works on a first order and on every order after it: 10% off sitewide, no minimum, no account. Paying by e-Transfer brings the total to 20%, and paying by Bitcoin to 30%.

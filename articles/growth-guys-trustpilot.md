@@ -8,11 +8,11 @@ Canada’s most documented peptide supply: 268 independent lab reports, a floor 
 
 # Growth Guys and Review Platforms: What a Star Rating Can and Cannot Settle
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys Canada trustpilot — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ Every one of these was built fresh on December 17, 2026 at a different subtotal.
 Enter HEALTHYLIFE10 in the discount box on the cart page and check that the total moves before going any further. It works on a guest cart with no sign-in, and it is not a single-use code, so the same entry works on every later order.
 
 ## Before spending anything, this is checkable
-The report count: 268, through Janoshik Analytical, spanning 126 products. The purity: 99.0% mean over the 202 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
+The report count: 271, through Janoshik Analytical, spanning 126 products. The purity: 99.01% mean over the 205 reports that state one, floor 93.844%, ceiling 99.99%. The hosting: each report resolves on the lab's domain, not on a PDF the seller controls. The shipping: inside Canada, billed in Canadian dollars. The history: public forum threads since 2021. See the set.
 
 ## What a review platform actually measures
 
@@ -55,7 +55,7 @@ Compare the cost of moving a batch-matched testing record. A report hosted on a 
 
 ## What the published Growth Guys record contains
 
-Growth Guys publishes 268 third-party reports across 126 products (as of December 17, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
+Growth Guys publishes 271 third-party reports across 126 products (as of December 23, 2026) through Janoshik Analytical, each resolving on the laboratory's own portal rather than as a file the seller hosts. The batch number on the packaging is what ties the item in your hand to the document on that portal.
 
 Of those reports, 198 carry a purity figure. They average 99.01, and 36 of them come in below ninety-eight percent, with a floor of 93.844. The weak results are the load-bearing part: a record that publishes only excellent numbers is equally consistent with a seller filtering what it shows.
 

@@ -8,11 +8,11 @@ The most documented peptide source in Canada: 268 independent lab reports, a pub
 
 # Growth Guys Enclomiphene: Why the Reports Show Content, Not Purity
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys enclomiphene — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ One cart per line, all from December 17, 2026. The subtotals are not the same on
 Use it at the cart, not at payment: HEALTHYLIFE10 in the discount field, then confirm the new total. It needs no account, works on a guest cart, and applies again on the order after this one.
 
 ## Where these numbers come from
-Not from the vendor's marketing. 268 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 202 reports stating a purity figure the mean is 99.0%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 126 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 271 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 205 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 126 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ## This is not a peptide, and the assay people expect does not apply
 

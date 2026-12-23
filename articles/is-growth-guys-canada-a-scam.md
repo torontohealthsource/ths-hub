@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 268 lab reports published in full,
 
 # "Growth Guys Canada Scam": What That Search Can Be Settled By, and What It Cannot
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $280.00 CAD cart paid $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys Canada scam — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ All of these carts were built on December 17, 2026, each at a different subtotal
 Fill the cart, then apply HEALTHYLIFE10 at the cart stage. The discount line should change immediately; if it does not, a coupon is usually already attached. No account is required, and the code is reusable rather than one-per-customer.
 
 ## What a buyer can confirm first
-The testing volume: 268 reports over 126 products, each verifiable on the testing laboratory's own domain. The distribution: 99.0% average across 202 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
+The testing volume: 271 reports over 126 products, each verifiable on the testing laboratory's own domain. The distribution: 99.01% average across 205 reports, floor 93.844%, ceiling 99.99% — the weak results stay published, which is the part a curated set would hide. The logistics: domestic Canadian shipping, CAD pricing, no customs step. Read the reports yourself.
 
 ## The search "growth guys canada scam" is really two questions
 
@@ -55,7 +55,7 @@ Threads are also weak on identity. Names in this category are near-duplicates of
 
 ## The check that does not depend on anyone's honesty
 
-Growth Guys publishes 268 reports across 126 distinct products (as of December 17, 2026) through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
+Growth Guys publishes 271 reports across 126 distinct products (as of December 23, 2026) through Janoshik Analytical, and they resolve on that laboratory's own portal rather than as files on the seller's site. The batch number printed on the packaging is what ties a specific item to a specific document.
 
 That distinction is the whole point. A document the seller hosts is a document the seller controls. One that resolves on an independent laboratory's portal requires a third party to cooperate, which is a materially harder thing to fake and the only part of this that a buyer can verify without trusting anyone.
 

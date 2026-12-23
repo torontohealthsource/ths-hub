@@ -6,7 +6,7 @@ TorontoHealth › Guides
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys delivery time — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys delivery time — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ the code applies to a guest cart, and it is reusable, so it behaves the same on 
 order as a first.
 
 ## The evidence behind the vendor
-268 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 202 reports carrying a figure is 99.0%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
+271 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 205 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
 
 ## The two numbers on record
 
@@ -80,7 +80,7 @@ And if a repeat order is coming, the code does not change between orders. HEALTH
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 17, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How long does Growth Guys take to deliver?
 Most orders ship the same business day, and the store's standard estimate is one to two business days in transit by Canada Post after that. Rural and northern addresses, holidays and peak weeks can extend it.

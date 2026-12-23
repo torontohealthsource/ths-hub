@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 268 lab reports published in full,
 
 # Growth Guys GHK-Cu: 9 Reports, and Why a Copper Peptide Reads Differently
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys ghk cu — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ These carts were all assembled on December 17, 2026 and none share a subtotal. M
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Testing, shipping, and time on the record
-Testing: 268 Janoshik reports across 126 products, 99.0% mean purity over the 202 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
+Testing: 271 Janoshik reports across 126 products, 99.01% mean purity over the 205 that state a figure, 93.844% to 99.99%, each hosted on the testing lab's domain. Shipping: from inside Canada, in Canadian dollars, with no customs step for a Canadian buyer. Time: the vendor has been answering publicly in its own forum threads since November 2021. All of it, itemised.
 
 ## A copper peptide is not assayed like a plain peptide
 
@@ -61,7 +61,7 @@ That spread is wider than on the single peptides, and the sensible response is t
 
 ## What the copper complex does not change
 
-It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 268 reports in this published set do.
+It does not change how you verify. The batch on the container still has to appear in a report, and the report still has to resolve on the testing laboratory's own portal rather than on the seller's server. All 271 reports in this published set do.
 
 It also does not change the discount. HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase.
 
@@ -74,7 +74,7 @@ The laboratory's accreditation tier is not published anywhere we could find. Tha
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 17, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How many GHK-Cu lab reports are published, and what do they show?
 Nine, across three sizes and batches including GHK05 to GHK10. All nine carry a purity figure, ranging 99.005% to 99.98% with an average of 99.62%.

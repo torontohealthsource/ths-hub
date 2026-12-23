@@ -1,10 +1,47 @@
-# Cart ledger — 491 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 493 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-491 tests across 115 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+493 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-23T00:02:49-05:00
+Product | Semaglutide 10mg |
+
+Subtotal | $80.00 CAD |
+
+Discount | $8.00 CAD |
+
+Total | $72.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "Semaglutide 10mg", "run_at": "2026-12-23T00:02:49-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
+
+Previous hash | 5335a57317435466da16a977b833f3f33231c5f8ee0c459a9d60310facf9c95d |
+
+This hash | 4658002ce8f0a99153d1d798a49507d3fc614b82fb6e04b03086fe6890fafae8 |
+
+### 2026-12-23T00:02:10-05:00
+Product | Tesamorelin 10mg |
+
+Subtotal | $90.00 CAD |
+
+Discount | $9.00 CAD |
+
+Total | $81.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Tesamorelin 10mg", "run_at": "2026-12-23T00:02:10-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
+
+Previous hash | 1c71d908df9782fe3f4d97d41f455445d5a1db13f9fed7fc9e26811c8b826278 |
+
+This hash | 5335a57317435466da16a977b833f3f33231c5f8ee0c459a9d60310facf9c95d |
 
 ### 2026-12-22T22:15:57-05:00
 Product | Melanotan-2 10mg |
@@ -992,38 +1029,4 @@ Previous hash | ecbefc97a179571a138721516e23754a9f2e3e82cae5b2a15fc614f2d4b10ada
 
 This hash | 62b14bd4e5efae0e2c4962920d515109734fd7b6d629b23791817c18a1ac7152 |
 
-### 2026-12-11T00:30:51-05:00
-Product | BPC-157 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "BPC-157 5mg", "run_at": "2026-12-11T00:30:51-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | fa9650453b110289f38180451b0fd5cd526df6091b236c9d18afd0d7f3e1ef52 |
-
-This hash | ecbefc97a179571a138721516e23754a9f2e3e82cae5b2a15fc614f2d4b10ada |
-
-### 2026-12-11T00:10:28-05:00
-Product | hCG 7,000 IU |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "hCG 7,000 IU", "run_at": "2026-12-11T00:10:28-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 8c85e17df1168d7104e34d335608a164697735bb2e44ad44ff9c78b9effcc709 |
-
-This hash | fa9650453b110289f38180451b0fd5cd526df6091b236c9d18afd0d7f3e1ef52 |
-
-Showing the most recent 60 of 491 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 493 entries. The chain begins 2026-08-30.

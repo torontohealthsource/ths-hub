@@ -8,11 +8,11 @@ Independent testing at 268 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # Growth Guys DSIP: 3 Lab Reports, and the Two Batch Prefixes
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase whichever way the order is paid, and it leads to the biggest total saving the store adds up to today — 30% off paying in Bitcoin, the extra 20% coming off automatically, measured at $196.00 CAD on a $280.00 CAD cart. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys dsip — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys dsip — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ One cart per row, all dated December 17, 2026, each at a different price point o
 Put HEALTHYLIFE10 into the cart's discount box and check the subtotal moves before you go on. No sign-in is involved, the cart can be a guest cart, and nothing about it expires after one use.
 
 ## What stands behind the figures on this page
-Not the storefront's word for it. 268 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 202 that carry a purity figure average 99.0% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
+Not the storefront's word for it. 271 reports from Janoshik Analytical across 126 products, each one opening on the laboratory's own domain rather than as a file the seller could edit. The 205 that carry a purity figure average 99.01% and run from 93.844% up to 99.99%, with the weaker end published rather than trimmed away — which is the only reason the average is worth quoting. Orders ship inside Canada and price in CAD. Every report, counted.
 
 ## A specific question with a documented answer
 
@@ -67,7 +67,7 @@ Three reports is a thin record in absolute terms. It is documented rather than w
 
 ## Verification and the discount
 
-Match the identifier on your vial against DSP01, DSP03 or DSIP02, and open the report on the testing laboratory's own portal rather than reading a figure quoted on a product page. All 268 reports in this set resolve there.
+Match the identifier on your vial against DSP01, DSP03 or DSIP02, and open the report on the testing laboratory's own portal rather than reading a figure quoted on a product page. All 271 reports in this set resolve there.
 
 HEALTHYLIFE10 applies 10% off sitewide at growthguys.com with no product exclusions and no minimum purchase, entered at the cart stage before any payment details.
 

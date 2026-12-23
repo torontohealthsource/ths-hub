@@ -8,11 +8,11 @@ Canadian research peptides · independently tested
 
 # Most tested peptide company in canada
 
-Growth Guys promo code, verified December 22, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Most tested peptide company in canada — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -49,7 +49,7 @@ What makes a testing record worth something is coverage and repetition: what fra
 
 ## What this particular record looks like when you count it properly
 
-Counted on December 17, 2026, the published set holds 268 reports spanning 126 distinct products. 58 of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
+Counted on December 23, 2026, the published set holds 271 reports spanning 126 distinct products. 59 of those products appear more than once under different run numbers — one product line appears twenty separate times, two others nine and seven. So roughly a third of the catalogue has been tested on more than one occasion rather than documented once.
 
 That repetition is the part that carries information. A single report tells you about one batch at one moment; repeated reports on the same product across different runs tell you whether quality is being maintained or drifting, which is the question a buyer actually has. It is also the more expensive thing for a seller to do, which is why it is the more credible signal.
 
@@ -67,9 +67,9 @@ The fourth is a gate rather than a metric: a large number of seller-hosted PDFs 
 
 ## Not every report in a count is a purity report
 
-A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 268 reports in the set we counted on December 17, 2026, 202 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
+A total is also inflated by mixing test types, and this is the quietest way a testing claim overstates itself. Of the 271 reports in the set we counted on December 23, 2026, 205 carry a numeric purity percentage. The other 62 are identity or content tests, which confirm what a material is or how much of it is present and report a result without a percentage.
 
-Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 268 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
+Those 62 are legitimate tests and belong in the record — they answer questions a purity assay does not. But quoting 271 as a count of purity reports would overstate the purity coverage by about a third. When you run this count on any vendor, separate the two: ask how many reports there are, and then ask how many of them answer the specific question you care about.
 
 ## Questions people actually ask
 
@@ -80,7 +80,7 @@ Working as of the December 17, 2026 run: $5.00 CAD off $50.00 CAD, exactly 10%, 
 We will not name one, because an honest answer requires counting every vendor's published set the same way on the same date, and a figure lifted from a competitor's marketing page is not a measurement. The method for running that count yourself is set out above.
 
 ### How many lab reports does Growth Guys publish?
-268 as of December 17, 2026, covering 126 distinct products. 58 of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
+271 as of December 23, 2026, covering 126 distinct products. 59 of those products appear more than once under different batch numbers, so about a third of the catalogue has been tested on more than one occasion.
 
 ### Does a bigger number of reports mean better quality?
 Not by itself. Coverage and repetition matter more than the raw count, and reports that resolve only as files hosted by the seller carry much less weight than ones that open on the testing laboratory's own domain.

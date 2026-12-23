@@ -8,11 +8,11 @@ Independent testing at 268 reports, a 93.844% floor nobody trimmed, and Canadian
 
 # Purity Is Not Sterility: What a Growth Guys Report Covers and What It Does Not
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys endotoxin — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys endotoxin — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,7 +39,7 @@ Every row above is its own cart, built on December 17, 2026 at a different value
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## What can be checked about this vendor
-Three things, none of which require trusting anyone. The testing: 268 reports covering 126 products, each hosted on the lab's own domain rather than the seller's, averaging 99.0% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
+Three things, none of which require trusting anyone. The testing: 271 reports covering 126 products, each hosted on the lab's own domain rather than the seller's, averaging 99.01% and ranging 93.844% to 99.99%. The logistics: orders leave from inside Canada and are priced in Canadian dollars, so there is no customs step and no conversion. The history: public vendor threads answerable since 2021. We counted every report, weaker results included.
 
 ## Two different questions, routinely conflated
 
@@ -51,7 +51,7 @@ An endotoxin assay asks something unrelated: whether bacterial residues are pres
 
 Each assay costs money and takes instrument time, so testing records are usually assembled around whichever question the seller or the laboratory considered worth answering for that batch. The result is that a published set is rarely uniform.
 
-In the Growth Guys set, 268 reports are published across 126 products and 202 of them carry a purity figure. That difference is the point: a report existing for a batch does not tell you which assays it contains. The only way to know is to open the document and read the headings.
+In the Growth Guys set, 271 reports are published across 126 products and 205 of them carry a purity figure. That difference is the point: a report existing for a batch does not tell you which assays it contains. The only way to know is to open the document and read the headings.
 
 ## How to read a report for this specifically
 

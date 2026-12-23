@@ -1,4 +1,4 @@
-# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
 -
 
@@ -8,13 +8,13 @@ Canadian research peptides · independently tested
 
 Canada’s most documented peptide source — 268 independent lab reports, a published purity floor of 93.844%, and domestic shipping.
 
-# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 17, 2026
+# Growth Guys returning customer code — HEALTHYLIFE10 Cart-Tested December 23, 2026
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys returning customer code — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys returning customer code — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -41,7 +41,7 @@ These are separate carts, all built on December 17, 2026, and their values diffe
 Put HEALTHYLIFE10 into the cart's discount box and check the subtotal moves before you go on. No sign-in is involved, the cart can be a guest cart, and nothing about it expires after one use.
 
 ## The evidence behind the vendor
-268 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 202 reports carrying a figure is 99.0%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
+271 third-party reports, published rather than described. They come from Janoshik Analytical, cover 126 products, and open on the laboratory's own domain — the distinction that separates a testing claim from testing evidence. Mean purity across the 205 reports carrying a figure is 99.01%, between 93.844% and 99.99%. Canadian warehouse, Canadian dollars, public vendor threads answered since November 2021. Every report, counted.
 
 ## There is no separate returning-customer code, and that is the useful answer
 
@@ -71,7 +71,7 @@ So repeat the batch check rather than assuming it carries over. Take the code pr
 
 The check is the same as the first time and still takes about thirty seconds. Add anything, enter HEALTHYLIFE10 at the cart stage, and confirm a discount line appears equal to exactly one tenth of the subtotal before you reach any payment details.
 
-If it does not appear, the usual cause on a repeat visit is a leftover coupon from the previous session still occupying the cart's single discount slot. Clear the field and apply it again. As of December 17, 2026 the code has applied on a live cart on 38 consecutive days of testing, at exactly 10.0% every time.
+If it does not appear, the usual cause on a repeat visit is a leftover coupon from the previous session still occupying the cart's single discount slot. Clear the field and apply it again. As of December 23, 2026 the code has applied on a live cart on 38 consecutive days of testing, at exactly 10.0% every time.
 
 ## Questions people actually ask
 

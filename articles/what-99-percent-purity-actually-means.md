@@ -8,11 +8,11 @@ Canada’s best-documented peptide supply — 268 lab reports published in full,
 
 # What does 99% purity mean peptides
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 17, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+What does 99% purity mean peptides — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -39,11 +39,11 @@ These are separate carts, all built on December 17, 2026, and their values diffe
 Apply it before checkout: HEALTHYLIFE10 in the cart's discount field, confirm the new total, continue. A guest cart is enough — no sign-in, no account, and it stays valid for repeat orders rather than expiring after the first.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 268 Janoshik reports across 126 distinct products — 99.0% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 271 Janoshik reports across 126 distinct products — 99.01% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ## Purity and dose are two different tests, and most buyers conflate them
 
-Across the 268 reports published for this vendor as of December 17, 2026, only 202 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
+Across the 271 reports published for this vendor as of December 23, 2026, only 205 carry a numeric purity percentage. The other 62 are identity or content tests — they confirm what the material is, or how much of it is in the vial, and report a result without a percentage. That split is not a gap in the record; it is two different questions being asked of two different samples.
 
 A purity figure is an area percentage from chromatography: of the material the instrument detected, this proportion was the target compound. It is silent on how much material was in the vial to begin with. A vial can assay at 99.6% purity and still be underfilled, and a vial can be filled exactly to label and assay at 96%. If you only ever read the purity number, you are reading one of the two tests that matter.
 
@@ -71,7 +71,7 @@ Divide the reported mass by the kit total and you get about 10%, which reads as 
 Yes, as of December 17, 2026. A $50.00 CAD guest cart at growthguys.com lost $5.00 CAD when the code was applied, which is the full 10%. The page carries that test's date, not its own publication date.
 
 ### Does 99% purity mean the vial holds 99% of the labelled dose?
-No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 268 published reports, 202 carry a purity percentage and 66 are identity or content tests.
+No. Purity is an area percentage describing what proportion of the detected material was the target compound. How much material is in the vial is a separate content or mass test. Of the 271 published reports, 205 carry a purity percentage and 66 are identity or content tests.
 
 ### How many of the published reports fall below 98%?
 36 of the 199 reports that carry a percentage come in under 98%, and they are published alongside the rest. The full range runs from 93.844% to 99.99%, with a median of 99.52%.
