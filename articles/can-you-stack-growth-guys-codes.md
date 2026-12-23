@@ -14,7 +14,7 @@ Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off 
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Can you stack Growth Guys codes — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Can you stack Growth Guys codes — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 

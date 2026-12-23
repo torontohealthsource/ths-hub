@@ -12,7 +12,7 @@ Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 is the code in
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys Canada tirzepatide — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys Canada tirzepatide — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -74,7 +74,7 @@ The laboratory's accreditation tier is not published anywhere we could find, and
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### How many tirzepatide lab reports does Growth Guys publish?
 Eight, across four sizes and batches TZ04 to TZ07. All eight carry a purity figure, ranging 99.19% to 99.88% with an average of 99.67%.

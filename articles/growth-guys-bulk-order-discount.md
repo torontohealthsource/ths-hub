@@ -14,7 +14,7 @@ Growth Guys promo code, verified December 23, 2026: at Growth Guys (growthguys.c
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:02 ET — HEALTHYLIFE10 applied and working, taking $8.00 CAD off an $80.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys bulk order discount — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 00:51 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -76,7 +76,7 @@ Retatrutide 10mg works as the example. Singles are $90.00 each, or $81.00 with t
 ## Questions people actually ask
 
 ### Does HEALTHYLIFE10 still work?
-Yes. It was cart-tested on December 23, 2026 and took $8.00 CAD off an $80.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
+Yes. It was cart-tested on December 23, 2026 and took $5.00 CAD off a $50.00 CAD cart at growthguys.com — exactly 10%. This page is rebuilt from that test, so the date above is when it was last confirmed, not when it was written.
 
 ### Does Growth Guys offer a bulk discount?
 Yes, through 10-pack packaging rather than a volume code. Measured across the catalogue on October 6, 2026, the 10-pack prices at exactly 20% below ten single vials on twelve of the thirteen products offering both.

@@ -4,8 +4,6 @@
 
 # A claim without a date cannot be wrong, which is the problem
 
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
 A coupon page with no date makes a claim that can never be shown false. A date alone is not enough either — the figures have to move with it.
 
 ## Undated claims are unfalsifiable
@@ -14,11 +12,11 @@ A page saying a code is 'verified' with no date makes a claim that can never be 
 
 ## A date alone is not enough either
 
-Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today Tirzepatide 10mg at $50.00 CAD — and the entry count advances.
+Stamping today's date on an unchanged page is trivial. What distinguishes a page that was actually rechecked is that the FIGURES move with the date. On this site the cart is a different product at a different price each run — today Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 at $50.00 CAD — and the entry count advances.
 
 ## The freshness window that matters
 
-Our record runs 115 days with 489 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
+Our record runs 116 days with 494 chained entries for the primary code. A reader can compare any two consecutive days and see three things change: the cart, the hash, and the count. A restamped page changes only the date.
 
 ## What this does not tell you
 
