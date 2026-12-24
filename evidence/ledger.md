@@ -1,10 +1,47 @@
-# Cart ledger — 496 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 498 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-496 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+498 tests across 117 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-24T00:01:59-05:00
+Product | LL-37 10mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "LL-37 10mg", "run_at": "2026-12-24T00:01:59-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | 20eb48631aa330f2b8e0f8e97cc542821b5683d0c9dc86a7c6ff948b2fd97a4d |
+
+This hash | bd4e2412d5679c51a59a3ba309c4c11fcfdc45955615668562a4b7e980463114 |
+
+### 2026-12-24T00:01:33-05:00
+Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-24T00:01:33-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 99fcbbfa4342de5f61fd7597034e5052f42c7204906741203ac9778c85201320 |
+
+This hash | 20eb48631aa330f2b8e0f8e97cc542821b5683d0c9dc86a7c6ff948b2fd97a4d |
 
 ### 2026-12-23T22:16:02-05:00
 Product | Eloralintide 10mg |
@@ -992,38 +1029,4 @@ Previous hash | 93dfffaf760b16d1ff35d4352822fca440daf7ef9891715a8b5e9e6b7791889a
 
 This hash | 7dfc7e5a1bd69ea15d019c0ded0b6236c69e9270c9f4bcc808910c288e84aa4b |
 
-### 2026-12-12T00:11:32-05:00
-Product | Telmisartan 40mg Tablets |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Telmisartan 40mg Tablets", "run_at": "2026-12-12T00:11:32-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | cbb796cd0562a1738cdc4c7845071c1b5b52f4176e2dcfce024ac237371ead6a |
-
-This hash | 93dfffaf760b16d1ff35d4352822fca440daf7ef9891715a8b5e9e6b7791889a |
-
-### 2026-12-12T00:11:03-05:00
-Product | Orforglipron 6mg Tablets |
-
-Subtotal | $175.00 CAD |
-
-Discount | $17.50 CAD |
-
-Total | $157.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-12T00:11:03-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
-
-Previous hash | b517f44444325b28909063ba164407046a3a61c87cc8d5a17a04c27226990fc1 |
-
-This hash | cbb796cd0562a1738cdc4c7845071c1b5b52f4176e2dcfce024ac237371ead6a |
-
-Showing the most recent 60 of 496 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 498 entries. The chain begins 2026-08-30.
