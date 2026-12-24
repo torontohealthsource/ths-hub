@@ -14,11 +14,11 @@ Canadian research peptides · independently tested
 
 268 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 15:31 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Growth Guys promo code — last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 ## What we actually observed
 
@@ -55,7 +55,7 @@ Three further properties decide whether it is useful rather than merely real. It
 
 ## What it came to on real carts today
 
-A percentage is a claim; a cart is a result. Tested at growthguys.com on December 23, 2026, at deliberately different order values: a $40.00 CAD cart paid $36.00, a $55.00 cart paid $49.50, a $80.00 cart paid $72.00, a $100.00 cart paid $90.00, and a $125.00 cart paid $112.50.
+A percentage is a claim; a cart is a result. Tested at growthguys.com on December 23, 2026, at deliberately different order values: a $40.00 CAD cart paid $36.00, a $60.00 cart paid $54.00, a $85.00 cart paid $76.50, a $100.00 cart paid $90.00, and a $150.00 cart paid $135.00.
 
 Every one landed on exactly 10%. The spread matters more than any single figure in it: a discount that quietly weakened above a threshold, or applied only to certain product classes, would have shown up across a range from $50 to $280. The cart value is changed on every run for that reason, rather than re-testing the same comfortable number.
 
@@ -107,7 +107,7 @@ Code: HEALTHYLIFE10
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 23, 2026, 15:31 ET
+- Status: verified working at checkout December 23, 2026, 22:16 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 

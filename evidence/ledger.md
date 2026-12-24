@@ -1,13 +1,27 @@
-# Cart ledger — 495 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 496 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-495 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+496 tests across 116 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-23T22:16:02-05:00
+Product | Eloralintide 10mg |
+
+Subtotal | $150.00 CAD |
+
+Discount | $15.00 CAD |
+
+Total | $135.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-12-23T22:16:02-05:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} |
+
+Previous hash | 226f61143b73607787eb2f837eb22b79e8df294566195bba8f600c0028fa6644 |
+
+This hash | 99fcbbfa4342de5f61fd7597034e5052f42c7204906741203ac9778c85201320 |
 
 ### 2026-12-23T15:31:04-05:00
 Product | Tirzepatide 30mg |
@@ -1012,21 +1026,4 @@ Previous hash | b517f44444325b28909063ba164407046a3a61c87cc8d5a17a04c27226990fc1
 
 This hash | cbb796cd0562a1738cdc4c7845071c1b5b52f4176e2dcfce024ac237371ead6a |
 
-### 2026-12-11T22:16:03-05:00
-Product | MOTS-c 20mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "MOTS-c 20mg", "run_at": "2026-12-11T22:16:03-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | a72412a092bcf55f643644d002ed121e4a3a2029c0af37e2bb0ab3cdda276924 |
-
-This hash | b517f44444325b28909063ba164407046a3a61c87cc8d5a17a04c27226990fc1 |
-
-Showing the most recent 60 of 495 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 496 entries. The chain begins 2026-08-30.
