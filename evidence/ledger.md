@@ -1,13 +1,27 @@
-# Cart ledger — 498 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 499 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-498 tests across 117 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+499 tests across 117 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-24T00:28:29-05:00
+Product | Cardiogen 20mg |
+
+Subtotal | $50.00 CAD |
+
+Discount | $5.00 CAD |
+
+Total | $45.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-24T00:28:29-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
+
+Previous hash | bd4e2412d5679c51a59a3ba309c4c11fcfdc45955615668562a4b7e980463114 |
+
+This hash | 374c85d6b633983078478e45b1a24f053adb88eb52b1e8e24cc4a3ee4a529fe2 |
 
 ### 2026-12-24T00:01:59-05:00
 Product | LL-37 10mg |
@@ -1012,21 +1026,4 @@ Previous hash | 7dfc7e5a1bd69ea15d019c0ded0b6236c69e9270c9f4bcc808910c288e84aa4b
 
 This hash | 6ace7eea5a71cfbdb0055a3d31e5cf13e4d09dcd6e898217f363ba43974f52d0 |
 
-### 2026-12-12T00:49:16-05:00
-Product | Cardiogen 20mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-12T00:49:16-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 93dfffaf760b16d1ff35d4352822fca440daf7ef9891715a8b5e9e6b7791889a |
-
-This hash | 7dfc7e5a1bd69ea15d019c0ded0b6236c69e9270c9f4bcc808910c288e84aa4b |
-
-Showing the most recent 60 of 498 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 499 entries. The chain begins 2026-08-30.
