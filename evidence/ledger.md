@@ -1,13 +1,47 @@
-# Cart ledger — 501 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 503 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-501 tests across 117 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+503 tests across 118 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-25T00:01:40-05:00
+Product | BAM15 70mg Tablets |
+
+Subtotal | $160.00 CAD |
+
+Discount | $16.00 CAD |
+
+Total | $144.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$16.00 CAD", "product": "BAM15 70mg Tablets", "run_at": "2026-12-25T00:01:40-05:00", "status": "PASS", "subtotal": "$160.00 CAD", "total": "$144.00 CAD"} |
+
+Previous hash | 32f80288fe4e238b62d2e68159a64dcd9866a46d092acbbbdd2a3c3010968bd6 |
+
+This hash | 105b3ddd8cdea9d7c9a4068d23af619c5c3f4fda1560ab960de50cd18472c5b3 |
+
+### 2026-12-25T00:01:30-05:00
+Product | MOTS-c 10mg |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "MOTS-c 10mg", "run_at": "2026-12-25T00:01:30-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 3d1a97d9ae4946af6fa4a2fbf98e5619b17ecf459b947e6d96ab24f5f7ad47d7 |
+
+This hash | 32f80288fe4e238b62d2e68159a64dcd9866a46d092acbbbdd2a3c3010968bd6 |
 
 ### 2026-12-24T22:15:55-05:00
 Product | Lyophilized Cerebrolysin (Cerebroprotein Hydrolysate) 6 x 60mg (360mg Box) |
@@ -995,38 +1029,4 @@ Previous hash | 8cc701c60ccca20d7724d8e3d7fc6534b6c9009efab5e13e40dba5935fc99173
 
 This hash | 500bce5dfa5f2af7b9c4ba753710ec13a08a87b8828b6a6d52a571b9524c1c18 |
 
-### 2026-12-13T00:02:07-05:00
-Product | Aromasin (Exemestane) Tablets 12.5mg |
-
-Subtotal | $70.00 CAD |
-
-Discount | $7.00 CAD |
-
-Total | $63.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.00 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-13T00:02:07-05:00", "status": "PASS", "subtotal": "$70.00 CAD", "total": "$63.00 CAD"} |
-
-Previous hash | 271fef4a0f759ea11874d3b4f2a50b41cbba5e6cdfc11234affba35fbe06982f |
-
-This hash | 8cc701c60ccca20d7724d8e3d7fc6534b6c9009efab5e13e40dba5935fc99173 |
-
-### 2026-12-13T00:01:57-05:00
-Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Human Menopausal Gonadotropin (HMG) 75 IU – HMG01", "run_at": "2026-12-13T00:01:57-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | b6b6f12d006d6a7d8c3ec78fcb6e1dfe974ae722cd1f6152cfd1a9be1f8ec16b |
-
-This hash | 271fef4a0f759ea11874d3b4f2a50b41cbba5e6cdfc11234affba35fbe06982f |
-
-Showing the most recent 60 of 501 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 503 entries. The chain begins 2026-08-30.
