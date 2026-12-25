@@ -1,13 +1,47 @@
-# Cart ledger — 503 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 505 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-503 tests across 118 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+505 tests across 118 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-25T15:31:16-05:00
+Product | Retatrutide 60mg |
+
+Subtotal | $225.00 CAD |
+
+Discount | $22.50 CAD |
+
+Total | $202.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$22.50 CAD", "product": "Retatrutide 60mg", "run_at": "2026-12-25T15:31:16-05:00", "status": "PASS", "subtotal": "$225.00 CAD", "total": "$202.50 CAD"} |
+
+Previous hash | f6af5d12f361aab2b0012dd17ca206536dfa466ca0736803d1d2364a5df8f129 |
+
+This hash | b77c368fdd4eb86cf191fa87576f9b8f735854b16eb7f8b0efeb97e124a29768 |
+
+### 2026-12-25T00:45:24-05:00
+Product | GHK-Cu 100mg |
+
+Subtotal | $55.00 CAD |
+
+Discount | $5.50 CAD |
+
+Total | $49.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "GHK-Cu 100mg", "run_at": "2026-12-25T00:45:24-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
+
+Previous hash | 105b3ddd8cdea9d7c9a4068d23af619c5c3f4fda1560ab960de50cd18472c5b3 |
+
+This hash | f6af5d12f361aab2b0012dd17ca206536dfa466ca0736803d1d2364a5df8f129 |
 
 ### 2026-12-25T00:01:40-05:00
 Product | BAM15 70mg Tablets |
@@ -995,38 +1029,4 @@ Previous hash | c28b1c710939d44b5fedcf6423c37d6e37a370565ec3bd106254ff4e12106d60
 
 This hash | d3d2485da4e64106f0330f6cd6cc13db5f56194bf85df7701f40e9753a31b101 |
 
-### 2026-12-13T15:31:02-05:00
-Product | TB-500 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "TB-500 5mg", "run_at": "2026-12-13T15:31:02-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 500bce5dfa5f2af7b9c4ba753710ec13a08a87b8828b6a6d52a571b9524c1c18 |
-
-This hash | c28b1c710939d44b5fedcf6423c37d6e37a370565ec3bd106254ff4e12106d60 |
-
-### 2026-12-13T00:40:25-05:00
-Product | 5-Amino-1MQ 50mg Tablets |
-
-Subtotal | $90.00 CAD |
-
-Discount | $9.00 CAD |
-
-Total | $81.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "5-Amino-1MQ 50mg Tablets", "run_at": "2026-12-13T00:40:25-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
-
-Previous hash | 8cc701c60ccca20d7724d8e3d7fc6534b6c9009efab5e13e40dba5935fc99173 |
-
-This hash | 500bce5dfa5f2af7b9c4ba753710ec13a08a87b8828b6a6d52a571b9524c1c18 |
-
-Showing the most recent 60 of 503 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 505 entries. The chain begins 2026-08-30.
