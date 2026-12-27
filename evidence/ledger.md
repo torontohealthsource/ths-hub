@@ -1,13 +1,47 @@
-# Cart ledger — 512 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 514 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-512 tests across 120 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+514 tests across 120 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-27T15:31:21-05:00
+Product | Semax / Selank Blend 6mg/6mg |
+
+Subtotal | $45.00 CAD |
+
+Discount | $4.50 CAD |
+
+Total | $40.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.50 CAD", "product": "Semax / Selank Blend 6mg/6mg", "run_at": "2026-12-27T15:31:21-05:00", "status": "PASS", "subtotal": "$45.00 CAD", "total": "$40.50 CAD"} |
+
+Previous hash | be4dabdbae5a2a0637eb516e7365fe9c6a8c7cfc7822427b001c137710d6cf95 |
+
+This hash | d7bff248d00a8890054adffb37eea20b67c723a3670e4bf034773c83c4c73e40 |
+
+### 2026-12-27T00:22:04-05:00
+Product | BPC-157 / TB-500 Blend 5mg/5mg |
+
+Subtotal | $45.00 CAD |
+
+Discount | $4.50 CAD |
+
+Total | $40.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.50 CAD", "product": "BPC-157 / TB-500 Blend 5mg/5mg", "run_at": "2026-12-27T00:22:04-05:00", "status": "PASS", "subtotal": "$45.00 CAD", "total": "$40.50 CAD"} |
+
+Previous hash | e67214c7c59469124c58f1da5581a2bbfa4b689d7ade486a22d54016b71be5fa |
+
+This hash | be4dabdbae5a2a0637eb516e7365fe9c6a8c7cfc7822427b001c137710d6cf95 |
 
 ### 2026-12-27T00:01:56-05:00
 Product | Thymosin Alpha-1 12.5mg |
@@ -995,38 +1029,4 @@ Previous hash | e4061d11515149e00bd56681be6fc565b69c3a1bf6c820f501a77401228573d2
 
 This hash | 330b5e2286c6cbbb0eb2836347b78aba0d124434fe4f967841460327abf2a830 |
 
-### 2026-12-15T00:53:23-05:00
-Product | Retatrutide 60mg |
-
-Subtotal | $300.00 CAD |
-
-Discount | $30.00 CAD |
-
-Total | $270.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$30.00 CAD", "product": "Retatrutide 60mg", "run_at": "2026-12-15T00:53:23-05:00", "status": "PASS", "subtotal": "$300.00 CAD", "total": "$270.00 CAD"} |
-
-Previous hash | 94e7efe364a57cf666ee0799c382e688161d300d436520f39e6529fc94e87faa |
-
-This hash | e4061d11515149e00bd56681be6fc565b69c3a1bf6c820f501a77401228573d2 |
-
-### 2026-12-15T00:01:47-05:00
-Product | Sermorelin 10mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2026-12-15T00:01:47-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | ee831ad10670209d5bec48a7f5506e64e441a78a29d6f7678abbeb628331758e |
-
-This hash | 94e7efe364a57cf666ee0799c382e688161d300d436520f39e6529fc94e87faa |
-
-Showing the most recent 60 of 512 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 514 entries. The chain begins 2026-08-30.
