@@ -1,18 +1,18 @@
-# Assay reports — 271 published, 37 below 98% | Toronto Health Source
+# Assay reports — 272 published, 37 below 98% | Toronto Health Source
 
 # The assay record
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-271 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+272 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 271 |
+Reports published | 272 |
 
-Stating a purity figure | 205 |
+Stating a purity figure | 206 |
 
 Average purity | 99.01% |
 
@@ -20,7 +20,7 @@ Below 98% | 37 |
 
 Lowest on record | 93.844% |
 
-Distinct products covered | 126 |
+Distinct products covered | 127 |
 
 A published set containing only strong results has been filtered, and a filtered set
 tells you about the filter rather than about the products. The
@@ -38,6 +38,8 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+Adamax 10mg | ADA01 | 98.61% | 2026-10-27 |
 
 Tirzepatide 10mg | TZ08 | 99.77% | 2026-12-15 |
 
@@ -197,7 +199,5 @@ Melanotan-2 10mg | MT204 | 99.74% | 2026-07-03 |
 
 DSIP | DSIP02 | 99.51% | 2026-06-19 |
 
-Semax 10mg | SEM04 | 99.317% | 2026-07-03 |
-
-Showing 80 of 271 reports. Last
-harvested 2026-12-19.
+Showing 80 of 272 reports. Last
+harvested 2026-12-26.

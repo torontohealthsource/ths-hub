@@ -1,13 +1,47 @@
-# Cart ledger — 508 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 510 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-508 tests across 119 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+510 tests across 119 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-26T22:16:01-05:00
+Product | KLOW Blend 80mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "KLOW Blend 80mg", "run_at": "2026-12-26T22:16:01-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | bf8cd873368aecd70fa4b4a3aea0a9d2bdc1f88407c4035a22ec7b4c7bbac35b |
+
+This hash | 6f31bfc83501398538b6046e205fe671913a99c9134ba597e8e79ebdcdec0040 |
+
+### 2026-12-26T00:25:03-05:00
+Product | Lyophilized Cerebrolysin (Cerebroprotein Hydrolysate) 6 x 60mg (360mg Box) |
+
+Subtotal | $93.75 CAD |
+
+Discount | $9.37 CAD |
+
+Total | $84.38 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.37 CAD", "product": "Lyophilized Cerebrolysin (Cerebroprotein Hydrolysate) 6 x 60mg (360mg Box)", "run_at": "2026-12-26T00:25:03-05:00", "status": "PASS", "subtotal": "$93.75 CAD", "total": "$84.38 CAD"} |
+
+Previous hash | 21ab3198a7c214bd9d81dc5ced704901ccae909a9ae4bf3c976d653328277dff |
+
+This hash | bf8cd873368aecd70fa4b4a3aea0a9d2bdc1f88407c4035a22ec7b4c7bbac35b |
 
 ### 2026-12-26T00:02:05-05:00
 Product | hCG 7,000 IU |
@@ -995,38 +1029,4 @@ Previous hash | fdc0cd949455892e59345d22ea390a749c0791895b2ae5f2fd8425d6b2f1567e
 
 This hash | 8e4d1934f7b2398eee76026606a9560cc8b4ebacc4244741f7e8e16800b287ba |
 
-### 2026-12-14T15:31:15-05:00
-Product | CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg |
-
-Subtotal | $75.00 CAD |
-
-Discount | $7.50 CAD |
-
-Total | $67.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "CJC-1295 no DAC + Ipamorelin Blend 5mg/5mg", "run_at": "2026-12-14T15:31:15-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
-
-Previous hash | bc87f6a5b3e94730fef94c622d2d5bc97fcaf4d5f07834f77c9a2f7ebc8697bd |
-
-This hash | fdc0cd949455892e59345d22ea390a749c0791895b2ae5f2fd8425d6b2f1567e |
-
-### 2026-12-14T00:35:01-05:00
-Product | FOXO4-DRI 10mg |
-
-Subtotal | $80.00 CAD |
-
-Discount | $8.00 CAD |
-
-Total | $72.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.00 CAD", "product": "FOXO4-DRI 10mg", "run_at": "2026-12-14T00:35:01-05:00", "status": "PASS", "subtotal": "$80.00 CAD", "total": "$72.00 CAD"} |
-
-Previous hash | a73b3874ffdec737c76e02fbf1dd1612be9373e9b292aa172f437c3cbbaa8662 |
-
-This hash | bc87f6a5b3e94730fef94c622d2d5bc97fcaf4d5f07834f77c9a2f7ebc8697bd |
-
-Showing the most recent 60 of 508 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 510 entries. The chain begins 2026-08-30.
