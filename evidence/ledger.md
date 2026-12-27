@@ -1,13 +1,47 @@
-# Cart ledger — 510 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 512 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-510 tests across 119 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+512 tests across 120 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-27T00:01:56-05:00
+Product | Thymosin Alpha-1 12.5mg |
+
+Subtotal | $52.50 CAD |
+
+Discount | $5.25 CAD |
+
+Total | $47.25 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.25 CAD", "product": "Thymosin Alpha-1 12.5mg", "run_at": "2026-12-27T00:01:56-05:00", "status": "PASS", "subtotal": "$52.50 CAD", "total": "$47.25 CAD"} |
+
+Previous hash | 6a899114210d083456e7e0a7a4928ef4e3be685ca6eb4d7cd11b376602ddf155 |
+
+This hash | e67214c7c59469124c58f1da5581a2bbfa4b689d7ade486a22d54016b71be5fa |
+
+### 2026-12-27T00:01:37-05:00
+Product | Aromasin (Exemestane) Tablets 12.5mg |
+
+Subtotal | $52.50 CAD |
+
+Discount | $5.25 CAD |
+
+Total | $47.25 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.25 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-27T00:01:37-05:00", "status": "PASS", "subtotal": "$52.50 CAD", "total": "$47.25 CAD"} |
+
+Previous hash | 6f31bfc83501398538b6046e205fe671913a99c9134ba597e8e79ebdcdec0040 |
+
+This hash | 6a899114210d083456e7e0a7a4928ef4e3be685ca6eb4d7cd11b376602ddf155 |
 
 ### 2026-12-26T22:16:01-05:00
 Product | KLOW Blend 80mg |
@@ -995,38 +1029,4 @@ Previous hash | ee831ad10670209d5bec48a7f5506e64e441a78a29d6f7678abbeb628331758e
 
 This hash | 94e7efe364a57cf666ee0799c382e688161d300d436520f39e6529fc94e87faa |
 
-### 2026-12-15T00:01:38-05:00
-Product | TB-500 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "TB-500 5mg", "run_at": "2026-12-15T00:01:38-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 8e4d1934f7b2398eee76026606a9560cc8b4ebacc4244741f7e8e16800b287ba |
-
-This hash | ee831ad10670209d5bec48a7f5506e64e441a78a29d6f7678abbeb628331758e |
-
-### 2026-12-14T22:16:00-05:00
-Product | CJC-1295 no DAC 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "CJC-1295 no DAC 10mg", "run_at": "2026-12-14T22:16:00-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | fdc0cd949455892e59345d22ea390a749c0791895b2ae5f2fd8425d6b2f1567e |
-
-This hash | 8e4d1934f7b2398eee76026606a9560cc8b4ebacc4244741f7e8e16800b287ba |
-
-Showing the most recent 60 of 510 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 512 entries. The chain begins 2026-08-30.
