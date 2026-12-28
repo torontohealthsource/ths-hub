@@ -16,9 +16,9 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 27, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $4.50 CAD off a $45.00 CAD cart (Semax / Selank Blend 6mg/6mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 27, 2026 (today), 22:16 ET — HEALTHYLIFE10 applied and working, taking $3.75 CAD off a $37.50 CAD cart (Selank 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 5 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 27, 2026: $45.00 CAD became $40.50 CAD, exactly $4.50 CAD off. That test is entry number 514 in a series running 120 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 27, 2026: $37.50 CAD became $33.75 CAD, exactly $3.75 CAD off. That test is entry number 515 in a series running 120 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -49,13 +49,13 @@ Checked | December 27, 2026 |
 
 Code | HEALTHYLIFE10 |
 
-Product in the cart | Semax / Selank Blend 6mg/6mg |
+Product in the cart | Selank 10mg |
 
-Subtotal | $45.00 CAD |
+Subtotal | $37.50 CAD |
 
-Discount applied | $4.50 CAD |
+Discount applied | $3.75 CAD |
 
-Total | $40.50 CAD |
+Total | $33.75 CAD |
 
 Rate | exactly 10.0% |
 
@@ -63,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 514 of 514, chained to the one before it |
+Entry in the series | number 515 of 515, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no
@@ -212,11 +212,11 @@ the evidence index.
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $4.50 CAD off a $45.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $3.75 CAD off a $37.50 CAD cart)
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 27, 2026, 15:31 ET
+- Status: verified working at checkout December 27, 2026, 22:16 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

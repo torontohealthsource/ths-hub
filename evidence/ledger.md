@@ -1,13 +1,30 @@
-# Cart ledger — 514 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 515 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-514 tests across 120 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+515 tests across 120 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-27T22:16:11-05:00
+Product | Selank 10mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "Selank 10mg", "run_at": "2026-12-27T22:16:11-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | d7bff248d00a8890054adffb37eea20b67c723a3670e4bf034773c83c4c73e40 |
+
+This hash | 14166f9c81385c7d1ad606a735991ce067b1f540079f972d7806d49c9ca6e596 |
 
 ### 2026-12-27T15:31:21-05:00
 Product | Semax / Selank Blend 6mg/6mg |
@@ -1012,21 +1029,4 @@ Previous hash | 330b5e2286c6cbbb0eb2836347b78aba0d124434fe4f967841460327abf2a830
 
 This hash | 45626e6277ba83dcc58d43531f9a4bce04484717574067de16e673806f426664 |
 
-### 2026-12-15T15:31:05-05:00
-Product | MOTS-c 40mg |
-
-Subtotal | $120.00 CAD |
-
-Discount | $12.00 CAD |
-
-Total | $108.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-15T15:31:05-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
-
-Previous hash | e4061d11515149e00bd56681be6fc565b69c3a1bf6c820f501a77401228573d2 |
-
-This hash | 330b5e2286c6cbbb0eb2836347b78aba0d124434fe4f967841460327abf2a830 |
-
-Showing the most recent 60 of 514 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 515 entries. The chain begins 2026-08-30.
