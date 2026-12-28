@@ -1,13 +1,47 @@
-# Cart ledger — 517 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 519 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-517 tests across 121 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+519 tests across 121 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-28T15:31:15-05:00
+Product | KLOW Blend 80mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "KLOW Blend 80mg", "run_at": "2026-12-28T15:31:15-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 8ac4469686be74f2621c2d95a4929a7905abf3d11549c37dcd0a22a98f326c4a |
+
+This hash | deac953b7acccaf329c5cf88819c65905800eabd2b05d165beead225882de73a |
+
+### 2026-12-28T00:30:25-05:00
+Product | ARA-290 10mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "ARA-290 10mg", "run_at": "2026-12-28T00:30:25-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | a32c8b1b5fa922ac0694d10beff72e3b3c211c1a894d50773cd6d41738b1fbf7 |
+
+This hash | 8ac4469686be74f2621c2d95a4929a7905abf3d11549c37dcd0a22a98f326c4a |
 
 ### 2026-12-28T00:02:17-05:00
 Product | Semaglutide 10mg |
@@ -995,38 +1029,4 @@ Previous hash | cc93e42f1c628d58c96e9be4a448417c6b52e1acff0f7531046d710c254ecdf6
 
 This hash | cf08a838e0326fa1f6c1bbb230c6388a950ba536cca0777c3b25cbff49456e4a |
 
-### 2026-12-16T00:54:40-05:00
-Product | Kisspeptin 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Kisspeptin 5mg", "run_at": "2026-12-16T00:54:40-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 117c52fc805b318a614059a22ac6200d785b32f43e8a9d703b6b648452437cff |
-
-This hash | cc93e42f1c628d58c96e9be4a448417c6b52e1acff0f7531046d710c254ecdf6 |
-
-### 2026-12-16T00:02:06-05:00
-Product | Mazdutide 10mg |
-
-Subtotal | $100.00 CAD |
-
-Discount | $10.00 CAD |
-
-Total | $90.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.00 CAD", "product": "Mazdutide 10mg", "run_at": "2026-12-16T00:02:06-05:00", "status": "PASS", "subtotal": "$100.00 CAD", "total": "$90.00 CAD"} |
-
-Previous hash | 2aa7da51d1d99a9bc7edb72c49aa0bc41c8276d1a7378892d7b050a07415b6c7 |
-
-This hash | 117c52fc805b318a614059a22ac6200d785b32f43e8a9d703b6b648452437cff |
-
-Showing the most recent 60 of 517 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 519 entries. The chain begins 2026-08-30.

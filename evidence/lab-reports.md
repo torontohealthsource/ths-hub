@@ -39,6 +39,8 @@ worth making.
 
 Product | Batch | Purity | Tested |
 
+Human Chorionic Gonadotropin (hCG) 8500iu | HCG07-2 | not stated | 2026-07-26 |
+
 Adamax 10mg | ADA01 | 98.61% | 2026-10-27 |
 
 Tirzepatide 10mg | TZ08 | 99.77% | 2026-12-15 |
@@ -151,8 +153,6 @@ Thymosin Alpha-1 12.5mg | TA03 | 99.74% | 2026-08-07 |
 
 Eloralintide 10mg | ELO01 | 99.54% | 2026-08-07 |
 
-Human Chorionic Gonadotropin 8500iu | HCG07 | not stated | 2026-07-10 |
-
 hCG 18,000iu | HCG08 | not stated | 2026-07-10 |
 
 Ipamorelin 10mg | IPA04 | 99.88% | 2026-08-07 |
@@ -200,4 +200,4 @@ Melanotan-2 10mg | MT204 | 99.74% | 2026-07-03 |
 DSIP | DSIP02 | 99.51% | 2026-06-19 |
 
 Showing 80 of 272 reports. Last
-harvested 2026-12-26.
+harvested 2026-12-28.
