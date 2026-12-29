@@ -1,13 +1,30 @@
-# Cart ledger — 519 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 520 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-519 tests across 121 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+520 tests across 121 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-28T22:16:01-05:00
+Product | Glutathione 1500mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "Glutathione 1500mg", "run_at": "2026-12-28T22:16:01-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | deac953b7acccaf329c5cf88819c65905800eabd2b05d165beead225882de73a |
+
+This hash | ea12a19175b1e6e87c7eb0d9ccaf0afe66c4298ab2ce97a97f9006ba0eb3be7c |
 
 ### 2026-12-28T15:31:15-05:00
 Product | KLOW Blend 80mg |
@@ -1012,21 +1029,4 @@ Previous hash | cf08a838e0326fa1f6c1bbb230c6388a950ba536cca0777c3b25cbff49456e4a
 
 This hash | 1f51749d5cf8a57d68c6f6b95ddd486fb47d5b65db9e4c9602d4daff557e8304 |
 
-### 2026-12-16T15:30:58-05:00
-Product | BPC-157 10mg |
-
-Subtotal | $60.00 CAD |
-
-Discount | $6.00 CAD |
-
-Total | $54.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-16T15:30:58-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
-
-Previous hash | cc93e42f1c628d58c96e9be4a448417c6b52e1acff0f7531046d710c254ecdf6 |
-
-This hash | cf08a838e0326fa1f6c1bbb230c6388a950ba536cca0777c3b25cbff49456e4a |
-
-Showing the most recent 60 of 519 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 520 entries. The chain begins 2026-08-30.
