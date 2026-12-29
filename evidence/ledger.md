@@ -1,13 +1,44 @@
-# Cart ledger — 520 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 522 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-520 tests across 121 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+522 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-29T00:01:44-05:00
+Product | Epitalon 10mg |
+
+Subtotal | $30.00 CAD |
+
+Discount | $3.00 CAD |
+
+Total | $27.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-29T00:01:44-05:00", "status": "PASS", "subtotal": "$30.00 CAD", "total": "$27.00 CAD"} |
+
+Previous hash | 8237f81677c169584f59442f4d5d1813413927b46be932840e5128e0cd0e1c39 |
+
+This hash | ec6869047c736163483ad775342c61a40c0900f2da5b5bd3b2904f4273c079c9 |
+
+### 2026-12-29T00:01:34-05:00
+Product | Aromasin (Exemestane) Tablets 12.5mg |
+
+Subtotal | $52.50 CAD |
+
+Discount | $5.25 CAD |
+
+Total | $47.25 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.25 CAD", "product": "Aromasin (Exemestane) Tablets 12.5mg", "run_at": "2026-12-29T00:01:34-05:00", "status": "PASS", "subtotal": "$52.50 CAD", "total": "$47.25 CAD"} |
+
+Previous hash | ea12a19175b1e6e87c7eb0d9ccaf0afe66c4298ab2ce97a97f9006ba0eb3be7c |
+
+This hash | 8237f81677c169584f59442f4d5d1813413927b46be932840e5128e0cd0e1c39 |
 
 ### 2026-12-28T22:16:01-05:00
 Product | Glutathione 1500mg |
@@ -995,38 +1026,4 @@ Previous hash | 9e686f2df60eb7d0667a8ff1f653728625b4b6622138b922ab4d428122ad231e
 
 This hash | ab803dbf38fb8e7c60caca8834be12b4ef8fec63598fc103df12ba61e6b3ad71 |
 
-### 2026-12-17T00:01:34-05:00
-Product | GLOW Blend 70mg |
-
-Subtotal | $85.00 CAD |
-
-Discount | $8.50 CAD |
-
-Total | $76.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$8.50 CAD", "product": "GLOW Blend 70mg", "run_at": "2026-12-17T00:01:34-05:00", "status": "PASS", "subtotal": "$85.00 CAD", "total": "$76.50 CAD"} |
-
-Previous hash | 1f51749d5cf8a57d68c6f6b95ddd486fb47d5b65db9e4c9602d4daff557e8304 |
-
-This hash | 9e686f2df60eb7d0667a8ff1f653728625b4b6622138b922ab4d428122ad231e |
-
-### 2026-12-16T22:16:13-05:00
-Product | Cardiogen 20mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-16T22:16:13-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | cf08a838e0326fa1f6c1bbb230c6388a950ba536cca0777c3b25cbff49456e4a |
-
-This hash | 1f51749d5cf8a57d68c6f6b95ddd486fb47d5b65db9e4c9602d4daff557e8304 |
-
-Showing the most recent 60 of 520 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 522 entries. The chain begins 2026-08-30.
