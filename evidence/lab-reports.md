@@ -1,26 +1,26 @@
-# Assay reports — 272 published, 37 below 98% | Toronto Health Source
+# Assay reports — 274 published, 37 below 98% | Toronto Health Source
 
 # The assay record
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-272 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
+274 reports through Janoshik Analytical. The number that matters is not the average but the floor, and the floor is published.
 
 ## The distribution
 
 Measure | Value |
 
-Reports published | 272 |
+Reports published | 274 |
 
-Stating a purity figure | 206 |
+Stating a purity figure | 208 |
 
-Average purity | 99.01% |
+Average purity | 99.02% |
 
 Below 98% | 37 |
 
 Lowest on record | 93.844% |
 
-Distinct products covered | 127 |
+Distinct products covered | 128 |
 
 A published set containing only strong results has been filtered, and a filtered set
 tells you about the filter rather than about the products. The
@@ -38,6 +38,10 @@ worth making.
 ## The record
 
 Product | Batch | Purity | Tested |
+
+Eloralintide 8mg | ELO02 | 99.84% | 2026-11-24 |
+
+Thymosin Alpha-1 12.5mg | TA04 | 99.9% | 2026-08-21 |
 
 Human Chorionic Gonadotropin (hCG) 8500iu | HCG07-2 | not stated | 2026-07-26 |
 
@@ -195,9 +199,5 @@ Retatrutide 20mg | RET24 | 99.69% | 2026-07-09 |
 
 GLOW Blend | GLO06 | not stated | 2026-07-07 |
 
-Melanotan-2 10mg | MT204 | 99.74% | 2026-07-03 |
-
-DSIP | DSIP02 | 99.51% | 2026-06-19 |
-
-Showing 80 of 272 reports. Last
-harvested 2026-12-28.
+Showing 80 of 274 reports. Last
+harvested 2026-12-29.

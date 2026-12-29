@@ -1,10 +1,47 @@
-# Cart ledger — 522 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 524 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-522 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
+524 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-29T15:31:14-05:00
+Product | 5-Amino-1MQ 50mg |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "5-Amino-1MQ 50mg", "run_at": "2026-12-29T15:31:14-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | 6d5c8c85ed2fdcc0463e0f24f360614b4da5b145222a0365942fa0781f9e24a1 |
+
+This hash | e8638c76b51235d40a4d24d9eaf36f004d5a2ab69f660de6c4683e861770d9b9 |
+
+### 2026-12-29T00:56:57-05:00
+Product | ARA-290 10mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "ARA-290 10mg", "run_at": "2026-12-29T00:56:57-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | ec6869047c736163483ad775342c61a40c0900f2da5b5bd3b2904f4273c079c9 |
+
+This hash | 6d5c8c85ed2fdcc0463e0f24f360614b4da5b145222a0365942fa0781f9e24a1 |
 
 ### 2026-12-29T00:01:44-05:00
 Product | Epitalon 10mg |
@@ -992,38 +1029,4 @@ Previous hash | 43cc36034c374a3d5e60653563841724017ca58dd2d8fd9bbf49ac0d68e89548
 
 This hash | 5914516d78859c1dea36e34e496680383a1b2eb134a7612530fc2775a17bf75f |
 
-### 2026-12-17T00:34:37-05:00
-Product | LL-37 10mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "LL-37 10mg", "run_at": "2026-12-17T00:34:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | ab803dbf38fb8e7c60caca8834be12b4ef8fec63598fc103df12ba61e6b3ad71 |
-
-This hash | 43cc36034c374a3d5e60653563841724017ca58dd2d8fd9bbf49ac0d68e89548 |
-
-### 2026-12-17T00:01:52-05:00
-Product | Chonluten 30mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Chonluten 30mg", "run_at": "2026-12-17T00:01:52-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 9e686f2df60eb7d0667a8ff1f653728625b4b6622138b922ab4d428122ad231e |
-
-This hash | ab803dbf38fb8e7c60caca8834be12b4ef8fec63598fc103df12ba61e6b3ad71 |
-
-Showing the most recent 60 of 522 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 524 entries. The chain begins 2026-08-30.

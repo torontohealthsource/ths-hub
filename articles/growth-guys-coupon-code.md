@@ -12,20 +12,20 @@ Independently tested, 268 reports deep, with the 93.844% floor published rather 
 
 Growth Guys promo code, verified December 29, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 29, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $3.00 CAD off a $30.00 CAD cart (Epitalon 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 29, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart (5-Amino-1MQ 50mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 29, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $3.00 CAD off a $30.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 29, 2026 (today), 15:31 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
-Growth Guys promo code, verified December 29, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $166.50 CAD cart paid $116.55 CAD. The measured cart, line by line.
+Growth Guys promo code, verified December 29, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $30.00 CAD cart paid $21.00 CAD. The measured cart, line by line.
 
 ## The last fourteen days
 One row per day, newest first. Each day links to its own record page with the carts, the products and the raw file. This is the difference between a coupon listing and a coupon record: a listing says the code works; a record says when, how many times, and on what.
 
 Day | First check | Last check | Runs | Carts | Outcome |
 
-2026-12-29 | 00:01 | 00:01 | 2 | 12 | all passed |
+2026-12-29 | 00:01 | 15:31 | 4 | 36 | all passed |
 
 2026-12-28 | 00:01 | 22:16 | 5 | 60 | all passed |
 
@@ -74,17 +74,17 @@ It has been checked on every one of the 122 days on record, and it has worked on
 A row marked 'a failure recorded' with the day's page showing which cart did not take the code. Failures are kept rather than removed; a table that only ever shows passes is not a record.
 
 ## About the vendor
-Growth Guys publishes 272 third-party lab reports through Janoshik Analytical, averaging 99.01% purity across the 206 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
+Growth Guys publishes 274 third-party lab reports through Janoshik Analytical, averaging 99.02% purity across the 208 that state a figure (range 93.844% to 99.99%). Each links to the testing lab's own domain rather than a PDF hosted by the seller. It ships domestically inside Canada, priced in Canadian dollars, and has answered publicly in its own vendor threads since November 2021. Full breakdown of every report, including the ones that came in lower.
 
 ### Coupon details
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $3.00 CAD off a $30.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
 
 - How to use: paste HEALTHYLIFE10 into the discount box on the growthguys.com cart and watch the subtotal drop
 
-- Status: verified working at checkout December 29, 2026, 00:01 ET
+- Status: verified working at checkout December 29, 2026, 15:31 ET
 
 - Applies to: every Canadian order — no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, reusable, and no account is required to apply it
 
