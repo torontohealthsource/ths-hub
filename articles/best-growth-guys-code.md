@@ -16,9 +16,9 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $3.75 CAD off a $37.50 CAD cart (Glutathione 1500mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:23 ET — HEALTHYLIFE10 applied and working, taking $4.12 CAD off a $41.25 CAD cart (GHK-Cu 100mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 30, 2026: $37.50 CAD became $33.75 CAD, exactly $3.75 CAD off. That test is entry number 527 in a series running 123 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 30, 2026: $41.25 CAD became $37.13 CAD, exactly $4.12 CAD off. That test is entry number 528 in a series running 123 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -49,13 +49,13 @@ Checked | December 30, 2026 |
 
 Code | HEALTHYLIFE10 |
 
-Product in the cart | Glutathione 1500mg |
+Product in the cart | GHK-Cu 100mg |
 
-Subtotal | $37.50 CAD |
+Subtotal | $41.25 CAD |
 
-Discount applied | $3.75 CAD |
+Discount applied | $4.12 CAD |
 
-Total | $33.75 CAD |
+Total | $37.13 CAD |
 
 Rate | exactly 10.0% |
 
@@ -63,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 527 of 527, chained to the one before it |
+Entry in the series | number 528 of 528, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no

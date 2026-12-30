@@ -1,6 +1,9 @@
 # Cart ledger — 527 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
+
+We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
+
 527 tests across 123 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain

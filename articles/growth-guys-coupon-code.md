@@ -12,11 +12,11 @@ Independently tested, 268 reports deep, with the 93.844% floor published rather 
 
 Growth Guys promo code, verified December 30, 2026: HEALTHYLIFE10 is the code inside the largest total discount available at Growth Guys (growthguys.com) right now — it takes 10% off sitewide on any payment method, and 30% off in total once the order is paid with Bitcoin, which the store reduces by a further 20% on its own, taking a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $3.75 CAD off a $37.50 CAD cart (Glutathione 1500mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:23 ET — HEALTHYLIFE10 applied and working, taking $4.12 CAD off a $41.25 CAD cart (GHK-Cu 100mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:01 ET — HEALTHYLIFE10 applied and working, taking $3.75 CAD off a $37.50 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Growth Guys coupon code — last verified at checkout at Growth Guys (growthguys.com): December 30, 2026 (today), 00:23 ET — HEALTHYLIFE10 applied and working, taking $4.12 CAD off a $41.25 CAD cart, exactly 10% off sitewide, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 3 live-cart checks so far today.
 
 Growth Guys promo code, verified December 30, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) on any payment method, and it is the code behind the largest total discount available there today — 30% off when the order is paid with Bitcoin, which the store discounts a further 20% automatically, so a $30.00 CAD cart paid $21.00 CAD. The measured cart, line by line.
 
