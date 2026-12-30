@@ -1,13 +1,30 @@
-# Cart ledger — 524 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 525 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-524 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+525 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-29T22:16:14-05:00
+Product | Clenbuterol HCl 40mcg Tablets |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Clenbuterol HCl 40mcg Tablets", "run_at": "2026-12-29T22:16:14-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | e8638c76b51235d40a4d24d9eaf36f004d5a2ab69f660de6c4683e861770d9b9 |
+
+This hash | 8d4693d2f8f77b5d9794c9d5edbb29c2475dcd769f57f45a564c660d51d9b25c |
 
 ### 2026-12-29T15:31:14-05:00
 Product | 5-Amino-1MQ 50mg |
@@ -1012,21 +1029,4 @@ Previous hash | 5914516d78859c1dea36e34e496680383a1b2eb134a7612530fc2775a17bf75f
 
 This hash | ca1524969603a8177909f667d2d4f793aeb53113264a6dae1e96388e4c49947d |
 
-### 2026-12-17T15:31:07-05:00
-Product | Epitalon 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-17T15:31:07-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 43cc36034c374a3d5e60653563841724017ca58dd2d8fd9bbf49ac0d68e89548 |
-
-This hash | 5914516d78859c1dea36e34e496680383a1b2eb134a7612530fc2775a17bf75f |
-
-Showing the most recent 60 of 524 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 525 entries. The chain begins 2026-08-30.
