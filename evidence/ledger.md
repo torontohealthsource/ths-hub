@@ -1,13 +1,44 @@
-# Cart ledger — 525 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 527 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
-
-We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
-
-525 tests across 122 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+527 tests across 123 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-30T00:01:52-05:00
+Product | Glutathione 1500mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "Glutathione 1500mg", "run_at": "2026-12-30T00:01:52-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | 30b62d13ee7cb9dddb4c17c51f56782b6d037f06d3ff56543e85f6839ccb7fd2 |
+
+This hash | 4aa526ae0f626faea5cf9abce74afb47d6011a621d1036beb14e38ed239ede59 |
+
+### 2026-12-30T00:01:33-05:00
+Product | GHK-Cu 100mg |
+
+Subtotal | $41.25 CAD |
+
+Discount | $4.12 CAD |
+
+Total | $37.13 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.12 CAD", "product": "GHK-Cu 100mg", "run_at": "2026-12-30T00:01:33-05:00", "status": "PASS", "subtotal": "$41.25 CAD", "total": "$37.13 CAD"} |
+
+Previous hash | 8d4693d2f8f77b5d9794c9d5edbb29c2475dcd769f57f45a564c660d51d9b25c |
+
+This hash | 30b62d13ee7cb9dddb4c17c51f56782b6d037f06d3ff56543e85f6839ccb7fd2 |
 
 ### 2026-12-29T22:16:14-05:00
 Product | Clenbuterol HCl 40mcg Tablets |
@@ -995,38 +1026,4 @@ Previous hash | bc74b092a14712b85da8cdff0e3e43f109dd400b47dae93904fd261044bd3e50
 
 This hash | c2055547ba6d04a74b766f0c9873f33f3e74453031c17f446df431c471c88128 |
 
-### 2026-12-18T00:01:37-05:00
-Product | CJC-1295 with DAC 5mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "CJC-1295 with DAC 5mg", "run_at": "2026-12-18T00:01:37-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | ca1524969603a8177909f667d2d4f793aeb53113264a6dae1e96388e4c49947d |
-
-This hash | bc74b092a14712b85da8cdff0e3e43f109dd400b47dae93904fd261044bd3e50 |
-
-### 2026-12-17T22:16:02-05:00
-Product | MOTS-c 40mg |
-
-Subtotal | $120.00 CAD |
-
-Discount | $12.00 CAD |
-
-Total | $108.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-17T22:16:02-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
-
-Previous hash | 5914516d78859c1dea36e34e496680383a1b2eb134a7612530fc2775a17bf75f |
-
-This hash | ca1524969603a8177909f667d2d4f793aeb53113264a6dae1e96388e4c49947d |
-
-Showing the most recent 60 of 525 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 527 entries. The chain begins 2026-08-30.
