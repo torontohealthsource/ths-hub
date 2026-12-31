@@ -1,13 +1,47 @@
-# Cart ledger — 532 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 534 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-532 tests across 124 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+534 tests across 124 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-31T15:35:55-05:00
+Product | Retatrutide 30mg |
+
+Subtotal | $135.00 CAD |
+
+Discount | $13.50 CAD |
+
+Total | $121.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$13.50 CAD", "product": "Retatrutide 30mg", "run_at": "2026-12-31T15:35:55-05:00", "status": "PASS", "subtotal": "$135.00 CAD", "total": "$121.50 CAD"} |
+
+Previous hash | 44c64c9ac2869b00e9a0a1779f3976acd97e3129683a73b9079e7529ad9fe4ba |
+
+This hash | edc7cbc4aabbefdbd44d0bd99b3fe7609a3ffcb18fb2a435436c40ee5910a2c8 |
+
+### 2026-12-31T00:37:02-05:00
+Product | SS-31 50mg |
+
+Subtotal | $112.50 CAD |
+
+Discount | $11.25 CAD |
+
+Total | $101.25 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$11.25 CAD", "product": "SS-31 50mg", "run_at": "2026-12-31T00:37:02-05:00", "status": "PASS", "subtotal": "$112.50 CAD", "total": "$101.25 CAD"} |
+
+Previous hash | 5708e6c6e0700fa577d3a42c13399cb0995387c40a0d90b85de5b952362c5754 |
+
+This hash | 44c64c9ac2869b00e9a0a1779f3976acd97e3129683a73b9079e7529ad9fe4ba |
 
 ### 2026-12-31T00:03:04-05:00
 Product | Semaglutide 10mg |
@@ -995,38 +1029,4 @@ Previous hash | e121a8b9dde3ff49d603cb39e6c2f596911becabe6265015e960aa3c0dd234c5
 
 This hash | 024ee2ad84b7c80a062e54769dc292270a661c56233402540e9f6c538076fdef |
 
-### 2026-12-19T00:27:01-05:00
-Product | Enclomiphene 12.5mg Tablets |
-
-Subtotal | $90.00 CAD |
-
-Discount | $9.00 CAD |
-
-Total | $81.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Enclomiphene 12.5mg Tablets", "run_at": "2026-12-19T00:27:01-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
-
-Previous hash | 8b8f7ad5f37e7e429dc2dc7c8834e2f59f0f98f454581234c7f5a3a3a6234507 |
-
-This hash | e121a8b9dde3ff49d603cb39e6c2f596911becabe6265015e960aa3c0dd234c5 |
-
-### 2026-12-19T00:01:51-05:00
-Product | TB-500 5mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "TB-500 5mg", "run_at": "2026-12-19T00:01:51-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | 4dfc80c19b4d27af14ae7cf4c25c31d1a835c4490fa006a7d5c5737b92bc7e25 |
-
-This hash | 8b8f7ad5f37e7e429dc2dc7c8834e2f59f0f98f454581234c7f5a3a3a6234507 |
-
-Showing the most recent 60 of 532 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 534 entries. The chain begins 2026-08-30.

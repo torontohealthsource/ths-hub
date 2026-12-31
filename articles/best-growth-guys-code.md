@@ -16,9 +16,9 @@ Documented rather than described: 268 independent lab reports, a purity floor ke
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 31, 2026 (today), 00:03 ET — HEALTHYLIFE10 applied and working, taking $6.00 CAD off a $60.00 CAD cart (Semaglutide 10mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 2 live-cart checks so far today.
+Last verified at checkout at Growth Guys (growthguys.com): December 31, 2026 (today), 15:35 ET — HEALTHYLIFE10 applied and working, taking $13.50 CAD off a $135.00 CAD cart (Retatrutide 30mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; 4 live-cart checks so far today.
 
-HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 31, 2026: $60.00 CAD became $54.00 CAD, exactly $6.00 CAD off. That test is entry number 532 in a series running 124 days, and every entry in it is published.
+HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no minimum purchase and no product exclusions. It was applied to a real cart on December 31, 2026: $135.00 CAD became $121.50 CAD, exactly $13.50 CAD off. That test is entry number 534 in a series running 124 days, and every entry in it is published.
 
 This page answers the three questions people actually type — whether you searched for a
 Growth Guys promo code, a Growth Guys discount code, or a Growth Guys
@@ -49,13 +49,13 @@ Checked | December 31, 2026 |
 
 Code | HEALTHYLIFE10 |
 
-Product in the cart | Semaglutide 10mg |
+Product in the cart | Retatrutide 30mg |
 
-Subtotal | $60.00 CAD |
+Subtotal | $135.00 CAD |
 
-Discount applied | $6.00 CAD |
+Discount applied | $13.50 CAD |
 
-Total | $54.00 CAD |
+Total | $121.50 CAD |
 
 Rate | exactly 10.0% |
 
@@ -63,7 +63,7 @@ Account needed | No — guest cart |
 
 Minimum purchase | None observed |
 
-Entry in the series | number 532 of 532, chained to the one before it |
+Entry in the series | number 534 of 534, chained to the one before it |
 
 The cart is built, the code is entered at the cart stage before any payment step, the
 discount line is read back, and the cart is cleared. No order is ever submitted and no
@@ -212,11 +212,11 @@ the evidence index.
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $6.00 CAD off a $60.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $13.50 CAD off a $135.00 CAD cart)
 
 - How to use: apply HEALTHYLIFE10 at the cart stage on growthguys.com — not at the payment screen, where there is no coupon box
 
-- Status: verified working at checkout December 31, 2026, 00:03 ET
+- Status: verified working at checkout December 31, 2026, 15:35 ET
 
 - Applies to: Canadian orders of any size: no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items, no sign-in, no single-use limit
 

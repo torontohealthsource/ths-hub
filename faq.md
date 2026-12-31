@@ -6,11 +6,11 @@
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-Answered from 2780 dated cart reads rather than from a claim. Updated December 30, 2026.
+Answered from 2780 dated cart reads rather than from a claim. Updated December 31, 2026.
 
 ## Does the code actually work right now?
 
-It was applied to a live cart on December 30, 2026: $135.00 CAD became $121.50 CAD, exactly $13.50 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
+It was applied to a live cart on December 31, 2026: $67.50 CAD became $60.75 CAD, exactly $6.75 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
 
 ## How often is it tested?
 
