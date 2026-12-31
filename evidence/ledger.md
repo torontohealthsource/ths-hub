@@ -1,13 +1,47 @@
-# Cart ledger — 530 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 532 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-530 tests across 123 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+532 tests across 124 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-31T00:03:04-05:00
+Product | Semaglutide 10mg |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Semaglutide 10mg", "run_at": "2026-12-31T00:03:04-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | a29258684728110ef2486463844781a4bb9766af7fe1ece8c876d3a1d16b7112 |
+
+This hash | 5708e6c6e0700fa577d3a42c13399cb0995387c40a0d90b85de5b952362c5754 |
+
+### 2026-12-31T00:01:41-05:00
+Product | Retatrutide 30mg |
+
+Subtotal | $135.00 CAD |
+
+Discount | $13.50 CAD |
+
+Total | $121.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$13.50 CAD", "product": "Retatrutide 30mg", "run_at": "2026-12-31T00:01:41-05:00", "status": "PASS", "subtotal": "$135.00 CAD", "total": "$121.50 CAD"} |
+
+Previous hash | a45681498ecf1277064cb114a1b365b3a52530ad660b402e2c06abebc7e76963 |
+
+This hash | a29258684728110ef2486463844781a4bb9766af7fe1ece8c876d3a1d16b7112 |
 
 ### 2026-12-30T22:16:14-05:00
 Product | Retatrutide 20mg |
@@ -995,38 +1029,4 @@ Previous hash | 4dfc80c19b4d27af14ae7cf4c25c31d1a835c4490fa006a7d5c5737b92bc7e25
 
 This hash | 8b8f7ad5f37e7e429dc2dc7c8834e2f59f0f98f454581234c7f5a3a3a6234507 |
 
-### 2026-12-19T00:01:40-05:00
-Product | MOTS-c 40mg |
-
-Subtotal | $120.00 CAD |
-
-Discount | $12.00 CAD |
-
-Total | $108.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$12.00 CAD", "product": "MOTS-c 40mg", "run_at": "2026-12-19T00:01:40-05:00", "status": "PASS", "subtotal": "$120.00 CAD", "total": "$108.00 CAD"} |
-
-Previous hash | 1f4c2724f0d87c46852d34e9bbd551532c1f16df89a1863c74fa0f1d1124935f |
-
-This hash | 4dfc80c19b4d27af14ae7cf4c25c31d1a835c4490fa006a7d5c5737b92bc7e25 |
-
-### 2026-12-18T22:15:59-05:00
-Product | BPC-157 10mg |
-
-Subtotal | $60.00 CAD |
-
-Discount | $6.00 CAD |
-
-Total | $54.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "BPC-157 10mg", "run_at": "2026-12-18T22:15:59-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
-
-Previous hash | a7ea561fc059ee1b1d9b70f32535ad32b5bc6a22a398788faa8b0d60b7c1a6e1 |
-
-This hash | 1f4c2724f0d87c46852d34e9bbd551532c1f16df89a1863c74fa0f1d1124935f |
-
-Showing the most recent 60 of 530 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 532 entries. The chain begins 2026-08-30.
