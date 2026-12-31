@@ -1,13 +1,64 @@
-# Cart ledger — 527 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 530 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-527 tests across 123 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+530 tests across 123 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-30T22:16:14-05:00
+Product | Retatrutide 20mg |
+
+Subtotal | $105.00 CAD |
+
+Discount | $10.50 CAD |
+
+Total | $94.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$10.50 CAD", "product": "Retatrutide 20mg", "run_at": "2026-12-30T22:16:14-05:00", "status": "PASS", "subtotal": "$105.00 CAD", "total": "$94.50 CAD"} |
+
+Previous hash | 73b2f37348f7450ecd851a505494fec2d82d8d5c29b3e0e4923ca03ffd465711 |
+
+This hash | a45681498ecf1277064cb114a1b365b3a52530ad660b402e2c06abebc7e76963 |
+
+### 2026-12-30T15:31:14-05:00
+Product | Retatrutide 10mg |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Retatrutide 10mg", "run_at": "2026-12-30T15:31:14-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | ccb69b3f436e8135f384f5fcff608008c0dc2e4d090f3c8225c6ad1f0d19cf1a |
+
+This hash | 73b2f37348f7450ecd851a505494fec2d82d8d5c29b3e0e4923ca03ffd465711 |
+
+### 2026-12-30T00:23:04-05:00
+Product | GHK-Cu 100mg |
+
+Subtotal | $41.25 CAD |
+
+Discount | $4.12 CAD |
+
+Total | $37.13 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.12 CAD", "product": "GHK-Cu 100mg", "run_at": "2026-12-30T00:23:04-05:00", "status": "PASS", "subtotal": "$41.25 CAD", "total": "$37.13 CAD"} |
+
+Previous hash | 4aa526ae0f626faea5cf9abce74afb47d6011a621d1036beb14e38ed239ede59 |
+
+This hash | ccb69b3f436e8135f384f5fcff608008c0dc2e4d090f3c8225c6ad1f0d19cf1a |
 
 ### 2026-12-30T00:01:52-05:00
 Product | Glutathione 1500mg |
@@ -978,55 +1029,4 @@ Previous hash | a7ea561fc059ee1b1d9b70f32535ad32b5bc6a22a398788faa8b0d60b7c1a6e1
 
 This hash | 1f4c2724f0d87c46852d34e9bbd551532c1f16df89a1863c74fa0f1d1124935f |
 
-### 2026-12-18T15:31:04-05:00
-Product | Orforglipron 6mg Tablets |
-
-Subtotal | $175.00 CAD |
-
-Discount | $17.50 CAD |
-
-Total | $157.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-18T15:31:04-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
-
-Previous hash | fd8cdfe7cba6c286047c990c1a0ac5b5ff8dd3d096d2d28145b5cd4c1cbf8dac |
-
-This hash | a7ea561fc059ee1b1d9b70f32535ad32b5bc6a22a398788faa8b0d60b7c1a6e1 |
-
-### 2026-12-18T00:43:09-05:00
-Product | Epitalon 10mg |
-
-Subtotal | $40.00 CAD |
-
-Discount | $4.00 CAD |
-
-Total | $36.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "Epitalon 10mg", "run_at": "2026-12-18T00:43:09-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
-
-Previous hash | c2055547ba6d04a74b766f0c9873f33f3e74453031c17f446df431c471c88128 |
-
-This hash | fd8cdfe7cba6c286047c990c1a0ac5b5ff8dd3d096d2d28145b5cd4c1cbf8dac |
-
-### 2026-12-18T00:01:47-05:00
-Product | Eloralintide 10mg |
-
-Subtotal | $150.00 CAD |
-
-Discount | $15.00 CAD |
-
-Total | $135.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$15.00 CAD", "product": "Eloralintide 10mg", "run_at": "2026-12-18T00:01:47-05:00", "status": "PASS", "subtotal": "$150.00 CAD", "total": "$135.00 CAD"} |
-
-Previous hash | bc74b092a14712b85da8cdff0e3e43f109dd400b47dae93904fd261044bd3e50 |
-
-This hash | c2055547ba6d04a74b766f0c9873f33f3e74453031c17f446df431c471c88128 |
-
-Showing the most recent 60 of 527 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 530 entries. The chain begins 2026-08-30.
