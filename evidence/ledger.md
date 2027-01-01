@@ -1,13 +1,47 @@
-# Cart ledger — 537 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 539 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-537 tests across 125 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+539 tests across 125 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2027-01-01T15:31:00-05:00
+Product | Cardiogen 20mg |
+
+Subtotal | $37.50 CAD |
+
+Discount | $3.75 CAD |
+
+Total | $33.75 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.75 CAD", "product": "Cardiogen 20mg", "run_at": "2027-01-01T15:31:00-05:00", "status": "PASS", "subtotal": "$37.50 CAD", "total": "$33.75 CAD"} |
+
+Previous hash | d9843982e36799d2e10c7423f2413a332f3c548766f994762902a6b1cb297ac8 |
+
+This hash | a6ed26ec14ce67e7b80d06653faf0321a7b94184fff632fb107cbe5b7d5550db |
+
+### 2027-01-01T00:23:59-05:00
+Product | Clenbuterol HCl 40mcg Tablets |
+
+Subtotal | $60.00 CAD |
+
+Discount | $6.00 CAD |
+
+Total | $54.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$6.00 CAD", "product": "Clenbuterol HCl 40mcg Tablets", "run_at": "2027-01-01T00:23:59-05:00", "status": "PASS", "subtotal": "$60.00 CAD", "total": "$54.00 CAD"} |
+
+Previous hash | 691de314b12525d2390e200ad49eb4025592a889d1fea2f04144a5b08cc98d91 |
+
+This hash | d9843982e36799d2e10c7423f2413a332f3c548766f994762902a6b1cb297ac8 |
 
 ### 2027-01-01T00:01:40-05:00
 Product | Aromasin (Exemestane) Tablets 12.5mg |
@@ -995,38 +1029,4 @@ Previous hash | 3651f4249eae9d16f05ed8fcb972635d2bd60c3d9ca470e430b1aff2f05951e6
 
 This hash | e7d67452895bf3724ed774ce1a832dacb24d0d11c58eff1672e57fd3c76619a1 |
 
-### 2026-12-20T00:27:50-05:00
-Product | Cardiogen 20mg |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Cardiogen 20mg", "run_at": "2026-12-20T00:27:50-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | 8fd511d943a508d0d629d8a4966432f07a5bd70b57b84adf51505532daf4b799 |
-
-This hash | 3651f4249eae9d16f05ed8fcb972635d2bd60c3d9ca470e430b1aff2f05951e6 |
-
-### 2026-12-20T00:02:12-05:00
-Product | Human Menopausal Gonadotropin (HMG) 75 IU – HMG01 |
-
-Subtotal | $50.00 CAD |
-
-Discount | $5.00 CAD |
-
-Total | $45.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.00 CAD", "product": "Human Menopausal Gonadotropin (HMG) 75 IU – HMG01", "run_at": "2026-12-20T00:02:12-05:00", "status": "PASS", "subtotal": "$50.00 CAD", "total": "$45.00 CAD"} |
-
-Previous hash | b9efc37a9542a4924b0827a1d9d712a373e951def2ac459378dfdbe280a705dc |
-
-This hash | 8fd511d943a508d0d629d8a4966432f07a5bd70b57b84adf51505532daf4b799 |
-
-Showing the most recent 60 of 537 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 539 entries. The chain begins 2026-08-30.

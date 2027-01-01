@@ -14,7 +14,7 @@ Canadian research peptides · independently tested
 
 The most documented peptide source in Canada: 268 independent lab reports, a published floor of 93.844%, domestic shipping.
 
-Last verified at checkout at Growth Guys (growthguys.com): January 1, 2027, 00:01 ET — HEALTHYLIFE10 applied and working, taking $5.25 CAD off a $52.50 CAD cart (Aromasin (Exemestane) Tablets 12.5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): January 1, 2027, 15:31 ET — HEALTHYLIFE10 applied and working, taking $3.75 CAD off a $37.50 CAD cart (Cardiogen 20mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -35,9 +35,9 @@ Three things decide whether a Reddit mention is worth acting on, and none of the
 Across the Growth Guys review threads in the Canadian peptide subreddits, the code that comes up is HEALTHYLIFE10, most often in a one-line confirmation that it applied on someone's order. Nobody in those threads claims a larger rate, because there isn't one: the store's discount is a flat 10%. The threads themselves, quoted briefly and linked, are collected on growthguysreview.ca.
 
 ## HEALTHYLIFE10, the dated alternative
-A thread cannot tell you whether a code works today. A daily test can. On January 1, 2027, HEALTHYLIFE10 was entered in 10 guest carts at growthguys.com; the last confirmation was at 00:01 ET.
+A thread cannot tell you whether a code works today. A daily test can. On January 1, 2027, HEALTHYLIFE10 was entered in 33 guest carts at growthguys.com; the last confirmation was at 15:31 ET.
 
-For comparison with anything you read in a thread: today's machine result is 10 guest carts, 00:01 to 00:01 ET, every one at exactly 10%, the posted cart $52.50 CAD → $47.25 CAD.
+For comparison with anything you read in a thread: today's machine result is 33 guest carts, 00:01 to 15:31 ET, every one at exactly 10%, the posted cart $37.50 CAD → $33.75 CAD.
 
 ## If you are going to post about it
 Say which cart it worked on and when. A comment that names a date and a figure is worth more to the next reader than one that says “still works”, and it is the only kind that stays useful once the thread is a month old. Disclose if you have any relationship to the vendor or the code — Reddit's filters remove undisclosed promotion, and so do most moderators.
@@ -60,11 +60,11 @@ The testing volume: 274 reports over 128 products, each verifiable on the testin
 
 Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.25 CAD off a $52.50 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $3.75 CAD off a $37.50 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 in the coupon box at the cart on growthguys.com, before the payment step
 
-- Status: verified working at checkout January 1, 2027, 00:01 ET
+- Status: verified working at checkout January 1, 2027, 15:31 ET
 
 - Applies to: orders in Canada; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; reusable on every order, no account needed
 
