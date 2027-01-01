@@ -1,13 +1,30 @@
-# Cart ledger — 534 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 535 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-534 tests across 124 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+535 tests across 124 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2026-12-31T22:15:53-05:00
+Product | hCG 8500 IU |
+
+Subtotal | $30.00 CAD |
+
+Discount | $3.00 CAD |
+
+Total | $27.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.00 CAD", "product": "hCG 8500 IU", "run_at": "2026-12-31T22:15:53-05:00", "status": "PASS", "subtotal": "$30.00 CAD", "total": "$27.00 CAD"} |
+
+Previous hash | edc7cbc4aabbefdbd44d0bd99b3fe7609a3ffcb18fb2a435436c40ee5910a2c8 |
+
+This hash | 07b151e7a2ae5af87db0debb0be16f3095dbd2c203753c0732d5e79576e7b3de |
 
 ### 2026-12-31T15:35:55-05:00
 Product | Retatrutide 30mg |
@@ -1012,21 +1029,4 @@ Previous hash | 024ee2ad84b7c80a062e54769dc292270a661c56233402540e9f6c538076fdef
 
 This hash | f05af4ef3ddd70358fb9df9e7667429473919ee19c97051a1532f3264639dd67 |
 
-### 2026-12-19T15:31:05-05:00
-Product | Orforglipron 6mg Tablets |
-
-Subtotal | $175.00 CAD |
-
-Discount | $17.50 CAD |
-
-Total | $157.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$17.50 CAD", "product": "Orforglipron 6mg Tablets", "run_at": "2026-12-19T15:31:05-05:00", "status": "PASS", "subtotal": "$175.00 CAD", "total": "$157.50 CAD"} |
-
-Previous hash | e121a8b9dde3ff49d603cb39e6c2f596911becabe6265015e960aa3c0dd234c5 |
-
-This hash | 024ee2ad84b7c80a062e54769dc292270a661c56233402540e9f6c538076fdef |
-
-Showing the most recent 60 of 534 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 535 entries. The chain begins 2026-08-30.
