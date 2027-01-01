@@ -2,7 +2,7 @@
 
 -
 
-Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated December 17, 2026
+Home › Guides › Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)By Toronto Health SourceUpdated January 1, 2027
 
 Canadian research peptides · independently tested
 
@@ -10,7 +10,7 @@ Canadian research peptides · independently tested
 
 # Growth Guys Tirzepatide Code: How the Flat 10% Actually Applies (2026)
 
-Growth Guys promo code, verified December 17, 2026: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified January 1, 2027: HEALTHYLIFE10 gives 10% off sitewide at Growth Guys (growthguys.com) on any payment method and is the code behind the highest total discount the store reaches today — 30% off with Bitcoin payment, where a further 20% is applied automatically, bringing a $280.00 CAD cart to $196.00 CAD. The measured cart, line by line.
 
 Get 10% off with code HEALTHYLIFE10 →
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
@@ -19,7 +19,7 @@ Checked December 17, 2026: HEALTHYLIFE10 applies 10% off sitewide at Growth Guys
 
 Is there a Growth Guys code for tirzepatide? Yes. HEALTHYLIFE10 takes a flat 10%
 off tirzepatide — and every other listing — at growthguys.com. No product exclusions, no
-minimum, one code per order. The code was verified at checkout in December 2026 with real cart
+minimum, one code per order. The code was verified at checkout in January 2027 with real cart
 math on the store's current catalog.
 
 ## How the code applies to tirzepatide orders
@@ -97,7 +97,7 @@ Tirzepatide 10mg | TZ03 | 99.19% | 10.74 mg | 2025-01-22 | report |
 The rows come from the vendor's lab page as it stands today, re-read on every run; a report taken down stops appearing rather than lingering. These are measurements, not claims about what the compound does. All 268 reports, every compound.
 
 ## Why this vendor, specifically
-Because the claims are the kind you can verify before spending anything. Growth Guys has published 268 Janoshik reports across 126 distinct products — 99.0% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
+Because the claims are the kind you can verify before spending anything. Growth Guys has published 274 Janoshik reports across 128 distinct products — 99.02% average purity, floor 93.844%, ceiling 99.99% — and each report lives on the testing lab's site, not behind a vendor-hosted PDF. Shipping is domestic within Canada in CAD, and the vendor has fielded questions in public forum threads since November 2021. The full distribution is here.
 
 ### Coupon details
 

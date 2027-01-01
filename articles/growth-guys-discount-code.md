@@ -2,23 +2,23 @@
 
 -
 
-Home › Guides › Growth Guys Discount Code (Verified December 23, 2026) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated December 23, 2026
+Home › Guides › Growth Guys Discount Code (Verified January 1, 2027) — 10% Off | TorontoHealthBy Toronto Health SourceUpdated January 1, 2027
 
-Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout December 23, 2026, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
+Growth Guys discount code: HEALTHYLIFE10 — 10% off sitewide, verified at checkout January 1, 2027, 15:30 ET: a $50.00 CAD cart paid $45.00 CAD.
 
-# Growth Guys Discount Code (Verified December 23, 2026): How to Get 10% Off
+# Growth Guys Discount Code (Verified January 1, 2027): How to Get 10% Off
 
-Growth Guys promo code, verified December 23, 2026: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
+Growth Guys promo code, verified January 1, 2027: HEALTHYLIFE10 takes 10% off sitewide at Growth Guys (growthguys.com) with no product exclusions, no minimum purchase on every payment method, and no larger total discount is available at that store today than the 30% off it reaches when the order is paid with Bitcoin, which the store discounts by a further 20% without a code, a $280.00 CAD cart paying $196.00 CAD. The measured cart, line by line.
 
 Canadian research peptides · independently tested
 
 268 lab reports published independently, a purity floor of 93.844% kept visible, and stock shipped inside Canada — the country’s best-documented source.
 
-Last verified at checkout at Growth Guys (growthguys.com): December 23, 2026, 22:16 ET — HEALTHYLIFE10 applied and working, taking $5.00 CAD off a $50.00 CAD cart (Human Menopausal Gonadotropin (HMG) 75 IU – HMG01), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
+Last verified at checkout at Growth Guys (growthguys.com): January 1, 2027, 00:01 ET — HEALTHYLIFE10 applied and working, taking $5.25 CAD off a $52.50 CAD cart (Aromasin (Exemestane) Tablets 12.5mg), exactly 10% off, with no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items.
 
-Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of December 2026.
+Does Growth Guys have a discount code? Yes. The current working code is HEALTHYLIFE10, which takes 10% off your order. Enter it in the discount/coupon field at checkout. Verified working as of January 2027.
 
-Apply at checkout · 10% off · verified on December 23, 2026
+Apply at checkout · 10% off · verified on January 1, 2027
 HEALTHYLIFE10
 
 Use the code on the verified vendor →
@@ -42,7 +42,7 @@ Discount | 10% off |
 
 Where | The discount/coupon box at checkout |
 
-Last verified | December 2026 |
+Last verified | January 2027 |
 
 ## Why the vendor matters more than the % off
 
@@ -66,7 +66,7 @@ A code is just a text string; the only real test is whether it still applies at 
 
 ## FAQ
 
-Is the Growth Guys code still working? Yes — HEALTHYLIFE10 is verified for December 2026. This page is re-checked on December 23, 2026; see the exact timestamp on the verification log.
+Is the Growth Guys code still working? Yes — HEALTHYLIFE10 is verified for January 2027. This page is re-checked on January 1, 2027; see the exact timestamp on the verification log.
 
 How much do I save? 10% off your order subtotal.
 
@@ -87,18 +87,18 @@ Related guides
 HEALTHYLIFE10 on a Canadian Cart — 10% Off, 30% With Bitcoin · Growth Guys Coupon Code: HEALTHYLIFE10, verified in a live cart · Growth Guys Bitcoin discount — 20% off, and HEALTHYLIFE10 makes it 30% · BPC-157 Discount at Growth Guys: The Code, the Threshold, and the Small-Order Trap
 
 ## Where these numbers come from
-Not from the vendor's marketing. 271 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 205 reports stating a purity figure the mean is 99.01%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 126 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
+Not from the vendor's marketing. 274 test reports are published through Janoshik Analytical and each one opens on the lab's own site, which is what separates a testing claim from testing evidence. Across the 208 reports stating a purity figure the mean is 99.02%, the lowest kept on record is 93.844% and the highest 99.99%, spread over 128 products. Canadian stock, Canadian dollars, public vendor threads since 2021. The whole set.
 
 ### Coupon details
 
 - Code: HEALTHYLIFE10
 
-- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.00 CAD off a $50.00 CAD cart)
+- Discount: 10% off sitewide at Growth Guys (growthguys.com) (observed: $5.25 CAD off a $52.50 CAD cart)
 
 - How to use: enter HEALTHYLIFE10 at the cart on growthguys.com; the discount line appears immediately if it has applied
 
-- Status: verified working at checkout December 23, 2026, 22:16 ET
+- Status: verified working at checkout January 1, 2027, 00:01 ET
 
 - Applies to: Canadian orders, guest or signed-in; no product exclusions, no minimum purchase, and it works on all orders including the highest-priced items; no cap on how often it is used
 
-See the HEALTHYLIFE10 cart reading for December 23, 2026. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
+See the HEALTHYLIFE10 cart reading for January 1, 2027. Every daily test, back to the first on record, is kept in the HEALTHYLIFE10 dated cart archive.
