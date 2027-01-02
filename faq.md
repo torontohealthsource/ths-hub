@@ -10,7 +10,7 @@ Answered from 2780 dated cart reads rather than from a claim. Updated January 1,
 
 ## Does the code actually work right now?
 
-It was applied to a live cart on January 1, 2027: $52.50 CAD became $47.25 CAD, exactly $5.25 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
+It was applied to a live cart on January 1, 2027: $30.00 CAD became $27.00 CAD, exactly $3.00 CAD off. Every dated test is published, so you can see the last time it was checked rather than taking a claim on trust.
 
 ## How often is it tested?
 

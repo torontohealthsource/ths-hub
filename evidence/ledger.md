@@ -1,13 +1,30 @@
-# Cart ledger — 539 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 540 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-539 tests across 125 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+540 tests across 125 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2027-01-01T22:15:53-05:00
+Product | Kisspeptin 5mg |
+
+Subtotal | $30.00 CAD |
+
+Discount | $3.00 CAD |
+
+Total | $27.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$3.00 CAD", "product": "Kisspeptin 5mg", "run_at": "2027-01-01T22:15:53-05:00", "status": "PASS", "subtotal": "$30.00 CAD", "total": "$27.00 CAD"} |
+
+Previous hash | a6ed26ec14ce67e7b80d06653faf0321a7b94184fff632fb107cbe5b7d5550db |
+
+This hash | 3ab078b09c82e81e6da61857bfeb6ceaf8f50cb0500d61102f7026de94953727 |
 
 ### 2027-01-01T15:31:00-05:00
 Product | Cardiogen 20mg |
@@ -1012,21 +1029,4 @@ Previous hash | e7d67452895bf3724ed774ce1a832dacb24d0d11c58eff1672e57fd3c76619a1
 
 This hash | dbf9cd4338acc3443c14fc173e5a024d68f6a73bd3fa23ee10b4169e43b02c71 |
 
-### 2026-12-20T15:31:01-05:00
-Product | Melanotan-2 10mg |
-
-Subtotal | $55.00 CAD |
-
-Discount | $5.50 CAD |
-
-Total | $49.50 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$5.50 CAD", "product": "Melanotan-2 10mg", "run_at": "2026-12-20T15:31:01-05:00", "status": "PASS", "subtotal": "$55.00 CAD", "total": "$49.50 CAD"} |
-
-Previous hash | 3651f4249eae9d16f05ed8fcb972635d2bd60c3d9ca470e430b1aff2f05951e6 |
-
-This hash | e7d67452895bf3724ed774ce1a832dacb24d0d11c58eff1672e57fd3c76619a1 |
-
-Showing the most recent 60 of 539 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 540 entries. The chain begins 2026-08-30.
