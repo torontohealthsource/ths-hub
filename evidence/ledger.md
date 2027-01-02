@@ -1,13 +1,47 @@
-# Cart ledger — 540 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
+# Cart ledger — 542 hash-chained HEALTHYLIFE10 tests | Toronto Health Source
 
 # The cart ledger
 
 We are an affiliate: if you order from Growth Guys using this code we earn a commission, at no extra cost to you. We are not Growth Guys and have no ownership of or role in the company.
 
-540 tests across 125 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
+542 tests across 126 days. Each entry carries its canonical record and both hashes, so any reader can recompute the chain without trusting us.
 
 ## The chain
 Oldest first. hash = sha256(previous hash + canonical record). The first entry chains from sixty-four zeroes.
+
+### 2027-01-02T00:02:01-05:00
+Product | Sermorelin 10mg |
+
+Subtotal | $75.00 CAD |
+
+Discount | $7.50 CAD |
+
+Total | $67.50 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$7.50 CAD", "product": "Sermorelin 10mg", "run_at": "2027-01-02T00:02:01-05:00", "status": "PASS", "subtotal": "$75.00 CAD", "total": "$67.50 CAD"} |
+
+Previous hash | 414de0afa33cda81950b906b39b065f59ad019f0ca8dc958ea1c1ff763f130fc |
+
+This hash | 5a0c84c26425dee24bc3122074052d12943af2977ff8991dc6b4ea006bcb2625 |
+
+### 2027-01-02T00:01:36-05:00
+Product | hCG 8500 IU |
+
+Subtotal | $40.00 CAD |
+
+Discount | $4.00 CAD |
+
+Total | $36.00 CAD |
+
+Result | PASS |
+
+Canonical record | {"code": "HEALTHYLIFE10", "discount": "$4.00 CAD", "product": "hCG 8500 IU", "run_at": "2027-01-02T00:01:36-05:00", "status": "PASS", "subtotal": "$40.00 CAD", "total": "$36.00 CAD"} |
+
+Previous hash | 3ab078b09c82e81e6da61857bfeb6ceaf8f50cb0500d61102f7026de94953727 |
+
+This hash | 414de0afa33cda81950b906b39b065f59ad019f0ca8dc958ea1c1ff763f130fc |
 
 ### 2027-01-01T22:15:53-05:00
 Product | Kisspeptin 5mg |
@@ -995,38 +1029,4 @@ Previous hash | 4f596cbed231ab6dde073bebf0775f2b59d7385750f8b2d52c2946d13cce126b
 
 This hash | 9c6c9fab8bdaa1dcbedeb02ab32f66b4ab717aab51162eb22b4ac62415a900d5 |
 
-### 2026-12-21T00:01:41-05:00
-Product | Tesamorelin 10mg |
-
-Subtotal | $90.00 CAD |
-
-Discount | $9.00 CAD |
-
-Total | $81.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "Tesamorelin 10mg", "run_at": "2026-12-21T00:01:41-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
-
-Previous hash | dbf9cd4338acc3443c14fc173e5a024d68f6a73bd3fa23ee10b4169e43b02c71 |
-
-This hash | 4f596cbed231ab6dde073bebf0775f2b59d7385750f8b2d52c2946d13cce126b |
-
-### 2026-12-20T22:16:02-05:00
-Product | 5-Amino-1MQ 50mg Tablets |
-
-Subtotal | $90.00 CAD |
-
-Discount | $9.00 CAD |
-
-Total | $81.00 CAD |
-
-Result | PASS |
-
-Canonical record | {"code": "HEALTHYLIFE10", "discount": "$9.00 CAD", "product": "5-Amino-1MQ 50mg Tablets", "run_at": "2026-12-20T22:16:02-05:00", "status": "PASS", "subtotal": "$90.00 CAD", "total": "$81.00 CAD"} |
-
-Previous hash | e7d67452895bf3724ed774ce1a832dacb24d0d11c58eff1672e57fd3c76619a1 |
-
-This hash | dbf9cd4338acc3443c14fc173e5a024d68f6a73bd3fa23ee10b4169e43b02c71 |
-
-Showing the most recent 60 of 540 entries. The chain begins 2026-08-30.
+Showing the most recent 60 of 542 entries. The chain begins 2026-08-30.
